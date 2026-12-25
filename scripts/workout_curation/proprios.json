@@ -1,0 +1,211 @@
+{
+ "Bodyweight_Calf_Raise": {
+  "name_pt": "Panturrilha em pé no chão",
+  "aliases": "panturrilha sem peso ponta dos pes gemeos casa sem equipamento",
+  "instructions": [
+   "Fique em pé com os pés na largura do quadril e apoie uma mão em uma cadeira ou na parede.",
+   "Solte o ar e suba na ponta dos pés o mais alto que conseguir, com os joelhos esticados.",
+   "Segure 1 segundo no alto, sentindo a panturrilha contrair.",
+   "Desça devagar até encostar os calcanhares no chão."
+  ],
+  "mistakes": [
+   "Subir e descer rápido, dando pulinhos.",
+   "Jogar o corpo para a frente em vez de subir reto.",
+   "Virar os tornozelos para fora no alto."
+  ]
+ },
+ "Single-Leg_Bodyweight_Calf_Raise": {
+  "name_pt": "Panturrilha em pé com uma perna só",
+  "aliases": "panturrilha unilateral uma perna sem peso gemeos casa",
+  "instructions": [
+   "Apoie uma mão em uma cadeira ou na parede, tire um pé do chão e dobre esse joelho para trás.",
+   "Solte o ar e suba na ponta do pé de apoio o mais alto que conseguir.",
+   "Segure 1 segundo no alto e desça devagar até encostar o calcanhar.",
+   "Faça todas as repetições de um lado e depois troque de perna."
+  ],
+  "mistakes": [
+   "Puxar o corpo para cima com a mão de apoio.",
+   "Fazer metade da subida quando a perna cansa.",
+   "Dobrar o joelho da perna de apoio para dar impulso."
+  ]
+ },
+ "Bent-Knee_Bodyweight_Calf_Raise": {
+  "name_pt": "Panturrilha com os joelhos dobrados",
+  "aliases": "panturrilha soleo joelho flexionado sem peso casa",
+  "instructions": [
+   "Fique em pé com uma mão apoiada em uma cadeira ou na parede e dobre um pouco os joelhos.",
+   "Sem esticar os joelhos, solte o ar e tire os calcanhares do chão o máximo que conseguir.",
+   "Segure 1 segundo no alto.",
+   "Desça os calcanhares devagar e repita, com os joelhos sempre na mesma dobra."
+  ],
+  "mistakes": [
+   "Esticar os joelhos na subida e perder o trabalho da parte de baixo da panturrilha.",
+   "Inclinar o tronco para a frente."
+  ]
+ },
+ "Pike_Push-Up": {
+  "name_pt": "Flexão com o quadril elevado",
+  "aliases": "flexao pike ombro sem peso desenvolvimento casa v invertido",
+  "instructions": [
+   "Apoie as mãos no chão na largura dos ombros e suba o quadril até o corpo formar um V de cabeça para baixo.",
+   "Inspire e dobre os cotovelos, levando a cabeça em direção ao chão, um pouco à frente das mãos.",
+   "Pare antes de encostar a cabeça.",
+   "Solte o ar e empurre o chão até esticar os braços, com o quadril sempre alto."
+  ],
+  "mistakes": [
+   "Deixar o quadril descer e fazer uma flexão comum.",
+   "Abrir demais os cotovelos para os lados.",
+   "Descer rápido e apoiar o peso na cabeça."
+  ]
+ },
+ "Prone_T_Raise": {
+  "name_pt": "Braços em T deitado de bruços",
+  "aliases": "elevacao em t ombro posterior escapula postura sem peso casa",
+  "instructions": [
+   "Deite de bruços com a testa perto do chão e os braços abertos para os lados, formando um T, com os polegares para cima.",
+   "Solte o ar e levante os braços do chão, aproximando as escápulas.",
+   "Segure 1 a 2 segundos no alto, com o pescoço relaxado.",
+   "Desça devagar até quase encostar as mãos no chão."
+  ],
+  "mistakes": [
+   "Encolher os ombros em direção às orelhas.",
+   "Levantar o peito do chão para subir mais os braços.",
+   "Dobrar os cotovelos durante a subida."
+  ]
+ },
+ "Prone_Y_Raise": {
+  "name_pt": "Braços em Y deitado de bruços",
+  "aliases": "elevacao em y ombro escapula postura sem peso casa",
+  "instructions": [
+   "Deite de bruços com a testa perto do chão e os braços esticados à frente, abertos como um Y, com os polegares para cima.",
+   "Solte o ar e levante os braços do chão sem dobrar os cotovelos.",
+   "Segure 1 a 2 segundos no alto.",
+   "Desça devagar até quase encostar as mãos no chão."
+  ],
+  "mistakes": [
+   "Jogar a cabeça para trás para subir mais.",
+   "Encolher os ombros em direção às orelhas.",
+   "Subir com um tranco."
+  ]
+ },
+ "Kneeling_Push-Up": {
+  "name_pt": "Flexão com os joelhos no chão",
+  "aliases": "flexao de joelhos iniciante peito sem peso casa apoio",
+  "instructions": [
+   "Apoie os joelhos e as mãos no chão, com as mãos um pouco mais abertas que os ombros e o corpo reto dos joelhos à cabeça.",
+   "Contraia o abdômen e os glúteos para o quadril não cair.",
+   "Inspire e desça o peito até perto do chão, com os cotovelos um pouco afastados do corpo.",
+   "Solte o ar e empurre o chão até esticar os braços."
+  ],
+  "mistakes": [
+   "Dobrar o quadril e deixar o bumbum para cima.",
+   "Deixar a barriga cair em direção ao chão.",
+   "Descer só a cabeça em vez do peito."
+  ]
+ },
+ "Kneeling_Close-Grip_Push-Up": {
+  "name_pt": "Flexão fechada com os joelhos no chão",
+  "aliases": "flexao fechada de joelhos triceps iniciante sem peso casa",
+  "instructions": [
+   "Apoie os joelhos no chão e as mãos embaixo do peito, mais juntas que os ombros.",
+   "Deixe o corpo reto dos joelhos à cabeça, com o abdômen firme.",
+   "Inspire e desça o peito em direção às mãos, com os cotovelos perto do corpo.",
+   "Solte o ar e empurre o chão até esticar os braços."
+  ],
+  "mistakes": [
+   "Abrir os cotovelos para os lados.",
+   "Dobrar o quadril para facilitar a subida.",
+   "Juntar tanto as mãos que os punhos doem."
+  ]
+ },
+ "Bodyweight_Good_Morning": {
+  "name_pt": "Inclinação do tronco sem peso",
+  "aliases": "bom dia sem peso posterior de coxa dobrar quadril lombar casa",
+  "instructions": [
+   "Fique em pé com os pés na largura do quadril, os joelhos levemente dobrados e as mãos na cintura.",
+   "Inspire e leve o quadril para trás, inclinando o tronco para a frente com as costas retas.",
+   "Desça até sentir a parte de trás das coxas alongar.",
+   "Solte o ar e empurre o quadril para a frente até ficar em pé."
+  ],
+  "mistakes": [
+   "Arredondar as costas na descida.",
+   "Dobrar os joelhos como em um agachamento.",
+   "Jogar o tronco para trás no final."
+  ]
+ },
+ "Long-Lever_Glute_Bridge": {
+  "name_pt": "Ponte com os calcanhares longe do corpo",
+  "aliases": "ponte longa posterior de coxa isquiotibiais sem peso casa",
+  "instructions": [
+   "Deite de costas, apoie os calcanhares no chão mais longe do quadril que na ponte comum e levante a ponta dos pés.",
+   "Solte o ar e suba o quadril, empurrando os calcanhares contra o chão.",
+   "Segure 1 a 2 segundos no alto, com ombros, quadril e joelhos quase em linha.",
+   "Desça devagar até quase encostar o quadril no chão."
+  ],
+  "mistakes": [
+   "Deixar os pés escorregarem para longe.",
+   "Arquear a lombar para subir mais.",
+   "Empurrar o chão com a cabeça e o pescoço."
+  ]
+ },
+ "Bodyweight_Reverse_Lunge": {
+  "name_pt": "Afundo para trás sem peso",
+  "aliases": "afundo reverso recuo passada para tras sem peso casa coxa",
+  "instructions": [
+   "Fique em pé com os pés na largura do quadril e as mãos na cintura.",
+   "Inspire e dê um passo longo para trás, descendo até o joelho de trás chegar perto do chão.",
+   "Deixe o tronco reto e o peso no pé da frente.",
+   "Solte o ar, empurre o chão com o pé da frente e volte. Alterne as pernas."
+  ],
+  "mistakes": [
+   "Dar um passo curto e tirar o calcanhar da frente do chão.",
+   "Deixar o joelho da frente cair para dentro.",
+   "Bater o joelho de trás no chão."
+  ]
+ },
+ "Side-Lying_Hip_Abduction": {
+  "name_pt": "Elevação de perna deitado de lado",
+  "aliases": "abducao de quadril deitado lateral gluteo medio sem peso casa",
+  "instructions": [
+   "Deite de lado com as pernas esticadas uma sobre a outra e a cabeça apoiada no braço de baixo.",
+   "Solte o ar e levante a perna de cima, com o joelho esticado e o pé apontado para a frente.",
+   "Segure 1 segundo no alto, sem girar o quadril.",
+   "Desça devagar sem encostar uma perna na outra. Depois troque de lado."
+  ],
+  "mistakes": [
+   "Girar o corpo para trás para subir mais a perna.",
+   "Virar a ponta do pé para cima.",
+   "Soltar a perna de uma vez na descida."
+  ]
+ },
+ "Reverse_Snow_Angel": {
+  "name_pt": "Anjo deitado de bruços",
+  "aliases": "anjo de neve invertido escapula postura costas sem peso casa",
+  "instructions": [
+   "Deite de bruços com a testa perto do chão e os braços esticados ao lado do corpo, com as palmas para baixo.",
+   "Tire as mãos do chão e aproxime as escápulas.",
+   "Leve os braços em um arco aberto até a frente da cabeça, sem encostar as mãos no chão.",
+   "Volte pelo mesmo caminho, devagar e respirando normalmente."
+  ],
+  "mistakes": [
+   "Apoiar as mãos no chão no meio do caminho.",
+   "Levantar demais o peito e forçar a lombar.",
+   "Dobrar os cotovelos para encurtar o arco."
+  ]
+ },
+ "Hand_Open_and_Close": {
+  "name_pt": "Abrir e fechar as mãos",
+  "aliases": "antebraco pegada dedos maos sem peso casa",
+  "instructions": [
+   "Fique em pé e estique os braços à frente, na altura do peito, com as palmas para baixo.",
+   "Feche as mãos com força.",
+   "Abra as mãos esticando bem os dedos.",
+   "Continue abrindo e fechando em ritmo firme até o tempo acabar, respirando normalmente."
+  ],
+  "mistakes": [
+   "Abrir e fechar só pela metade.",
+   "Encolher os ombros quando os braços cansam."
+  ],
+  "tracking_mode": "duration"
+ }
+}

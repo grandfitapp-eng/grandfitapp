@@ -1,0 +1,6 @@
+FROM ubuntu:26.04@sha256:a8417def3fc37c2d8cf513fe69ef871d415a45a27847779fae461c5047710edd AS runtime
+WORKDIR /app
+COPY grandfit-api /app/grandfit-api
+USER 1001:1001
+EXPOSE 18200
+ENTRYPOINT ["/app/grandfit-api"]

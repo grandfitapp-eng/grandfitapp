@@ -1,0 +1,144 @@
+/*
+ * GrandFit — Locked Design Tokens (Cobalto & Giz · Apple Liquid Glass iOS)
+ * Source of truth: docs/DESIGN.md & grandfit.pen
+ * WCAG AA >= 4.5:1 verified across Light & Dark OKLCH palettes.
+ */
+
+:root {
+  /* Safe areas (iOS & Android edge-to-edge) */
+  --sat: var(--safe-area-inset-top, env(safe-area-inset-top, 0px));
+  --sar: var(--safe-area-inset-right, env(safe-area-inset-right, 0px));
+  --sab: var(--safe-area-inset-bottom, env(safe-area-inset-bottom, 0px));
+  --sal: var(--safe-area-inset-left, env(safe-area-inset-left, 0px));
+
+  /* Typography */
+  --font-sans: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text',
+    'Inter', system-ui, -apple-system, sans-serif;
+
+  /* Motion (Apple spring-like, transform/opacity only) */
+  --ease-apple: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: cubic-bezier(0.34, 1.38, 0.64, 1);
+  --dur-press: 140ms;
+  --dur-sheet: 260ms;
+
+  /* Light Mode — Cobalto & Giz */
+  --bg-canvas: oklch(0.976 0.004 252);
+  --bg-surface: oklch(0.996 0.002 250);
+  --bg-well: oklch(0.938 0.006 252);
+  --bg-scrim: oklch(0.14 0.02 260 / 0.36);
+
+  --glass-bg: oklch(0.99 0.004 250 / 0.8);
+  --glass-bg-strong: oklch(0.992 0.003 250 / 0.94);
+  --glass-border: oklch(1 0 0 / 0.8);
+  --glass-stroke: oklch(0.18 0.015 260 / 0.09);
+  --glass-shadow: 0 10px 30px -8px oklch(0.18 0.025 260 / 0.14);
+
+  /* Ambient Orbital Halos (Approved Variant 06 · Liquid Glass Refraction) */
+  --ambient-halo-1: oklch(0.555 0.205 262 / 0.21);
+  --ambient-halo-2: oklch(0.565 0.155 276 / 0.16);
+  --ambient-halo-3: oklch(0.655 0.128 224 / 0.17);
+
+  --ink-primary: oklch(0.175 0.014 258);
+  --ink-secondary: oklch(0.455 0.015 256);
+  --ink-tertiary: oklch(0.485 0.012 255);
+
+  --line-hairline: oklch(0.895 0.007 252);
+
+  /* Brand Accent — Cobalt */
+  --accent: oklch(0.505 0.215 262);
+  --accent-hover: oklch(0.46 0.215 262);
+  --on-accent: oklch(0.99 0.004 262);
+  --accent-soft: oklch(0.935 0.032 260);
+
+  /* Macro Signals */
+  --macro-protein: oklch(0.505 0.215 262);
+  --macro-carb: oklch(0.45 0.024 252);
+  --macro-fat: oklch(0.53 0.125 70);
+
+  /* Contextual Signals (WCAG AA >= 4.5:1 on tinted badges) */
+  --signal-water: oklch(0.47 0.135 232);
+  --signal-water-soft: oklch(0.948 0.024 230);
+  --signal-exercise: oklch(0.46 0.132 166);
+  --signal-exercise-soft: oklch(0.948 0.026 166);
+  --signal-fire: oklch(0.49 0.145 40);
+  --signal-fire-soft: oklch(0.955 0.028 55);
+  --signal-over: oklch(0.49 0.18 24);
+  --signal-over-soft: oklch(0.955 0.028 24);
+
+  /* Soft Tinted Meal Badges (ICONS.md) */
+  --meal-breakfast: oklch(0.55 0.135 68);
+  --meal-breakfast-soft: oklch(0.955 0.032 76);
+  --meal-lunch: oklch(0.505 0.215 262);
+  --meal-lunch-soft: oklch(0.938 0.032 260);
+  --meal-snacks: oklch(0.49 0.13 162);
+  --meal-snacks-soft: oklch(0.95 0.028 164);
+  --meal-dinner: oklch(0.47 0.095 274);
+  --meal-dinner-soft: oklch(0.945 0.022 272);
+
+  /* Semantic aliases for meal colors */
+  --meal-amber: var(--meal-breakfast);
+  --meal-amber-soft: var(--meal-breakfast-soft);
+  --meal-green: var(--meal-snacks);
+  --meal-green-soft: var(--meal-snacks-soft);
+  --meal-indigo: var(--meal-dinner);
+  --meal-indigo-soft: var(--meal-dinner-soft);
+}
+
+[data-theme='dark'] {
+  /* Dark Mode — Ardósia & Vidro */
+  --bg-canvas: oklch(0.138 0.01 262);
+  --bg-surface: oklch(0.192 0.012 260);
+  --bg-well: oklch(0.248 0.014 260);
+  --bg-scrim: oklch(0.06 0.01 262 / 0.62);
+
+  --glass-bg: oklch(0.22 0.014 260 / 0.78);
+  --glass-bg-strong: oklch(0.195 0.013 260 / 0.93);
+  --glass-border: oklch(1 0 0 / 0.14);
+  --glass-stroke: oklch(1 0 0 / 0.1);
+  --glass-shadow: 0 12px 32px -8px oklch(0 0 0 / 0.55);
+
+  /* Ambient Orbital Halos (Approved Variant 06 · Liquid Glass Refraction) */
+  --ambient-halo-1: oklch(0.635 0.185 262 / 0.34);
+  --ambient-halo-2: oklch(0.625 0.155 276 / 0.25);
+  --ambient-halo-3: oklch(0.735 0.125 224 / 0.24);
+
+  --ink-primary: oklch(0.955 0.004 250);
+  --ink-secondary: oklch(0.735 0.012 255);
+  --ink-tertiary: oklch(0.66 0.012 256);
+
+  --line-hairline: oklch(0.285 0.014 260);
+
+  --accent: oklch(0.695 0.175 258);
+  --accent-hover: oklch(0.74 0.17 258);
+  --on-accent: oklch(0.14 0.02 260);
+  --accent-soft: oklch(0.275 0.058 260);
+
+  --macro-protein: oklch(0.695 0.175 258);
+  --macro-carb: oklch(0.77 0.018 250);
+  --macro-fat: oklch(0.77 0.115 76);
+
+  --signal-water: oklch(0.745 0.12 228);
+  --signal-water-soft: oklch(0.25 0.045 232);
+  --signal-exercise: oklch(0.735 0.13 166);
+  --signal-exercise-soft: oklch(0.25 0.045 166);
+  --signal-fire: oklch(0.74 0.135 45);
+  --signal-fire-soft: oklch(0.26 0.045 45);
+  --signal-over: oklch(0.71 0.16 24);
+  --signal-over-soft: oklch(0.26 0.055 24);
+
+  --meal-breakfast: oklch(0.78 0.125 76);
+  --meal-breakfast-soft: oklch(0.26 0.04 72);
+  --meal-lunch: oklch(0.695 0.175 258);
+  --meal-lunch-soft: oklch(0.275 0.058 260);
+  --meal-snacks: oklch(0.745 0.125 164);
+  --meal-snacks-soft: oklch(0.25 0.045 164);
+  --meal-dinner: oklch(0.74 0.095 274);
+  --meal-dinner-soft: oklch(0.265 0.04 274);
+
+  --meal-amber: var(--meal-breakfast);
+  --meal-amber-soft: var(--meal-breakfast-soft);
+  --meal-green: var(--meal-snacks);
+  --meal-green-soft: var(--meal-snacks-soft);
+  --meal-indigo: var(--meal-dinner);
+  --meal-indigo-soft: var(--meal-dinner-soft);
+}

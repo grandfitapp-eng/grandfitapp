@@ -1,0 +1,558 @@
+{
+ "Speed_Box_Squat": {
+  "name_pt": "Agachamento veloz no caixote com elásticos",
+  "aliases": "speed box squat potencia powerlifting",
+  "instructions": [
+   "Prenda elásticos da barra à base e use de 50 a 70% da sua carga máxima.",
+   "Com a barra nas costas e o tronco firme, posicione-se à frente do caixote.",
+   "Leve o quadril para trás e sente com controle, sem despencar.",
+   "Pause um instante e exploda para cima, estendendo quadril e joelhos."
+  ],
+  "mistakes": [
+   "Usar carga tão pesada que a subida fica lenta.",
+   "Cair sobre o caixote para aproveitar o rebote."
+  ]
+ },
+ "Speed_Squats": {
+  "name_pt": "Agachamento com barra em velocidade",
+  "aliases": "speed squat potencia subida explosiva",
+  "instructions": [
+   "Apoie a barra nas costas, tire do suporte e afaste os pés na largura dos ombros.",
+   "Desça com controle, com a cabeça erguida, até as coxas passarem um pouco do paralelo.",
+   "Suba o mais rápido que conseguir sem perder a técnica, empurrando pelos calcanhares.",
+   "Puxe o ar na descida e solte na subida."
+  ],
+  "mistakes": [
+   "Usar impulso e quicar no fundo para ir mais rápido.",
+   "Perder a postura para ganhar velocidade."
+  ]
+ },
+ "Split_Clean": {
+  "name_pt": "Clean com recepção em tesoura",
+  "aliases": "split clean levantamento olimpico passada",
+  "instructions": [
+   "Com a barra junto às canelas, faça pegada pronada por fora das pernas, com o peito erguido.",
+   "Puxe até passar dos joelhos sem mudar o ângulo das costas e, no meio das coxas, estenda o corpo com explosão.",
+   "Encolha os ombros e entre embaixo da barra, com um pé à frente e outro atrás.",
+   "Receba-a nos ombros, levante-se e junte os pés."
+  ],
+  "mistakes": [
+   "Abrir a tesoura em linha única e perder o equilíbrio.",
+   "Receber a barra com os cotovelos baixos."
+  ]
+ },
+ "Split_Jerk": {
+  "name_pt": "Arremesso em tesoura",
+  "aliases": "split jerk levantamento olimpico barra acima da cabeca",
+  "instructions": [
+   "Apoie a barra na frente dos ombros, com os pés abaixo do quadril.",
+   "Faça um mergulho curto, sem levar o quadril para trás, e empurre com força.",
+   "Tire a cabeça do caminho e abra as pernas, um pé à frente e outro atrás, recebendo a barra com os braços travados.",
+   "Junte os pés e estabilize antes de descer a barra."
+  ],
+  "mistakes": [
+   "Inclinar o tronco à frente no mergulho.",
+   "Deixar o joelho da frente avançar demais na tesoura."
+  ]
+ },
+ "Squat_Jerk": {
+  "name_pt": "Arremesso com recepção em agachamento",
+  "aliases": "squat jerk levantamento olimpico barra acima",
+  "instructions": [
+   "Com a barra na frente dos ombros, faça um mergulho curto dobrando só os joelhos.",
+   "Empurre com força e afaste os pés um pouco além do quadril.",
+   "Entre embaixo da barra em agachamento completo, com os braços estendidos acima da cabeça.",
+   "Mantendo a barra sobre os calcanhares, levante-se e devolva-a ao chão com cuidado."
+  ],
+  "mistakes": [
+   "Receber a barra à frente da cabeça.",
+   "Tentar o movimento sem mobilidade para agachar com os braços acima."
+  ]
+ },
+ "Squat_with_Bands": {
+  "name_pt": "Agachamento com barra e elásticos",
+  "aliases": "agachamento elastico powerlifting resistencia progressiva",
+  "instructions": [
+   "Prenda elásticos nas pontas da barra e na base do suporte ou em halteres pesados.",
+   "Apoie a barra nas costas, junte as escápulas e afaste bem os pés.",
+   "Leve o quadril para trás e desça até a dobra do quadril passar um pouco abaixo do joelho.",
+   "Suba empurrando joelhos para fora e calcanhares no chão, firme até o topo."
+  ],
+  "mistakes": [
+   "Deixar um elástico mais esticado que o outro.",
+   "Relaxar no alto e ser puxado para baixo pelo elástico."
+  ]
+ },
+ "Squat_with_Chains": {
+  "name_pt": "Agachamento com barra e correntes",
+  "aliases": "agachamento corrente powerlifting",
+  "instructions": [
+   "Prenda as correntes nas pontas da barra, deixando alguns elos no chão quando estiver em pé.",
+   "Apoie a barra nas costas, afaste bem os pés e firme o tronco.",
+   "Sente o quadril para trás até passar um pouco do paralelo.",
+   "Suba empurrando os calcanhares, com a cabeça liderando o movimento."
+  ],
+  "mistakes": [
+   "Deixar as correntes balançando por sair rápido demais do suporte.",
+   "Arredondar a lombar no fundo do agachamento."
+  ]
+ },
+ "Squat_with_Plate_Movers": {
+  "name_pt": "Agachamento com barra empurrando anilha no chão",
+  "aliases": "agachamento lateral deslizando anilha passo lateral",
+  "instructions": [
+   "Com a barra nas costas, fique em base larga com um pé sobre uma anilha deitada no chão.",
+   "Agache até pouco abaixo do paralelo e suba empurrando os calcanhares.",
+   "No alto, passe para o outro lado da anilha com um passo lateral, juntando os pés.",
+   "Com o pé de dentro, deslize a anilha até onde você estava e repita."
+  ],
+  "mistakes": [
+   "Olhar para o chão e curvar o tronco para mover a anilha.",
+   "Usar carga pesada e tropeçar na anilha durante o passo."
+  ]
+ },
+ "Weighted_Jump_Squat": {
+  "name_pt": "Agachamento com salto carregando barra leve",
+  "aliases": "jump squat pliometria potencia barra",
+  "instructions": [
+   "Com uma barra leve nas costas, afaste os pés um pouco além dos ombros, peito erguido.",
+   "Faça um meio agachamento e reverta de imediato, saltando ao estender quadril, joelhos e tornozelos.",
+   "Aterrisse absorvendo o impacto com as pernas."
+  ],
+  "mistakes": [
+   "Usar tanto peso que o salto fica lento e sem altura.",
+   "Aterrissar com os joelhos estendidos e a barra batendo nas costas."
+  ]
+ },
+ "Weighted_Sissy_Squat": {
+  "name_pt": "Agachamento sissy com anilha",
+  "aliases": "sissy squat quadriceps segurando no suporte",
+  "instructions": [
+   "Em pé na ponta dos pés, segure com uma mão em um suporte e, com a outra, uma anilha no peito.",
+   "Desça levando joelhos e pelve à frente, com o tronco inclinado para trás, puxando o ar.",
+   "Pare quando coxa e perna formarem quase 90 graus e segure um segundo.",
+   "Volte contraindo o quadríceps e soltando o ar."
+  ],
+  "mistakes": [
+   "Dobrar o quadril e sentar, como num agachamento comum.",
+   "Descer além do que o joelho tolera logo nas primeiras séries."
+  ],
+  "equipment": "other"
+ },
+ "Wide_Stance_Barbell_Squat": {
+  "name_pt": "Agachamento com barra e pés afastados",
+  "aliases": "agachamento sumo base larga barra",
+  "instructions": [
+   "Apoie a barra sobre o trapézio, tire do suporte e afaste os pés além da largura dos ombros, pontas para fora.",
+   "Desça com a cabeça erguida e as costas retas até passar um pouco do paralelo, puxando o ar.",
+   "Empurre os joelhos na direção das pontas dos pés.",
+   "Suba pelos calcanhares, soltando o ar."
+  ],
+  "mistakes": [
+   "Deixar os joelhos caírem para dentro.",
+   "Abrir tanto os pés que o quadril não desce com conforto."
+  ]
+ },
+ "Zercher_Squats": {
+  "name_pt": "Agachamento Zercher com barra nos antebraços",
+  "aliases": "zercher barra na dobra do cotovelo",
+  "instructions": [
+   "Ajuste a barra no suporte entre a cintura e o peito.",
+   "Una as mãos, encaixe a barra na dobra dos cotovelos, junto ao corpo, e afaste-se do suporte.",
+   "Desça com o tronco ereto até as coxas passarem um pouco do paralelo.",
+   "Suba empurrando o chão e soltando o ar."
+  ],
+  "mistakes": [
+   "Deixar a barra se afastar do peito e arredondar as costas.",
+   "Apoiar a barra no antebraço sem protetor com carga alta e perder a pegada."
+  ]
+ },
+ "Alternate_Leg_Diagonal_Bound": {
+  "name_pt": "Saltos em diagonal alternando as pernas",
+  "aliases": "bound diagonal pliometria passada saltada",
+  "instructions": [
+   "Fique com um pé um pouco à frente do outro.",
+   "Empurre o chão com a perna da frente, levando o joelho oposto à frente e o mais alto possível.",
+   "Busque distância para o lado em cada salto, usando uma linha no chão como referência.",
+   "Aterrisse e emende com a outra perna."
+  ],
+  "mistakes": [
+   "Aterrissar com o joelho caindo para dentro.",
+   "Dar passinhos curtos, sem fase de voo."
+  ]
+ },
+ "Bench_Jump": {
+  "name_pt": "Salto por cima do banco",
+  "aliases": "box jump banco pliometria pular obstaculo",
+  "instructions": [
+   "Fique a cerca de 50 cm de um banco ou caixa firme, com os pés na largura dos ombros.",
+   "Agache um pouco, leve os braços para trás e salte balançando-os para cima.",
+   "Passe por cima do banco e aterrisse com os joelhos dobrados.",
+   "Vire-se e salte de volta."
+  ],
+  "mistakes": [
+   "Usar um banco alto demais e prender os pés.",
+   "Aterrissar rígido sobre os calcanhares."
+  ]
+ },
+ "Carioca_Quick_Step": {
+  "name_pt": "Corrida lateral cruzando as pernas (carioca)",
+  "aliases": "carioca deslocamento lateral agilidade aquecimento",
+  "instructions": [
+   "Fique com os pés um pouco afastados e um braço erguido, em postura atlética.",
+   "Desloque-se de lado, passando o pé direito rápido por trás e puxando o joelho para cima.",
+   "Balance os braços no ritmo do joelho, olhando à frente e sem girar os pés."
+  ],
+  "mistakes": [
+   "Girar o corpo na direção do deslocamento.",
+   "Arrastar os pés em vez de dar passos rápidos."
+  ]
+ },
+ "Double_Leg_Butt_Kick": {
+  "name_pt": "Salto com calcanhares no glúteo",
+  "aliases": "butt kick duas pernas pliometria salto vertical",
+  "instructions": [
+   "Comece em pé com os joelhos levemente dobrados.",
+   "Faça um agachamento curto e salte o mais alto que puder.",
+   "No ar, dobre os joelhos tentando tocar os calcanhares no glúteo.",
+   "Aterrisse com os joelhos semiflexionados, amortecendo o impacto."
+  ],
+  "mistakes": [
+   "Jogar o tronco à frente para os pés alcançarem o glúteo.",
+   "Aterrissar com as pernas rígidas."
+  ]
+ },
+ "Fast_Skipping": {
+  "name_pt": "Saltitos rápidos alternados (skipping)",
+  "aliases": "skipping corrida saltitada aquecimento agilidade",
+  "instructions": [
+   "Comece com uma perna um pouco à frente.",
+   "Faça o padrão passo e saltito duas vezes com a mesma perna antes de trocar.",
+   "Mantenha os pés perto do chão, com pouco tempo no ar, o mais rápido que conseguir."
+  ],
+  "mistakes": [
+   "Saltar alto demais e perder o ritmo.",
+   "Pisar com o calcanhar em vez da ponta do pé."
+  ]
+ },
+ "Freehand_Jump_Squat": {
+  "name_pt": "Agachamento com salto de braços cruzados",
+  "aliases": "jump squat sem peso pliometria",
+  "instructions": [
+   "Cruze os braços no peito, cabeça erguida, pés na largura dos ombros.",
+   "Agache até as coxas ficarem paralelas ou um pouco abaixo, puxando o ar.",
+   "Salte o mais alto possível empurrando com a planta dos pés e soltando o ar.",
+   "Ao tocar o chão, desça de novo e emende o próximo salto."
+  ],
+  "mistakes": [
+   "Aterrissar com os joelhos para dentro.",
+   "Curvar o tronco a ponto de olhar para o chão."
+  ]
+ },
+ "Lateral_Bound": {
+  "name_pt": "Salto lateral de uma perna à outra",
+  "aliases": "bound lateral patinador pliometria gluteo",
+  "instructions": [
+   "Fique em meio agachamento, de lado para a direção do salto.",
+   "Deixe a perna da frente fazer um pequeno movimento para dentro, passando o peso para a perna de fora.",
+   "Empurre e salte para o lado o mais longe que conseguir.",
+   "Ao aterrissar, salte de volta sem pausa."
+  ],
+  "mistakes": [
+   "Deixar o joelho desabar para dentro ao aterrissar.",
+   "Saltar para cima em vez de para o lado."
+  ]
+ },
+ "Rocket_Jump": {
+  "name_pt": "Salto foguete com braços para o alto",
+  "aliases": "rocket jump pliometria salto maximo",
+  "instructions": [
+   "Fique com os pés na largura dos ombros e os braços junto ao corpo.",
+   "Agache até a metade e exploda para cima, o mais alto possível.",
+   "Estenda o corpo inteiro, alcançando o alto com as mãos.",
+   "Aterrisse amortecendo com as pernas."
+  ],
+  "mistakes": [
+   "Não estender o quadril por completo no salto.",
+   "Aterrissar em cima dos calcanhares com as pernas duras."
+  ]
+ },
+ "Scissors_Jump": {
+  "name_pt": "Salto tesoura trocando as pernas no ar",
+  "aliases": "scissors jump afundo com salto alternado",
+  "instructions": [
+   "Comece em afundo, com o joelho de trás quase no chão e o da frente sobre o meio do pé.",
+   "Estenda as duas pernas e salte o mais alto possível, balançando os braços.",
+   "No ar, troque as pernas de posição.",
+   "Aterrisse já em afundo, absorvendo o impacto, e repita."
+  ],
+  "mistakes": [
+   "Deixar o joelho de trás bater no chão.",
+   "Inclinar o tronco à frente na aterrissagem."
+  ]
+ },
+ "Side_Standing_Long_Jump": {
+  "name_pt": "Salto lateral em distância parado",
+  "aliases": "salto para o lado duas pernas pliometria",
+  "instructions": [
+   "Fique com os pés na largura do quadril, joelhos e quadril levemente dobrados.",
+   "Incline-se para o lado e salte estendendo quadril, joelhos e tornozelos, usando os braços.",
+   "Vá o mais longe que puder, sem virar o corpo.",
+   "Aterrisse com os pés na largura do quadril, amortecendo."
+  ],
+  "mistakes": [
+   "Girar o corpo no ar e cair de frente.",
+   "Aterrissar com os pés juntos ou um antes do outro."
+  ]
+ },
+ "Single_Leg_Butt_Kick": {
+  "name_pt": "Salto em uma perna com calcanhar no glúteo",
+  "aliases": "butt kick unilateral pliometria",
+  "instructions": [
+   "Fique em um pé só, com o outro joelho dobrado e erguido.",
+   "Faça um impulso curto e salte estendendo quadril, joelho e tornozelo da perna de apoio.",
+   "Dobre logo essa perna, tentando tocar o glúteo com o calcanhar.",
+   "Leve o pé de volta abaixo do quadril e aterrisse com o joelho semiflexionado."
+  ],
+  "mistakes": [
+   "Aterrissar com o joelho travado.",
+   "Balançar a perna erguida para ganhar impulso."
+  ]
+ },
+ "Split_Jump": {
+  "name_pt": "Salto em afundo juntando os pés no ar",
+  "aliases": "split jump salto na passada sem trocar perna",
+  "instructions": [
+   "Comece em afundo, com o joelho de trás quase no chão.",
+   "Estenda as pernas e salte o mais alto possível, usando os braços.",
+   "No ar, junte os pés e leve-os de volta às posições iniciais.",
+   "Aterrisse em afundo, amortecendo o impacto."
+  ],
+  "mistakes": [
+   "Aterrissar com a base estreita e perder o equilíbrio.",
+   "Deixar o joelho da frente passar muito do pé."
+  ]
+ },
+ "Standing_Long_Jump": {
+  "name_pt": "Salto em distância parado",
+  "aliases": "salto horizontal pliometria teste de potencia",
+  "instructions": [
+   "De preferência na areia ou em piso macio, fique com os pés na largura dos ombros, semiagachado.",
+   "Balance os braços e salte para frente o mais longe que conseguir.",
+   "Leve os pés à frente para aterrissar o mais distante possível, amortecendo.",
+   "Se quiser, meça a distância para acompanhar a evolução."
+  ],
+  "mistakes": [
+   "Saltar em piso escorregadio ou duro demais.",
+   "Cair para trás por não levar os braços à frente na aterrissagem."
+  ]
+ },
+ "Star_Jump": {
+  "name_pt": "Salto estrela com braços e pernas abertos",
+  "aliases": "star jump pliometria pular abrindo",
+  "instructions": [
+   "Fique com os pés na largura dos ombros e os braços junto ao corpo.",
+   "Agache até a metade e salte o mais alto possível.",
+   "No ar, abra braços e pernas formando uma estrela.",
+   "Recolha os membros e aterrisse amortecendo com as pernas."
+  ],
+  "mistakes": [
+   "Aterrissar com as pernas ainda abertas.",
+   "Abrir braços e pernas antes de sair do chão."
+  ]
+ },
+ "Cable_Deadlifts": {
+  "name_pt": "Levantamento terra entre as polias baixas",
+  "aliases": "terra no cabo crossover deadlift polia",
+  "instructions": [
+   "Ajuste as duas polias na posição mais baixa e fique no meio delas.",
+   "Agache flexionando quadril e joelhos e segure os puxadores.",
+   "Suba empurrando pelos calcanhares, com os braços ao lado do corpo, peito e cabeça erguidos.",
+   "Fique em pé por completo e desça com controle."
+  ],
+  "mistakes": [
+   "Arredondar as costas para alcançar os puxadores.",
+   "Puxar com os braços em vez de estender o quadril."
+  ]
+ },
+ "Cable_Hip_Adduction": {
+  "name_pt": "Adução de quadril na polia baixa",
+  "aliases": "adutor no cabo caneleira parte interna da coxa",
+  "instructions": [
+   "Prenda a caneleira no tornozelo mais próximo da polia baixa e afaste-se para ficar em base aberta.",
+   "Apoie-se na estrutura sobre a perna de fora, deixando a polia puxar a outra para o lado.",
+   "Puxe a perna presa à frente da de apoio, usando a parte interna da coxa e soltando o ar.",
+   "Volte devagar, puxando o ar, e depois troque de lado."
+  ],
+  "mistakes": [
+   "Inclinar o tronco para puxar o peso.",
+   "Deixar a pilha de placas puxar a perna de volta."
+  ]
+ },
+ "Dumbbell_Rear_Lunge": {
+  "name_pt": "Afundo para trás com halteres",
+  "aliases": "avanco reverso halter gluteo quadriceps",
+  "instructions": [
+   "Fique ereto com um halter em cada mão ao lado do corpo.",
+   "Dê um passo para trás de uns 60 cm e desça com o tronco ereto, puxando o ar.",
+   "Mantenha a canela da frente quase vertical.",
+   "Empurre para voltar, soltando o ar, e repita com a outra perna."
+  ],
+  "mistakes": [
+   "Deixar o joelho da frente avançar muito além do pé.",
+   "Curvar o tronco com o peso dos halteres."
+  ]
+ },
+ "Dumbbell_Seated_Box_Jump": {
+  "name_pt": "Salto no caixote partindo sentado com halter",
+  "aliases": "seated box jump pliometria potencia halter",
+  "instructions": [
+   "Coloque uma caixa a meio metro de um banco e sente-se de frente para ela, com um halter junto ao peito.",
+   "Firme os pés, incline o tronco e salte para cima e para frente.",
+   "Aterrisse com os dois pés na caixa, dobrando quadril e joelhos.",
+   "Desça com um passo e volte a se sentar."
+  ],
+  "mistakes": [
+   "Usar um halter pesado que atrapalha o salto.",
+   "Descer da caixa pulando para trás."
+  ]
+ },
+ "Dumbbell_Squat": {
+  "name_pt": "Agachamento com halteres ao lado do corpo",
+  "aliases": "agachamento com halter quadriceps pernas",
+  "instructions": [
+   "Segure um halter em cada mão, palmas voltadas para as pernas, pés na largura dos ombros.",
+   "Com a cabeça erguida e as costas retas, desça até as coxas ficarem paralelas ao chão.",
+   "Suba empurrando principalmente pelos calcanhares e soltando o ar."
+  ],
+  "mistakes": [
+   "Deixar os halteres puxarem os ombros para frente.",
+   "Tirar os calcanhares do chão na descida."
+  ]
+ },
+ "Dumbbell_Squat_To_A_Bench": {
+  "name_pt": "Agachamento com halteres até tocar o banco",
+  "aliases": "agachamento no banco halter profundidade iniciante",
+  "instructions": [
+   "Fique de costas para um banco reto, com um halter em cada mão ao lado do corpo.",
+   "Afaste os pés na largura dos ombros, pontas um pouco para fora.",
+   "Desça com as costas retas até apenas encostar no banco, puxando o ar.",
+   "Suba empurrando pelos calcanhares e soltando o ar."
+  ],
+  "mistakes": [
+   "Sentar de vez e perder a tensão nas pernas.",
+   "Olhar para trás ou para baixo procurando o banco."
+  ]
+ },
+ "Plie_Dumbbell_Squat": {
+  "name_pt": "Agachamento sumô com um halter",
+  "aliases": "plie halter gluteo adutor interno da coxa",
+  "instructions": [
+   "Segure um halter pela ponta com as duas mãos, pés bem afastados e pontas para fora.",
+   "Deixe os braços parados e agache até as coxas ficarem paralelas ao chão, puxando o ar.",
+   "Suba empurrando pelos calcanhares e soltando o ar."
+  ],
+  "mistakes": [
+   "Fechar os joelhos para dentro durante a subida.",
+   "Inclinar o tronco e puxar o halter com os braços."
+  ]
+ },
+ "Front_Squats_With_Two_Kettlebells": {
+  "name_pt": "Agachamento frontal com dois kettlebells",
+  "aliases": "front squat kettlebell duplo peso nos ombros",
+  "instructions": [
+   "Leve os dois kettlebells aos ombros em um clean, estendendo pernas e quadril e girando os punhos.",
+   "Olhando à frente, agache o mais fundo que puder, entre as pernas, empurrando os joelhos para fora.",
+   "Pause no fundo, com o tronco ereto.",
+   "Suba empurrando pelos calcanhares."
+  ],
+  "mistakes": [
+   "Deixar os cotovelos caírem e o peito fechar.",
+   "Dobrar os punhos para trás sob o peso."
+  ]
+ },
+ "Kettlebell_Pistol_Squat": {
+  "name_pt": "Agachamento pistola com kettlebell",
+  "aliases": "pistol squat uma perna kettlebell equilibrio",
+  "instructions": [
+   "Segure um kettlebell pelas alças com as duas mãos, à frente do corpo.",
+   "Tire um pé do chão e agache na outra perna, levando o quadril para trás.",
+   "Segure um segundo no fundo.",
+   "Suba empurrando pelo calcanhar, com peito e cabeça erguidos, e depois troque de perna."
+  ],
+  "mistakes": [
+   "Deixar o joelho de apoio cair para dentro.",
+   "Tentar descer até o fundo sem controlar antes com apoio."
+  ]
+ },
+ "One-Arm_Overhead_Kettlebell_Squats": {
+  "name_pt": "Agachamento com um kettlebell acima da cabeça",
+  "aliases": "overhead squat kettlebell unilateral ombro",
+  "instructions": [
+   "Faça o clean do kettlebell até o ombro e empurre-o acima da cabeça, com o cotovelo travado.",
+   "Olhando à frente, desça o quadril entre as pernas, com peito erguido e o peso sempre estável.",
+   "Pause um segundo no fundo.",
+   "Suba empurrando pelos calcanhares e, após as repetições, troque de braço."
+  ],
+  "mistakes": [
+   "Dobrar o cotovelo na descida.",
+   "Deixar o peso cair à frente e girar o tronco."
+  ]
+ },
+ "Chair_Squat": {
+  "name_pt": "Agachamento no Smith com os pés à frente",
+  "aliases": "agachamento cadeira smith quadriceps barra guiada",
+  "instructions": [
+   "Apoie a barra do Smith nos ombros, destrave e coloque os pés cerca de 45 cm à frente dela.",
+   "Afaste os pés na largura dos ombros, com as pontas um pouco para fora.",
+   "Desça até o joelho passar de 90 graus, com a coluna neutra e o olhar à frente.",
+   "Suba empurrando pelos calcanhares e soltando o ar."
+  ],
+  "mistakes": [
+   "Levantar o quadril e desencostar a lombar da posição neutra.",
+   "Esquecer de travar a barra ao terminar a série."
+  ]
+ },
+ "Leverage_Deadlift": {
+  "name_pt": "Levantamento terra na máquina de alavanca",
+  "aliases": "terra articulado maquina anilhas",
+  "instructions": [
+   "Coloque as anilhas e fique entre os pegadores da máquina.",
+   "Segure os pegadores, abaixe o quadril, puxe o ar e mantenha o peito erguido.",
+   "Estenda quadril e joelhos até ficar em pé.",
+   "Desça com controle até a posição inicial."
+  ],
+  "mistakes": [
+   "Subir o quadril antes dos ombros e sobrecarregar a lombar.",
+   "Soltar o peso na descida."
+  ]
+ },
+ "Lunge_Sprint": {
+  "name_pt": "Afundo com salto no Smith alternando as pernas",
+  "aliases": "lunge sprint smith pliometria passada explosiva",
+  "instructions": [
+   "Com a barra do Smith nos ombros, destrave e coloque um pé à frente e outro atrás.",
+   "Desça até o joelho de trás quase tocar o chão.",
+   "Reverta de imediato, empurrando pelo calcanhar da frente e saltando.",
+   "Troque as pernas no ar e aterrisse no afundo seguinte."
+  ],
+  "mistakes": [
+   "Usar carga alta e aterrissar sem controle.",
+   "Trocar as pernas sem destravar a barra por completo."
+  ]
+ },
+ "Lying_Machine_Squat": {
+  "name_pt": "Agachamento deitado na máquina",
+  "aliases": "agachamento horizontal maquina ombros no apoio",
+  "instructions": [
+   "Deite de costas na máquina com os ombros sob os apoios e os pés na largura dos ombros na plataforma.",
+   "Comece com as coxas um pouco abaixo do paralelo e segure os pegadores.",
+   "Empurre com os pés, soltando o ar, até o corpo ficar estendido, e segure um segundo.",
+   "Volte puxando o ar, parando com os joelhos a cerca de 90 graus."
+  ],
+  "mistakes": [
+   "Deixar os joelhos passarem muito das pontas dos pés.",
+   "Travar os joelhos com um tranco no final."
+  ]
+ }
+}

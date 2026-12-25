@@ -1,0 +1,573 @@
+{
+ "Kettlebell_Windmill": {
+  "name_pt": "Windmill com kettlebell",
+  "aliases": "moinho de vento obliquo estabilidade ombro",
+  "instructions": [
+   "Coloque o kettlebell diante do pé da frente, leve ao ombro com o braço oposto ao lado inclinado e empurre acima da cabeça.",
+   "Vire os pés a 45° para longe do braço erguido.",
+   "Com o braço travado e olhos no peso, empurre o quadril e desça até a mão livre tocar o chão.",
+   "Pare um segundo e volte à posição ereta."
+  ],
+  "mistakes": [
+   "Dobrar muito os joelhos e transformar em agachamento.",
+   "Deixar o braço de cima inclinar para a frente."
+  ]
+ },
+ "Ab_Crunch_Machine": {
+  "name_pt": "Abdominal na máquina",
+  "aliases": "crunch aparelho sentado",
+  "instructions": [
+   "Escolha uma carga leve, sente, prenda os pés sob os apoios e segure as alças altas, braços apoiados nas almofadas.",
+   "Solte o ar e flexione o tronco trazendo as pernas ao encontro dele.",
+   "Use o abdômen para mover o peso, com pernas e pés relaxados.",
+   "Pare um segundo e volte devagar, inspirando."
+  ],
+  "mistakes": [
+   "Puxar com os braços nas alças.",
+   "Carregar tanto que o movimento vira um tranco."
+  ]
+ },
+ "Smith_Machine_Hip_Raise": {
+  "name_pt": "Elevação de quadril com os pés no Smith",
+  "aliases": "smith infra pelve pernas para cima barra guiada",
+  "instructions": [
+   "Coloque um banco sob a barra guiada, deite e apoie as solas dos pés nela.",
+   "Destrave a barra e estenda as pernas, segurando nas laterais do aparelho.",
+   "Enrole a pelve e tire o quadril do banco, com os joelhos levemente dobrados.",
+   "Pare um instante e apoie o quadril de volta devagar."
+  ],
+  "mistakes": [
+   "Empurrar a barra com as pernas em vez de enrolar a pelve.",
+   "Começar sem conferir se as travas estão ao alcance."
+  ]
+ },
+ "Exercise_Ball_Crunch": {
+  "name_pt": "Abdominal supra na bola suíça",
+  "aliases": "crunch bola de pilates",
+  "tracking_mode": "bodyweight_reps",
+  "instructions": [
+   "Apoie a lombar na bola, pés firmes no chão, e cruze os braços no peito ou deixe-os ao lado.",
+   "Deixe o tronco descer até alongar o abdômen, com o pescoço parado.",
+   "Com o quadril fixo, enrole ombros e tronco para cima até contrair bem.",
+   "Volte devagar à posição alongada."
+  ],
+  "mistakes": [
+   "Deixar a bola rolar e o quadril subir e descer.",
+   "Puxar a cabeça com as mãos."
+  ]
+ },
+ "Exercise_Ball_Pull-In": {
+  "name_pt": "Recolhimento de joelhos na bola suíça",
+  "aliases": "pull in bola prancha infra",
+  "tracking_mode": "bodyweight_reps",
+  "instructions": [
+   "Fique em posição de flexão com as canelas apoiadas sobre a bola.",
+   "Com as costas retas e os ombros parados, solte o ar e puxe os joelhos ao peito, rolando a bola.",
+   "Contraia o abdômen por um segundo.",
+   "Inspire e estenda as pernas devagar."
+  ],
+  "mistakes": [
+   "Elevar demais o quadril e tirar o trabalho do abdômen.",
+   "Deixar a lombar afundar ao estender as pernas."
+  ]
+ },
+ "Knee_Hip_Raise_On_Parallel_Bars": {
+  "name_pt": "Elevação de pernas no apoio de antebraços",
+  "aliases": "paralelas abdomen cadeira romana infra",
+  "tracking_mode": "bodyweight_reps",
+  "instructions": [
+   "Apoie os antebraços nas almofadas, segure as pegadas e encoste a lombar no encosto.",
+   "Solte o ar e suba as pernas até ficarem quase paralelas ao chão; dobre os joelhos para facilitar.",
+   "Segure a contração por um segundo.",
+   "Inspire e desça devagar, sem balanço."
+  ],
+  "mistakes": [
+   "Afundar o pescoço entre os ombros.",
+   "Lançar as pernas usando o balanço do corpo."
+  ]
+ },
+ "Medicine_Ball_Full_Twist": {
+  "name_pt": "Passe de bola medicinal de costas para o parceiro",
+  "aliases": "rotacao em dupla obliquo medicine ball",
+  "instructions": [
+   "Fique de costas para o parceiro, a cerca de 60 a 90 cm, segurando a bola à frente do tronco.",
+   "Abra o quadril e gire os ombros ao mesmo tempo que o parceiro.",
+   "Girem no mesmo sentido para entregar a bola.",
+   "Voltem girando para o outro lado e repitam; depois invertam o sentido."
+  ],
+  "mistakes": [
+   "Girar só os braços com o quadril travado.",
+   "Entregar a bola com pressa antes de o parceiro segurar."
+  ]
+ },
+ "One-Arm_Medicine_Ball_Slam": {
+  "name_pt": "Arremesso de bola medicinal no chão com um braço",
+  "aliases": "slam unilateral potencia",
+  "instructions": [
+   "Fique com os pés em passada e segure a bola na mão do mesmo lado da perna de trás.",
+   "Leve a bola acima da cabeça estendendo quadril, joelhos e tornozelos.",
+   "Flexione quadril e tronco e lance a bola com força no chão à frente.",
+   "Pegue no quique, repita e depois troque de lado."
+  ],
+  "mistakes": [
+   "Usar uma bola pesada demais para uma mão.",
+   "Arremessar só com o braço, sem usar o tronco."
+  ]
+ },
+ "Otis-Up": {
+  "name_pt": "Abdominal completo empurrando o peso acima da cabeça",
+  "aliases": "otis up sit up com anilha",
+  "instructions": [
+   "Prenda os pés, deite com os joelhos dobrados e segure o peso junto ao peito.",
+   "Flexione quadril e coluna para subir o tronco.",
+   "Enquanto sobe, empurre o peso até ficar acima da cabeça.",
+   "Traga de volta ao peito e desça sem encostar totalmente as costas."
+  ],
+  "mistakes": [
+   "Empurrar o peso à frente em vez de para cima.",
+   "Deixar o tronco cair na descida."
+  ]
+ },
+ "Plate_Twist": {
+  "name_pt": "Torção russa com anilha",
+  "aliases": "russian twist disco obliquo sentado",
+  "instructions": [
+   "Sente no colchonete, incline um pouco o tronco para trás, cruze os tornozelos e tire os pés do chão.",
+   "Segure a anilha pelas bordas à frente do abdômen, braços levemente dobrados.",
+   "Solte o ar e leve a anilha até o chão à esquerda.",
+   "Volte ao centro inspirando e repita à direita."
+  ],
+  "mistakes": [
+   "Fazer movimentos aos trancos e rápidos demais.",
+   "Arredondar as costas para alcançar o chão."
+  ]
+ },
+ "Sledgehammer_Swings": {
+  "name_pt": "Marretada no pneu",
+  "aliases": "sledgehammer marreta condicionamento",
+  "instructions": [
+   "Fique a cerca de 60 cm do pneu, pés em passada, com uma mão na ponta do cabo e a outra perto da cabeça da marreta.",
+   "Erga a marreta deslizando a mão de cima em direção à cabeça.",
+   "Desça com força deslizando a mão até juntar as duas e acerte o pneu.",
+   "Controle o quique, complete a série e inverta o lado."
+  ],
+  "mistakes": [
+   "Soltar o controle no quique da marreta.",
+   "Bater com as pernas retas e a coluna curvada."
+  ]
+ },
+ "Supine_One-Arm_Overhead_Throw": {
+  "name_pt": "Arremesso deitado de bola medicinal com um braço",
+  "aliases": "abdominal com arremesso unilateral",
+  "instructions": [
+   "Deite de costas com os joelhos dobrados e a bola em uma mão, braço estendido atrás da cabeça.",
+   "Inicie o lançamento pelo ombro enquanto sobe o tronco.",
+   "Arremesse para a frente, buscando distância, para um parceiro ou parede.",
+   "Recupere a bola, deite e repita; depois troque o braço."
+  ],
+  "mistakes": [
+   "Usar bola pesada e forçar o ombro.",
+   "Lançar antes de o tronco começar a subir."
+  ]
+ },
+ "Supine_Two-Arm_Overhead_Throw": {
+  "name_pt": "Arremesso deitado de bola medicinal com as duas mãos",
+  "aliases": "abdominal com arremesso por cima da cabeca",
+  "instructions": [
+   "Deite com os joelhos dobrados e segure a bola com as duas mãos, braços estendidos atrás da cabeça.",
+   "Puxe a bola pelos ombros enquanto sobe o tronco.",
+   "Arremesse para a frente o mais longe possível, para parceiro ou parede.",
+   "Receba a bola, volte a deitar com controle e repita."
+  ],
+  "mistakes": [
+   "Deitar de volta batendo as costas no chão.",
+   "Lançar só com os braços, sem usar o abdômen."
+  ]
+ },
+ "Suspended_Fallout": {
+  "name_pt": "Queda à frente na fita de suspensão",
+  "aliases": "fallout trx abdomen anti extensao",
+  "tracking_mode": "bodyweight_reps",
+  "instructions": [
+   "Ajuste as alças abaixo da cintura, segure-as e incline o corpo como em uma flexão elevada.",
+   "Com os braços retos, deixe o corpo descer enquanto as mãos vão acima da cabeça.",
+   "Mantenha a coluna neutra, movendo apenas os ombros.",
+   "Pare um instante e volte à posição inicial."
+  ],
+  "mistakes": [
+   "Deixar a lombar arquear na parte mais baixa.",
+   "Dobrar quadril ou cotovelos para voltar."
+  ]
+ },
+ "Suspended_Reverse_Crunch": {
+  "name_pt": "Recolhimento de joelhos na fita de suspensão",
+  "aliases": "reverse crunch trx pes suspensos",
+  "tracking_mode": "bodyweight_reps",
+  "instructions": [
+   "Deixe as alças a cerca de 30 cm do chão, encaixe os pés e fique em posição de flexão.",
+   "Mantenha o corpo reto, sem o quadril cair.",
+   "Puxe os joelhos ao tronco, enrolando a pelve.",
+   "Volte com controle até estender o corpo."
+  ],
+  "mistakes": [
+   "Deixar o quadril afundar na volta.",
+   "Puxar os joelhos sem flexionar a coluna, só pelo quadril."
+  ]
+ },
+ "Weighted_Ball_Side_Bend": {
+  "name_pt": "Flexão lateral na bola suíça com anilha",
+  "aliases": "obliquo de lado bola peso",
+  "instructions": [
+   "Apoie a lateral do tronco na bola, com as pernas cruzadas e os pés firmes no chão.",
+   "Segure a anilha ao lado da cabeça com a face lisa encostada; a outra mão fica no oblíquo.",
+   "Solte o ar e suba o tronco de lado, segurando um segundo.",
+   "Inspire e desça devagar; depois troque de lado."
+  ],
+  "mistakes": [
+   "Girar o tronco e virar um abdominal de frente.",
+   "Apoiar os pés juntos demais e a bola rolar."
+  ]
+ },
+ "Weighted_Crunches": {
+  "name_pt": "Abdominal supra com peso no peito",
+  "aliases": "crunch com carga bola medicinal",
+  "instructions": [
+   "Deite com os pés no chão ou em um banco, joelhos a 90°, segurando o peso no peito ou estendido acima.",
+   "Solte o ar e tire os ombros do chão cerca de 10 cm, com a lombar apoiada.",
+   "Contraia o abdômen por um instante no alto.",
+   "Inspire e desça devagar."
+  ],
+  "mistakes": [
+   "Lançar o peso à frente para ganhar impulso.",
+   "Tirar a lombar do chão para subir mais."
+  ]
+ },
+ "Weighted_Sit-Ups_-_With_Bands": {
+  "name_pt": "Abdominal completo declinado com elástico",
+  "aliases": "sit up banco declinado faixa",
+  "instructions": [
+   "Prenda os elásticos na base do banco declinado, trave as pernas e pegue as alças.",
+   "Leve as mãos perto das clavículas, palmas para o peito, e mantenha os braços parados.",
+   "Solte o ar e suba o tronco até ficar vertical.",
+   "Segure um segundo e desça inspirando."
+  ],
+  "mistakes": [
+   "Estender os braços para ajudar a vencer o elástico.",
+   "Descer depressa puxado pela tensão."
+  ]
+ },
+ "Finger_Curls": {
+  "name_pt": "Rosca de dedos com barra",
+  "aliases": "finger curl antebraco pegada",
+  "instructions": [
+   "Sentado, segure a barra com as palmas para cima, mãos na largura dos ombros e pés afastados no chão.",
+   "Abra os dedos deixando a barra rolar até a ponta deles.",
+   "Feche a mão trazendo a barra de volta e suba o máximo que puder, soltando o ar.",
+   "Segure a contração no alto e repita."
+  ],
+  "mistakes": [
+   "Deixar a barra rolar para fora dos dedos por excesso de carga.",
+   "Levantar os antebraços para ajudar."
+  ]
+ },
+ "Palms-Down_Wrist_Curl_Over_A_Bench": {
+  "name_pt": "Extensão de punhos com barra apoiado no banco",
+  "aliases": "rosca de punho pronada antebraco ajoelhado",
+  "instructions": [
+   "Ajoelhe de frente para o banco e apoie os antebraços nele, segurando a barra com as palmas para baixo.",
+   "Deixe os punhos para fora da borda.",
+   "Solte o ar e suba a barra movendo só os punhos.",
+   "Inspire e desça devagar."
+  ],
+  "mistakes": [
+   "Tirar os antebraços do banco.",
+   "Usar o mesmo peso da flexão de punho e não completar a subida."
+  ]
+ },
+ "Palms-Up_Barbell_Wrist_Curl_Over_A_Bench": {
+  "name_pt": "Rosca de punho com barra apoiado no banco",
+  "aliases": "flexao de punho supinada antebraco ajoelhado",
+  "instructions": [
+   "Ajoelhe de frente para o banco, apoie os antebraços e segure a barra com as palmas para cima.",
+   "Deixe os punhos para fora da borda.",
+   "Solte o ar e flexione os punhos para cima.",
+   "Inspire e desça devagar, sem mexer os antebraços."
+  ],
+  "mistakes": [
+   "Mover os cotovelos para levantar a barra.",
+   "Deixar o punho despencar na descida."
+  ]
+ },
+ "Seated_Palm-Up_Barbell_Wrist_Curl": {
+  "name_pt": "Rosca de punho sentado com barra",
+  "aliases": "flexao de punho supinada antebraco nas coxas",
+  "instructions": [
+   "Sente, incline o tronco e apoie os antebraços nas coxas, palmas para cima e punhos sobre os joelhos.",
+   "Inspire e desça a barra o máximo que puder, sem afrouxar a pegada.",
+   "Solte o ar e flexione os punhos até o alto.",
+   "Segure um segundo, movendo apenas os punhos."
+  ],
+  "mistakes": [
+   "Balançar o tronco para ajudar.",
+   "Encurtar o movimento por causa da carga."
+  ]
+ },
+ "Seated_Palms-Down_Barbell_Wrist_Curl": {
+  "name_pt": "Extensão de punhos sentado com barra",
+  "aliases": "rosca de punho inversa antebraco nas coxas",
+  "instructions": [
+   "Sente, apoie os antebraços nas coxas com as palmas para baixo e os punhos além dos joelhos.",
+   "Segure a barra na largura dos ombros e inspire ao descer o máximo que puder.",
+   "Solte o ar e erga o dorso das mãos o mais alto possível.",
+   "Segure um segundo, sem tirar os antebraços do lugar."
+  ],
+  "mistakes": [
+   "Levantar os cotovelos junto com as mãos.",
+   "Usar carga que impede a subida completa do punho."
+  ]
+ },
+ "Standing_Palms-Up_Barbell_Behind_The_Back_Wrist_Curl": {
+  "name_pt": "Rosca de punho em pé com barra atrás do corpo",
+  "aliases": "flexao de punho costas antebraco",
+  "instructions": [
+   "Em pé, segure a barra atrás dos glúteos com as palmas voltadas para trás, na largura dos ombros.",
+   "Olhe à frente e mantenha os braços estendidos.",
+   "Solte o ar e suba a barra em arco flexionando só os punhos.",
+   "Segure um segundo e desça inspirando."
+  ],
+  "mistakes": [
+   "Encolher os ombros para levantar a barra.",
+   "Dobrar os cotovelos durante o movimento."
+  ]
+ },
+ "Wrist_Rotations_with_Straight_Bar": {
+  "name_pt": "Rotação alternada de punhos com barra",
+  "aliases": "enrolar jornal antebraco pegada",
+  "instructions": [
+   "Segure a barra com as palmas para baixo, mãos na largura dos ombros.",
+   "Estenda um punho e depois o outro, como se enrolasse um jornal.",
+   "Siga alternando até a fadiga.",
+   "Inverta o sentido flexionando os punhos e repita até cansar."
+  ],
+  "mistakes": [
+   "Mover ombros e cotovelos em vez dos punhos.",
+   "Usar barra carregada demais e perder a pegada."
+  ]
+ },
+ "Cable_Wrist_Curl": {
+  "name_pt": "Rosca de punho na polia baixa",
+  "aliases": "flexao de punho cabo antebraco",
+  "instructions": [
+   "Sente no banco diante da polia baixa e segure a barra com as palmas para cima, pegada estreita ou na largura dos ombros.",
+   "Apoie os antebraços nas coxas, punhos além dos joelhos.",
+   "Solte o ar e flexione os punhos, segurando um segundo.",
+   "Inspire e desça devagar."
+  ],
+  "mistakes": [
+   "Puxar o cabo dobrando os cotovelos.",
+   "Deixar as placas apoiarem na descida."
+  ]
+ },
+ "Seated_Two-Arm_Palms-Up_Low-Pulley_Wrist_Curl": {
+  "name_pt": "Rosca de punho sentado na polia baixa com as duas mãos",
+  "aliases": "flexao de punho barra w cabo antebraco",
+  "instructions": [
+   "Coloque o banco afastado da polia baixa para o cabo já ficar tenso, segure a barra com as palmas para cima e sente.",
+   "Apoie os antebraços nas coxas, com os punhos além dos joelhos.",
+   "Inspire e desça a barra o máximo possível sem soltar a pegada.",
+   "Flexione os punhos para cima e segure um segundo."
+  ],
+  "mistakes": [
+   "Recuar o tronco para erguer a carga.",
+   "Deixar os punhos apoiados antes dos joelhos, travando o movimento."
+  ]
+ },
+ "Dumbbell_Lying_Pronation": {
+  "name_pt": "Rotação externa com halter deitado de bruços",
+  "aliases": "manguito rotador ombro banco cotovelo 90",
+  "muscle_group": "shoulders",
+  "instructions": [
+   "Deite de bruços no banco, apoie a cabeça na outra mão e leve o braço do halter para o lado, paralelo ao chão.",
+   "Dobre o cotovelo a 90°, com o antebraço pendurado na vertical.",
+   "Solte o ar e gire o ombro levando o antebraço à frente e para cima até ficar paralelo ao chão.",
+   "Volte devagar e depois troque de braço."
+  ],
+  "mistakes": [
+   "Baixar o cotovelo durante o giro.",
+   "Usar halter pesado em um músculo pequeno."
+  ]
+ },
+ "Dumbbell_Lying_Supination": {
+  "name_pt": "Rotação externa com halter deitado de lado no banco",
+  "aliases": "manguito rotador ombro cotovelo na costela",
+  "muscle_group": "shoulders",
+  "instructions": [
+   "Deite de lado no banco, apoie a cabeça e mantenha o braço de cima junto ao tronco, cotovelo a 90°.",
+   "Comece com o antebraço à frente do corpo, segurando o halter.",
+   "Solte o ar e gire o antebraço para cima em semicírculo, sem tirar o cotovelo do lugar.",
+   "Desça devagar e depois troque de lado."
+  ],
+  "mistakes": [
+   "Afastar o cotovelo das costelas.",
+   "Girar o tronco para subir o halter."
+  ]
+ },
+ "Palms-Down_Dumbbell_Wrist_Curl_Over_A_Bench": {
+  "name_pt": "Extensão de punhos com halteres apoiado no banco",
+  "aliases": "rosca de punho inversa ajoelhado antebraco",
+  "instructions": [
+   "Ajoelhe de frente para o banco, pegue os halteres com as palmas para baixo e apoie os antebraços.",
+   "Deixe os punhos para fora da borda.",
+   "Solte o ar e erga os halteres movendo só os punhos.",
+   "Inspire e desça devagar."
+  ],
+  "mistakes": [
+   "Descolar os antebraços do banco.",
+   "Subir um punho mais que o outro."
+  ]
+ },
+ "Palms-Up_Dumbbell_Wrist_Curl_Over_A_Bench": {
+  "name_pt": "Rosca de punho com halteres apoiado no banco",
+  "aliases": "flexao de punho supinada ajoelhado antebraco",
+  "instructions": [
+   "Ajoelhe de frente para o banco, apoie os antebraços com os halteres e as palmas para cima.",
+   "Deixe os punhos além da borda.",
+   "Solte o ar e flexione os punhos para cima.",
+   "Inspire e desça com controle, sem mover os antebraços."
+  ],
+  "mistakes": [
+   "Deixar os halteres rolarem para fora dos dedos.",
+   "Puxar com os cotovelos."
+  ]
+ },
+ "Seated_Dumbbell_Palms-Down_Wrist_Curl": {
+  "name_pt": "Extensão de punhos sentado com halteres",
+  "aliases": "rosca de punho pronada nas coxas antebraco",
+  "instructions": [
+   "Sente na borda do banco, pés na largura dos ombros, e apoie os antebraços nas coxas com as palmas para baixo.",
+   "Deixe os punhos passarem da linha dos joelhos.",
+   "Solte o ar e levante o dorso das mãos.",
+   "Inspire e desça devagar."
+  ],
+  "mistakes": [
+   "Levantar os antebraços das coxas.",
+   "Fazer depressa, sem controlar a descida."
+  ]
+ },
+ "Seated_Dumbbell_Palms-Up_Wrist_Curl": {
+  "name_pt": "Rosca de punho sentado com halteres",
+  "aliases": "flexao de punho supinada nas coxas antebraco",
+  "instructions": [
+   "Sente na borda do banco e apoie os antebraços nas coxas, com os halteres e as palmas para cima.",
+   "Deixe os punhos para além dos joelhos.",
+   "Solte o ar e flexione os punhos o máximo que puder.",
+   "Inspire e volte devagar."
+  ],
+  "mistakes": [
+   "Balançar o corpo para subir o peso.",
+   "Apoiar o punho sobre a coxa e limitar o movimento."
+  ]
+ },
+ "Seated_One-Arm_Dumbbell_Palms-Down_Wrist_Curl": {
+  "name_pt": "Extensão de punho unilateral sentado com halter",
+  "aliases": "rosca de punho inversa um braco",
+  "instructions": [
+   "Sente no banco e apoie o antebraço direito na coxa, palma para baixo e punho além do joelho.",
+   "Inspire e desça o halter o máximo possível, com a pegada firme.",
+   "Solte o ar e erga o dorso da mão, segurando um segundo.",
+   "Complete a série e troque de braço."
+  ],
+  "mistakes": [
+   "Ajudar com a outra mão sem necessidade.",
+   "Girar o antebraço durante a subida."
+  ]
+ },
+ "Seated_One-Arm_Dumbbell_Palms-Up_Wrist_Curl": {
+  "name_pt": "Rosca de punho unilateral sentado com halter",
+  "aliases": "flexao de punho um braco antebraco",
+  "instructions": [
+   "Sente no banco e apoie o antebraço direito na coxa, palma para cima e punho além do joelho.",
+   "Inspire e baixe o halter o máximo possível sem perder a pegada.",
+   "Solte o ar e flexione o punho para cima, segurando um segundo.",
+   "Termine a série e passe para o outro braço."
+  ],
+  "mistakes": [
+   "Flexionar o cotovelo para erguer o peso.",
+   "Deixar o halter cair na ponta dos dedos sem controle."
+  ]
+ },
+ "Bottoms-Up_Clean_From_The_Hang_Position": {
+  "name_pt": "Clean com kettlebell de base para cima",
+  "aliases": "bottoms up pegada antebraco invertido",
+  "tracking_mode": "weight_reps",
+  "instructions": [
+   "Em pé, segure o kettlebell com uma mão e leve-o para trás entre as pernas.",
+   "Inverta o balanço com força estendendo o quadril.",
+   "Aperte a alça ao máximo e leve o peso à altura do ombro com a base voltada para cima.",
+   "Segure um instante, desça com controle e depois troque a mão."
+  ],
+  "mistakes": [
+   "Usar carga pesada antes de firmar o peso invertido.",
+   "Deixar o punho dobrar quando o kettlebell chega no alto."
+  ]
+ },
+ "Farmers_Walk": {
+  "name_pt": "Caminhada do fazendeiro",
+  "aliases": "farmers walk carregar halteres pegada strongman",
+  "tracking_mode": "distance_duration",
+  "instructions": [
+   "Fique entre os implementos ou halteres pesados e segure as pegadas.",
+   "Levante empurrando pelos calcanhares, costas retas e cabeça erguida.",
+   "Caminhe com passos curtos e rápidos, sem prender a respiração.",
+   "Percorra de 15 a 30 metros e devolva o peso ao chão com controle."
+  ],
+  "mistakes": [
+   "Curvar as costas para tirar ou pousar os pesos.",
+   "Dar passadas longas que fazem a carga balançar."
+  ]
+ },
+ "Plate_Pinch": {
+  "name_pt": "Pinça de anilhas com os dedos",
+  "aliases": "plate pinch isometria pegada antebraco",
+  "tracking_mode": "duration",
+  "instructions": [
+   "Junte duas anilhas de borda larga com as faces lisas para fora.",
+   "Segure as duas com os dedos de um lado e o polegar do outro.",
+   "Levante e aperte pelo maior tempo que conseguir.",
+   "Apoie com cuidado e repita com a outra mão."
+  ],
+  "mistakes": [
+   "Manter os pés embaixo das anilhas.",
+   "Apoiar as anilhas na perna para aliviar."
+  ]
+ },
+ "Rickshaw_Carry": {
+  "name_pt": "Caminhada carregando a armação com pesos",
+  "aliases": "rickshaw carry strongman pegada",
+  "tracking_mode": "distance_duration",
+  "instructions": [
+   "Carregue a armação, entre no centro dela e segure as pegadas.",
+   "Levante empurrando pelos calcanhares, com o peito alto e as costas retas.",
+   "Caminhe logo, em passos rápidos e controlados, respirando.",
+   "Ao chegar ao ponto final, apoie a armação no chão."
+  ],
+  "mistakes": [
+   "Olhar para baixo e inclinar o tronco.",
+   "Ficar fora do centro e deixar a armação inclinar."
+  ]
+ },
+ "Standing_Olympic_Plate_Hand_Squeeze": {
+  "name_pt": "Flexão de dedos em pé segurando anilhas",
+  "aliases": "aperto de anilha pegada antebraco",
+  "instructions": [
+   "Em pé, segure uma anilha pela borda em cada mão, palmas voltadas para o corpo e braços estendidos.",
+   "Inspire e abra os dedos até quase estender, sem deixar as anilhas caírem.",
+   "Solte o ar e feche as mãos trazendo as anilhas de volta.",
+   "Repita com os pés fora da linha das anilhas."
+  ],
+  "mistakes": [
+   "Abrir tanto os dedos que a anilha escapa.",
+   "Dobrar os cotovelos para subir o peso."
+  ]
+ }
+}

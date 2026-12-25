@@ -1,0 +1,552 @@
+{
+ "Cuban_Press": {
+  "name_pt": "Desenvolvimento cubano com halteres",
+  "aliases": "cuban press manguito rotacao externa ombro",
+  "instructions": [
+   "Em pé, com pegada pronada, erga os braços até ficarem paralelos ao chão, antebraços pendurados.",
+   "Sem baixar os cotovelos, gire os ombros para fora até os punhos ficarem acima deles.",
+   "Estenda os cotovelos, empurrando os halteres acima da cabeça.",
+   "Desfaça o caminho na ordem inversa, puxando o ar."
+  ],
+  "mistakes": [
+   "Deixar os cotovelos caírem durante o giro.",
+   "Usar halteres pesados e girar com impulso."
+  ]
+ },
+ "Dumbbell_Incline_Shoulder_Raise": {
+  "name_pt": "Protração de ombros no banco inclinado com halteres",
+  "aliases": "serratil halter empurrar escapulas inclinado",
+  "instructions": [
+   "Sentado no banco inclinado, leve os halteres aos ombros com ajuda das coxas e recoste.",
+   "Estenda os braços na vertical, com as palmas para frente.",
+   "Sem dobrar os cotovelos, soltando o ar, eleve os halteres tirando os ombros do banco.",
+   "Puxe o ar e volte as escápulas ao encosto."
+  ],
+  "mistakes": [
+   "Flexionar os cotovelos e transformar em supino.",
+   "Deixar os halteres abrirem sem controle."
+  ]
+ },
+ "Dumbbell_Lying_One-Arm_Rear_Lateral_Raise": {
+  "name_pt": "Crucifixo inverso unilateral no banco pouco inclinado",
+  "aliases": "deltoide posterior um braco deitado de brucos halter",
+  "instructions": [
+   "Deite de bruços em um banco inclinado a cerca de 15 graus, segurando o halter com uma mão e o pé do banco com a outra.",
+   "Deixe o braço estendido, cotovelo um pouco dobrado, palma voltada para o corpo.",
+   "Soltando o ar, eleve o braço para o lado até a altura do ombro e segure um segundo.",
+   "Desça devagar e depois troque de braço."
+  ],
+  "mistakes": [
+   "Girar o tronco para subir o halter.",
+   "Levar o braço em direção ao quadril, como numa remada."
+  ]
+ },
+ "Dumbbell_Lying_Rear_Lateral_Raise": {
+  "name_pt": "Crucifixo inverso no banco pouco inclinado com halteres",
+  "aliases": "deltoide posterior deitado de brucos dois bracos",
+  "instructions": [
+   "Deite de bruços em um banco inclinado a cerca de 15 graus, um halter em cada mão.",
+   "Deixe os braços estendidos, cotovelos levemente dobrados e palmas voltadas uma para a outra.",
+   "Soltando o ar, abra os braços até ficarem paralelos ao chão e segure um segundo.",
+   "Desça devagar, puxando o ar."
+  ],
+  "mistakes": [
+   "Tirar o peito do banco para ganhar impulso.",
+   "Dobrar mais os cotovelos a cada repetição."
+  ]
+ },
+ "Dumbbell_One-Arm_Shoulder_Press": {
+  "name_pt": "Desenvolvimento unilateral com halter",
+  "aliases": "press um braco ombro halter",
+  "instructions": [
+   "Em pé ou em um banco com encosto, leve o halter até a altura do ombro, com a palma para frente.",
+   "Deixe a outra mão na cintura ou segurando um apoio.",
+   "Soltando o ar, empurre até estender o braço e pause um segundo.",
+   "Desça devagar, puxando o ar, e troque de braço no fim da série."
+  ],
+  "mistakes": [
+   "Inclinar o tronco para o lado oposto.",
+   "Arquear a lombar para terminar a subida."
+  ]
+ },
+ "Dumbbell_One-Arm_Upright_Row": {
+  "name_pt": "Remada alta unilateral com halter",
+  "aliases": "upright row um braco trapezio ombro",
+  "instructions": [
+   "Em pé, segure o halter apoiado à frente da coxa, com a palma para o corpo e o cotovelo solto.",
+   "Soltando o ar, puxe-o rente ao corpo, com o cotovelo liderando o movimento.",
+   "Suba até o cotovelo chegar à altura do ombro, sempre acima do punho, e pause.",
+   "Desça devagar e depois troque de braço."
+  ],
+  "mistakes": [
+   "Deixar o halter se afastar do corpo.",
+   "Subir o cotovelo bem acima do ombro e sentir pinçar."
+  ]
+ },
+ "Dumbbell_Raise": {
+  "name_pt": "Remada alta com halteres ao lado do corpo",
+  "aliases": "upright row halter ombro lateral trapezio",
+  "instructions": [
+   "Em pé, com um halter em cada mão ao lado das coxas, palmas para trás.",
+   "Soltando o ar, puxe os halteres pela lateral do corpo, com os cotovelos subindo primeiro.",
+   "Pare quando os cotovelos chegarem à altura dos ombros, mantendo-os acima dos punhos.",
+   "Desça devagar, puxando o ar."
+  ],
+  "mistakes": [
+   "Balançar o tronco para puxar o peso.",
+   "Girar os punhos e deixar os cotovelos abaixo das mãos."
+  ]
+ },
+ "Dumbbell_Scaption": {
+  "name_pt": "Elevação no plano da escápula com halteres",
+  "aliases": "scaption elevacao em y ombro polegar para cima",
+  "instructions": [
+   "Segure halteres leves ao lado do corpo, com os polegares para cima.",
+   "Eleve os braços estendidos à frente, abertos cerca de 30 graus em relação ao centro.",
+   "Pare quando ficarem paralelos ao chão e volte devagar."
+  ],
+  "mistakes": [
+   "Usar peso alto para um exercício de controle.",
+   "Encolher os ombros durante a subida."
+  ]
+ },
+ "External_Rotation": {
+  "name_pt": "Rotação externa deitado de lado com halter",
+  "aliases": "manguito rotador halter banco deitado",
+  "instructions": [
+   "Deite de lado em um banco, apoie a cabeça na mão de baixo e segure um halter leve com a de cima.",
+   "Cole o braço de cima ao tronco, cotovelo a 90 graus e antebraço à frente da barriga.",
+   "Soltando o ar, gire o antebraço para cima até apontar para o teto e segure um segundo.",
+   "Volte devagar e depois troque de lado."
+  ],
+  "mistakes": [
+   "Descolar o cotovelo do tronco.",
+   "Rolar o corpo para trás para subir o peso."
+  ]
+ },
+ "Front_Incline_Dumbbell_Raise": {
+  "name_pt": "Elevação frontal sentado no banco inclinado com halteres",
+  "aliases": "front raise inclinado ombro anterior",
+  "instructions": [
+   "Sente-se em um banco inclinado entre 30 e 60 graus, com um halter em cada mão, pouco acima das coxas.",
+   "Estenda os braços, com as palmas para baixo, e apoie a cabeça no encosto.",
+   "Soltando o ar, eleve os halteres até um pouco acima dos ombros e segure um segundo.",
+   "Desça devagar, puxando o ar."
+  ],
+  "mistakes": [
+   "Desencostar a cabeça e as costas para ganhar impulso.",
+   "Dobrar os cotovelos durante a subida."
+  ]
+ },
+ "Front_Two-Dumbbell_Raise": {
+  "name_pt": "Elevação frontal simultânea com dois halteres",
+  "aliases": "front raise juntos ombro anterior",
+  "instructions": [
+   "Em pé, segure os halteres à frente das coxas, com as palmas voltadas para elas.",
+   "Sem balançar, eleve os dois braços com os cotovelos levemente dobrados e as palmas para baixo.",
+   "Suba um pouco acima da linha paralela ao chão, soltando o ar, e pause.",
+   "Desça devagar, puxando o ar."
+  ],
+  "mistakes": [
+   "Jogar o tronco para trás a cada repetição.",
+   "Deixar os halteres caírem na volta."
+  ]
+ },
+ "Iron_Cross": {
+  "name_pt": "Agachamento com halteres abrindo os braços em cruz",
+  "aliases": "iron cross cruz de ferro agachamento ombro halter",
+  "instructions": [
+   "Em pé, segure um halter leve em cada mão com os braços abertos para os lados, na altura dos ombros.",
+   "Inspire e agache levando o quadril para trás enquanto traz os halteres à frente, com os braços estendidos.",
+   "Solte o ar e suba, abrindo os braços de volta à posição de cruz.",
+   "Mantenha os halteres na altura dos ombros durante toda a série."
+  ],
+  "mistakes": [
+   "Usar halteres pesados e deixar os braços caírem ao agachar.",
+   "Curvar as costas para a frente quando os halteres se aproximam."
+  ]
+ },
+ "Lying_One-Arm_Lateral_Raise": {
+  "name_pt": "Crucifixo inverso unilateral no banco reto",
+  "aliases": "deltoide posterior um braco banco plano halter",
+  "instructions": [
+   "Deite de bruços em um banco reto, com um halter em uma mão e a outra segurando o pé do banco.",
+   "Deixe o braço estendido abaixo, palma voltada para o corpo e cotovelo um pouco dobrado.",
+   "Soltando o ar, abra o braço até ficar paralelo ao chão e segure um segundo.",
+   "Desça devagar e depois troque de braço."
+  ],
+  "mistakes": [
+   "Puxar com o cotovelo dobrado, como numa remada.",
+   "Rodar o quadril para fora do banco."
+  ]
+ },
+ "Lying_Rear_Delt_Raise": {
+  "name_pt": "Crucifixo inverso deitado de bruços no banco reto",
+  "aliases": "deltoide posterior dois halteres banco plano",
+  "instructions": [
+   "Deite de bruços em um banco reto, com um halter em cada mão e as palmas voltadas uma para a outra.",
+   "Mantenha os cotovelos levemente dobrados.",
+   "Soltando o ar, abra os braços até ficarem paralelos ao chão, segurando um segundo no alto.",
+   "Desça devagar, puxando o ar."
+  ],
+  "mistakes": [
+   "Bater os halteres embaixo e usar o rebote.",
+   "Levantar o peito e arquear o pescoço."
+  ]
+ },
+ "One-Arm_Incline_Lateral_Raise": {
+  "name_pt": "Elevação lateral deitado de lado no banco inclinado",
+  "aliases": "um braco ombro inclinado halter de lado",
+  "instructions": [
+   "Deite de lado em um banco inclinado, com o ombro de baixo apoiado nele.",
+   "Segure o halter com o braço de cima, cruzado à frente do corpo, perto do umbigo.",
+   "Soltando o ar, eleve o braço até apontar para o teto, com o halter paralelo ao chão, e segure.",
+   "Desça pela frente do corpo, puxando o ar, e depois troque de lado."
+  ],
+  "mistakes": [
+   "Rolar o tronco para trás durante a subida.",
+   "Dobrar o cotovelo para encurtar o braço."
+  ]
+ },
+ "One-Arm_Side_Laterals": {
+  "name_pt": "Elevação lateral unilateral segurando no banco",
+  "aliases": "side lateral um braco ombro apoio",
+  "instructions": [
+   "Segure em um apoio firme com a mão livre e incline o corpo para o lado do braço que trabalha.",
+   "Com o halter ao lado do corpo, mantenha o tronco parado e o cotovelo levemente dobrado.",
+   "Soltando o ar, eleve o braço até ficar paralelo ao chão, inclinando a mão como se despejasse água.",
+   "Pause, desça devagar e depois troque de braço."
+  ],
+  "mistakes": [
+   "Balançar o corpo para iniciar o movimento.",
+   "Encolher o ombro em vez de elevar o braço."
+  ]
+ },
+ "Power_Partials": {
+  "name_pt": "Elevação lateral com braços estendidos",
+  "aliases": "power partials ombro lateral braco reto",
+  "instructions": [
+   "Em pé, com os pés na largura dos ombros, segure os halteres ao lado do corpo, palmas voltadas para ele.",
+   "Sem dobrar os braços nem mover o tronco, eleve-os para os lados até a altura dos ombros, soltando o ar.",
+   "Deixe o dedo mínimo um pouco mais alto e segure um segundo.",
+   "Desça com controle, puxando o ar."
+  ],
+  "mistakes": [
+   "Travar os cotovelos com força usando peso alto.",
+   "Subir com um tranco do quadril."
+  ]
+ },
+ "Reverse_Flyes_With_External_Rotation": {
+  "name_pt": "Crucifixo inverso com rotação externa no banco inclinado",
+  "aliases": "deltoide posterior girar punho halter",
+  "instructions": [
+   "Deite de bruços em um banco a 30 graus, com os halteres abaixo, palmas para o chão.",
+   "Com os cotovelos levemente dobrados e os pés firmes na ponta, solte o ar e abra os braços em arco.",
+   "Durante a subida, gire os punhos até as palmas ficarem uma de frente para a outra, juntando as escápulas.",
+   "Suba até a linha da cabeça e desça devagar."
+  ],
+  "mistakes": [
+   "Deixar o peito sair do banco.",
+   "Fazer o giro só no punho, sem rodar o ombro."
+  ]
+ },
+ "Seated_Bent-Over_Rear_Delt_Raise": {
+  "name_pt": "Crucifixo inverso sentado com o tronco inclinado",
+  "aliases": "deltoide posterior halter sentado na ponta do banco",
+  "instructions": [
+   "Sente-se na ponta do banco com as pernas juntas e pegue os halteres atrás das panturrilhas.",
+   "Incline o tronco com as costas retas, palmas uma de frente para a outra.",
+   "Soltando o ar, abra os braços, cotovelos um pouco dobrados, até ficarem paralelos ao chão.",
+   "Segure um segundo e desça devagar."
+  ],
+  "mistakes": [
+   "Erguer o tronco junto com os braços.",
+   "Levar os braços para trás em vez de para os lados."
+  ]
+ },
+ "Seated_Dumbbell_Press": {
+  "name_pt": "Desenvolvimento sentado no banco com encosto com halteres",
+  "aliases": "press ombro halter sentado banco",
+  "instructions": [
+   "Sente-se em um banco com encosto, com os halteres em pé sobre as coxas.",
+   "Leve um de cada vez à altura dos ombros, com ajuda das coxas, e vire as palmas para frente.",
+   "Soltando o ar, empurre até quase se tocarem no alto e pause.",
+   "Desça devagar até os ombros, puxando o ar."
+  ],
+  "mistakes": [
+   "Desencostar a lombar e arquear as costas.",
+   "Bater os halteres com força no alto."
+  ]
+ },
+ "See-Saw_Press_Alternating_Side_Press": {
+  "name_pt": "Desenvolvimento em gangorra com inclinação lateral",
+  "aliases": "see saw press alternado halter obliquo",
+  "instructions": [
+   "Leve os halteres aos ombros, em pé, com as palmas voltadas para você.",
+   "Empurre o braço esquerdo para cima, girando a palma para frente, enquanto inclina o tronco para a direita.",
+   "Com o braço estendido, respire e inicie a passagem para o outro lado.",
+   "Alterne os lados em ritmo controlado."
+  ],
+  "mistakes": [
+   "Curvar o tronco para frente durante a inclinação.",
+   "Usar peso alto e forçar a lombar na lateral."
+  ]
+ },
+ "Side_Laterals_to_Front_Raise": {
+  "name_pt": "Elevação em volta dos ombros com halteres",
+  "aliases": "lateral para frontal combinado ombro",
+  "instructions": [
+   "Em pé, segure um halter em cada mão ao lado do corpo, cotovelos um pouco dobrados.",
+   "Eleve à frente até a altura dos ombros, sem balançar, abra os braços para os lados e desça.",
+   "Na repetição seguinte, faça o caminho contrário: passe do lado para a frente antes de descer."
+  ],
+  "mistakes": [
+   "Deixar os braços caírem na passagem entre frente e lado.",
+   "Inclinar o tronco para trás quando cansa."
+  ]
+ },
+ "Single_Dumbbell_Raise": {
+  "name_pt": "Elevação frontal com um halter nas duas mãos",
+  "aliases": "front raise halter unico ombro",
+  "instructions": [
+   "Com os pés afastados, segure um halter pela cabeça com as duas mãos, braços estendidos à frente do quadril.",
+   "Eleve-o com os braços estendidos até passar da altura dos ombros.",
+   "Sem mover tronco nem quadril, volte devagar ao início."
+  ],
+  "mistakes": [
+   "Impulsionar o halter com o quadril.",
+   "Segurar sem firmeza e deixar o peso escorregar."
+  ]
+ },
+ "Standing_Alternating_Dumbbell_Press": {
+  "name_pt": "Desenvolvimento alternado em pé com halteres",
+  "aliases": "press um de cada vez ombro halter",
+  "instructions": [
+   "Em pé, com os halteres na altura dos ombros, palmas para frente e cotovelos abertos.",
+   "Empurre um braço para cima, mantendo o outro parado, sem inclinar o tronco.",
+   "Pause, desça e repita com o outro braço."
+  ],
+  "mistakes": [
+   "Jogar o peso com um tranco.",
+   "Inclinar o corpo para o lado a cada subida."
+  ]
+ },
+ "Standing_Dumbbell_Press": {
+  "name_pt": "Desenvolvimento em pé sem impulso com halteres",
+  "aliases": "press estrito ombro halter em pe",
+  "instructions": [
+   "Com os pés na largura dos ombros, leve os halteres à altura da cabeça, cotovelos abertos a 90 graus.",
+   "Sem usar as pernas nem inclinar para trás, estenda os braços acima da cabeça.",
+   "Pause e volte devagar aos ombros."
+  ],
+  "mistakes": [
+   "Flexionar os joelhos para ajudar.",
+   "Projetar o quadril à frente e arquear a lombar."
+  ]
+ },
+ "Standing_Dumbbell_Straight-Arm_Front_Delt_Raise_Above_Head": {
+  "name_pt": "Elevação frontal acima da cabeça com halteres",
+  "aliases": "front raise ate em cima braco reto ombro",
+  "instructions": [
+   "Segure os halteres à frente das coxas, palmas voltadas para elas, braços quase estendidos.",
+   "Soltando o ar, eleve-os em arco até ficarem acima da cabeça.",
+   "Volte devagar pelo mesmo caminho, puxando o ar."
+  ],
+  "mistakes": [
+   "Arquear a lombar no final da subida.",
+   "Descer rápido e sem controle pelo mesmo arco."
+  ]
+ },
+ "Standing_Palm-In_One-Arm_Dumbbell_Press": {
+  "name_pt": "Desenvolvimento unilateral com pegada neutra em pé",
+  "aliases": "press martelo um braco ombro",
+  "instructions": [
+   "Segure um halter com a palma voltada para o corpo e apoie a outra mão em um banco para se equilibrar.",
+   "Eleve o halter até o antebraço ficar vertical, cotovelo a 90 graus.",
+   "Soltando o ar, estenda o braço para cima, mantendo a pegada neutra.",
+   "Desça até os 90 graus, puxando o ar, e depois troque de braço."
+  ],
+  "mistakes": [
+   "Girar a palma para frente no meio do movimento.",
+   "Puxar o apoio e inclinar o corpo."
+  ]
+ },
+ "Standing_Palms-In_Dumbbell_Press": {
+  "name_pt": "Desenvolvimento em pé com pegada neutra",
+  "aliases": "press martelo dois halteres palmas para dentro",
+  "instructions": [
+   "Em pé, pés na largura dos ombros, leve os halteres para os lados com as palmas uma de frente para a outra.",
+   "Deixe os antebraços verticais, cotovelos a 90 graus.",
+   "Estenda os braços acima da cabeça sem mudar a pegada.",
+   "Desça até os 90 graus, puxando o ar."
+  ],
+  "mistakes": [
+   "Deixar os cotovelos irem para trás da linha do corpo.",
+   "Arquear as costas para empurrar."
+  ]
+ },
+ "Alternating_Kettlebell_Press": {
+  "name_pt": "Desenvolvimento alternado com dois kettlebells",
+  "aliases": "press alternado kettlebell ombro",
+  "instructions": [
+   "Faça o clean dos dois kettlebells até os ombros, girando os punhos.",
+   "Empurre um acima da cabeça, virando a palma para frente, e mantenha o outro parado.",
+   "Desça o primeiro ao ombro e empurre em seguida o outro."
+  ],
+  "mistakes": [
+   "Deixar o punho dobrar para trás com o peso.",
+   "Inclinar o tronco para o lado ao empurrar."
+  ]
+ },
+ "Double_Kettlebell_Jerk": {
+  "name_pt": "Arremesso com dois kettlebells",
+  "aliases": "double jerk kettlebell tesoura",
+  "instructions": [
+   "Faça o clean dos dois kettlebells aos ombros, com as palmas para frente.",
+   "Dobre os joelhos com o tronco ereto e reverta de imediato, empurrando pelos calcanhares.",
+   "Use o impulso para travar os braços acima da cabeça, aterrissando com um pé à frente e outro atrás.",
+   "Junte os pés ainda com os pesos no alto e desça-os."
+  ],
+  "mistakes": [
+   "Empurrar só com os braços.",
+   "Baixar os pesos antes de estabilizar os pés."
+  ]
+ },
+ "Double_Kettlebell_Push_Press": {
+  "name_pt": "Desenvolvimento com impulso e dois kettlebells",
+  "aliases": "push press kettlebell duplo",
+  "instructions": [
+   "Leve os dois kettlebells aos ombros em um clean.",
+   "Agache poucos centímetros e reverta o movimento rapidamente.",
+   "Aproveite o impulso das pernas para empurrar os pesos até travar os braços.",
+   "Desça aos ombros e repita."
+  ],
+  "mistakes": [
+   "Agachar fundo e perder o impulso.",
+   "Arquear a lombar na trava."
+  ]
+ },
+ "Double_Kettlebell_Snatch": {
+  "name_pt": "Arranco com dois kettlebells",
+  "aliases": "double snatch kettlebell swing acima da cabeca",
+  "instructions": [
+   "Posicione dois kettlebells um pouco atrás dos pés e sente o quadril para trás para pegá-los.",
+   "Balance-os com força entre as pernas e reverta o movimento.",
+   "Estenda o quadril com explosão e leve os pesos até travar acima da cabeça, sem pausa."
+  ],
+  "mistakes": [
+   "Levantar com os braços em vez do quadril.",
+   "Deixar os kettlebells girarem e baterem nos antebraços."
+  ]
+ },
+ "Kettlebell_Arnold_Press": {
+  "name_pt": "Desenvolvimento Arnold com um kettlebell",
+  "aliases": "arnold press kettlebell unilateral ombro",
+  "instructions": [
+   "Faça o clean do kettlebell até o ombro, com a palma voltada para dentro.",
+   "Olhando à frente, empurre para cima girando o punho até a palma apontar para frente no alto.",
+   "Volte ao ombro desfazendo o giro e, após a série, troque de braço."
+  ],
+  "mistakes": [
+   "Girar o punho de uma vez no final.",
+   "Inclinar o corpo para o lado do braço livre."
+  ]
+ },
+ "Kettlebell_Halo": {
+  "name_pt": "Halo com kettlebell ao redor da cabeça",
+  "aliases": "halo kettlebell mobilidade ombro core",
+  "instructions": [
+   "Em pé, pés na largura do quadril, segure o kettlebell de cabeça para baixo pelas alças, junto ao peito.",
+   "Contraia abdômen e glúteos para manter as costelas baixas.",
+   "Com os cotovelos perto da cabeça, circule o peso por uma orelha, atrás da nuca e pela outra, até voltar ao peito.",
+   "Complete as voltas em um sentido e depois no outro."
+  ],
+  "mistakes": [
+   "Arquear a lombar quando o peso passa atrás.",
+   "Mover a cabeça para desviar do kettlebell."
+  ]
+ },
+ "Kettlebell_Halo_With_Overhead_Extension": {
+  "name_pt": "Halo com kettlebell e extensão de tríceps",
+  "aliases": "halo com triceps kettlebell atras da cabeca",
+  "instructions": [
+   "Segure o kettlebell invertido junto ao peito, com abdômen e glúteos firmes.",
+   "Circule-o por uma orelha até atrás da cabeça e pause.",
+   "Estenda os cotovelos para cima, com os braços junto à cabeça, e dobre-os de volta com controle.",
+   "Termine o círculo até o peito e alterne o sentido na próxima repetição."
+  ],
+  "mistakes": [
+   "Abrir os cotovelos na extensão.",
+   "Inclinar o tronco para trás para alcançar o alto. Se acontecer, use menos peso."
+  ]
+ },
+ "Kettlebell_Pirate_Ships": {
+  "name_pt": "Balanço de um lado ao outro com kettlebell",
+  "aliases": "pirate ship kettlebell rotacao ombro core",
+  "instructions": [
+   "Com os pés afastados, segure o kettlebell com as duas mãos, braços estendidos à frente do quadril.",
+   "Gire para um lado, balançando o peso até a altura da cabeça, e pause.",
+   "Deixe-o descer e gire para o lado oposto, subindo novamente."
+  ],
+  "mistakes": [
+   "Girar só a lombar com os pés travados no chão.",
+   "Deixar o peso puxar os braços sem controle na descida."
+  ]
+ },
+ "Kettlebell_Seated_Press": {
+  "name_pt": "Desenvolvimento sentado no chão com kettlebell",
+  "aliases": "press sentado pernas abertas kettlebell ombro",
+  "instructions": [
+   "Sente-se no chão com as pernas afastadas em uma posição confortável.",
+   "Faça o clean do kettlebell até o ombro.",
+   "Empurre para cima e um pouco para fora até travar o braço.",
+   "Volte ao ombro com o tronco firme e depois troque de braço."
+  ],
+  "mistakes": [
+   "Reclinar o tronco para empurrar.",
+   "Deixar o punho dobrar sob o peso."
+  ]
+ },
+ "Kettlebell_Seesaw_Press": {
+  "name_pt": "Desenvolvimento em gangorra com dois kettlebells",
+  "aliases": "seesaw press kettlebell alternado um sobe outro desce",
+  "instructions": [
+   "Leve os dois kettlebells aos ombros em um clean.",
+   "Empurre um deles acima da cabeça.",
+   "Ao descer esse braço, empurre logo o outro, num movimento contínuo.",
+   "Faça o mesmo número de repetições dos dois lados."
+  ],
+  "mistakes": [
+   "Balançar o tronco de um lado ao outro.",
+   "Perder o ritmo e deixar um lado fazer menos amplitude."
+  ]
+ },
+ "Kettlebell_Thruster": {
+  "name_pt": "Thruster com dois kettlebells",
+  "aliases": "agachamento com desenvolvimento kettlebell",
+  "instructions": [
+   "Faça o clean dos dois kettlebells aos ombros.",
+   "Agache entre as pernas o mais fundo que puder, com as costas retas.",
+   "Suba empurrando pelos calcanhares e use o impulso para levar os pesos acima da cabeça.",
+   "Traga-os de volta aos ombros e emende a próxima."
+  ],
+  "mistakes": [
+   "Empurrar os pesos só depois de parar em pé.",
+   "Deixar os cotovelos caírem no fundo do agachamento."
+  ]
+ },
+ "Kettlebell_Turkish_Get-Up_Lunge_style": {
+  "name_pt": "Levantamento turco com afundo e kettlebell",
+  "aliases": "turkish get up tgu estilo avanco",
+  "instructions": [
+   "Deitado de costas, empurre o kettlebell até estender o braço e dobre o joelho do mesmo lado.",
+   "Com o peso sempre travado no alto, role para o lado oposto, apoiando o braço livre, até sentar.",
+   "Passe para a posição ajoelhada em afundo e, olhando para o peso, fique em pé devagar.",
+   "Faça o caminho inverso até deitar e repita."
+  ],
+  "mistakes": [
+   "Dobrar o cotovelo do braço que segura o peso.",
+   "Pular etapas e levantar depressa sem olhar para o kettlebell."
+  ]
+ }
+}

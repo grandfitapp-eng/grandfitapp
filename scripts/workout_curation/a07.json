@@ -1,0 +1,564 @@
+{
+ "Decline_Reverse_Crunch": {
+  "name_pt": "Abdominal reverso no banco declinado",
+  "aliases": "infra declinado elevacao de quadril",
+  "instructions": [
+   "Deite no banco declinado, segure firme a parte de cima e mantenha as pernas unidas, paralelas ao chão.",
+   "Solte o ar e traga as pernas em direção ao tronco, enrolando a pelve.",
+   "Levante o quadril até os joelhos chegarem perto do peito e segure um segundo.",
+   "Inspire e volte devagar sem escorregar no banco."
+  ],
+  "mistakes": [
+   "Balançar as pernas para pegar embalo.",
+   "Baixar as pernas além do que a lombar sustenta."
+  ]
+ },
+ "Elbow_to_Knee": {
+  "name_pt": "Abdominal cotovelo no joelho com perna cruzada",
+  "aliases": "obliquo perna sobre joelho solo",
+  "instructions": [
+   "Deite com o joelho esquerdo dobrado e cruze a perna direita por cima dele.",
+   "Apoie as mãos atrás da cabeça, com os ombros no chão.",
+   "Flexione e gire o tronco levando o cotovelo esquerdo ao joelho direito.",
+   "Volte, complete a série e inverta a posição para o outro lado."
+  ],
+  "mistakes": [
+   "Puxar o pescoço com as mãos para encostar no joelho.",
+   "Mexer o joelho em direção ao cotovelo sem girar o tronco."
+  ]
+ },
+ "Flat_Bench_Leg_Pull-In": {
+  "name_pt": "Abdominal canivete de joelhos deitado no banco reto",
+  "aliases": "infra puxada de joelhos banco",
+  "instructions": [
+   "Deite no banco com as pernas para fora, estendidas, e segure as bordas ou apoie as mãos sob os glúteos.",
+   "Solte o ar, dobre os joelhos e traga as coxas até perto do peito.",
+   "Segure por um segundo.",
+   "Inspire e estenda as pernas devagar."
+  ],
+  "mistakes": [
+   "Deixar a lombar arquear ao estender as pernas.",
+   "Trazer os joelhos com tranco."
+  ]
+ },
+ "Flat_Bench_Lying_Leg_Raise": {
+  "name_pt": "Elevação de pernas estendidas no banco reto",
+  "aliases": "infra deitado pernas retas banco",
+  "instructions": [
+   "Deite no banco com as pernas para fora, segurando as bordas ou com as mãos sob os glúteos.",
+   "Mantenha os joelhos levemente dobrados e firmes.",
+   "Solte o ar e suba as pernas até 90° com o chão, segurando um segundo.",
+   "Inspire e desça devagar até a linha do banco."
+  ],
+  "mistakes": [
+   "Deixar as pernas caírem abaixo do banco arqueando a lombar.",
+   "Dobrar e esticar os joelhos para ajudar."
+  ]
+ },
+ "Frog_Sit-Ups": {
+  "name_pt": "Abdominal borboleta com solas unidas",
+  "aliases": "frog sit up sapo curto",
+  "instructions": [
+   "Deite, junte as solas dos pés e traga-as para perto do corpo, com os joelhos abertos para o chão.",
+   "Cruze os braços no peito, mãos nos ombros opostos.",
+   "Solte o ar, pressione a lombar no chão e suba o tronco só um quarto do caminho.",
+   "Segure um segundo e desça inspirando."
+  ],
+  "mistakes": [
+   "Subir o tronco todo dando tranco.",
+   "Forçar os joelhos para o chão com desconforto no quadril."
+  ]
+ },
+ "Gorilla_Chin_Crunch": {
+  "name_pt": "Barra fixa supinada com abdominal",
+  "aliases": "gorilla chin joelhos ao peito biceps",
+  "instructions": [
+   "Pendure-se na barra com as palmas para você e joelhos dobrados a 90°.",
+   "Solte o ar e puxe o corpo enquanto traz os joelhos ao peito.",
+   "Pare quando o nariz chegar à altura da barra, com o abdômen contraído.",
+   "Inspire e desça devagar estendendo os braços."
+  ],
+  "mistakes": [
+   "Balançar o corpo para subir.",
+   "Puxar primeiro e só levantar os joelhos depois."
+  ]
+ },
+ "Hanging_Pike": {
+  "name_pt": "Canivete pendurado na barra",
+  "aliases": "hanging pike pes na barra infra avancado",
+  "tracking_mode": "bodyweight_reps",
+  "instructions": [
+   "Pendure-se com as palmas para a frente, pernas unidas, e suba as coxas até ficarem paralelas ao chão, joelhos a 90°.",
+   "Solte o ar e eleve as pernas até as canelas quase tocarem a barra.",
+   "No alto, estenda os joelhos o quanto conseguir.",
+   "Desça o mais devagar possível até o início."
+  ],
+  "mistakes": [
+   "Usar o balanço para lançar os pés na barra.",
+   "Despencar na descida e perder o controle da pegada."
+  ]
+ },
+ "Jackknife_Sit-Up": {
+  "name_pt": "Abdominal canivete",
+  "aliases": "jackknife v up pernas e bracos solo",
+  "instructions": [
+   "Deite com as pernas estendidas e os braços esticados atrás da cabeça.",
+   "Solte o ar e eleve ao mesmo tempo o tronco, os braços e as pernas.",
+   "Pare com as pernas a cerca de 40° e os braços paralelos a elas.",
+   "Inspire e desça tudo com controle."
+  ],
+  "mistakes": [
+   "Dobrar demais os joelhos para facilitar.",
+   "Cair de costas na volta."
+  ]
+ },
+ "Janda_Sit-Up": {
+  "name_pt": "Abdominal Janda com glúteos contraídos",
+  "aliases": "janda sit up lento posterior ativado",
+  "instructions": [
+   "Deite com os joelhos a 90°, pés no chão e braços cruzados no peito ou ao lado.",
+   "Contraia com força glúteos e posteriores de coxa e encha o pulmão.",
+   "Suba devagar, em 3 a 6 segundos, soltando o ar.",
+   "Inspire e desça com o mesmo controle."
+  ],
+  "mistakes": [
+   "Relaxar os glúteos no meio da subida.",
+   "Levantar depressa usando o quadril."
+  ]
+ },
+ "Leg_Pull-In": {
+  "name_pt": "Abdominal canivete de joelhos no colchonete",
+  "aliases": "infra puxada de joelhos solo",
+  "instructions": [
+   "Deite no colchonete com as pernas estendidas e as mãos ao lado do corpo ou sob os glúteos.",
+   "Solte o ar, dobre os joelhos e puxe as coxas até o peito, com as canelas paralelas ao chão.",
+   "Segure um segundo contraindo o abdômen.",
+   "Inspire e volte à posição inicial."
+  ],
+  "mistakes": [
+   "Encostar os pés no chão e descansar a cada volta.",
+   "Arquear a lombar quando as pernas se afastam."
+  ]
+ },
+ "Oblique_Crunches": {
+  "name_pt": "Abdominal oblíquo cruzado com pés apoiados",
+  "aliases": "cotovelo no joelho oposto pernas elevadas",
+  "instructions": [
+   "Deite com os pés apoiados em uma superfície elevada, uma mão na cabeça e a outra no chão.",
+   "Suba o ombro do lado da mão na cabeça, levando o cotovelo ao joelho oposto.",
+   "Toque o joelho e desça devagar, respirando de forma contínua.",
+   "Complete a série e troque de lado."
+  ],
+  "mistakes": [
+   "Empurrar o chão com a mão de apoio.",
+   "Levar o joelho até o cotovelo em vez de subir o tronco."
+  ]
+ },
+ "Oblique_Crunches_-_On_The_Floor": {
+  "name_pt": "Abdominal lateral deitado de lado",
+  "aliases": "obliquo de lado no chao",
+  "instructions": [
+   "Deite sobre o lado direito com as pernas juntas e os joelhos um pouco dobrados.",
+   "Coloque a mão esquerda atrás da cabeça.",
+   "Solte o ar e suba o cotovelo esquerdo o máximo que puder, contraindo a lateral por um segundo.",
+   "Inspire, desça devagar e depois troque de lado."
+  ],
+  "mistakes": [
+   "Puxar a cabeça com a mão.",
+   "Rolar de costas e virar um abdominal comum."
+  ]
+ },
+ "Reverse_Crunch": {
+  "name_pt": "Abdominal reverso no solo",
+  "aliases": "infra no chao elevacao de pelve",
+  "instructions": [
+   "Deite com os braços ao lado, palmas no chão, e coxas na vertical com as canelas paralelas ao piso.",
+   "Traga os joelhos ao peito enrolando a pelve até o quadril sair do chão.",
+   "Segure a contração por um segundo, soltando o ar.",
+   "Volte devagar até as coxas ficarem na vertical."
+  ],
+  "mistakes": [
+   "Balançar as pernas para frente e para trás.",
+   "Levantar o quadril empurrando forte com as mãos."
+  ]
+ },
+ "Seated_Flat_Bench_Leg_Pull-In": {
+  "name_pt": "Abdominal canivete sentado na ponta do banco",
+  "aliases": "sentado puxada de joelhos banco infra",
+  "instructions": [
+   "Sente no banco segurando as laterais, pernas estendidas um pouco abaixo do assento e tronco inclinado a 45°.",
+   "Solte o ar e traga os joelhos ao peito aproximando o tronco deles.",
+   "Segure a contração por um segundo.",
+   "Inspire e volte devagar à posição inicial."
+  ],
+  "mistakes": [
+   "Deixar o tronco parado e só dobrar os joelhos sem contrair.",
+   "Soltar as pernas depressa na volta."
+  ]
+ },
+ "Seated_Leg_Tucks": {
+  "name_pt": "Encolhimento de joelhos sentado no banco",
+  "aliases": "leg tucks abdomen sentado",
+  "instructions": [
+   "Sente atravessado ou na ponta do banco, segure firme nas bordas e incline o tronco para trás.",
+   "Com as pernas quase estendidas e os pés fora do chão, contraia o abdômen.",
+   "Recolha os joelhos enquanto o tronco vem à frente, soltando o ar.",
+   "Estenda de novo devagar, sem apoiar os pés."
+  ],
+  "mistakes": [
+   "Apoiar os calcanhares no chão entre as repetições.",
+   "Curvar só o pescoço para chegar aos joelhos."
+  ]
+ },
+ "Side_Bridge": {
+  "name_pt": "Prancha lateral no antebraço",
+  "aliases": "ponte lateral obliquo isometria side bridge",
+  "tracking_mode": "duration",
+  "instructions": [
+   "Deite de lado com as pernas estendidas, pés empilhados ou um à frente do outro.",
+   "Apoie o antebraço com o cotovelo embaixo do ombro.",
+   "Eleve o quadril até o corpo formar uma linha reta e sustente, respirando.",
+   "Desça com controle e repita do outro lado."
+  ],
+  "mistakes": [
+   "Deixar o quadril cair durante a sustentação.",
+   "Girar o tronco para a frente ou para trás."
+  ]
+ },
+ "Side_Jackknife": {
+  "name_pt": "Canivete lateral deitado",
+  "aliases": "side jackknife obliquo de lado pernas e tronco",
+  "instructions": [
+   "Deite de lado com as pernas estendidas e unidas, o braço de baixo apoiado e a outra mão atrás da cabeça.",
+   "Solte o ar e eleve juntos o tronco e a perna de cima, aproximando cotovelo e perna.",
+   "Contraia a lateral por um instante.",
+   "Inspire e desça devagar; depois troque de lado."
+  ],
+  "mistakes": [
+   "Rolar o corpo para trás ao subir.",
+   "Puxar a cabeça com a mão."
+  ]
+ },
+ "Sit-Up": {
+  "name_pt": "Abdominal completo com pés presos",
+  "aliases": "sit up tradicional parceiro",
+  "instructions": [
+   "Deite com os joelhos dobrados e os pés presos ou segurados por um parceiro.",
+   "Entrelace os dedos atrás da cabeça.",
+   "Solte o ar e suba o tronco em direção às coxas, segurando um segundo.",
+   "Inspire e desça até a posição inicial."
+  ],
+  "mistakes": [
+   "Puxar a nuca com as mãos entrelaçadas.",
+   "Bater as costas no chão para quicar."
+  ]
+ },
+ "Spider_Crawl": {
+  "name_pt": "Flexão isométrica levando o joelho ao cotovelo",
+  "aliases": "spider crawl aranha joelho core",
+  "instructions": [
+   "Fique em posição de flexão com os cotovelos a 90°, pés juntos e corpo reto.",
+   "Tire um pé do chão, abra a perna e leve o joelho por fora em direção ao cotovelo.",
+   "Volte a perna ao lugar.",
+   "Repita do outro lado, sem subir o quadril."
+  ],
+  "mistakes": [
+   "Empinar o quadril para o joelho chegar.",
+   "Estender os braços e perder a posição baixa."
+  ]
+ },
+ "Tuck_Crunch": {
+  "name_pt": "Abdominal supra com pernas cruzadas no ar",
+  "aliases": "crunch joelhos elevados tornozelos cruzados",
+  "instructions": [
+   "Deite, cruze um tornozelo sobre o outro e eleve as coxas até a vertical, joelhos levemente dobrados.",
+   "Cruze os braços sobre o peito.",
+   "Com a lombar no chão, solte o ar e suba o tronco devagar.",
+   "Inspire e desça com controle."
+  ],
+  "mistakes": [
+   "Deixar as pernas caírem em direção ao chão.",
+   "Tirar a lombar do apoio para subir mais."
+  ]
+ },
+ "Bosu_Ball_Cable_Crunch_With_Side_Bends": {
+  "name_pt": "Abdominal na meia bola com cabos e flexão lateral",
+  "aliases": "bosu polia crunch obliquo",
+  "instructions": [
+   "Deite com a lombar sobre a meia bola entre as polias baixas, pés afastados, e segure as alças.",
+   "Estenda os braços à frente, entre os joelhos, na linha dos cabos.",
+   "Suba o tronco sem dobrar nem baixar os braços e volte devagar até alongar o abdômen.",
+   "Ao terminar, solte os cabos e, com os ombros elevados, alcance um calcanhar e depois o outro."
+  ],
+  "mistakes": [
+   "Puxar os cabos com os braços em vez de usar o tronco.",
+   "Encostar o quadril no chão e perder o apoio na meia bola."
+  ]
+ },
+ "Cable_Judo_Flip": {
+  "name_pt": "Rotação com corda por cima do ombro na polia baixa",
+  "aliases": "golpe de judo cabo obliquo",
+  "instructions": [
+   "Fique de lado para a polia baixa, pés bem afastados, segurando a corda com as duas mãos.",
+   "Gire o tronco para longe da polia trazendo a corda sobre o ombro.",
+   "Transfira o peso entre os pés e flexione o tronco à frente, puxando a corda para baixo.",
+   "Volte com controle, complete a série e troque de lado."
+  ],
+  "mistakes": [
+   "Puxar só com os braços sem girar o tronco.",
+   "Curvar a lombar com carga alta no fim do golpe."
+  ]
+ },
+ "Cable_Reverse_Crunch": {
+  "name_pt": "Abdominal reverso na polia baixa com tornozeleira",
+  "aliases": "infra no cabo caneleira",
+  "instructions": [
+   "Prenda a tornozeleira na polia baixa, sente de frente para ela, fixe nos tornozelos e deite.",
+   "Comece com joelhos a 90° e as pernas na linha do cabo, mãos atrás da cabeça.",
+   "Traga os joelhos ao tronco até o quadril sair do chão e pare um instante.",
+   "Desça devagar, mantendo o abdômen tenso."
+  ],
+  "mistakes": [
+   "Deixar o cabo puxar as pernas de volta.",
+   "Mover só os joelhos sem enrolar a pelve."
+  ]
+ },
+ "Cable_Russian_Twists": {
+  "name_pt": "Rotação de tronco na bola suíça com polia",
+  "aliases": "torcao russa cabo bola",
+  "instructions": [
+   "Deite com as costas altas na bola, de lado para a polia na altura média, quadril elevado.",
+   "Segure a alça com as duas mãos e estenda os braços acima do peito.",
+   "Gire o tronco para longe da polia até cerca de 90°, com o corpo alinhado.",
+   "Pare um instante, volte devagar, complete a série e troque de lado."
+  ],
+  "mistakes": [
+   "Deixar o quadril cair durante o giro.",
+   "Dobrar os cotovelos e puxar com os braços."
+  ]
+ },
+ "Cable_Seated_Crunch": {
+  "name_pt": "Abdominal sentado na polia alta com corda",
+  "aliases": "crunch sentado cabo banco",
+  "instructions": [
+   "Sente no banco de costas para a polia alta e segure a corda com as mãos sobre os ombros.",
+   "Comece com o tronco ereto e o abdômen alongado.",
+   "Solte o ar e flexione a cintura levando os cotovelos em direção ao quadril.",
+   "Inspire e volte devagar, sem mexer o quadril."
+  ],
+  "mistakes": [
+   "Dobrar no quadril em vez de enrolar a coluna.",
+   "Puxar a corda com os braços."
+  ]
+ },
+ "Kneeling_Cable_Crunch_With_Alternating_Oblique_Twists": {
+  "name_pt": "Abdominal ajoelhado na polia alternando os lados",
+  "aliases": "crunch cabo com rotacao obliquo",
+  "instructions": [
+   "Ajoelhe a cerca de 60 cm da polia alta e segure a corda atrás da cabeça, mãos junto às orelhas.",
+   "Flexione o tronco girando para um lado, levando os cotovelos em direção aos joelhos.",
+   "Pare um instante e suba devagar.",
+   "Repita girando para o outro lado, sem mover as mãos."
+  ],
+  "mistakes": [
+   "Puxar com os braços afastando as mãos da cabeça.",
+   "Sentar nos calcanhares durante a descida."
+  ]
+ },
+ "One-Arm_High-Pulley_Cable_Side_Bends": {
+  "name_pt": "Flexão lateral unilateral na polia alta",
+  "aliases": "obliquo no cabo de lado um braco",
+  "instructions": [
+   "De lado para a polia alta, segure a alça com a palma para cima e traga o cotovelo até a costela.",
+   "Pés na largura do quadril e a mão livre na cintura.",
+   "Sem mexer o braço, incline o tronco para o lado da polia contraindo o oblíquo.",
+   "Volte devagar sem encostar as placas; depois troque de lado."
+  ],
+  "mistakes": [
+   "Puxar o peso dobrando e estendendo o cotovelo.",
+   "Deslocar o quadril para o lado."
+  ]
+ },
+ "Pallof_Press": {
+  "name_pt": "Pallof press na polia",
+  "aliases": "anti rotacao core cabo empurrar a frente",
+  "instructions": [
+   "Fique de lado para a polia na altura dos ombros e segure a alça junto ao peito com as duas mãos.",
+   "Afaste-se até haver tensão, pés na largura do quadril e joelhos um pouco dobrados.",
+   "Estenda os braços à frente sem deixar o tronco girar e segure alguns segundos.",
+   "Traga de volta ao peito e, ao fim da série, vire para o outro lado."
+  ],
+  "mistakes": [
+   "Deixar o cabo girar o tronco em direção à polia.",
+   "Usar carga que obriga a inclinar o corpo."
+  ]
+ },
+ "Pallof_Press_With_Rotation": {
+  "name_pt": "Pallof press com rotação de tronco",
+  "aliases": "anti rotacao e giro polia core",
+  "instructions": [
+   "De lado para a polia na altura dos ombros, traga a alça ao peito com as duas mãos.",
+   "Empurre à frente com o abdômen firme.",
+   "Com quadril parado e braços retos, gire o tronco para longe da polia até cerca de 90°.",
+   "Volte ao centro devagar, recolha ao peito e repita; depois troque o lado."
+  ],
+  "mistakes": [
+   "Girar o quadril junto com o tronco.",
+   "Dobrar os cotovelos durante o giro."
+  ]
+ },
+ "Rope_Crunch": {
+  "name_pt": "Abdominal ajoelhado com corda e mãos ao alto",
+  "aliases": "crunch corda polia alta obliquo",
+  "instructions": [
+   "Ajoelhe a meio metro da polia e segure a corda com as mãos acima da cabeça, tronco ereto.",
+   "Flexione a coluna levando as costelas em direção às pernas.",
+   "Pare um instante embaixo.",
+   "Volte devagar; para os oblíquos, desça na direção de um lado."
+  ],
+  "mistakes": [
+   "Baixar o quadril em direção aos calcanhares.",
+   "Fazer uma puxada de braços em vez de enrolar o tronco."
+  ]
+ },
+ "Standing_Cable_Lift": {
+  "name_pt": "Rotação diagonal de baixo para cima na polia",
+  "aliases": "cable lift lenhador invertido obliquo",
+  "instructions": [
+   "De lado para a polia baixa, pés na largura dos ombros, agache e segure a alça com as duas mãos.",
+   "Puxe em diagonal até acima da cabeça do lado oposto, com os braços estendidos.",
+   "Gire o pé de trás e estenda as pernas para completar o movimento.",
+   "Volte devagar, complete a série e troque de lado."
+  ],
+  "mistakes": [
+   "Curvar as costas para alcançar a alça embaixo.",
+   "Travar o pé de trás e torcer o joelho."
+  ]
+ },
+ "Standing_Cable_Wood_Chop": {
+  "name_pt": "Lenhador na polia de cima para baixo",
+  "aliases": "wood chop rotacao diagonal obliquo cabo",
+  "instructions": [
+   "De lado para a polia alta, pés na largura dos ombros, segure a alça com as duas mãos acima.",
+   "Puxe em diagonal até o joelho da frente, girando o tronco com braços e costas retos.",
+   "Gire o pé de trás e dobre os joelhos para acompanhar.",
+   "Volte devagar, complete a série e troque de lado."
+  ],
+  "mistakes": [
+   "Puxar dobrando os cotovelos.",
+   "Arredondar a coluna no fim da descida."
+  ]
+ },
+ "Standing_Rope_Crunch": {
+  "name_pt": "Abdominal em pé na polia alta com corda",
+  "aliases": "crunch em pe cabo",
+  "instructions": [
+   "Fique de costas para a polia alta e segure a corda sobre os ombros, junto ao alto do peito.",
+   "Flexione a coluna levando o peso para baixo o máximo que puder.",
+   "Segure a contração por um instante.",
+   "Volte devagar até ficar ereto."
+  ],
+  "mistakes": [
+   "Fazer uma reverência pelo quadril com a coluna reta.",
+   "Puxar a corda para baixo com os braços."
+  ]
+ },
+ "Dumbbell_Side_Bend": {
+  "name_pt": "Flexão lateral de tronco com halter",
+  "aliases": "obliquo em pe halter inclinacao",
+  "instructions": [
+   "Em pé, pés na largura dos ombros, segure um halter na mão esquerda e apoie a direita na cintura.",
+   "Com as costas retas, inspire e incline só pela cintura para a direita.",
+   "Segure um segundo e volte soltando o ar.",
+   "Complete a série e depois troque o halter de mão."
+  ],
+  "mistakes": [
+   "Segurar um halter em cada mão, o que anula o trabalho.",
+   "Inclinar o tronco para a frente ao descer."
+  ]
+ },
+ "Spell_Caster": {
+  "name_pt": "Rotação de tronco com halteres de um quadril ao outro",
+  "aliases": "spell caster obliquo balanco halteres",
+  "instructions": [
+   "Em pé, pés afastados, segure um halter em cada mão com as palmas para baixo.",
+   "Leve os dois ao lado de um quadril girando o tronco.",
+   "Com os braços retos e os halteres paralelos ao chão, gire e leve-os ao outro lado.",
+   "Alterne com controle até o fim da série."
+  ],
+  "mistakes": [
+   "Girar rápido e deixar o peso puxar a coluna.",
+   "Dobrar os cotovelos e fazer o movimento só com os braços."
+  ]
+ },
+ "Advanced_Kettlebell_Windmill": {
+  "name_pt": "Windmill com kettlebell e braço livre nas costas",
+  "aliases": "moinho avancado obliquo ombro estabilidade",
+  "instructions": [
+   "Leve o kettlebell acima da cabeça com um braço e coloque o outro atrás das costas.",
+   "Vire os pés a 45° para o lado oposto ao do peso.",
+   "Empurre o quadril para o lado do kettlebell e desça o tronco o máximo que puder, braço sempre travado.",
+   "Pare um segundo e volte à posição ereta."
+  ],
+  "mistakes": [
+   "Dobrar o cotovelo do braço que sustenta o peso.",
+   "Agachar com os joelhos em vez de deslocar o quadril."
+  ]
+ },
+ "Bent_Press": {
+  "name_pt": "Desenvolvimento inclinando o tronco com kettlebell",
+  "aliases": "bent press forca antiga um braco",
+  "instructions": [
+   "Leve o kettlebell ao ombro usando pernas e quadril, girando o punho.",
+   "Incline o tronco para o lado oposto sem tirar os olhos do peso.",
+   "Enquanto desce a mão livre rumo ao chão, estenda o outro braço na vertical.",
+   "Volte a ficar ereto com o peso acima da cabeça e retorne-o ao ombro."
+  ],
+  "mistakes": [
+   "Perder o kettlebell de vista durante a inclinação.",
+   "Tentar com carga alta sem dominar o moinho."
+  ]
+ },
+ "Double_Kettlebell_Windmill": {
+  "name_pt": "Windmill com dois kettlebells",
+  "aliases": "moinho duplo obliquo",
+  "instructions": [
+   "Coloque um kettlebell diante do pé e leve o outro acima da cabeça com o braço oposto.",
+   "Vire os pés a 45° para longe do braço erguido.",
+   "Empurre o quadril para o lado do peso de cima e desça até pegar o do chão, olhando para o alto.",
+   "Pare um segundo e suba mantendo o braço travado."
+  ],
+  "mistakes": [
+   "Arredondar as costas para alcançar o peso no chão.",
+   "Olhar para baixo e perder a linha do braço de cima."
+  ]
+ },
+ "Kettlebell_Figure_8": {
+  "name_pt": "Oito entre as pernas com kettlebell",
+  "aliases": "figure 8 passagem core pegada",
+  "instructions": [
+   "Afaste os pés além dos ombros, leve o quadril para trás e mantenha as costas retas.",
+   "Pegue o kettlebell com uma mão e passe entre as pernas para a outra, que vem por trás.",
+   "Contorne a perna e passe de novo pelo meio, desenhando um oito.",
+   "Siga pelas repetições previstas e inverta o sentido."
+  ],
+  "mistakes": [
+   "Curvar a coluna durante as passagens.",
+   "Bater o kettlebell no joelho por pressa."
+  ]
+ },
+ "Kettlebell_Pass_Between_The_Legs": {
+  "name_pt": "Passagem de kettlebell entre as pernas",
+  "aliases": "troca de maos agachado core pegada",
+  "instructions": [
+   "Fique com os pés em posição confortável e o kettlebell entre eles.",
+   "Leve o quadril para trás com as costas retas.",
+   "Pegue o peso e passe para a outra mão por entre as pernas, em um caminho em forma de W.",
+   "Vá e volte pelas repetições previstas."
+  ],
+  "mistakes": [
+   "Ficar quase em pé e puxar o peso com a lombar.",
+   "Soltar uma mão antes de a outra firmar a alça."
+  ]
+ }
+}

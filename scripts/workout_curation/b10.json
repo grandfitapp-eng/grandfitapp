@@ -1,0 +1,551 @@
+{
+ "Incline_Barbell_Triceps_Extension": {
+  "name_pt": "Tríceps francês no banco inclinado com barra",
+  "aliases": "triceps testa inclinado barra atras da cabeca",
+  "instructions": [
+   "Deite em um banco entre 45 e 75 graus e segure a barra com pegada pronada um pouco mais fechada que os ombros.",
+   "Estenda os braços acima da cabeça, alinhados ao tronco, cotovelos para dentro.",
+   "Puxe o ar e dobre só os cotovelos, descendo a barra atrás da cabeça até o antebraço encostar no bíceps.",
+   "Estenda soltando o ar e contraia um segundo."
+  ],
+  "mistakes": [
+   "Mover os braços junto com os antebraços.",
+   "Deixar os cotovelos abrirem para os lados."
+  ]
+ },
+ "JM_Press": {
+  "name_pt": "Supino JM para tríceps",
+  "aliases": "jm press barra hibrido supino fechado e testa",
+  "instructions": [
+   "Deite no banco reto com pegada fechada e a barra alinhada acima do alto do peito.",
+   "Desça como num tríceps testa, puxando o ar, até a metade do caminho.",
+   "Deixe a barra recuar uns 2 cm levando os braços à vertical, sem mudar a dobra dos cotovelos.",
+   "Empurre como num supino fechado e reposicione a barra."
+  ],
+  "mistakes": [
+   "Abrir os cotovelos para os lados na descida.",
+   "Aprender o movimento já com carga alta."
+  ]
+ },
+ "Lying_Close-Grip_Barbell_Triceps_Extension_Behind_The_Head": {
+  "name_pt": "Tríceps testa atrás da cabeça com pegada fechada",
+  "aliases": "extensao de triceps deitado barra w alem da cabeca",
+  "instructions": [
+   "Deite com a cabeça perto da ponta do banco e segure a barra com pegada pronada fechada.",
+   "Leve-a com os braços estendidos para trás da cabeça, até ficarem paralelos ao chão.",
+   "Puxe o ar e dobre os cotovelos até os antebraços ficarem verticais, com os braços parados.",
+   "Estenda soltando o ar e contraia um segundo."
+  ],
+  "mistakes": [
+   "Trazer os braços de volta junto, virando um pullover.",
+   "Arquear a lombar quando os braços vão atrás."
+  ]
+ },
+ "Lying_Close-Grip_Barbell_Triceps_Press_To_Chin": {
+  "name_pt": "Tríceps testa descendo até o queixo",
+  "aliases": "extensao de triceps deitado barra ao queixo",
+  "instructions": [
+   "Deite no banco com a cabeça na beirada e a barra estendida acima do peito, pegada pronada e fechada.",
+   "Puxe o ar e dobre os cotovelos, sem mexer os braços, até a barra tocar de leve o queixo.",
+   "Estenda em arco, soltando o ar, e contraia o tríceps um segundo."
+  ],
+  "mistakes": [
+   "Soltar a barra em direção ao rosto sem controle.",
+   "Abrir os cotovelos e empurrar como supino."
+  ]
+ },
+ "Lying_Triceps_Press": {
+  "name_pt": "Tríceps testa no banco reto com barra",
+  "aliases": "skull crusher barra reta pegada media",
+  "instructions": [
+   "Deite no banco reto e erga a barra com pegada pronada média, braços verticais e cotovelos fechados.",
+   "Puxe o ar e desça devagar até tocar de leve a testa, mantendo os braços parados.",
+   "Estenda os cotovelos soltando o ar até o início."
+  ],
+  "mistakes": [
+   "Deixar os cotovelos apontarem para os lados.",
+   "Balançar os braços para passar o ponto difícil."
+  ]
+ },
+ "One_Arm_Floor_Press": {
+  "name_pt": "Supino no chão com uma barra em uma só mão",
+  "aliases": "floor press unilateral barra pegada neutra",
+  "instructions": [
+   "Deite no chão com os joelhos dobrados e peça a um parceiro que entregue a barra em uma mão, pegada neutra.",
+   "Deixe o outro braço ao lado do corpo.",
+   "Puxe o ar e desça até o cotovelo tocar o chão.",
+   "Empurre soltando o ar e, após a série, troque de braço."
+  ],
+  "mistakes": [
+   "Segurar fora do centro da barra e deixá-la tombar.",
+   "Girar o tronco para ajudar a empurrar."
+  ]
+ },
+ "Pin_Presses": {
+  "name_pt": "Supino partindo dos pinos da gaiola",
+  "aliases": "pin press supino parcial travas powerlifting",
+  "instructions": [
+   "Ajuste os pinos na altura desejada, perto do peito ou quase na trava, com o banco dentro da gaiola.",
+   "Deite com a barra sobre o ponto do seu supino, junte as escápulas e firme os pés.",
+   "Empurre a barra dos pinos com força máxima, punhos e cotovelos alinhados.",
+   "Devolva aos pinos e pause antes da próxima."
+  ],
+  "mistakes": [
+   "Bater a barra nos pinos na descida.",
+   "Perder a firmeza das costas durante a pausa."
+  ]
+ },
+ "Reverse_Band_Bench_Press": {
+  "name_pt": "Supino com elásticos de ajuda",
+  "aliases": "reverse band bench press elastico no alto powerlifting",
+  "instructions": [
+   "Prenda elásticos no alto da gaiola e na barra, ficando alinhado embaixo deles.",
+   "Deite com as escápulas juntas e os pés firmes e tire a barra sem avançar os ombros.",
+   "Desça até a parte baixa do peito, com cotovelos fechados.",
+   "Pause e empurre com força até travar."
+  ],
+  "mistakes": [
+   "Prender os elásticos desalinhados e puxar a barra para trás.",
+   "Contar com o elástico e soltar a tensão no peito."
+  ]
+ },
+ "Reverse_Triceps_Bench_Press": {
+  "name_pt": "Supino com pegada supinada para tríceps",
+  "aliases": "supino invertido palmas para o rosto triceps",
+  "instructions": [
+   "Deite no banco reto e tire a barra com pegada supinada na largura dos ombros, braços verticais.",
+   "Puxe o ar e desça devagar até o meio do peito, com os cotovelos junto ao tronco.",
+   "Pause e empurre com o tríceps, soltando o ar, até estender.",
+   "Leve o dobro do tempo para descer em relação à subida."
+  ],
+  "mistakes": [
+   "Usar pegada sem o polegar envolvendo a barra.",
+   "Abrir os cotovelos na descida."
+  ]
+ },
+ "Standing_Overhead_Barbell_Triceps_Extension": {
+  "name_pt": "Tríceps francês em pé com barra",
+  "aliases": "extensao de triceps acima da cabeca barra w",
+  "instructions": [
+   "Em pé, pés na largura dos ombros, leve a barra acima da cabeça com pegada mais fechada que os ombros.",
+   "Com os braços junto à cabeça e parados, puxe o ar e desça a barra atrás até o antebraço tocar o bíceps.",
+   "Estenda os cotovelos soltando o ar."
+  ],
+  "mistakes": [
+   "Arquear a lombar com o peso atrás.",
+   "Abrir os cotovelos para os lados."
+  ]
+ },
+ "Body_Tricep_Press": {
+  "name_pt": "Extensão de tríceps com o peso do corpo na barra",
+  "aliases": "triceps testa na barra smith peso corporal",
+  "instructions": [
+   "Fixe uma barra no suporte na altura do peito, segure na largura dos ombros e dê um a dois passos para trás.",
+   "Com os pés juntos, apoie o corpo inclinado sobre os braços estendidos.",
+   "Dobre só os cotovelos, levando o corpo em direção à barra.",
+   "Pause e estenda os braços. Para progredir, ponha correntes nos ombros."
+  ],
+  "mistakes": [
+   "Dobrar o quadril em vez de manter o corpo reto.",
+   "Usar uma barra solta que pode rolar."
+  ]
+ },
+ "Body-Up": {
+  "name_pt": "Subida da prancha dos antebraços para as mãos",
+  "aliases": "body up triceps prancha peso corporal",
+  "instructions": [
+   "Fique em prancha nos antebraços e pontas dos pés, antebraços na largura dos ombros.",
+   "Pressione as palmas no chão e estenda os cotovelos, erguendo o corpo.",
+   "Mantenha o tronco firme e alinhado.",
+   "Desça devagar até os antebraços e repita."
+  ],
+  "mistakes": [
+   "Erguer o quadril para facilitar a subida.",
+   "Subir um braço de cada vez."
+  ]
+ },
+ "Close-Grip_Push-Up_off_of_a_Dumbbell": {
+  "name_pt": "Flexão fechada com as mãos sobre um halter",
+  "aliases": "triceps flexao no halter em pe",
+  "instructions": [
+   "Coloque um halter em pé no chão e apoie as duas mãos nele, com o corpo reto e braços estendidos.",
+   "Puxe o ar e desça dobrando os cotovelos, junto ao corpo.",
+   "Empurre soltando o ar, sem deixar o quadril subir nem cair, e pause no alto."
+  ],
+  "mistakes": [
+   "Usar halter instável que pode tombar.",
+   "Abrir os cotovelos para os lados."
+  ]
+ },
+ "Dips_-_Triceps_Version": {
+  "name_pt": "Paralelas com tronco reto para tríceps",
+  "aliases": "mergulho triceps barras paralelas",
+  "instructions": [
+   "Sustente o corpo nas paralelas com os braços quase travados.",
+   "Puxe o ar e desça com o tronco ereto e os cotovelos junto ao corpo.",
+   "Pare quando o cotovelo formar 90 graus.",
+   "Empurre com o tríceps, soltando o ar."
+  ],
+  "mistakes": [
+   "Inclinar o tronco à frente e passar o esforço para o peito.",
+   "Descer demais e forçar o ombro."
+  ]
+ },
+ "Incline_Push-Up_Close-Grip": {
+  "name_pt": "Flexão inclinada com pegada fechada",
+  "aliases": "triceps flexao na barra smith maos juntas iniciante",
+  "instructions": [
+   "Apoie as mãos juntas em uma barra de Smith travada ou plataforma firme.",
+   "Afaste os pés até o corpo ficar reto, com os braços estendidos.",
+   "Desça o peito até a barra dobrando os braços.",
+   "Estenda os cotovelos para voltar, sem dobrar o quadril."
+  ],
+  "mistakes": [
+   "Deixar o quadril afundar.",
+   "Usar a barra do Smith sem conferir se está travada."
+  ]
+ },
+ "Push-Ups_-_Close_Triceps_Position": {
+  "name_pt": "Flexão de braço fechada",
+  "aliases": "flexao diamante triceps solo maos juntas",
+  "instructions": [
+   "De bruços, apoie as mãos mais juntas que os ombros e estenda os braços.",
+   "Puxe o ar e desça com os cotovelos próximos ao corpo até o peito quase tocar o chão.",
+   "Empurre soltando o ar, usando tríceps e peito, e pause um segundo no alto."
+  ],
+  "mistakes": [
+   "Abrir os cotovelos para os lados.",
+   "Descer com o quadril antes do peito."
+  ]
+ },
+ "Standing_Towel_Triceps_Extension": {
+  "name_pt": "Tríceps francês com toalha e parceiro",
+  "aliases": "triceps sem peso resistencia de colega",
+  "instructions": [
+   "Em pé, segure uma ponta da toalha com as duas mãos acima da cabeça, palmas uma de frente para a outra.",
+   "Peça ao parceiro que puxe a outra ponta, dando resistência.",
+   "Com os braços parados junto à cabeça, desça as mãos atrás dela puxando o ar.",
+   "Estenda os cotovelos, vencendo a resistência, e solte o ar."
+  ],
+  "mistakes": [
+   "O parceiro puxar com trancos.",
+   "Arquear as costas para resistir ao puxão."
+  ]
+ },
+ "Cable_Incline_Triceps_Extension": {
+  "name_pt": "Tríceps deitado no banco inclinado na polia alta",
+  "aliases": "extensao de triceps cabo inclinado barra",
+  "instructions": [
+   "Deite em um banco inclinado de costas para a polia alta e segure a barra acima da cabeça, pegada pronada fechada.",
+   "Feche os cotovelos, com os braços a uns 25 graus do chão.",
+   "Sem mover os braços, estenda os cotovelos soltando o ar e segure um segundo.",
+   "Volte devagar à posição inicial."
+  ],
+  "mistakes": [
+   "Puxar com o dorsal, movendo os braços inteiros.",
+   "Abrir os cotovelos quando a carga pesa."
+  ]
+ },
+ "Cable_Lying_Triceps_Extension": {
+  "name_pt": "Tríceps testa na polia baixa",
+  "aliases": "triceps deitado cabo barra reta banco",
+  "instructions": [
+   "Deite no banco e receba a barra da polia baixa com pegada pronada fechada, braços verticais.",
+   "Puxe o ar e dobre os cotovelos, sem mover os braços, até a barra tocar de leve a testa.",
+   "Estenda soltando o ar e segure um segundo."
+  ],
+  "mistakes": [
+   "Deixar o cabo puxar os braços para trás.",
+   "Descer rápido e bater a barra na testa."
+  ]
+ },
+ "Cable_One_Arm_Tricep_Extension": {
+  "name_pt": "Tríceps unilateral na polia com pegada supinada",
+  "aliases": "triceps um braco palma para cima cabo",
+  "instructions": [
+   "De frente para a polia alta, segure o puxador com a palma para cima e prenda o braço junto ao corpo.",
+   "Comece com o cotovelo bem dobrado e um pé à frente para equilibrar.",
+   "Soltando o ar, estenda o braço até embaixo, movendo só o antebraço, e segure um segundo.",
+   "Volte devagar e depois troque de braço."
+  ],
+  "mistakes": [
+   "Afastar o cotovelo do corpo.",
+   "Girar o ombro para empurrar o peso."
+  ]
+ },
+ "Cable_Rope_Overhead_Triceps_Extension": {
+  "name_pt": "Tríceps francês com corda na polia baixa",
+  "aliases": "triceps acima da cabeca corda cabo",
+  "instructions": [
+   "Prenda a corda na polia baixa e segure com as palmas uma de frente para a outra, braços estendidos acima da cabeça.",
+   "Cotovelos junto à cabeça, puxe o ar e desça a corda atrás até alongar o tríceps.",
+   "Estenda soltando o ar, sem mover os braços."
+  ],
+  "mistakes": [
+   "Abrir os cotovelos e encurtar o movimento.",
+   "Arquear a lombar para segurar o cabo."
+  ]
+ },
+ "Kneeling_Cable_Triceps_Extension": {
+  "name_pt": "Tríceps ajoelhado com cabeça no banco na polia alta",
+  "aliases": "extensao de triceps ajoelhado cotovelos no banco",
+  "instructions": [
+   "Coloque um banco atravessado à frente da polia alta e ajoelhe de costas para ela.",
+   "Segure a barra com as mãos a uns 15 cm e apoie a cabeça e a parte de trás dos braços no banco.",
+   "Estenda os cotovelos até os braços ficarem paralelos ao chão, soltando o ar, e segure um segundo.",
+   "Volte devagar, puxando o ar."
+  ],
+  "mistakes": [
+   "Tirar os braços do banco para puxar.",
+   "Afundar a lombar durante a extensão."
+  ]
+ },
+ "Low_Cable_Triceps_Extension": {
+  "name_pt": "Tríceps testa com corda no banco da remada baixa",
+  "aliases": "triceps deitado polia baixa corda neutra",
+  "instructions": [
+   "Deite no banco da remada com a cabeça voltada para a polia e segure a corda por fora, palmas se olhando.",
+   "Deixe os braços apontados para o teto e os cotovelos a 90 graus, fechados.",
+   "Soltando o ar, estenda os antebraços até ficarem verticais e contraia um segundo.",
+   "Volte devagar, puxando o ar."
+  ],
+  "mistakes": [
+   "Mover os braços junto, como num pullover.",
+   "Abrir os cotovelos para os lados."
+  ]
+ },
+ "Reverse_Grip_Triceps_Pushdown": {
+  "name_pt": "Tríceps na polia com pegada supinada",
+  "aliases": "triceps inverso palma para cima polia alta",
+  "instructions": [
+   "De frente para a polia alta, segure a barra com as palmas para cima, na largura dos ombros.",
+   "Leve-a para baixo até os braços estenderem, cotovelos junto ao corpo.",
+   "Puxe o ar e deixe os antebraços subirem até a altura do peito.",
+   "Estenda de novo soltando o ar e contraindo o tríceps."
+  ],
+  "mistakes": [
+   "Deixar os cotovelos irem à frente.",
+   "Dobrar os punhos sob o peso."
+  ]
+ },
+ "Standing_Low-Pulley_One-Arm_Triceps_Extension": {
+  "name_pt": "Tríceps francês unilateral na polia baixa",
+  "aliases": "triceps um braco acima da cabeca cabo",
+  "instructions": [
+   "De costas para a polia baixa, pegue o puxador com um braço e, com ajuda do outro, leve-o acima da cabeça.",
+   "Deixe o braço vertical, palma à frente, e apoie o cotovelo com a mão livre.",
+   "Puxe o ar e desça atrás da cabeça, movendo só o antebraço.",
+   "Estenda soltando o ar e depois troque de lado."
+  ],
+  "mistakes": [
+   "Deixar o braço inclinar para frente.",
+   "Inclinar o tronco para o lado para vencer a carga."
+  ]
+ },
+ "Triceps_Overhead_Extension_with_Rope": {
+  "name_pt": "Tríceps com corda de costas para a polia com o corpo inclinado",
+  "aliases": "extensao acima da cabeca corda base escalonada",
+  "instructions": [
+   "Prenda a corda na polia baixa, segure com as duas mãos e fique de costas, mãos atrás da cabeça.",
+   "Aponte os cotovelos para cima, com um pé à frente e o tronco levemente inclinado para longe do aparelho.",
+   "Estenda os cotovelos sem mover os braços, levando as mãos ao alto, e contraia.",
+   "Desça devagar até o início."
+  ],
+  "mistakes": [
+   "Empurrar com os ombros, baixando os cotovelos.",
+   "Ficar com os pés juntos e perder o equilíbrio."
+  ]
+ },
+ "Triceps_Pushdown_-_V-Bar_Attachment": {
+  "name_pt": "Tríceps na polia com barra V",
+  "aliases": "triceps pulley barra v angulada",
+  "instructions": [
+   "Segure a barra V na polia alta com as palmas para baixo, tronco quase ereto.",
+   "Cole os braços ao corpo, com os antebraços apontando para a polia e polegares mais altos.",
+   "Soltando o ar, empurre até a barra chegar perto das coxas, movendo só os antebraços.",
+   "Segure um segundo e suba devagar."
+  ],
+  "mistakes": [
+   "Jogar o peso do corpo sobre a barra.",
+   "Deixar os cotovelos se afastarem na subida."
+  ]
+ },
+ "Close-Grip_Dumbbell_Press": {
+  "name_pt": "Supino fechado com um halter atravessado no banco",
+  "aliases": "triceps halter unico apoio nos ombros",
+  "instructions": [
+   "Com o halter em pé no banco, apoie só a parte alta das costas atravessada nele, quadril baixo e pés firmes.",
+   "Segure com as duas mãos a parte de dentro da anilha de cima, sobre o peito, braços estendidos.",
+   "Desça o halter até o peito com os cotovelos próximos.",
+   "Estenda os cotovelos para voltar."
+  ],
+  "mistakes": [
+   "Segurar sem as duas palmas bem apoiadas e deixar o halter escapar.",
+   "Abrir os cotovelos na descida."
+  ]
+ },
+ "Decline_Dumbbell_Triceps_Extension": {
+  "name_pt": "Tríceps testa declinado com halteres",
+  "aliases": "extensao de triceps banco declinado halter",
+  "instructions": [
+   "Prenda as pernas no banco declinado e estenda os halteres acima do corpo, palmas uma de frente para a outra.",
+   "Puxe o ar e, com os braços parados, desça em arco até os polegares ficarem ao lado das orelhas.",
+   "Estenda os cotovelos soltando o ar."
+  ],
+  "mistakes": [
+   "Deixar os cotovelos abrirem.",
+   "Mover os braços para frente e para trás."
+  ]
+ },
+ "Dumbbell_Floor_Press": {
+  "name_pt": "Supino no chão com halteres",
+  "aliases": "floor press halter triceps deitado no solo",
+  "instructions": [
+   "Deite no chão, com os joelhos dobrados se quiser, e estenda os halteres acima do peito.",
+   "Desça até os braços tocarem o chão, com os cotovelos junto ao corpo para focar o tríceps.",
+   "Pause um instante embaixo.",
+   "Estenda os cotovelos e una os halteres no alto."
+  ],
+  "mistakes": [
+   "Bater os cotovelos no chão para quicar.",
+   "Deixar os punhos caírem para trás."
+  ]
+ },
+ "Dumbbell_One-Arm_Triceps_Extension": {
+  "name_pt": "Tríceps francês unilateral com a palma à frente",
+  "aliases": "triceps um halter atras da cabeca sentado",
+  "instructions": [
+   "Sentado com encosto ou em pé, leve o halter acima da cabeça, com o braço junto a ela.",
+   "Vire a palma para frente, com o dedo mínimo apontando para o teto, e apoie o braço com a mão livre.",
+   "Puxe o ar e desça o halter atrás da cabeça, movendo só o antebraço.",
+   "Estenda soltando o ar e depois troque de braço."
+  ],
+  "mistakes": [
+   "Deixar o cotovelo abrir para o lado.",
+   "Arquear as costas para subir o halter."
+  ]
+ },
+ "Dumbbell_Tricep_Extension_-Pronated_Grip": {
+  "name_pt": "Tríceps testa com halteres e pegada pronada",
+  "aliases": "extensao de triceps deitado palmas para frente",
+  "instructions": [
+   "Deite no banco reto com os halteres acima dos ombros, palmas para frente e cotovelos fechados.",
+   "Puxe o ar e desça devagar até perto das orelhas, com os braços parados.",
+   "Solte o ar e estenda com o tríceps."
+  ],
+  "mistakes": [
+   "Girar os punhos durante o movimento.",
+   "Abrir os cotovelos quando os halteres descem."
+  ]
+ },
+ "Lying_Dumbbell_Tricep_Extension": {
+  "name_pt": "Tríceps testa com halteres e pegada neutra",
+  "aliases": "extensao de triceps deitado palmas para dentro",
+  "instructions": [
+   "Deite no banco reto com os braços verticais e as palmas voltadas uma para a outra.",
+   "Puxe o ar e, sem mover os braços, desça os halteres até perto das orelhas.",
+   "Estenda os cotovelos, fechados, soltando o ar."
+  ],
+  "mistakes": [
+   "Levar os halteres em direção ao peito, virando supino.",
+   "Descer sem controle e bater o halter na cabeça."
+  ]
+ },
+ "One_Arm_Pronated_Dumbbell_Triceps_Extension": {
+  "name_pt": "Tríceps testa unilateral com pegada pronada",
+  "aliases": "um halter deitado palma para os pes",
+  "instructions": [
+   "Deite no banco com um halter, braço vertical e palma voltada para os pés.",
+   "Apoie a mão livre no braço que trabalha.",
+   "Puxe o ar e desça o halter dobrando só o cotovelo.",
+   "Suba contraindo o tríceps, soltando o ar, e depois troque de braço."
+  ],
+  "mistakes": [
+   "Deixar o braço balançar para ajudar.",
+   "Usar halter pesado demais para controlar perto do rosto."
+  ]
+ },
+ "One_Arm_Supinated_Dumbbell_Triceps_Extension": {
+  "name_pt": "Tríceps testa unilateral com pegada supinada",
+  "aliases": "um halter deitado palma para o rosto",
+  "instructions": [
+   "Deite no banco com um halter, braço vertical e palma voltada para o rosto.",
+   "Segure o braço com a mão livre para mantê-lo parado.",
+   "Puxe o ar e desça devagar dobrando o cotovelo.",
+   "Estenda soltando o ar e, ao terminar, troque de braço."
+  ],
+  "mistakes": [
+   "Girar o punho para a posição neutra na subida.",
+   "Afrouxar a pegada com a palma virada."
+  ]
+ },
+ "Seated_Bent-Over_One-Arm_Dumbbell_Triceps_Extension": {
+  "name_pt": "Tríceps coice unilateral sentado",
+  "aliases": "kickback sentado um braco halter",
+  "instructions": [
+   "Sente-se na ponta do banco e incline o tronco, costas retas, quase paralelo ao chão.",
+   "Com o halter em pegada neutra, erga o braço até ficar alinhado ao tronco, cotovelo a 90 graus.",
+   "Soltando o ar, estenda o antebraço até o braço ficar reto e contraia um segundo.",
+   "Volte puxando o ar e depois troque de braço."
+  ],
+  "mistakes": [
+   "Deixar o cotovelo descer a cada repetição.",
+   "Balançar o halter com o ombro."
+  ]
+ },
+ "Seated_Bent-Over_Two-Arm_Dumbbell_Triceps_Extension": {
+  "name_pt": "Tríceps coice sentado com dois halteres",
+  "aliases": "kickback sentado dois bracos",
+  "instructions": [
+   "Sentado na ponta do banco, incline o tronco com as costas retas e a cabeça erguida.",
+   "Alinhe os braços ao tronco, cotovelos a 90 graus e palmas voltadas para dentro.",
+   "Estenda os dois antebraços para trás, soltando o ar, e segure um segundo.",
+   "Volte devagar, puxando o ar."
+  ],
+  "mistakes": [
+   "Levantar o tronco para subir os halteres.",
+   "Fazer o movimento pela metade, sem estender o cotovelo."
+  ]
+ },
+ "Seated_Triceps_Press": {
+  "name_pt": "Tríceps francês sentado com um halter nas duas mãos",
+  "aliases": "triceps atras da cabeca banco encosto",
+  "instructions": [
+   "Sente-se em um banco com encosto e leve o halter acima da cabeça, apoiado nas palmas com os polegares em volta.",
+   "Braços junto à cabeça, puxe o ar e desça em arco atrás dela até o antebraço tocar o bíceps.",
+   "Estenda soltando o ar."
+  ],
+  "mistakes": [
+   "Abrir os cotovelos para os lados.",
+   "Desencostar as costas e arquear a lombar."
+  ]
+ },
+ "Standing_Bent-Over_One-Arm_Dumbbell_Triceps_Extension": {
+  "name_pt": "Tríceps coice unilateral em pé",
+  "aliases": "kickback em pe um braco halter",
+  "instructions": [
+   "Em pé, joelhos soltos, incline o tronco quase paralelo ao chão, com o halter e a palma voltada para o corpo.",
+   "Mantenha o braço colado ao tronco e paralelo ao chão, cotovelo a 90 graus.",
+   "Estenda o antebraço para trás soltando o ar e contraia um segundo.",
+   "Volte devagar e depois troque de lado."
+  ],
+  "mistakes": [
+   "Balançar o braço inteiro.",
+   "Curvar as costas na posição inclinada."
+  ]
+ },
+ "Standing_Bent-Over_Two-Arm_Dumbbell_Triceps_Extension": {
+  "name_pt": "Tríceps coice em pé com dois halteres",
+  "aliases": "kickback duplo curvado",
+  "instructions": [
+   "Com um halter em cada mão, dobre um pouco os joelhos e incline o tronco com as costas retas.",
+   "Prenda os braços junto ao corpo, paralelos ao chão, antebraços apontando para baixo.",
+   "Estenda os dois cotovelos soltando o ar, sem mover os braços.",
+   "Segure um segundo e volte devagar."
+  ],
+  "mistakes": [
+   "Subir o tronco para dar impulso.",
+   "Deixar os braços caírem abaixo da linha das costas."
+  ]
+ }
+}

@@ -1,0 +1,562 @@
+{
+ "Narrow_Stance_Hack_Squats": {
+  "name_pt": "Agachamento hack com pés juntos",
+  "aliases": "hack machine base fechada quadriceps",
+  "instructions": [
+   "Apoie as costas e os ombros na máquina e deixe os pés na plataforma a cerca de 8 cm um do outro.",
+   "Segure os pegadores, destrave e estenda as pernas sem travar os joelhos.",
+   "Desça puxando o ar até as coxas passarem um pouco do paralelo, com as costas no encosto.",
+   "Suba empurrando pelos calcanhares e soltando o ar."
+  ],
+  "mistakes": [
+   "Desencostar a lombar do apoio no fundo.",
+   "Deixar os calcanhares saírem da plataforma."
+  ]
+ },
+ "Narrow_Stance_Leg_Press": {
+  "name_pt": "Leg press com pés juntos",
+  "aliases": "leg press base fechada quadriceps parte externa",
+  "instructions": [
+   "Sente-se no aparelho e apoie os pés na plataforma a cerca de 8 cm um do outro, pontas um pouco para fora.",
+   "Solte as travas e estenda as pernas sem travar os joelhos.",
+   "Puxe o ar e desça até os joelhos formarem 90 graus, com as costas no encosto.",
+   "Empurre pelos calcanhares soltando o ar e, ao terminar, recoloque as travas."
+  ],
+  "mistakes": [
+   "Tirar o quadril do banco para descer mais.",
+   "Travar os joelhos com força no alto."
+  ]
+ },
+ "Single-Leg_Leg_Extension": {
+  "name_pt": "Cadeira extensora unilateral",
+  "aliases": "extensora uma perna quadriceps maquina",
+  "instructions": [
+   "Ajuste o banco para o joelho alinhar com o eixo da máquina e o rolo ficar sobre a parte baixa da canela.",
+   "Estenda uma perna por completo e pause no alto.",
+   "Desça sem deixar a placa encostar, mantendo a tensão.",
+   "Complete as repetições e troque de perna."
+  ],
+  "mistakes": [
+   "Balançar o tronco para vencer o peso.",
+   "Apoiar o rolo sobre o tornozelo ou o peito do pé."
+  ]
+ },
+ "Smith_Machine_Leg_Press": {
+  "name_pt": "Leg press deitado no Smith",
+  "aliases": "leg press vertical smith pes na barra",
+  "instructions": [
+   "Com as travas de segurança ajustadas, deite sob a barra do Smith e apoie o meio dos pés nela.",
+   "Destrave a barra com os joelhos dobrados junto ao peito.",
+   "Empurre para cima estendendo quadril e joelhos, sem travar.",
+   "Pause, desça com controle e trave a barra antes de tirar os pés."
+  ],
+  "mistakes": [
+   "Treinar sem as travas de segurança ajustadas abaixo da barra.",
+   "Deixar o pé escorregar por apoiar apenas a ponta."
+  ]
+ },
+ "Smith_Machine_Pistol_Squat": {
+  "name_pt": "Agachamento pistola no Smith",
+  "aliases": "uma perna smith barra guiada unilateral",
+  "instructions": [
+   "Apoie a barra do Smith nos ombros e destrave.",
+   "Coloque um pé cerca de 30 cm à frente da barra e estenda a outra perna no ar.",
+   "Desça dobrando quadril e joelho até onde a mobilidade permitir, com a coluna neutra.",
+   "Pause, suba empurrando pelo calcanhar e depois troque de perna."
+  ],
+  "mistakes": [
+   "Deixar o joelho cair para dentro.",
+   "Arredondar a lombar para descer mais."
+  ]
+ },
+ "Smith_Machine_Squat": {
+  "name_pt": "Agachamento no Smith",
+  "aliases": "agachamento barra guiada smith quadriceps",
+  "instructions": [
+   "Apoie a barra no trapézio, segure com as palmas para frente e destrave.",
+   "Posicione os pés na largura dos ombros, com as pontas um pouco para fora.",
+   "Desça puxando o ar até as coxas passarem um pouco do paralelo, com as costas retas.",
+   "Suba empurrando pelos calcanhares e, ao terminar, trave a barra."
+  ],
+  "mistakes": [
+   "Deixar os joelhos caírem para dentro.",
+   "Arredondar a lombar no fundo."
+  ]
+ },
+ "Smith_Single-Leg_Split_Squat": {
+  "name_pt": "Agachamento búlgaro no Smith",
+  "aliases": "afundo pe no banco smith unilateral gluteo",
+  "instructions": [
+   "Coloque um banco cerca de 70 cm atrás do Smith e apoie a barra nos ombros.",
+   "Destrave, deixe um pé um pouco à frente e apoie o peito do outro no banco.",
+   "Desça até a coxa da frente passar um pouco do paralelo, puxando o ar.",
+   "Suba empurrando pelo calcanhar e, após as repetições, troque de perna."
+  ],
+  "mistakes": [
+   "Fazer força com a perna apoiada no banco.",
+   "Posicionar o pé perto demais e forçar o joelho."
+  ]
+ },
+ "Backward_Drag": {
+  "name_pt": "Arrasto de trenó andando de costas",
+  "aliases": "treno sled puxar de re quadriceps strongman",
+  "instructions": [
+   "Carregue o trenó e prenda nele uma corda ou alças para segurar.",
+   "De frente para o trenó, incline o corpo para trás.",
+   "Ande de costas com passos curtos e rápidos, estendendo as pernas, pela distância definida."
+  ],
+  "mistakes": [
+   "Dar passos longos e perder a tração.",
+   "Puxar com os braços e arredondar as costas."
+  ],
+  "tracking_mode": "distance_duration"
+ },
+ "Bear_Crawl_Sled_Drags": {
+  "name_pt": "Arrasto de trenó em quatro apoios (urso)",
+  "aliases": "bear crawl treno cinto engatinhar strongman",
+  "instructions": [
+   "Prenda a corrente do trenó na parte de trás de um cinto ou colete, de costas para ele.",
+   "Apoie as mãos no chão, com as costas planas e os joelhos dobrados.",
+   "Avance empurrando com uma perna de cada vez e use as mãos para se equilibrar e puxar.",
+   "Percorra a distância sem arredondar a coluna."
+  ],
+  "mistakes": [
+   "Subir muito o quadril e perder a força das pernas.",
+   "Arredondar as costas para puxar mais rápido."
+  ],
+  "tracking_mode": "distance_duration"
+ },
+ "Bench_Sprint": {
+  "name_pt": "Troca rápida de pés sobre o banco",
+  "aliases": "bench sprint pliometria alternar pernas caixa",
+  "instructions": [
+   "Apoie um pé sobre um banco ou caixa firme, com o calcanhar perto da borda.",
+   "Empurre com essa perna, estendendo quadril e joelho.",
+   "No ar, troque os pés, aterrissando com o outro sobre o banco.",
+   "Continue alternando até completar a série."
+  ],
+  "mistakes": [
+   "Usar um banco instável que desliza no impulso.",
+   "Empurrar só com o pé que está no chão."
+  ]
+ },
+ "Car_Deadlift": {
+  "name_pt": "Levantamento terra de carro (strongman)",
+  "aliases": "terra veiculo aparelho strongman pegada neutra",
+  "instructions": [
+   "Fique no centro dos pegadores do aparelho, com os pés na largura do quadril.",
+   "Dobre o quadril, segure os pegadores, puxe o ar e abaixe o quadril, com o peito alto.",
+   "Empurre pelos calcanhares, juntando as escápulas e levando o quadril à frente.",
+   "Desça guiando o peso até o chão."
+  ],
+  "mistakes": [
+   "Arredondar a lombar para arrancar a carga.",
+   "Largar o peso de uma vez no alto."
+  ]
+ },
+ "Conans_Wheel": {
+  "name_pt": "Roda de Conan com implemento nos braços",
+  "aliases": "conan wheel strongman pegada zercher girar andando",
+  "instructions": [
+   "Carregue o implemento e encaixe a barra na dobra dos cotovelos, segurando o próprio punho.",
+   "Tire o peso do chão e mantenha o tronco ereto e firme.",
+   "Ande em círculo com passos curtos e rápidos, olhando para frente e para cima.",
+   "Complete uma ou mais voltas, sem prender a respiração."
+  ],
+  "mistakes": [
+   "Inclinar o tronco sobre a barra e curvar as costas.",
+   "Prender a respiração durante toda a volta."
+  ],
+  "tracking_mode": "distance_duration"
+ },
+ "Depth_Jump_Leap": {
+  "name_pt": "Salto em profundidade para caixa mais alta",
+  "aliases": "depth jump pliometria duas caixas",
+  "instructions": [
+   "Coloque uma caixa de 30 a 40 cm e, a cerca de 80 cm, outra de 55 a 65 cm.",
+   "Em cima da menor, com os pés juntos na beirada, deixe-se cair ao chão.",
+   "Ao tocar o solo, salte de imediato para cima e para frente, com os braços, até a caixa mais alta.",
+   "Aterrisse amortecendo com as pernas."
+  ],
+  "mistakes": [
+   "Pular para fora da primeira caixa em vez de apenas cair dela.",
+   "Demorar no chão antes de saltar."
+  ]
+ },
+ "Front_Cone_Hops_or_hurdle_hops": {
+  "name_pt": "Saltos à frente sobre cones em sequência",
+  "aliases": "hurdle hops barreiras pliometria pes juntos",
+  "instructions": [
+   "Alinhe cones ou barreiras baixas com alguns palmos de distância.",
+   "De frente para o primeiro, com os pés na largura dos ombros, salte com os dois pés usando os braços.",
+   "Amorteça dobrando os joelhos e emende o próximo salto.",
+   "Continue até passar todos os obstáculos."
+  ],
+  "mistakes": [
+   "Parar entre um salto e outro.",
+   "Aterrissar com os joelhos caindo para dentro."
+  ]
+ },
+ "Lateral_Box_Jump": {
+  "name_pt": "Salto lateral sobre caixa baixa",
+  "aliases": "box jump lateral pliometria de lado",
+  "instructions": [
+   "Fique em pé ao lado de uma caixa baixa.",
+   "Faça um quarto de agachamento e salte para cima e para o lado, puxando os joelhos.",
+   "Aterrisse no centro da caixa, amortecendo.",
+   "Desça com cuidado pelo outro lado e volte, repetindo o trajeto."
+  ],
+  "mistakes": [
+   "Não erguer os joelhos o suficiente e tropeçar na borda.",
+   "Cair na beirada da caixa em vez do centro."
+  ]
+ },
+ "Lateral_Cone_Hops": {
+  "name_pt": "Saltos de lado sobre cones em fila",
+  "aliases": "lateral hops cone pliometria agilidade",
+  "instructions": [
+   "Alinhe cones separados e fique ao lado do primeiro, de lado para o percurso.",
+   "Dobre os joelhos e salte para cima e para o lado, passando sobre o cone.",
+   "Amorteça a queda e salte em seguida o próximo, até o fim da fila."
+  ],
+  "mistakes": [
+   "Girar o corpo de frente para os cones.",
+   "Aterrissar pesado, sem dobrar os joelhos."
+  ]
+ },
+ "Linear_Depth_Jump": {
+  "name_pt": "Salto em profundidade de uma caixa a outra",
+  "aliases": "depth jump linear pliometria",
+  "instructions": [
+   "Deixe duas caixas afastadas alguns passos e suba em uma, de frente para a outra.",
+   "Desça caindo suavemente no chão entre elas, flexionando quadril e joelhos.",
+   "Reverta com explosão e salte para a segunda caixa.",
+   "Aterrisse macio, absorvendo com as pernas."
+  ],
+  "mistakes": [
+   "Afundar demais no chão e perder a explosão.",
+   "Aterrissar na borda da segunda caixa."
+  ]
+ },
+ "Quick_Leap": {
+  "name_pt": "Salto na caixa com rebote para fora",
+  "aliases": "quick leap pliometria caixa bracos para o alto",
+  "instructions": [
+   "Fique de frente para uma caixa, a meio metro da borda.",
+   "Salte para cima dela usando o quadril e caia com os dois pés chapados e joelhos dobrados.",
+   "Na mesma hora, salte para fora estendendo o corpo e levando os braços acima da cabeça.",
+   "Amorteça a aterrissagem com as pernas."
+  ],
+  "mistakes": [
+   "Parar em cima da caixa antes do segundo salto.",
+   "Cair no chão com as pernas rígidas."
+  ]
+ },
+ "Rickshaw_Deadlift": {
+  "name_pt": "Levantamento terra na armação rickshaw",
+  "aliases": "rickshaw strongman armacao pegadores laterais",
+  "instructions": [
+   "Carregue a armação e fique no meio dos pegadores, com os pés na largura do quadril.",
+   "Dobre o quadril, segure, puxe o ar e abaixe o quadril, com o peito alto e a lombar firme.",
+   "Empurre pelos calcanhares e leve o quadril à frente, aproximando as escápulas.",
+   "Desça guiando a armação até o chão."
+  ],
+  "mistakes": [
+   "Subir com as costas curvadas.",
+   "Puxar com os braços dobrados antes de estender as pernas."
+  ]
+ },
+ "Sandbag_Load": {
+  "name_pt": "Carregar saco de areia até a plataforma",
+  "aliases": "sandbag strongman levantar saco pesado",
+  "instructions": [
+   "Deixe os sacos a uns 15 metros da plataforma.",
+   "Abrace o saco o máximo que puder e levante-o estendendo quadril e joelhos.",
+   "Caminhe rápido com ele junto ao corpo, sem apoiá-lo no ombro.",
+   "Empurre com as pernas para colocá-lo firme sobre a plataforma e volte para o próximo."
+  ],
+  "mistakes": [
+   "Tirar o saco do chão curvando a lombar e de pernas retas.",
+   "Largar o saco antes de ele estar estável na plataforma."
+  ]
+ },
+ "Side_Hop-Sprint": {
+  "name_pt": "Saltos laterais no cone seguidos de tiro de corrida",
+  "aliases": "hop sprint pliometria agilidade",
+  "instructions": [
+   "Fique ao lado de um cone ou barreira.",
+   "Salte de lado por cima dele e volte, o mais rápido possível, pelo número de repetições definido.",
+   "Ao aterrissar o último salto, dispare em uma corrida curta."
+  ],
+  "mistakes": [
+   "Deixar os pés pesados no chão entre os saltos.",
+   "Levantar o tronco devagar antes da corrida."
+  ]
+ },
+ "Side_to_Side_Box_Shuffle": {
+  "name_pt": "Passagem lateral alternando os pés na caixa",
+  "aliases": "box shuffle pliometria de um lado ao outro",
+  "instructions": [
+   "Fique ao lado de uma caixa baixa com o pé esquerdo apoiado no meio dela.",
+   "Salte por cima para o outro lado, caindo com o pé direito na caixa e o esquerdo no chão.",
+   "Use os braços e continue indo e voltando em ritmo contínuo."
+  ],
+  "mistakes": [
+   "Pisar na borda da caixa.",
+   "Saltar baixo e arrastar o pé sobre a caixa."
+  ]
+ },
+ "Single_Leg_Push-off": {
+  "name_pt": "Salto vertical empurrando com um pé na caixa",
+  "aliases": "single leg push off pliometria unilateral",
+  "instructions": [
+   "Apoie um pé sobre a caixa, com o calcanhar perto da borda.",
+   "Empurre com essa perna, estendendo quadril e joelho, e salte o mais alto possível.",
+   "Aterrisse com o mesmo pé na caixa e o outro de volta ao chão.",
+   "Complete as repetições e troque de perna."
+  ],
+  "mistakes": [
+   "Tomar impulso com a perna do chão.",
+   "Usar uma caixa tão alta que o tronco precisa tombar."
+  ]
+ },
+ "Single-Cone_Sprint_Drill": {
+  "name_pt": "Corrida rápida em volta de um cone",
+  "aliases": "drill agilidade pes rapidos cone",
+  "instructions": [
+   "Fique ao lado de um cone, com um braço à frente e o outro atrás.",
+   "Mova os pés em passos curtos e muito rápidos, usando os braços.",
+   "Contorne o cone mantendo os joelhos altos.",
+   "Descanse depois de três voltas."
+  ],
+  "mistakes": [
+   "Fazer passadas longas e perder a velocidade dos pés.",
+   "Olhar só para os pés e curvar o tronco."
+  ]
+ },
+ "Single-Leg_High_Box_Squat": {
+  "name_pt": "Subida em uma perna na caixa alta com apoio",
+  "aliases": "step up alto unilateral segurando elastico",
+  "instructions": [
+   "Dentro da gaiola, posicione uma caixa e prenda uma faixa ou corda acima dela.",
+   "Segure na faixa para se equilibrar e suba até ficar em pé, com a outra perna livre.",
+   "Desça com controle usando a mesma perna.",
+   "Repita todas as vezes de um lado antes de trocar."
+  ],
+  "mistakes": [
+   "Puxar o corpo com os braços em vez de usar a perna.",
+   "Descer despencando até o chão."
+  ]
+ },
+ "Single-Leg_Hop_Progression": {
+  "name_pt": "Saltos em um pé sobre cones em fila",
+  "aliases": "hop unilateral progressao pliometria",
+  "instructions": [
+   "Alinhe cones à frente e equilibre-se em um pé, com o outro joelho erguido.",
+   "Salte para frente por cima do primeiro cone e aterrisse no mesmo pé.",
+   "Siga de cone em cone, amortecendo e saltando de novo.",
+   "No fim, vire-se e volte usando a outra perna."
+  ],
+  "mistakes": [
+   "Aterrissar com o joelho instável, caindo para dentro.",
+   "Usar cones altos antes de dominar o equilíbrio."
+  ]
+ },
+ "Single-Leg_Lateral_Hop": {
+  "name_pt": "Saltos laterais em um pé sobre o cone",
+  "aliases": "hop lateral unilateral pliometria tornozelo",
+  "instructions": [
+   "Fique ao lado de um cone, em um pé só, com o joelho levemente dobrado.",
+   "Faça um impulso curto e salte de lado por cima do cone.",
+   "Aterrisse no mesmo pé e salte de volta imediatamente.",
+   "Depois troque de perna."
+  ],
+  "mistakes": [
+   "Pousar com a perna travada.",
+   "Apoiar o pé livre no chão entre os saltos."
+  ]
+ },
+ "Single-Leg_Stride_Jump": {
+  "name_pt": "Salto com um pé na caixa mantendo o lado",
+  "aliases": "stride jump unilateral elevar joelho",
+  "instructions": [
+   "Fique ao lado de uma caixa, com o pé de dentro apoiado perto da borda.",
+   "Balance os braços para cima e empurre com essa perna, saltando o mais alto possível.",
+   "Eleve o outro joelho durante o salto.",
+   "Aterrisse na posição inicial, freando com a perna de dentro."
+  ],
+  "mistakes": [
+   "Saltar com a perna do chão.",
+   "Perder o equilíbrio por não usar os braços."
+  ]
+ },
+ "Sled_Drag_-_Harness": {
+  "name_pt": "Arrasto de trenó com colete ou cinto",
+  "aliases": "sled drag harness strongman puxar peso",
+  "instructions": [
+   "Carregue o trenó e prenda a tira a um colete, cinto ou a alças.",
+   "Incline o corpo na direção em que vai se mover, para frente ou para trás.",
+   "Avance estendendo quadril e joelhos a cada passo, pela distância definida."
+  ],
+  "mistakes": [
+   "Ficar ereto e perder a força contra o trenó.",
+   "Puxar aos trancos, com a corda afrouxando."
+  ],
+  "tracking_mode": "distance_duration"
+ },
+ "Sled_Push": {
+  "name_pt": "Empurrada de trenó",
+  "aliases": "sled push prowler strongman condicionamento",
+  "instructions": [
+   "Carregue o trenó e segure as hastes com os braços estendidos.",
+   "Incline o corpo contra ele, em postura atlética.",
+   "Empurre o mais rápido que conseguir, estendendo bem quadril e joelhos a cada passo."
+  ],
+  "mistakes": [
+   "Arredondar as costas ao empurrar.",
+   "Dobrar os braços e encostar o peito nas hastes."
+  ],
+  "tracking_mode": "distance_duration"
+ },
+ "Stride_Jump_Crossover": {
+  "name_pt": "Salto cruzando a caixa e trocando os pés",
+  "aliases": "stride jump crossover pliometria lateral",
+  "instructions": [
+   "Fique ao lado de uma caixa, com o pé de dentro apoiado perto da borda.",
+   "Balance os braços e empurre com essa perna, saltando alto com o outro joelho erguido.",
+   "Aterrisse do outro lado, com os pés trocados.",
+   "Repita cruzando de volta."
+  ],
+  "mistakes": [
+   "Saltar baixo e bater o pé na caixa.",
+   "Aterrissar torcido em relação à posição inicial."
+  ]
+ },
+ "Suspended_Split_Squat": {
+  "name_pt": "Agachamento búlgaro na fita de suspensão",
+  "aliases": "trx pe suspenso afundo argola unilateral",
+  "instructions": [
+   "Deixe a alça da fita a uns 45 a 75 cm do chão e fique de costas para ela.",
+   "Encaixe o pé de trás na alça, com o peito erguido e o joelho da frente solto.",
+   "Desça dobrando joelho e quadril, com o peso no calcanhar da frente.",
+   "Suba até o início e depois troque de perna."
+  ],
+  "mistakes": [
+   "Deixar o pé suspenso balançar para os lados.",
+   "Jogar o peso na ponta do pé da frente."
+  ]
+ },
+ "Tire_Flip": {
+  "name_pt": "Virada de pneu",
+  "aliases": "tire flip strongman pneu de trator",
+  "instructions": [
+   "Segure a banda de rodagem por baixo, afaste um pouco os pés e encoste o peito no pneu.",
+   "Estenda quadril, joelhos e tornozelos, empurrando o pneu para cima e para frente.",
+   "Quando chegar a 45 graus, dê um passo e apoie um joelho nele.",
+   "Troque as mãos para a parte de cima e empurre com força até ele tombar."
+  ],
+  "mistakes": [
+   "Puxar o pneu para cima com os braços e a lombar, como numa rosca.",
+   "Ficar com o quadril alto e as pernas retas na saída."
+  ]
+ },
+ "Trap_Bar_Deadlift": {
+  "name_pt": "Levantamento terra com barra hexagonal",
+  "aliases": "trap bar hex bar terra pegada neutra",
+  "instructions": [
+   "Fique no centro da barra hexagonal e segure os dois pegadores.",
+   "Abaixe o quadril, olhe à frente e mantenha o peito erguido.",
+   "Empurre pelos calcanhares, estendendo quadril e joelhos sem arredondar as costas.",
+   "Devolva a barra ao chão com controle."
+  ],
+  "mistakes": [
+   "Curvar a coluna ao tirar a barra do chão.",
+   "Inclinar o corpo para trás no final da subida."
+  ]
+ },
+ "Weighted_Squat": {
+  "name_pt": "Agachamento com cinto de carga sobre bancos",
+  "aliases": "belt squat anilha na cintura sem peso nas costas",
+  "instructions": [
+   "Coloque dois bancos firmes afastados na largura dos ombros e prenda o peso em um cinto de carga.",
+   "Suba neles, com o peso entre as pernas, pontas dos pés para fora e braços estendidos ao lado.",
+   "Puxe o ar e desça com o tronco ereto até as coxas passarem um pouco do paralelo.",
+   "Suba empurrando com os pés e soltando o ar."
+  ],
+  "mistakes": [
+   "Usar bancos instáveis ou muito afastados.",
+   "Deixar o peso balançar entre as pernas."
+  ]
+ },
+ "Yoke_Walk": {
+  "name_pt": "Caminhada com canga carregada nas costas",
+  "aliases": "yoke walk strongman jugo",
+  "instructions": [
+   "Apoie a canga sobre o alto das costas e segure as colunas laterais para estabilizar.",
+   "Com a cabeça à frente e a coluna firme, levante empurrando pelos calcanhares.",
+   "Caminhe o mais rápido possível com passos curtos.",
+   "Percorra de 25 a 30 metros e abaixe com controle."
+  ],
+  "mistakes": [
+   "Dar passos longos e deixar a carga balançar.",
+   "Deixar o tronco desabar para frente."
+  ],
+  "tracking_mode": "distance_duration"
+ },
+ "Back_Flyes_-_With_Bands": {
+  "name_pt": "Crucifixo inverso em pé com elástico no poste",
+  "aliases": "deltoide posterior elastico preso abrir bracos",
+  "instructions": [
+   "Passe o elástico em um poste, segure as pontas e afaste-se até haver tensão.",
+   "Fique com os pés na largura dos ombros e os braços estendidos à frente, paralelos ao chão.",
+   "Soltando o ar, abra os braços para os lados, mantendo-os estendidos na altura dos ombros.",
+   "Pause e volte à frente puxando o ar."
+  ],
+  "mistakes": [
+   "Dobrar os cotovelos e transformar em remada.",
+   "Inclinar o tronco para trás para vencer a tensão."
+  ]
+ },
+ "Band_Pull_Apart": {
+  "name_pt": "Afastar o elástico com os braços à frente",
+  "aliases": "band pull apart deltoide posterior ombro postura",
+  "instructions": [
+   "Estenda os braços à frente do corpo, segurando o elástico com as duas mãos.",
+   "Abra as mãos para os lados, com os cotovelos estendidos, até o elástico encostar no peito.",
+   "Mantenha os ombros para trás e pause.",
+   "Volte à posição inicial com controle."
+  ],
+  "mistakes": [
+   "Encolher os ombros em direção às orelhas.",
+   "Arquear a lombar na hora de abrir."
+  ]
+ },
+ "External_Rotation_with_Band": {
+  "name_pt": "Rotação externa de ombro com elástico",
+  "aliases": "manguito rotador elastico cotovelo junto",
+  "instructions": [
+   "Prenda o elástico em um poste na altura do cotovelo e fique com o lado esquerdo voltado para ele.",
+   "Segure com a mão direita, cotovelo a 90 graus colado ao corpo e mão cruzando a barriga.",
+   "Gire o antebraço para fora, sem tirar o cotovelo do lugar.",
+   "Pause, volte devagar e depois repita com o outro braço."
+  ],
+  "mistakes": [
+   "Afastar o cotovelo do corpo durante o giro.",
+   "Girar o tronco para puxar o elástico."
+  ]
+ },
+ "Internal_Rotation_with_Band": {
+  "name_pt": "Rotação interna de ombro com elástico",
+  "aliases": "manguito rotador subescapular elastico",
+  "instructions": [
+   "Prenda o elástico em um poste na altura do cotovelo e fique com o lado direito voltado para ele.",
+   "Segure com a mão direita, cotovelo a 90 graus junto ao corpo e mão aberta para fora.",
+   "Gire o antebraço em direção à barriga, com o cotovelo parado.",
+   "Pause, volte com controle e depois troque de lado."
+  ],
+  "mistakes": [
+   "Deixar o cotovelo escapar da lateral do corpo.",
+   "Usar um elástico forte demais e compensar com o tronco."
+  ]
+ }
+}

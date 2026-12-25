@@ -1,0 +1,568 @@
+{
+ "Decline_Smith_Press": {
+  "name_pt": "Supino declinado aberto no Smith",
+  "aliases": "smith declinado pegada larga peitoral inferior barra guiada",
+  "instructions": [
+   "Coloque o banco declinado sob a barra guiada, ajustada para os braços ficarem quase estendidos.",
+   "Segure além da largura dos ombros, destrave e estenda os braços.",
+   "Inspire e desça com controle até a barra tocar de leve o peito.",
+   "Solte o ar e empurre até estender; no fim da série, trave a barra."
+  ],
+  "mistakes": [
+   "Posicionar o banco de forma que a barra desça no pescoço.",
+   "Quicar a barra no tronco."
+  ]
+ },
+ "Leverage_Decline_Chest_Press": {
+  "name_pt": "Supino declinado na máquina articulada",
+  "aliases": "maquina anilhas peitoral inferior alavanca",
+  "instructions": [
+   "Coloque as anilhas e ajuste o assento para as alças começarem na parte baixa do peito.",
+   "Mantenha o peito aberto e as escápulas retraídas.",
+   "Empurre estendendo os cotovelos e pare um instante.",
+   "Volte até pouco antes do batente, sem deixar o peso descansar."
+  ],
+  "mistakes": [
+   "Deixar os ombros avançarem no fim do empurrão.",
+   "Ajustar o assento e fazer força com as mãos na altura do rosto."
+  ]
+ },
+ "Leverage_Incline_Chest_Press": {
+  "name_pt": "Supino inclinado na máquina articulada",
+  "aliases": "maquina anilhas peito superior alavanca",
+  "instructions": [
+   "Coloque as anilhas e ajuste o assento para as alças ficarem perto do alto do peito.",
+   "Apoie as costas, com o peito erguido e as escápulas para trás.",
+   "Empurre as alças até estender os cotovelos.",
+   "Volte com controle até pouco acima do ponto inicial, mantendo a tensão."
+  ],
+  "mistakes": [
+   "Tirar as costas do encosto para vencer a carga.",
+   "Travar os cotovelos com tranco no alto."
+  ]
+ },
+ "Machine_Bench_Press": {
+  "name_pt": "Supino sentado no aparelho com pedal de apoio",
+  "aliases": "chest press maquina de placas peito",
+  "instructions": [
+   "Sente, escolha a carga e use o pedal para trazer as pegadas à frente.",
+   "Segure com as palmas para baixo, eleve os cotovelos até os braços ficarem paralelos ao chão e estenda.",
+   "Inspire e traga as pegadas em direção ao corpo.",
+   "Solte o ar, empurre contraindo o peito e segure um segundo; no fim, devolva o peso com o pedal."
+  ],
+  "mistakes": [
+   "Soltar o pedal de uma vez no fim da série.",
+   "Encolher os ombros enquanto empurra."
+  ]
+ },
+ "Smith_Machine_Bench_Press": {
+  "name_pt": "Supino reto no Smith",
+  "aliases": "supino smith banco reto peito barra guiada",
+  "instructions": [
+   "Coloque o banco reto sob a barra guiada, ajustada para os braços ficarem quase estendidos.",
+   "Segure além da largura dos ombros, destrave e estenda os braços.",
+   "Inspire e desça devagar até a barra tocar o meio do peito.",
+   "Solte o ar e empurre até estender; trave a barra ao terminar."
+  ],
+  "mistakes": [
+   "Deixar o banco desalinhado, com a barra descendo perto do pescoço.",
+   "Esquecer de encaixar a trava no fim da série."
+  ]
+ },
+ "Smith_Machine_Decline_Press": {
+  "name_pt": "Supino declinado no Smith",
+  "aliases": "smith declinado peito inferior barra guiada",
+  "instructions": [
+   "Posicione o banco declinado para a barra ficar acima do peito, carregue e deite.",
+   "Junte as escápulas, gire a barra para destravar e estenda os braços.",
+   "Dobre os cotovelos e desça até o peito, parando um instante.",
+   "Empurre até estender os braços e, ao terminar, gire a barra para travar."
+  ],
+  "mistakes": [
+   "Abrir os cotovelos em linha com os ombros.",
+   "Perder o contato das escápulas com o banco."
+  ]
+ },
+ "Smith_Machine_Incline_Bench_Press": {
+  "name_pt": "Supino inclinado no Smith",
+  "aliases": "supino smith inclinado peito superior barra guiada",
+  "instructions": [
+   "Coloque o banco inclinado sob a barra e deite com o alto do peito alinhado a ela.",
+   "Segure além da largura dos ombros, palmas para a frente, e destrave.",
+   "Inspire e desça devagar até tocar a parte superior do peito.",
+   "Solte o ar, empurre até estender os braços e trave a barra no fim."
+  ],
+  "mistakes": [
+   "Inclinar o banco quase na vertical e virar um desenvolvimento.",
+   "Descer a barra em direção à barriga."
+  ]
+ },
+ "Chain_Press": {
+  "name_pt": "Supino com correntes presas em alças",
+  "aliases": "chain press correntes banco reto potencia",
+  "instructions": [
+   "Prenda as correntes nas alças e deite no banco como em um supino com halteres.",
+   "Comece com os braços verticais e as palmas voltadas para os pés.",
+   "Desça dobrando os cotovelos, deixando parte das correntes apoiar no chão, até 90°.",
+   "Empurre até estender os braços."
+  ],
+  "mistakes": [
+   "Deixar as correntes balançando e puxando os braços.",
+   "Usar correntes curtas que não chegam a tocar o chão."
+  ]
+ },
+ "Chest_Push_multiple_response": {
+  "name_pt": "Passe de peito ajoelhado em repetições seguidas",
+  "aliases": "bola medicinal parede parceiro potencia continuo",
+  "instructions": [
+   "Ajoelhe de frente para uma parede ou parceiro, com a bola colada ao peito.",
+   "Lance o quadril à frente e empurre a bola o mais forte que puder.",
+   "Deixe o corpo cair à frente e apare com as mãos, sobre um colchonete.",
+   "Volte rápido à posição ereta, receba a bola e repita."
+  ],
+  "mistakes": [
+   "Empurrar só com os braços, sem estender o quadril.",
+   "Cair com os cotovelos travados."
+  ]
+ },
+ "Chest_Push_single_response": {
+  "name_pt": "Arremesso de peito ajoelhado com queda à frente",
+  "aliases": "bola medicinal distancia maxima potencia unico",
+  "instructions": [
+   "Ajoelhe em um colchonete segurando a bola junto ao peito.",
+   "Estenda o quadril de forma explosiva e empurre a bola o mais longe possível.",
+   "Acompanhe o movimento caindo à frente e amortecendo com as mãos.",
+   "Busque a bola e se posicione de novo antes da próxima."
+  ],
+  "mistakes": [
+   "Lançar a bola para baixo em vez de para a frente.",
+   "Começar sentado nos calcanhares e não voltar o quadril."
+  ]
+ },
+ "Chest_Push_from_3_point_stance": {
+  "name_pt": "Arremesso de peito saindo da posição de três apoios",
+  "aliases": "bola medicinal largada agachada futebol americano potencia",
+  "instructions": [
+   "Agache com as costas retas, uma mão no chão e a bola logo à frente.",
+   "Dê o primeiro passo trazendo a bola ao peito com as duas mãos.",
+   "No segundo passo, arremesse para a frente com o máximo de força.",
+   "Desacelere, recupere a bola e volte à posição."
+  ],
+  "mistakes": [
+   "Levantar o tronco antes de sair e perder a impulsão.",
+   "Arremessar parado, sem encaixar os dois passos."
+  ]
+ },
+ "Chest_Push_with_Run_Release": {
+  "name_pt": "Arremesso de peito com corrida em seguida",
+  "aliases": "bola medicinal tiro apos lancamento potencia",
+  "instructions": [
+   "Fique com os joelhos dobrados, quadril para trás e a bola perto das pernas.",
+   "No primeiro passo, puxe a bola até o peito.",
+   "No segundo, empurre a bola para a frente de forma explosiva.",
+   "Logo após soltar, dispare correndo por cerca de 10 metros."
+  ],
+  "mistakes": [
+   "Parar depois de soltar a bola em vez de acelerar.",
+   "Ficar em pé reto na preparação, sem carregar o quadril."
+  ]
+ },
+ "Drop_Push": {
+  "name_pt": "Flexão com queda entre dois apoios baixos",
+  "aliases": "flexao pliometrica caixotes amortecer drop",
+  "tracking_mode": "bodyweight_reps",
+  "instructions": [
+   "Coloque dois apoios baixos separados por 60 a 90 cm e fique em flexão com as mãos sobre eles.",
+   "Empurre para soltar as mãos e leve-as ao chão na largura dos ombros.",
+   "Amorteça a queda dobrando os cotovelos, com o corpo firme.",
+   "Volte as mãos aos apoios e repita."
+  ],
+  "mistakes": [
+   "Aterrissar com os braços estendidos.",
+   "Começar com apoios altos demais e desabar no chão."
+  ]
+ },
+ "Forward_Drag_with_Press": {
+  "name_pt": "Caminhada com trenó empurrando as mãos à frente",
+  "aliases": "sled drag press arrasto strongman",
+  "tracking_mode": "distance_duration",
+  "instructions": [
+   "Prenda duas alças ao trenó, fique de costas para ele e segure uma em cada mão junto ao peito.",
+   "Incline o corpo à frente e avance um passo empurrando com pernas e quadril.",
+   "A cada passo, pare e estenda os cotovelos levando as mãos à frente.",
+   "Recolha as mãos e avance de novo, repetindo pela distância prevista."
+  ],
+  "mistakes": [
+   "Deixar as alças puxarem os ombros para trás sem controle.",
+   "Curvar a lombar ao se inclinar."
+  ]
+ },
+ "Heavy_Bag_Thrust": {
+  "name_pt": "Empurrão explosivo no saco de pancada",
+  "aliases": "saco de boxe rotacao potencia um braco",
+  "instructions": [
+   "Fique ao lado do saco, com um pé à frente e bem afastados, e a mão apoiada nele na altura do peito.",
+   "Gire a cintura e empurre o saco para longe o mais rápido que puder.",
+   "Receba o saco na volta fazendo o caminho inverso.",
+   "Complete a série e troque de lado."
+  ],
+  "mistakes": [
+   "Empurrar só com o braço, sem girar o quadril.",
+   "Receber o saco com o cotovelo travado."
+  ]
+ },
+ "Incline_Push-Up_Depth_Jump": {
+  "name_pt": "Flexão pliométrica saltando para os degraus",
+  "aliases": "flexao pes no caixote maos nos steps salto",
+  "tracking_mode": "bodyweight_reps",
+  "instructions": [
+   "Coloque os pés em um caixote de cerca de 30 cm e as mãos no chão entre dois degraus baixos.",
+   "Dobre os cotovelos e logo empurre com força para tirar as mãos do chão.",
+   "Aterrisse com as mãos sobre os degraus, cotovelos flexionados.",
+   "Volte as mãos ao chão com controle e repita."
+  ],
+  "mistakes": [
+   "Aterrissar na quina do degrau.",
+   "Perder a linha do corpo no voo."
+  ]
+ },
+ "Medicine_Ball_Chest_Pass": {
+  "name_pt": "Passe de peito em pé com bola medicinal",
+  "aliases": "medicine ball parceiro parede arremesso",
+  "instructions": [
+   "Fique de frente para o parceiro ou uma parede, segurando a bola à frente do tronco.",
+   "Puxe a bola ao peito e estenda os cotovelos para lançá-la.",
+   "Se quiser simular o esporte, dê um passo junto com o passe.",
+   "Receba a devolução com as duas mãos na altura do peito."
+  ],
+  "mistakes": [
+   "Receber a bola com os braços duros.",
+   "Lançar com um braço mais que o outro."
+  ]
+ },
+ "Push-Ups_With_Feet_On_An_Exercise_Ball": {
+  "name_pt": "Flexão com os pés na bola suíça",
+  "aliases": "flexao instavel bola de pilates core",
+  "tracking_mode": "bodyweight_reps",
+  "instructions": [
+   "Apoie as mãos no chão, afastadas, e a ponta dos pés sobre a bola.",
+   "Contraia o abdômen até o corpo ficar firme e alinhado.",
+   "Inspire e desça até o peito quase tocar o chão.",
+   "Solte o ar, empurre até estender os braços e pare um segundo."
+  ],
+  "mistakes": [
+   "Deixar a bola rolar por relaxar o quadril.",
+   "Afundar a lombar na descida."
+  ]
+ },
+ "Suspended_Push-Up": {
+  "name_pt": "Flexão na fita de suspensão",
+  "aliases": "flexao trx alcas instavel",
+  "tracking_mode": "bodyweight_reps",
+  "instructions": [
+   "Prenda as fitas no alto de um suporte firme, segure as alças e fique em posição de flexão inclinado.",
+   "Mantenha o tronco reto e rígido, braços estendidos.",
+   "Desça devagar até os cotovelos passarem de 90°.",
+   "Pare um instante e empurre até a posição inicial."
+  ],
+  "mistakes": [
+   "Deixar as alças abrirem para os lados.",
+   "Roçar os braços nas fitas apoiando o peso nelas."
+  ]
+ },
+ "Svend_Press": {
+  "name_pt": "Aperto de anilhas com extensão dos braços",
+  "aliases": "svend press duas anilhas peito",
+  "instructions": [
+   "Em pé, pressione duas anilhas leves uma contra a outra junto ao peito, dedos para a frente.",
+   "Sem parar de apertar, estenda os braços para a frente.",
+   "Pare um instante no fim.",
+   "Traga de volta ao peito devagar, mantendo o aperto."
+  ],
+  "mistakes": [
+   "Aliviar o aperto e deixar as anilhas escorregarem.",
+   "Arquear o tronco para trás ao estender os braços."
+  ]
+ },
+ "Barbell_Ab_Rollout": {
+  "name_pt": "Rolamento abdominal com barra em pé",
+  "aliases": "ab wheel barra anilhas avancado core",
+  "instructions": [
+   "Fique em posição de flexão segurando uma barra com 2,5 a 5 kg de cada lado.",
+   "Solte o ar, eleve o quadril e role a barra em direção aos pés, com os braços verticais.",
+   "Contraia o abdômen um segundo no alto.",
+   "Inspire e role de volta devagar, sem deixar a lombar ceder."
+  ],
+  "mistakes": [
+   "Puxar a barra com os ombros em vez de elevar o quadril.",
+   "Deixar a lombar afundar na volta."
+  ]
+ },
+ "Barbell_Ab_Rollout_-_On_Knees": {
+  "name_pt": "Rolamento abdominal com barra ajoelhado",
+  "aliases": "ab rollout joelhos barra core",
+  "instructions": [
+   "Ajoelhe no chão e segure a barra com 2,5 a 5 kg de cada lado, braços estendidos sob os ombros.",
+   "Inspire e role a barra à frente, alongando o corpo, sem encostar no chão.",
+   "Segure um segundo no ponto mais longe que controlar.",
+   "Solte o ar e puxe de volta usando o abdômen."
+  ],
+  "mistakes": [
+   "Ir além do que consegue voltar e arquear a lombar.",
+   "Recuar o quadril sem mover a barra."
+  ]
+ },
+ "Barbell_Rollout_from_Bench": {
+  "name_pt": "Rolamento com barra no chão ajoelhado no banco",
+  "aliases": "rollout do banco abdomen amplitude",
+  "instructions": [
+   "Coloque a barra no chão junto à ponta do banco e ajoelhe sobre ele.",
+   "Segure a barra com pegada média ou fechada.",
+   "Estenda o quadril e role a barra devagar para a frente, até os braços passarem acima da cabeça.",
+   "Com os braços estendidos, puxe de volta à posição inicial."
+  ],
+  "mistakes": [
+   "Dobrar os cotovelos para encurtar o caminho.",
+   "Ajoelhar tão na borda que o banco pode virar."
+  ]
+ },
+ "Barbell_Side_Bend": {
+  "name_pt": "Flexão lateral de tronco com barra nas costas",
+  "aliases": "obliquo inclinacao lateral barra",
+  "instructions": [
+   "Em pé, pés na largura dos ombros, apoie a barra atrás dos ombros.",
+   "Com as costas retas, inspire e incline só pela cintura para a direita até onde for confortável.",
+   "Segure um segundo e volte soltando o ar.",
+   "Repita para a esquerda, sem mexer o quadril."
+  ],
+  "mistakes": [
+   "Girar o tronco ou inclinar para a frente.",
+   "Descer com pressa usando o peso da barra."
+  ]
+ },
+ "Landmine_180s": {
+  "name_pt": "Rotação de tronco com a ponta da barra em arco",
+  "aliases": "landmine 180 obliquo rotacional",
+  "instructions": [
+   "Trave uma ponta da barra no canto e segure a outra com as duas mãos na altura dos ombros.",
+   "Afaste bem os pés e estenda os braços.",
+   "Gire tronco e quadril levando a barra para um lado em arco, sem dobrar os cotovelos.",
+   "Volte e leve até o outro lado, alternando."
+  ],
+  "mistakes": [
+   "Girar só os braços com o quadril travado.",
+   "Deixar a barra cair sem frear no fim do arco."
+  ]
+ },
+ "Press_Sit-Up": {
+  "name_pt": "Abdominal no banco com supino da barra acima da cabeça",
+  "aliases": "sit up com desenvolvimento barra press",
+  "instructions": [
+   "Deite no banco abdominal com as pernas presas e a barra sobre o peito.",
+   "Contraia abdômen e glúteos e suba o tronco.",
+   "Enquanto sobe, solte o ar e empurre a barra acima da cabeça.",
+   "Desça devagar trazendo a barra de volta ao peito, inspirando."
+  ],
+  "mistakes": [
+   "Usar carga que faz o tronco subir com tranco.",
+   "Empurrar a barra muito à frente do corpo."
+  ]
+ },
+ "Seated_Barbell_Twist": {
+  "name_pt": "Rotação de tronco sentado com barra nas costas",
+  "aliases": "twist sentado obliquo barra",
+  "instructions": [
+   "Sente na ponta do banco, pés na largura dos ombros, e leve a barra das coxas para trás da cabeça, apoiada na base do pescoço.",
+   "Segure com as mãos bem afastadas.",
+   "Com cabeça e pés parados, gire a cintura de um lado para o outro devagar.",
+   "Vá só até onde a cintura permitir."
+  ],
+  "mistakes": [
+   "Girar rápido e usar o embalo da barra.",
+   "Forçar além do limite de rotação da coluna."
+  ]
+ },
+ "3_4_Sit-Up": {
+  "name_pt": "Abdominal completo com descida parcial",
+  "aliases": "sit up tres quartos sem encostar",
+  "instructions": [
+   "Deite com os joelhos dobrados e os pés presos, mãos ao lado ou atrás da cabeça.",
+   "Flexione quadril e coluna até o tronco ficar vertical.",
+   "Desça só três quartos do caminho, sem apoiar as costas.",
+   "Suba de novo sem pausa longa."
+  ],
+  "mistakes": [
+   "Puxar o pescoço com as mãos.",
+   "Descansar no chão entre as repetições."
+  ]
+ },
+ "Air_Bike": {
+  "name_pt": "Abdominal bicicleta",
+  "aliases": "bicicleta no ar obliquo solo",
+  "instructions": [
+   "Deite com a lombar apoiada, mãos ao lado da cabeça, ombros elevados e joelhos acima do quadril.",
+   "Estenda uma perna enquanto traz o outro joelho.",
+   "Solte o ar e leve o cotovelo oposto ao joelho que se aproxima.",
+   "Volte inspirando e alterne os lados devagar, como uma pedalada."
+  ],
+  "mistakes": [
+   "Puxar a cabeça e forçar o pescoço.",
+   "Pedalar depressa sem girar o tronco."
+  ]
+ },
+ "Alternate_Heel_Touchers": {
+  "name_pt": "Abdominal tocando os calcanhares",
+  "aliases": "obliquo lateral deitado mao no calcanhar",
+  "instructions": [
+   "Deite com os joelhos dobrados, pés afastados cerca de 50 cm e braços ao lado do corpo.",
+   "Erga um pouco os ombros, incline para a direita e toque o calcanhar, soltando o ar.",
+   "Volte ao chão devagar, inspirando.",
+   "Faça o mesmo à esquerda; os dois lados contam uma repetição."
+  ],
+  "mistakes": [
+   "Apoiar os ombros no chão a cada toque.",
+   "Esticar só o braço sem flexionar o tronco para o lado."
+  ]
+ },
+ "Wind_Sprints": {
+  "name_pt": "Elevação alternada de joelhos pendurado na barra",
+  "aliases": "infra suspenso um joelho de cada vez",
+  "instructions": [
+   "Pendure-se na barra com as palmas para a frente, braços e pernas estendidos.",
+   "Suba um joelho sem deixar o tronco balançar.",
+   "Desça a perna e, ao mesmo tempo, suba o outro joelho o mais alto que puder.",
+   "Siga alternando até terminar a série."
+  ],
+  "mistakes": [
+   "Balançar o corpo como um pêndulo.",
+   "Subir o joelho só um pouco, sem mover a pelve."
+  ]
+ },
+ "Bent-Knee_Hip_Raise": {
+  "name_pt": "Elevação de quadril com joelhos dobrados",
+  "aliases": "abdominal infra reverso solo",
+  "instructions": [
+   "Deite com os braços ao lado, joelhos dobrados e pés a poucos centímetros do chão.",
+   "Traga os joelhos em direção ao peito sem mudar o ângulo das pernas.",
+   "Solte o ar e enrole a pelve até o quadril sair do chão; segure um segundo.",
+   "Desça devagar, inspirando."
+  ],
+  "mistakes": [
+   "Dar impulso com as pernas para levantar o quadril.",
+   "Empurrar o chão com força usando os braços."
+  ]
+ },
+ "Bottoms_Up": {
+  "name_pt": "Abdominal empurrando os pés para o teto",
+  "aliases": "bottoms up infra elevacao de pelve pernas retas",
+  "instructions": [
+   "Deite de costas com as pernas estendidas e os braços ao lado.",
+   "Traga os joelhos ao peito.",
+   "Estenda as pernas para cima e eleve o quadril do chão, enrolando a pelve.",
+   "Pare um instante e volte com controle."
+  ],
+  "mistakes": [
+   "Jogar as pernas para trás da cabeça em vez de para cima.",
+   "Deixar a lombar arquear ao baixar as pernas."
+  ]
+ },
+ "Butt-Ups": {
+  "name_pt": "Prancha nos antebraços elevando o quadril",
+  "aliases": "butt ups quadril para o teto core",
+  "instructions": [
+   "Apoie os antebraços e a ponta dos pés no chão, cotovelos a 90° e costas levemente arredondadas.",
+   "Solte o ar e eleve o quadril em direção ao teto, aproximando as costelas da bacia.",
+   "Aperte o abdômen no alto.",
+   "Inspire e desça devagar, sem deixar as costas afundarem."
+  ],
+  "mistakes": [
+   "Deixar o quadril cair abaixo da linha do corpo.",
+   "Subir empurrando com as pernas, sem contrair o abdômen."
+  ]
+ },
+ "Cocoons": {
+  "name_pt": "Abdominal encolhendo braços e joelhos juntos",
+  "aliases": "casulo cocoon completo solo",
+  "instructions": [
+   "Deite com as pernas estendidas e os braços esticados atrás da cabeça.",
+   "Traga os joelhos ao peito tirando o quadril do chão.",
+   "Ao mesmo tempo, suba os ombros e passe os braços à frente.",
+   "Pare um instante e volte à posição estendida."
+  ],
+  "mistakes": [
+   "Embalar os braços para arrancar o tronco.",
+   "Deixar braços e pernas despencarem na volta."
+  ]
+ },
+ "Cross-Body_Crunch": {
+  "name_pt": "Abdominal cruzado cotovelo no joelho oposto",
+  "aliases": "obliquo cruzado solo",
+  "instructions": [
+   "Deite com os joelhos dobrados, pés no chão e mãos apoiadas de leve atrás da cabeça.",
+   "Solte o ar e leve o ombro e o cotovelo direitos em direção ao joelho esquerdo, que vem ao encontro.",
+   "Volte ao chão devagar, inspirando.",
+   "Repita com o outro lado e siga alternando."
+  ],
+  "mistakes": [
+   "Mover só o cotovelo sem tirar o ombro do chão.",
+   "Fechar os cotovelos puxando a nuca."
+  ]
+ },
+ "Crunch_-_Hands_Overhead": {
+  "name_pt": "Abdominal supra com braços estendidos atrás da cabeça",
+  "aliases": "crunch maos acima alavanca longa",
+  "instructions": [
+   "Deite com os joelhos dobrados, pés no chão e braços estendidos acima da cabeça, mãos sobrepostas.",
+   "Solte o ar e tire as escápulas do chão.",
+   "Mantenha os braços alinhados com as orelhas e segure um segundo.",
+   "Inspire e desça devagar."
+  ],
+  "mistakes": [
+   "Lançar os braços à frente para ajudar.",
+   "Projetar o queixo contra o peito."
+  ]
+ },
+ "Crunch_-_Legs_On_Exercise_Ball": {
+  "name_pt": "Abdominal supra com as pernas na bola",
+  "aliases": "crunch pes apoiados bola suica",
+  "equipment": "other",
+  "instructions": [
+   "Deite com os pés sobre a bola, joelhos a 90°, pés pouco afastados e pontas viradas uma para a outra.",
+   "Apoie as mãos ao lado da cabeça e pressione a lombar no chão.",
+   "Solte o ar e suba os ombros cerca de 10 cm, apertando o abdômen.",
+   "Inspire e volte devagar."
+  ],
+  "mistakes": [
+   "Entrelaçar os dedos e puxar a cabeça.",
+   "Empurrar a bola com os pés e rolar."
+  ]
+ },
+ "Decline_Crunch": {
+  "name_pt": "Abdominal supra no banco declinado",
+  "aliases": "crunch declinado curto",
+  "instructions": [
+   "Trave as pernas no banco declinado, deite e apoie as mãos ao lado da cabeça.",
+   "Pressione a lombar no banco.",
+   "Solte o ar e suba os ombros cerca de 10 cm, contraindo por um segundo.",
+   "Desça devagar, sem usar embalo."
+  ],
+  "mistakes": [
+   "Subir o tronco todo tirando a lombar do banco.",
+   "Puxar o pescoço para ganhar altura."
+  ]
+ },
+ "Decline_Oblique_Crunch": {
+  "name_pt": "Abdominal oblíquo no banco declinado",
+  "aliases": "rotacao declinada cotovelo no joelho",
+  "instructions": [
+   "Trave as pernas no banco declinado e mantenha o tronco a cerca de 40° do chão, uma mão na cabeça e outra na coxa.",
+   "Solte o ar e suba girando o tronco até o cotovelo encontrar o joelho oposto.",
+   "Segure a contração por um segundo.",
+   "Desça devagar, complete a série e troque de lado."
+  ],
+  "mistakes": [
+   "Girar só o braço e não o tronco.",
+   "Deitar por completo e subir com tranco."
+  ]
+ }
+}

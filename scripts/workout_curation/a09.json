@@ -1,0 +1,567 @@
+{
+ "Wrist_Roller": {
+  "name_pt": "Rolo de punho com peso na corda",
+  "aliases": "wrist roller enrolar antebraco",
+  "instructions": [
+   "Em pé, pés na largura dos ombros, segure o rolo com as palmas para baixo e estenda os braços à frente, paralelos ao chão.",
+   "Gire um punho de cada vez para enrolar a corda até o peso chegar ao rolo.",
+   "Desenrole devagar girando no sentido contrário até o início.",
+   "Mantenha o resto do corpo parado."
+  ],
+  "mistakes": [
+   "Baixar os braços quando os ombros cansam.",
+   "Soltar o rolo e deixar o peso cair de uma vez."
+  ]
+ },
+ "Hip_Extension_with_Bands": {
+  "name_pt": "Extensão de quadril em pé com elástico",
+  "aliases": "coice com faixa gluteo tornozelo",
+  "instructions": [
+   "Prenda o elástico na base de um poste e a outra ponta em um tornozelo.",
+   "De frente para o poste, segure nele e mantenha cabeça e peito erguidos.",
+   "Leve a perna presa para trás o máximo que puder, com o joelho estendido.",
+   "Volte devagar e, ao terminar, troque de perna."
+  ],
+  "mistakes": [
+   "Arquear a lombar para levar a perna mais atrás.",
+   "Girar o quadril para o lado durante o movimento."
+  ]
+ },
+ "Hip_Lift_with_Band": {
+  "name_pt": "Elevação de quadril no chão com elástico",
+  "aliases": "elevacao pelvica faixa gluteo ponte",
+  "instructions": [
+   "Prenda o elástico nos dois lados da gaiola ou em halteres pesados e deite no meio, com ele sobre o quadril.",
+   "Dobre os joelhos e apoie os pés no chão.",
+   "Empurre pelos calcanhares e suba o quadril contra o elástico o mais alto que puder.",
+   "Pare um instante no alto e desça com controle."
+  ],
+  "mistakes": [
+   "Fixar o elástico em algo que se move.",
+   "Subir arqueando a lombar em vez de contrair os glúteos."
+  ]
+ },
+ "Monster_Walk": {
+  "name_pt": "Caminhada do monstro com elásticos",
+  "aliases": "monster walk gluteo medio faixa andar",
+  "instructions": [
+   "Coloque um elástico nos tornozelos e outro nos joelhos, tensos com os pés na largura dos ombros.",
+   "Flexione um pouco quadril e joelhos.",
+   "Dê passos curtos para a frente alternando as pernas.",
+   "Depois volte andando de costas até o ponto de partida."
+  ],
+  "mistakes": [
+   "Juntar os pés e perder a tensão do elástico.",
+   "Deixar os joelhos caírem para dentro."
+  ]
+ },
+ "Kneeling_Jump_Squat": {
+  "name_pt": "Salto saindo de joelhos com barra",
+  "aliases": "kneeling jump squat potencia olimpico",
+  "instructions": [
+   "Ajoelhe com a barra apoiada atrás dos ombros ou treine primeiro sem carga, de preferência na gaiola.",
+   "Sente o quadril até os calcanhares, com peito e cabeça erguidos.",
+   "Estenda o quadril de forma explosiva para aterrissar com os pés inteiros no chão.",
+   "Termine o agachamento subindo pelos calcanhares até ficar em pé."
+  ],
+  "mistakes": [
+   "Tentar com carga antes de dominar o salto sem peso.",
+   "Cair na ponta dos pés com o tronco inclinado."
+  ]
+ },
+ "Kneeling_Squat": {
+  "name_pt": "Agachamento ajoelhado com barra",
+  "aliases": "kneeling squat gluteo quadril gaiola",
+  "instructions": [
+   "Ajuste a barra na gaiola, ajoelhe sobre um colchonete e apoie a barra atrás dos ombros.",
+   "Junte as escápulas e retire a barra do suporte.",
+   "Olhando à frente, leve o quadril para trás até encostar nas panturrilhas.",
+   "Estenda o quadril até o tronco voltar à vertical."
+  ],
+  "mistakes": [
+   "Arredondar as costas ao sentar para trás.",
+   "Hiperestender a lombar no alto em vez de contrair os glúteos."
+  ]
+ },
+ "Butt_Lift_Bridge": {
+  "name_pt": "Ponte de glúteos com os dois pés",
+  "aliases": "elevacao pelvica solo sem peso butt lift",
+  "instructions": [
+   "Deite com os braços ao lado, joelhos dobrados e pés na largura dos ombros.",
+   "Solte o ar e empurre pelos calcanhares, elevando o quadril com as costas retas.",
+   "Segure um segundo no alto contraindo os glúteos.",
+   "Inspire e desça devagar."
+  ],
+  "mistakes": [
+   "Empurrar pela ponta dos pés.",
+   "Subir além da linha dos joelhos arqueando a lombar."
+  ]
+ },
+ "Flutter_Kicks": {
+  "name_pt": "Pernada alternada de bruços no banco",
+  "aliases": "flutter kicks gluteo posterior natacao",
+  "instructions": [
+   "Deite de bruços com o quadril na borda do banco e segure a parte da frente.",
+   "Contraia glúteos e posteriores e eleve as pernas estendidas até a altura do quadril.",
+   "Suba uma perna um pouco mais que a outra e troque, como na pernada da natação.",
+   "Alterne com controle, respirando normalmente."
+  ],
+  "mistakes": [
+   "Mover as pernas depressa sem controle.",
+   "Elevar demais e forçar a lombar."
+  ]
+ },
+ "Glute_Kickback": {
+  "name_pt": "Coice de glúteo em quatro apoios",
+  "aliases": "gluteo quatro apoios joelho dobrado",
+  "instructions": [
+   "Apoie mãos e joelhos no chão, mãos na largura dos ombros, joelhos a 90° e olhar à frente.",
+   "Solte o ar e eleve a perna direita, mantendo o joelho dobrado, até a coxa ficar paralela ao chão.",
+   "Contraia o glúteo por um segundo.",
+   "Inspire e volte; complete a série e troque de perna."
+  ],
+  "mistakes": [
+   "Arquear a lombar para subir a perna mais alto.",
+   "Abrir o quadril para o lado."
+  ]
+ },
+ "Leg_Lift": {
+  "name_pt": "Flexão de joelho em pé para trás",
+  "aliases": "posterior em pe apoiado caneleira gluteo",
+  "instructions": [
+   "Em pé, segure um suporte firme, com os pés na largura dos ombros; use caneleira se quiser carga.",
+   "Solte o ar e dobre um joelho levando o calcanhar para trás e para cima, a outra perna estendida.",
+   "Contraia glúteo e posterior por um instante.",
+   "Inspire, volte o pé ao chão e depois troque de perna."
+  ],
+  "mistakes": [
+   "Inclinar o tronco à frente para levantar mais a perna.",
+   "Apoiar o corpo em um objeto que pode tombar."
+  ]
+ },
+ "Step-up_with_Knee_Raise": {
+  "name_pt": "Subida no caixote com elevação de joelho",
+  "aliases": "step up joelhada gluteo sem peso",
+  "instructions": [
+   "Fique de frente para o caixote ou banco, com os pés juntos.",
+   "Apoie o pé esquerdo em cima e suba estendendo quadril e joelho.",
+   "Lá no alto, eleve o joelho direito o máximo que puder.",
+   "Desça pelo mesmo caminho e repita com a outra perna."
+  ],
+  "mistakes": [
+   "Impulsionar com o pé que está no chão.",
+   "Deixar o joelho de apoio cair para dentro."
+  ]
+ },
+ "One-Legged_Cable_Kickback": {
+  "name_pt": "Coice de glúteo na polia baixa",
+  "aliases": "kickback cabo tornozeleira uma perna",
+  "instructions": [
+   "Prenda a tornozeleira à polia baixa, fique de frente a cerca de 60 cm e segure na estrutura.",
+   "Com joelhos e quadril levemente dobrados e abdômen firme, solte o ar e leve a perna para trás em arco.",
+   "Contraia o glúteo por um segundo.",
+   "Volte resistindo ao cabo e depois troque de perna."
+  ],
+  "mistakes": [
+   "Jogar a perna com impulso.",
+   "Inclinar e arquear a coluna para ganhar amplitude."
+  ]
+ },
+ "Pull_Through": {
+  "name_pt": "Extensão de quadril na polia com corda entre as pernas",
+  "aliases": "pull through cabo gluteo posterior",
+  "instructions": [
+   "De costas para a polia baixa, com o cabo entre as pernas e os pés afastados, segure a corda.",
+   "Leve o quadril para trás e deixe as mãos passarem entre as pernas, joelhos pouco dobrados.",
+   "Com os braços retos, estenda o quadril até ficar em pé e contraia os glúteos.",
+   "Volte devagar levando o quadril para trás."
+  ],
+  "mistakes": [
+   "Puxar com os ombros e os braços.",
+   "Agachar em vez de dobrar o quadril."
+  ]
+ },
+ "Downward_Facing_Balance": {
+  "name_pt": "Equilíbrio de bruços na bola suíça",
+  "aliases": "prancha na bola maos no chao pernas elevadas",
+  "tracking_mode": "duration",
+  "instructions": [
+   "Deite de bruços sobre a bola, com o abdômen apoiado.",
+   "Caminhe com as mãos no chão para a frente.",
+   "Eleve as pernas e estenda cotovelos e joelhos.",
+   "Sustente o equilíbrio com o corpo firme e volte caminhando com as mãos."
+  ],
+  "mistakes": [
+   "Deixar a lombar afundar.",
+   "Tentar em piso escorregadio ou perto de objetos."
+  ]
+ },
+ "Physioball_Hip_Bridge": {
+  "name_pt": "Ponte de quadril com as costas na bola suíça",
+  "aliases": "elevacao pelvica bola gluteo",
+  "tracking_mode": "bodyweight_reps",
+  "instructions": [
+   "Apoie o alto das costas na bola, com o quadril livre e os pés no chão na largura do quadril ou mais.",
+   "Eleve o quadril usando glúteos e posteriores até formar uma ponte.",
+   "Pare um instante no alto.",
+   "Desça com controle até a posição inicial."
+  ],
+  "mistakes": [
+   "Apoiar o pescoço na bola em vez das costas.",
+   "Arquear a lombar no alto."
+  ]
+ },
+ "Band_Good_Morning": {
+  "name_pt": "Good morning com elástico",
+  "aliases": "bom dia faixa posterior de coxa",
+  "instructions": [
+   "Pise em uma ponta do elástico com os pés pouco afastados e passe a outra atrás do pescoço.",
+   "Mantenha as pernas estendidas, sem travar os joelhos.",
+   "Incline o tronco pelo quadril sem arredondar as costas.",
+   "Estenda o quadril até ficar quase na vertical."
+  ],
+  "mistakes": [
+   "Curvar a coluna na descida.",
+   "Puxar o elástico com o pescoço projetado à frente."
+  ]
+ },
+ "Band_Good_Morning_Pull_Through": {
+  "name_pt": "Good morning com elástico preso em poste",
+  "aliases": "bom dia faixa puxada de quadril",
+  "instructions": [
+   "Prenda o elástico em um poste, afaste-se e passe a outra ponta em volta do pescoço, segurando com as mãos.",
+   "Leve o quadril bem para trás e incline o tronco até cerca de 90°, costas retas.",
+   "Mantenha os joelhos só um pouco dobrados.",
+   "Empurre o quadril à frente até voltar a ficar em pé."
+  ],
+  "mistakes": [
+   "Dobrar muito os joelhos e agachar.",
+   "Deixar o elástico puxar o corpo e perder o equilíbrio."
+  ]
+ },
+ "Clean": {
+  "name_pt": "Clean completo com barra",
+  "aliases": "arremesso primeira fase levantamento olimpico",
+  "instructions": [
+   "Com a barra junto às canelas, pegada por fora das pernas, baixe o quadril, peito alto e costas retas.",
+   "Empurre pelos calcanhares até a barra passar dos joelhos, com os braços estendidos.",
+   "No meio das coxas, estenda quadril, joelhos e tornozelos com velocidade, como em um salto.",
+   "Entre embaixo da barra, receba-a nos ombros com os cotovelos à frente e levante do agachamento."
+  ],
+  "mistakes": [
+   "Puxar com os braços antes de estender o quadril.",
+   "Receber a barra com os cotovelos baixos."
+  ]
+ },
+ "Clean_Deadlift": {
+  "name_pt": "Levantamento terra com técnica de clean",
+  "aliases": "clean deadlift primeira puxada olimpico",
+  "instructions": [
+   "Posicione os pés sob o quadril, levemente abertos, e segure a barra na largura dos ombros com as palmas para o corpo.",
+   "Agache até a barra com a coluna firme, ombros à frente dela.",
+   "Empurre o chão mantendo o ângulo das costas e abra os joelhos para a barra passar.",
+   "Depois dos joelhos, leve o quadril até a barra e estenda tudo."
+  ],
+  "mistakes": [
+   "Deixar o quadril subir mais rápido que os ombros.",
+   "Afastar a barra das pernas."
+  ]
+ },
+ "Good_Morning": {
+  "name_pt": "Good morning com barra",
+  "aliases": "bom dia posterior lombar agachamento",
+  "instructions": [
+   "Apoie a barra atrás dos ombros como no agachamento, junte as escápulas e saia do suporte.",
+   "Com os joelhos levemente dobrados, leve o quadril para trás e incline o tronco até quase paralelo.",
+   "Mantenha as costas firmes e o pescoço alinhado.",
+   "Estenda o quadril com glúteos e posteriores até ficar em pé."
+  ],
+  "mistakes": [
+   "Arredondar a coluna.",
+   "Começar com carga alta antes de aprender o movimento de quadril."
+  ]
+ },
+ "Good_Morning_off_Pins": {
+  "name_pt": "Good morning saindo dos pinos",
+  "aliases": "bom dia partindo de baixo gaiola",
+  "instructions": [
+   "Ajuste a barra nos pinos na altura do abdômen e entre embaixo com o tronco quase paralelo ao chão.",
+   "Apoie a barra atrás dos ombros, joelhos pouco dobrados e costas firmes.",
+   "Estenda o quadril até ficar em pé com o peso.",
+   "Desça devagar até a barra repousar nos pinos."
+  ],
+  "mistakes": [
+   "Arrancar a barra com as costas relaxadas.",
+   "Largar o peso sobre os pinos na descida."
+  ]
+ },
+ "Hang_Snatch": {
+  "name_pt": "Arranco partindo do quadril",
+  "aliases": "arranco suspenso hang levantamento olimpico snatch",
+  "tracking_mode": "weight_reps",
+  "instructions": [
+   "Segure a barra com pegada aberta na altura do quadril, pés sob o quadril e tronco um pouco inclinado.",
+   "Estenda pernas e quadril com força e encolha os ombros.",
+   "Puxe-se para baixo da barra e receba-a acima da cabeça com os braços estendidos.",
+   "Levante com o peso no alto e devolva ao chão com controle."
+  ],
+  "mistakes": [
+   "Puxar a barra longe do corpo.",
+   "Receber o peso com os cotovelos dobrados."
+  ]
+ },
+ "Hang_Snatch_-_Below_Knees": {
+  "name_pt": "Arranco partindo de baixo dos joelhos",
+  "aliases": "arranco suspenso abaixo do joelho olimpico snatch",
+  "tracking_mode": "weight_reps",
+  "instructions": [
+   "Com pegada aberta, deixe a barra suspensa logo abaixo dos joelhos, coluna firme e tronco inclinado.",
+   "Suba com pernas e quadril até a extensão total e encolha os ombros.",
+   "Entre rápido embaixo da barra e receba-a acima da cabeça, o mais baixo que puder.",
+   "Fique em pé com o peso no alto e devolva ao chão com controle."
+  ],
+  "mistakes": [
+   "Arredondar as costas na posição abaixo dos joelhos.",
+   "Acelerar demais logo no início e perder a extensão."
+  ]
+ },
+ "Hanging_Bar_Good_Morning": {
+  "name_pt": "Good morning com barra suspensa por correntes",
+  "aliases": "bom dia em correntes forca lombar",
+  "tracking_mode": "weight_reps",
+  "instructions": [
+   "Pendure a barra por correntes ou fitas na altura do abdômen e entre embaixo dela, tronco quase paralelo.",
+   "Apoie-a atrás dos ombros, com joelhos pouco dobrados e costas firmes.",
+   "Estenda o quadril até ficar em pé.",
+   "Desça devagar até as correntes voltarem a sustentar o peso."
+  ],
+  "mistakes": [
+   "Começar sem tensionar as costas com a barra parada.",
+   "Deixar a barra balançar nas correntes."
+  ]
+ },
+ "Muscle_Snatch": {
+  "name_pt": "Arranco sem reagachar",
+  "aliases": "muscle snatch arranco de forca tecnica",
+  "instructions": [
+   "Segure a barra no meio das coxas com pegada aberta, pés sob o quadril, peito alto e quadril um pouco baixo.",
+   "Empurre pelos calcanhares e estenda quadril, joelhos e tornozelos o mais rápido possível.",
+   "Mantenha a barra junto ao corpo.",
+   "Continue levando-a até acima da cabeça sem dobrar os joelhos de novo."
+  ],
+  "mistakes": [
+   "Reagachar para receber a barra.",
+   "Terminar empurrando devagar por excesso de carga."
+  ]
+ },
+ "Power_Clean": {
+  "name_pt": "Power clean com barra",
+  "aliases": "arremesso de forca potencia quadril",
+  "instructions": [
+   "Pés pouco além dos ombros, barra sobre a parte da frente deles; agache e segure por fora dos joelhos.",
+   "Com as costas retas e o peito alto, inspire e tire a barra do chão estendendo quadril e joelhos.",
+   "Ao passar das coxas, estenda o corpo de forma explosiva e encolha os ombros.",
+   "Receba a barra nos ombros em um agachamento parcial, soltando o ar, e fique em pé."
+  ],
+  "mistakes": [
+   "Dobrar os braços na saída do chão.",
+   "Abrir as pernas demais na recepção."
+  ]
+ },
+ "Power_Clean_from_Blocks": {
+  "name_pt": "Power clean partindo de blocos",
+  "aliases": "arremesso nos calcos potencia segunda puxada",
+  "instructions": [
+   "Apoie a barra em blocos na altura desejada e segure por fora das pernas, peito alto e costas retas.",
+   "Empurre pelos calcanhares mantendo os braços estendidos.",
+   "No meio das coxas, estenda quadril, joelhos e tornozelos como em um salto.",
+   "Receba a barra nos ombros em agachamento parcial, fique em pé e devolva aos blocos."
+  ],
+  "mistakes": [
+   "Puxar com os braços para acelerar.",
+   "Deixar os blocos desnivelados."
+  ]
+ },
+ "Power_Snatch": {
+  "name_pt": "Arranco de potência com barra",
+  "aliases": "arranco de forca olimpico snatch",
+  "instructions": [
+   "Com a barra junto às canelas e pegada aberta, baixe o quadril, peito alto e ombros um pouco à frente.",
+   "Empurre o chão mantendo o ângulo das costas até passar dos joelhos.",
+   "Estenda quadril, joelhos e tornozelos com velocidade e encolha os ombros.",
+   "Entre embaixo e receba a barra acima da cabeça em agachamento parcial; depois fique em pé."
+  ],
+  "mistakes": [
+   "Fazer um desenvolvimento para terminar de erguer a barra.",
+   "Levantar o quadril antes dos ombros."
+  ]
+ },
+ "Reverse_Band_Sumo_Deadlift": {
+  "name_pt": "Levantamento terra sumô com elásticos presos no alto",
+  "aliases": "sumo assistido faixa invertida gaiola",
+  "instructions": [
+   "Prenda os elásticos no alto da gaiola e na barra, apoiada no chão.",
+   "Afaste os pés quase até as anilhas e segure por dentro das pernas, com os braços sob os ombros.",
+   "Inspire, baixe o quadril e empurre o chão abrindo os pés, com o peito alto.",
+   "Depois dos joelhos, leve o quadril à barra, junte as escápulas e devolva com controle."
+  ],
+  "mistakes": [
+   "Deixar os joelhos fecharem para dentro.",
+   "Prender os elásticos em alturas diferentes."
+  ]
+ },
+ "Romanian_Deadlift_from_Deficit": {
+  "name_pt": "Levantamento terra romeno em déficit",
+  "aliases": "rdl sobre plataforma posterior alongamento",
+  "instructions": [
+   "Fique em pé sobre uma plataforma, segurando a barra à frente com os braços estendidos.",
+   "Dobre levemente os joelhos e leve o quadril o máximo para trás.",
+   "Desça até onde sua flexibilidade permitir, com a barra encostada nas pernas e as costas firmes.",
+   "Estenda o quadril até voltar."
+  ],
+  "mistakes": [
+   "Arredondar as costas para descer mais.",
+   "Dobrar os joelhos e transformar em agachamento."
+  ]
+ },
+ "Snatch_Deadlift": {
+  "name_pt": "Levantamento terra com pegada de arranco",
+  "aliases": "terra pegada aberta arranco olimpico snatch",
+  "instructions": [
+   "Pés sob o quadril, levemente abertos, e barra segura com pegada bem larga.",
+   "Agache até ela com a coluna firme e a cabeça à frente.",
+   "Empurre pelos calcanhares mantendo o ângulo das costas até passar dos joelhos.",
+   "Leve o quadril à barra, incline um pouco para trás e devolva ao chão pelo mesmo caminho."
+  ],
+  "mistakes": [
+   "Arredondar a lombar pela posição mais baixa da pegada larga.",
+   "Soltar a pegada sem usar magnésio ou fitas em cargas altas."
+  ]
+ },
+ "Snatch_Pull": {
+  "name_pt": "Puxada de arranco com barra",
+  "aliases": "snatch puxada de arranco potencia",
+  "instructions": [
+   "Com a barra junto às canelas e pegada aberta, firme o tronco, ombros sobre a barra e braços longos.",
+   "Empurre o chão com o pé inteiro, com a barra junto ao corpo, até passar dos joelhos.",
+   "No meio das coxas, estenda quadril, joelhos e tornozelos como em um salto.",
+   "Termine ereto, encolha os ombros e devolva a barra com controle."
+  ],
+  "mistakes": [
+   "Dobrar os cotovelos cedo.",
+   "Jogar o tronco muito para trás no fim da puxada."
+  ]
+ },
+ "Split_Snatch": {
+  "name_pt": "Arranco com recepção em afundo",
+  "aliases": "split snatch arranco tesoura olimpico",
+  "instructions": [
+   "Com a barra no chão e pegada aberta, baixe o quadril com o peito alto e os ombros um pouco à frente.",
+   "Puxe até os joelhos e acelere estendendo quadril, joelhos e tornozelos.",
+   "Separe os pés, um à frente e outro atrás, e receba a barra acima da cabeça com os braços travados.",
+   "Recupere juntando os pés e devolva a barra com controle."
+  ],
+  "mistakes": [
+   "Colocar os pés na mesma linha e perder o equilíbrio.",
+   "Receber a barra à frente da cabeça com cotovelos dobrados."
+  ]
+ },
+ "Sumo_Deadlift": {
+  "name_pt": "Levantamento terra sumô",
+  "aliases": "terra pernas abertas posterior gluteo adutor",
+  "instructions": [
+   "Afaste os pés quase até as anilhas, com a barra sobre o meio deles.",
+   "Segure por dentro das pernas, braços sob os ombros, baixe o quadril e mantenha o peito alto.",
+   "Inspire e empurre o chão como se quisesse abri-lo com os pés.",
+   "Depois dos joelhos, leve o quadril à barra juntando as escápulas e devolva ao chão."
+  ],
+  "mistakes": [
+   "Deixar os joelhos caírem para dentro.",
+   "Subir o quadril primeiro e puxar com a lombar."
+  ]
+ },
+ "Sumo_Deadlift_with_Bands": {
+  "name_pt": "Levantamento terra sumô com elásticos",
+  "aliases": "sumo faixa elastica forca",
+  "instructions": [
+   "Passe os elásticos pela barra e prenda-os sob a parte de trás dos pés.",
+   "Com os pés bem afastados, segure por dentro das pernas com os braços sob os ombros.",
+   "Inspire, baixe o quadril e empurre o chão com o peito alto.",
+   "Trave levando o quadril à frente e desça controlando a tensão."
+  ],
+  "mistakes": [
+   "Deixar o elástico escapar de baixo do pé.",
+   "Perder a trava no alto quando a tensão aumenta."
+  ]
+ },
+ "Sumo_Deadlift_with_Chains": {
+  "name_pt": "Levantamento terra sumô com correntes",
+  "aliases": "sumo correntes resistencia variavel",
+  "instructions": [
+   "Prenda as correntes nas pontas ou sobre a barra, com as sobras longe das anilhas.",
+   "Afaste bem os pés e segure a barra por dentro das pernas.",
+   "Inspire, baixe o quadril e suba empurrando o chão, com o peito alto.",
+   "Leve o quadril à barra para travar e desça controlando as correntes."
+  ],
+  "mistakes": [
+   "Pousar as anilhas sobre as correntes na descida.",
+   "Relaxar na saída e não conseguir travar o peso maior no alto."
+  ]
+ },
+ "Wide_Stance_Stiff_Legs": {
+  "name_pt": "Stiff com pés afastados",
+  "aliases": "stiff base larga posterior adutor",
+  "instructions": [
+   "Com a barra no chão, afaste bem os pés, leve o quadril para trás e segure-a com as pernas quase estendidas.",
+   "Mantenha costas retas, cabeça e peito erguidos.",
+   "Empurre o quadril à frente até ficar ereto, com os braços soltos.",
+   "Desça devagar; não é preciso encostar no chão entre as repetições."
+  ],
+  "mistakes": [
+   "Arredondar as costas para alcançar a barra.",
+   "Puxar o peso com os braços."
+  ]
+ },
+ "Floor_Glute-Ham_Raise": {
+  "name_pt": "Flexão nórdica de joelhos",
+  "aliases": "nordic curl posterior glute ham parceiro",
+  "instructions": [
+   "Ajoelhe com o tronco ereto e os pés presos ou segurados por um parceiro.",
+   "Deixe o corpo cair à frente estendendo só os joelhos, sem dobrar o quadril.",
+   "Aproxime as mãos do chão para amortecer.",
+   "Dê um leve empurrão com os braços e volte puxando com os posteriores."
+  ],
+  "mistakes": [
+   "Dobrar o quadril para facilitar.",
+   "Despencar sem frear com os posteriores."
+  ]
+ },
+ "Knee_Tuck_Jump": {
+  "name_pt": "Salto levando os joelhos ao peito",
+  "aliases": "tuck jump pliometria",
+  "instructions": [
+   "Em pé, joelhos levemente dobrados, mãos à frente do peito com as palmas para baixo.",
+   "Faça um agachamento curto e rápido e salte com força.",
+   "Puxe os joelhos em direção ao peito, buscando tocar as palmas.",
+   "Estenda as pernas para aterrissar e amorteça dobrando os joelhos."
+  ],
+  "mistakes": [
+   "Aterrissar com as pernas duras.",
+   "Curvar o tronco para baixo em vez de subir os joelhos."
+  ]
+ },
+ "Linear_3-Part_Start_Technique": {
+  "name_pt": "Largada de corrida em três apoios",
+  "aliases": "arrancada tiro aceleracao tecnica",
+  "instructions": [
+   "Junte os pés na linha e posicione o esquerdo com a ponta ao lado do tornozelo direito, este 10 a 15 cm atrás.",
+   "Apoie a mão direita na linha, aproxime o nariz do joelho esquerdo e jogue o peso nessa perna.",
+   "Deixe a cabeça abaixo do quadril e leve o braço esquerdo para trás.",
+   "Dispare empurrando o chão e mantenha o corpo inclinado nos primeiros passos."
+  ],
+  "mistakes": [
+   "Levantar o tronco logo na saída.",
+   "Dar o primeiro passo longo demais à frente do corpo."
+  ]
+ }
+}

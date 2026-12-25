@@ -1,0 +1,562 @@
+{
+ "Standing_Elevated_Quad_Stretch": {
+  "name_pt": "Alongamento de quadríceps em pé com o pé no banco",
+  "aliases": "coxa frente pe apoiado atras step flexor",
+  "instructions": [
+   "Fique de costas para um banco ou step, a cerca de 70 cm de distância.",
+   "Apoie o peito ou a ponta de um pé sobre ele, atrás de você.",
+   "Mantenha o joelho de apoio levemente dobrado, sem passar da ponta do pé, e encaixe o quadril.",
+   "Segure até sentir a frente da coxa alongar e troque de perna."
+  ],
+  "mistakes": [
+   "Arquear a lombar em vez de encaixar o quadril.",
+   "Ficar tão longe do banco que o equilíbrio se perde."
+  ]
+ },
+ "Standing_Gastrocnemius_Calf_Stretch": {
+  "name_pt": "Alongamento de panturrilha com o calcanhar no degrau",
+  "aliases": "gastrocnemio puxar ponta do pe perna estendida step",
+  "instructions": [
+   "Apoie o calcanhar direito em um degrau, com a perna estendida.",
+   "Com o joelho esquerdo um pouco dobrado e as costas retas, incline-se e segure a ponta do pé direito.",
+   "Sustente o peso na perna esquerda, com a mão apoiada na coxa.",
+   "Puxe os dedos em direção ao joelho, segure e troque de perna."
+  ],
+  "mistakes": [
+   "Arredondar as costas para alcançar o pé.",
+   "Dobrar o joelho da perna apoiada no degrau."
+  ]
+ },
+ "Standing_Hamstring_and_Calf_Stretch": {
+  "name_pt": "Alongamento de posterior e panturrilha em pé com faixa",
+  "aliases": "isquiotibiais cinto pe a frente",
+  "instructions": [
+   "Passe uma faixa em um pé e coloque-o à frente.",
+   "Dobre a perna de trás e mantenha a da frente estendida.",
+   "Tire os dedos da frente do chão e incline o tronco, puxando a faixa sobre o peito do pé.",
+   "Segure por 10 a 20 segundos e repita com o outro pé."
+  ],
+  "mistakes": [
+   "Curvar as costas em vez de inclinar a partir do quadril.",
+   "Travar o joelho com força para trás."
+  ]
+ },
+ "Torso_Rotation": {
+  "name_pt": "Rotação de tronco em pé com bola suíça",
+  "aliases": "giro de cintura bola de pilates obliquo aquecimento",
+  "instructions": [
+   "Fique em pé segurando a bola suíça com as duas mãos, com os braços estendidos à frente.",
+   "Gire o tronco para um lado, acompanhando a bola com os olhos.",
+   "Volte e gire para o lado oposto, em ritmo contínuo.",
+   "Faça de 10 a 20 repetições."
+  ],
+  "mistakes": [
+   "Girar os joelhos junto e perder a base.",
+   "Balançar a bola com impulso até o fim da amplitude."
+  ]
+ },
+ "Band_Hip_Adductions": {
+  "name_pt": "Adução de quadril em pé com elástico",
+  "aliases": "adutor parte interna da coxa miniband poste",
+  "instructions": [
+   "Prenda o elástico baixo em um poste e passe-o no tornozelo da perna mais próxima dele.",
+   "Fique ereto, segure no poste se precisar e comece com essa perna aberta para o lado.",
+   "Sem dobrar o joelho, puxe a perna para dentro, cruzando à frente da perna de apoio.",
+   "Volte devagar à abertura, complete as repetições e troque de lado."
+  ],
+  "mistakes": [
+   "Inclinar o tronco para ganhar força no puxão.",
+   "Deixar o elástico abrir a perna de volta sem controle."
+  ]
+ },
+ "Hip_Flexion_with_Band": {
+  "name_pt": "Elevação de joelho com elástico",
+  "aliases": "flexao de quadril psoas tornozelo elastico",
+  "instructions": [
+   "Prenda o elástico baixo em um poste e a outra ponta no tornozelo.",
+   "Fique de costas para o ponto de fixação, com o peito e a cabeça erguidos.",
+   "Eleve o joelho até 90 graus e pause.",
+   "Volte o pé ao chão com controle e, após as repetições, troque de perna."
+  ],
+  "mistakes": [
+   "Inclinar o tronco para trás ao subir o joelho.",
+   "Deixar o elástico puxar a perna de volta de uma vez."
+  ]
+ },
+ "Squats_-_With_Bands": {
+  "name_pt": "Agachamento com elástico nos ombros",
+  "aliases": "agachamento com faixa elastica pes no elastico",
+  "instructions": [
+   "Pise no meio do elástico com os pés na largura dos ombros, segurando uma ponta em cada mão.",
+   "Leve as mãos à altura do rosto, com as palmas para frente e os dois lados do mesmo comprimento.",
+   "Agache até as coxas ficarem paralelas ao chão, puxando o ar na descida.",
+   "Empurre pelos calcanhares para subir, soltando o ar."
+  ],
+  "mistakes": [
+   "Pisar fora do centro e deixar um lado mais tenso que o outro.",
+   "Deixar o elástico puxar o tronco para frente."
+  ]
+ },
+ "Barbell_Full_Squat": {
+  "name_pt": "Agachamento completo com barra",
+  "aliases": "agachamento profundo barra nas costas full squat",
+  "instructions": [
+   "Apoie a barra sobre o trapézio, abaixo do pescoço, tire-a do suporte e dê um passo para trás.",
+   "Posicione os pés na largura dos ombros, com as pontas um pouco para fora.",
+   "Puxe o ar e desça sentando o quadril, com as costas retas, até o posterior encostar na panturrilha.",
+   "Empurre o chão pelo meio do pé e pelos calcanhares, soltando o ar, até estender joelhos e quadril."
+  ],
+  "mistakes": [
+   "Deixar a lombar arredondar no fundo do agachamento.",
+   "Subir o quadril antes do peito e transformar o movimento em bom dia."
+  ]
+ },
+ "Barbell_Hack_Squat": {
+  "name_pt": "Agachamento hack com a barra atrás das pernas",
+  "aliases": "hack com barra livre quadriceps barra atras",
+  "instructions": [
+   "Em pé, segure a barra atrás do corpo, com os braços estendidos, pés e mãos na largura dos ombros.",
+   "Com a cabeça erguida e as costas retas, agache até as coxas ficarem paralelas ao chão.",
+   "Suba empurrando principalmente pelos calcanhares, contraindo as coxas e soltando o ar."
+  ],
+  "mistakes": [
+   "Curvar o tronco à frente para a barra passar pelas pernas.",
+   "Tirar os calcanhares do chão na descida."
+  ]
+ },
+ "Barbell_Lunge": {
+  "name_pt": "Afundo à frente com barra",
+  "aliases": "avanco com barra passada quadriceps gluteo",
+  "instructions": [
+   "Apoie a barra sobre os ombros, tire-a do suporte e afaste-se com segurança.",
+   "Dê um passo à frente e desça o quadril, com o tronco ereto, puxando o ar.",
+   "Mantenha o joelho da frente alinhado sobre o pé.",
+   "Empurre pelo calcanhar para voltar, faça as repetições e troque de perna."
+  ],
+  "mistakes": [
+   "Deixar o joelho da frente avançar muito além da ponta do pé.",
+   "Inclinar o tronco e perder o equilíbrio com a barra."
+  ]
+ },
+ "Barbell_Side_Split_Squat": {
+  "name_pt": "Agachamento lateral com barra e pés bem afastados",
+  "aliases": "afundo lateral barra adutor cossaco",
+  "instructions": [
+   "Com a barra sobre os ombros, afaste bem os pés e gire para fora o pé da perna que vai trabalhar.",
+   "Desça em direção a esse lado, dobrando joelho e quadril, com a outra perna quase estendida.",
+   "Puxe o ar na descida e volte ao centro soltando o ar.",
+   "Complete as repetições e troque de lado."
+  ],
+  "mistakes": [
+   "Deixar o joelho dobrado apontar para uma direção diferente do pé.",
+   "Tirar o calcanhar do chão ou curvar o tronco."
+  ]
+ },
+ "Barbell_Squat_To_A_Bench": {
+  "name_pt": "Agachamento com barra até tocar o banco",
+  "aliases": "agachamento no banco box squat aprender profundidade",
+  "instructions": [
+   "Coloque um banco atrás de você, apoie a barra nos ombros e tire-a do suporte.",
+   "Afaste os pés na largura dos ombros, com as pontas um pouco para fora.",
+   "Desça levando o quadril para trás, com a cabeça erguida, até apenas encostar no banco.",
+   "Suba empurrando pelos calcanhares e soltando o ar."
+  ],
+  "mistakes": [
+   "Sentar e soltar o peso no banco, perdendo a tensão.",
+   "Olhar para baixo para procurar o banco."
+  ]
+ },
+ "Barbell_Step_Ups": {
+  "name_pt": "Subida no banco com barra nas costas",
+  "aliases": "step up com barra gluteo quadriceps caixote",
+  "instructions": [
+   "Fique de frente para uma plataforma firme, com a barra apoiada sobre os ombros.",
+   "Apoie o pé direito inteiro nela e suba empurrando pelo calcanhar, soltando o ar.",
+   "Junte o pé esquerdo no alto.",
+   "Desça com o esquerdo primeiro, puxando o ar, e repita antes de trocar de perna."
+  ],
+  "mistakes": [
+   "Tomar impulso com a perna que está no chão.",
+   "Usar um apoio alto demais ou instável para a carga."
+  ]
+ },
+ "Barbell_Walking_Lunge": {
+  "name_pt": "Passada caminhando com barra",
+  "aliases": "avanco andando barra walking lunge gluteo",
+  "instructions": [
+   "Em pé, com os pés na largura dos ombros, apoie a barra no alto das costas.",
+   "Dê um passo à frente e desça até o joelho de trás quase tocar o chão, com o tronco ereto.",
+   "Empurre pelo calcanhar da frente para subir.",
+   "Traga a perna de trás para o próximo passo, alternando os lados."
+  ],
+  "mistakes": [
+   "Dar passos curtos que jogam o joelho muito à frente.",
+   "Caminhar em linha única e perder o equilíbrio."
+  ]
+ },
+ "Box_Squat": {
+  "name_pt": "Agachamento no caixote com barra",
+  "aliases": "box squat powerlifting sentar no caixote",
+  "instructions": [
+   "Dentro da gaiola, ajuste um caixote na altura em que as coxas fiquem paralelas e apoie a barra nas costas.",
+   "Junte as escápulas, firme o tronco e afaste os pés.",
+   "Leve o quadril para trás e empurre os joelhos para fora até sentar, com as canelas quase verticais.",
+   "Pause sem relaxar o tronco e suba empurrando pelos calcanhares."
+  ],
+  "mistakes": [
+   "Quicar no caixote para sair de baixo.",
+   "Desabar sobre o caixote e perder a tensão da coluna."
+  ]
+ },
+ "Box_Squat_with_Bands": {
+  "name_pt": "Agachamento no caixote com barra e elásticos",
+  "aliases": "box squat elastico resistencia powerlifting",
+  "instructions": [
+   "Prenda elásticos nas pontas da barra e na base da gaiola ou em halteres pesados, com tensão igual.",
+   "Coloque o caixote atrás, apoie a barra nas costas e dê um passo para trás.",
+   "Leve o quadril para trás e sente no caixote com controle, mantendo o tronco firme.",
+   "Pause e suba com velocidade, empurrando os joelhos para fora. Guarde a barra com cuidado."
+  ],
+  "mistakes": [
+   "Prender os elásticos com tensões diferentes em cada lado.",
+   "Deixar o elástico puxar a descida sem frear."
+  ]
+ },
+ "Box_Squat_with_Chains": {
+  "name_pt": "Agachamento no caixote com barra e correntes",
+  "aliases": "box squat corrente resistencia progressiva",
+  "instructions": [
+   "Prenda as correntes nas pontas da barra, com alguns elos ainda no chão quando estiver em pé.",
+   "Apoie a barra nas costas, com o caixote atrás, e firme tronco e escápulas.",
+   "Desça levando o quadril para trás até sentar, sem quicar.",
+   "Pause e suba empurrando pelos calcanhares, sentindo a carga crescer com as correntes."
+  ],
+  "mistakes": [
+   "Deixar as correntes desiguais e a barra puxando para um lado.",
+   "Quicar no caixote e perder o controle das correntes."
+  ]
+ },
+ "Clean_Pull": {
+  "name_pt": "Puxada de clean do chão",
+  "aliases": "clean pull levantamento olimpico segunda puxada",
+  "instructions": [
+   "Com a barra junto às canelas, segure logo por fora das pernas, peito erguido e ombros um pouco à frente dela.",
+   "Empurre o chão pelos calcanhares até passar dos joelhos, mantendo o ângulo das costas e os braços estendidos.",
+   "No meio das coxas, estenda quadril, joelhos e tornozelos de forma explosiva, como um salto.",
+   "Termine o corpo estendido e desça a barra com controle, sem puxar com os braços."
+  ],
+  "mistakes": [
+   "Dobrar os cotovelos antes de estender o quadril.",
+   "Deixar a barra se afastar das pernas."
+  ]
+ },
+ "Clean_from_Blocks": {
+  "name_pt": "Clean a partir dos blocos",
+  "aliases": "clean em apoios levantamento olimpico arremesso",
+  "instructions": [
+   "Apoie a barra em blocos, segure por fora das pernas, com o peito erguido e as costas retas.",
+   "Empurre pelos calcanhares e, na extensão, encolha os ombros com força.",
+   "Puxe o corpo para baixo da barra, girando os cotovelos para frente, e receba-a nos ombros.",
+   "Agache, suba com o tronco ereto e cotovelos altos e devolva a barra aos blocos."
+  ],
+  "mistakes": [
+   "Receber a barra com os cotovelos baixos e o peso nos punhos.",
+   "Puxar só com os braços, sem usar o quadril."
+  ]
+ },
+ "Elevated_Back_Lunge": {
+  "name_pt": "Afundo para trás sobre plataforma com barra",
+  "aliases": "avanco reverso com deficit gluteo step barra",
+  "instructions": [
+   "Apoie a barra no alto das costas, com o tronco firme, e suba com os dois pés em uma plataforma baixa.",
+   "Dê um passo para trás, descendo até o joelho encostar de leve no chão.",
+   "Pause e estenda quadril e joelho da frente para voltar à plataforma.",
+   "Alterne as pernas a cada repetição."
+  ],
+  "mistakes": [
+   "Bater o joelho no chão ao descer.",
+   "Usar uma plataforma alta antes de controlar o movimento."
+  ]
+ },
+ "Frankenstein_Squat": {
+  "name_pt": "Agachamento frontal sem as mãos (Frankenstein)",
+  "aliases": "frankenstein squat bracos estendidos tecnica clean",
+  "instructions": [
+   "Apoie a barra leve na frente dos ombros, projetando-os para criar uma prateleira.",
+   "Solte as mãos e estenda os braços à frente, com a barra encostada no pescoço.",
+   "Agache entre as pernas até o fundo, com o tronco ereto e os braços altos.",
+   "Suba empurrando o chão, sem deixar a barra rolar."
+  ],
+  "mistakes": [
+   "Deixar os braços caírem e a barra rolar para frente.",
+   "Começar com carga pesada antes de dominar o apoio."
+  ]
+ },
+ "Front_Barbell_Squat_To_A_Bench": {
+  "name_pt": "Agachamento frontal com barra até tocar o banco",
+  "aliases": "front squat no banco cotovelos altos bracos cruzados",
+  "instructions": [
+   "Com um banco atrás, apoie a barra na frente dos ombros, cruze os braços e mantenha os cotovelos altos.",
+   "Tire a barra do suporte e afaste os pés na largura dos ombros.",
+   "Desça com o tronco ereto até o glúteo tocar o banco, puxando o ar.",
+   "Suba empurrando o chão, sem soltar o peso no banco."
+  ],
+  "mistakes": [
+   "Baixar os cotovelos e deixar a barra escorregar.",
+   "Sentar e relaxar o corpo sobre o banco."
+  ]
+ },
+ "Front_Squat_Clean_Grip": {
+  "name_pt": "Agachamento frontal com pegada de clean",
+  "aliases": "front squat pegada olimpica barra na frente",
+  "instructions": [
+   "Apoie a barra na frente dos ombros, segurando-a apenas com os dedos e com os cotovelos altos.",
+   "Tire do suporte e posicione os pés na largura dos ombros, pontas um pouco para fora.",
+   "Agache entre as pernas até o fundo, empurrando os joelhos na linha dos pés.",
+   "Suba empurrando o chão e soltando o ar, sem deixar os cotovelos caírem."
+  ],
+  "mistakes": [
+   "Segurar a barra com a mão fechada e dobrar os punhos sob carga.",
+   "Deixar os cotovelos descerem e curvar o alto das costas."
+  ]
+ },
+ "Hang_Clean": {
+  "name_pt": "Clean suspenso na altura das coxas",
+  "aliases": "hang clean olimpico explosao barra pendurada",
+  "instructions": [
+   "Segure a barra pendurada no meio das coxas, com as mãos na largura dos ombros e o tronco um pouco inclinado.",
+   "Estenda quadril, joelhos e tornozelos de forma explosiva e encolha os ombros.",
+   "Puxe-se para baixo da barra e receba-a na frente dos ombros, com os cotovelos altos.",
+   "Fique em pé com o tronco ereto e devolva a barra às coxas."
+  ],
+  "mistakes": [
+   "Fazer uma rosca direta para levar a barra aos ombros.",
+   "Arredondar as costas na posição de partida."
+  ],
+  "tracking_mode": "weight_reps"
+ },
+ "Hang_Clean_-_Below_the_Knees": {
+  "name_pt": "Clean suspenso abaixo dos joelhos",
+  "aliases": "hang clean baixo olimpico",
+  "instructions": [
+   "Segure a barra pendurada logo abaixo dos joelhos, costas retas e ombros um pouco à frente.",
+   "Suba a barra junto às pernas e estenda o quadril com explosão, encolhendo os ombros.",
+   "Gire os cotovelos para frente enquanto agacha e receba a barra nos ombros.",
+   "Levante-se empurrando pelos calcanhares, com os cotovelos altos."
+  ],
+  "mistakes": [
+   "Acelerar antes de a barra passar dos joelhos.",
+   "Deixar a barra bater nos joelhos por não tirá-los do caminho."
+  ],
+  "tracking_mode": "weight_reps"
+ },
+ "Heaving_Snatch_Balance": {
+  "name_pt": "Equilíbrio de arranco com impulso",
+  "aliases": "snatch balance heaving educativo levantamento olimpico",
+  "instructions": [
+   "Com uma barra leve no alto das costas e pegada larga, afaste os pés na posição de agachamento.",
+   "Faça um pequeno impulso dobrando os joelhos e voltando rápido.",
+   "Empurre-se para baixo da barra, estendendo os braços acima da cabeça, até o agachamento completo.",
+   "Fique em pé com a barra sobre a cabeça."
+  ],
+  "mistakes": [
+   "Empurrar a barra para cima em vez de descer por baixo dela.",
+   "Receber a barra com os cotovelos dobrados."
+  ]
+ },
+ "Jefferson_Squats": {
+  "name_pt": "Agachamento Jefferson",
+  "aliases": "jefferson barra entre as pernas levantamento",
+  "instructions": [
+   "Fique com a barra no chão entre as pernas, uma mão à frente e outra atrás, palmas uma de frente para a outra.",
+   "Deixe as mãos à mesma distância do tronco e os pés na largura dos ombros, pontas um pouco para fora.",
+   "Levante-se e depois agache até as coxas ficarem paralelas, com as costas retas e puxando o ar.",
+   "Suba empurrando com os pés, sem puxar com os braços."
+  ],
+  "mistakes": [
+   "Puxar a barra com os braços em vez de usar as pernas.",
+   "Girar o quadril e torcer a coluna durante a subida."
+  ]
+ },
+ "Jerk_Dip_Squat": {
+  "name_pt": "Mergulho de arremesso com barra na frente",
+  "aliases": "jerk dip squat flexao curta joelhos forca",
+  "instructions": [
+   "Apoie a barra na frente dos ombros, com os pés abaixo do quadril e pontas levemente para fora.",
+   "Faça um meio agachamento curto, dobrando só os joelhos, com o tronco vertical.",
+   "Volte com força, empurrando o chão com os pés."
+  ],
+  "mistakes": [
+   "Levar o quadril para trás e inclinar o tronco.",
+   "Descer fundo demais, como num agachamento completo."
+  ]
+ },
+ "Narrow_Stance_Squats": {
+  "name_pt": "Agachamento com pés juntos e barra",
+  "aliases": "agachamento base fechada quadriceps barra",
+  "instructions": [
+   "Apoie a barra sobre o trapézio, tire do suporte e deixe os pés a uns 10 a 15 cm um do outro.",
+   "Desça dobrando os joelhos, com a cabeça erguida e as costas retas, puxando o ar.",
+   "Vá até as coxas passarem um pouco do paralelo, sem perder o apoio dos calcanhares.",
+   "Suba empurrando pelos calcanhares e soltando o ar."
+  ],
+  "mistakes": [
+   "Tirar os calcanhares do chão por falta de mobilidade.",
+   "Deixar os joelhos baterem para dentro."
+  ]
+ },
+ "Olympic_Squat": {
+  "name_pt": "Agachamento olímpico com barra alta",
+  "aliases": "high bar agachamento profundo levantamento olimpico",
+  "instructions": [
+   "Apoie a barra em cima do trapézio, peito alto, pés na largura do quadril e pontas para fora.",
+   "Desça deixando os joelhos avançarem na linha dos pés, com o tronco o mais vertical possível.",
+   "Vá até o posterior encostar na panturrilha.",
+   "Reverta o movimento e suba, mantendo o peso no meio do pé."
+  ],
+  "mistakes": [
+   "Jogar o quadril para trás e inclinar o tronco.",
+   "Levantar os calcanhares no fundo do movimento."
+  ]
+ },
+ "One_Leg_Barbell_Squat": {
+  "name_pt": "Agachamento búlgaro com barra",
+  "aliases": "afundo pe no banco uma perna barra quadriceps",
+  "instructions": [
+   "Com a barra no alto das costas, retirada de um suporte, fique a uns 70 cm à frente de um banco.",
+   "Apoie a ponta de um pé no banco atrás de você.",
+   "Puxe o ar e desça até a coxa da frente ficar paralela ao chão, com o peito à frente dela.",
+   "Suba contraindo o quadríceps, faça as repetições e troque de perna."
+  ],
+  "mistakes": [
+   "Empurrar com o pé de trás em vez de usar a perna da frente.",
+   "Ficar perto demais do banco e sobrecarregar o joelho."
+  ]
+ },
+ "One-Arm_Side_Deadlift": {
+  "name_pt": "Levantamento terra lateral com uma mão e barra",
+  "aliases": "terra mala suitcase deadlift barra ao lado obliquo",
+  "instructions": [
+   "Fique ao lado da barra, no meio dela.",
+   "Agache e segure o centro com uma mão, como quem pega uma maleta, com as costas retas.",
+   "Suba usando as pernas e soltando o ar, sem deixar o tronco pender para o lado.",
+   "Desça dobrando os joelhos e, após as repetições, troque de mão."
+  ],
+  "mistakes": [
+   "Inclinar o tronco para o lado da barra.",
+   "Segurar fora do centro e deixar uma ponta arrastar no chão."
+  ]
+ },
+ "Overhead_Squat": {
+  "name_pt": "Agachamento com a barra acima da cabeça",
+  "aliases": "overhead squat arranco mobilidade pegada larga",
+  "instructions": [
+   "Com pegada bem larga, leve a barra acima e um pouco atrás da cabeça, com os braços estendidos.",
+   "Afaste os pés além da largura dos ombros e junte as escápulas.",
+   "Puxe o ar e agache até as coxas ficarem paralelas, sem dobrar os cotovelos.",
+   "Suba empurrando com os pés e soltando o ar, com a barra sempre alinhada sobre os pés."
+  ],
+  "mistakes": [
+   "Deixar a barra ir à frente da linha da cabeça.",
+   "Carregar pesado antes de ter mobilidade de ombros e tornozelos."
+  ]
+ },
+ "Power_Jerk": {
+  "name_pt": "Arremesso com potência saindo dos ombros",
+  "aliases": "power jerk levantamento olimpico push jerk barra",
+  "instructions": [
+   "Apoie a barra na frente dos ombros, com os pés abaixo do quadril.",
+   "Dobre um pouco os joelhos, sem levar o quadril para trás, e reverta com explosão.",
+   "Tire a cabeça do caminho, afaste levemente os pés e receba a barra com os braços travados acima da cabeça.",
+   "Fique em pé com a barra estável antes de descê-la."
+  ],
+  "mistakes": [
+   "Empurrar a barra só com os braços, sem usar as pernas.",
+   "Receber a barra com os cotovelos dobrados e a lombar arqueada."
+  ]
+ },
+ "Power_Snatch_from_Blocks": {
+  "name_pt": "Arranco de potência a partir dos blocos",
+  "aliases": "power snatch blocos levantamento olimpico",
+  "instructions": [
+   "Com a barra nos blocos, faça pegada larga, baixe o quadril, erga o peito e deixe os ombros sobre a barra.",
+   "Tire a barra empurrando o chão e estenda quadril, joelhos e tornozelos com velocidade, junto ao corpo.",
+   "Encolha os ombros e puxe-se para baixo da barra, recebendo-a acima da cabeça antes do agachamento completo.",
+   "Fique em pé e devolva a barra aos blocos."
+  ],
+  "mistakes": [
+   "Deixar a barra girar longe do corpo.",
+   "Terminar a recepção apertando a barra com os cotovelos dobrados."
+  ]
+ },
+ "Reverse_Band_Box_Squat": {
+  "name_pt": "Agachamento no caixote com elásticos de ajuda",
+  "aliases": "box squat reverse band elastico no alto powerlifting",
+  "instructions": [
+   "Prenda elásticos no alto da gaiola, bem acima da barra, e a outra ponta nas laterais dela.",
+   "Com o caixote atrás, apoie a barra nas costas e firme o tronco.",
+   "Sente o quadril para trás até o caixote, sem quicar, e pause.",
+   "Suba empurrando pelos calcanhares, com o elástico ajudando na parte de baixo, e guarde a barra."
+  ],
+  "mistakes": [
+   "Prender os elásticos fora da linha da barra e fazê-la balançar.",
+   "Relaxar o tronco ao sentar contando com o elástico."
+  ]
+ },
+ "Reverse_Band_Power_Squat": {
+  "name_pt": "Agachamento com barra e elásticos de ajuda",
+  "aliases": "reverse band squat powerlifting elastico no alto",
+  "instructions": [
+   "Prenda elásticos no alto da gaiola e na barra e ajuste os pinos de segurança.",
+   "Apoie a barra baixa nas costas e afaste bem os pés.",
+   "Leve o quadril para trás, com o tronco inclinado o necessário, até passar um pouco do paralelo.",
+   "Suba empurrando os joelhos para fora, mantendo o tronco firme."
+  ],
+  "mistakes": [
+   "Não conferir os pinos de segurança antes de carregar.",
+   "Deixar os joelhos caírem para dentro na subida."
+  ]
+ },
+ "Snatch": {
+  "name_pt": "Arranco olímpico (snatch)",
+  "aliases": "arranco levantamento olimpico barra acima da cabeca",
+  "instructions": [
+   "Com os pés na largura dos ombros e a barra sobre o meio dos pés, faça pegada bem larga, com as costas retas.",
+   "Tire a barra do chão empurrando com as pernas, mantendo-a junto ao corpo.",
+   "No meio das coxas, estenda o corpo com explosão, encolha os ombros e puxe com os cotovelos altos.",
+   "Entre rápido embaixo da barra, receba-a agachado com os braços travados e levante-se."
+  ],
+  "mistakes": [
+   "Puxar com os braços cedo e afastar a barra do corpo.",
+   "Tentar com carga alta sem ter treinado a técnica com barra vazia."
+  ]
+ },
+ "Snatch_Balance": {
+  "name_pt": "Equilíbrio de arranco (snatch balance)",
+  "aliases": "educativo arranco recepcao levantamento olimpico",
+  "instructions": [
+   "Com a barra no alto das costas, pegada de arranco e pés na posição de puxada.",
+   "Faça um mergulho curto e rápido com os joelhos.",
+   "Entre com força embaixo da barra, movendo os pés para a posição de recepção e travando os braços.",
+   "Continue até o agachamento completo, levante-se e desça a barra com cuidado."
+  ],
+  "mistakes": [
+   "Inclinar o tronco à frente na recepção.",
+   "Mover os pés tarde e receber a barra desequilibrado."
+  ]
+ },
+ "Snatch_from_Blocks": {
+  "name_pt": "Arranco completo a partir dos blocos",
+  "aliases": "snatch em blocos agachamento completo olimpico",
+  "instructions": [
+   "Posicione a barra nos blocos, faça pegada larga, com peito erguido e cotovelos apontados para fora.",
+   "Empurre o chão e estenda quadril, joelhos e tornozelos o mais rápido possível, com a barra rente ao corpo.",
+   "Puxe-se para baixo dela e receba-a no agachamento mais baixo que conseguir, braços estendidos.",
+   "Levante-se com a cabeça e o peito altos e devolva a barra aos blocos."
+  ],
+  "mistakes": [
+   "Subir os ombros antes de o quadril estender.",
+   "Receber a barra à frente da cabeça e perdê-la."
+  ]
+ }
+}

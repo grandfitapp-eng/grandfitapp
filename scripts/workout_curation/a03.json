@@ -1,0 +1,562 @@
+{
+ "Close-Grip_Standing_Barbell_Curl": {
+  "name_pt": "Rosca direta fechada com barra",
+  "aliases": "rosca pegada estreita maos juntas biceps",
+  "instructions": [
+   "Em pé, segure a barra com as palmas para cima e as mãos a poucos centímetros uma da outra.",
+   "Mantenha os cotovelos junto ao tronco e a cabeça erguida.",
+   "Solte o ar e suba a barra em arco até os antebraços encostarem no bíceps, apertando um segundo.",
+   "Inspire e desça devagar."
+  ],
+  "mistakes": [
+   "Curvar as costas para trás para erguer a barra.",
+   "Deixar os cotovelos abrirem por causa da pegada estreita."
+  ]
+ },
+ "Drag_Curl": {
+  "name_pt": "Rosca arrastada com barra rente ao corpo",
+  "aliases": "drag curl cotovelos para tras biceps",
+  "instructions": [
+   "Em pé, segure a barra com as palmas para cima e os cotovelos junto ao tronco.",
+   "Solte o ar e suba a barra encostada no corpo, levando os cotovelos para trás.",
+   "Pare quando não conseguir subir mais sem levantar os ombros.",
+   "Desça devagar, mantendo a barra em contato com o tronco."
+  ],
+  "mistakes": [
+   "Afastar a barra do corpo e fazer uma rosca comum.",
+   "Encolher os ombros para ganhar altura."
+  ]
+ },
+ "EZ-Bar_Curl": {
+  "name_pt": "Rosca direta com barra W",
+  "aliases": "rosca barra ez pegada aberta biceps",
+  "instructions": [
+   "Em pé, segure a barra W na parte externa, com as palmas para cima e um pouco inclinadas para dentro.",
+   "Com os cotovelos junto ao tronco, solte o ar e suba a barra até a altura dos ombros.",
+   "Aperte o bíceps por um instante.",
+   "Inspire e desça devagar até estender os braços."
+  ],
+  "mistakes": [
+   "Balançar o quadril para lançar a barra.",
+   "Subir os cotovelos à frente no fim do movimento."
+  ]
+ },
+ "Lying_High_Bench_Barbell_Curl": {
+  "name_pt": "Rosca com barra deitado de bruços no banco alto",
+  "aliases": "rosca na ponta do banco peito apoiado biceps",
+  "instructions": [
+   "Deite de bruços no banco alto com o alto do peito na ponta e os braços pendurados, segurando a barra com as palmas para cima.",
+   "Mantenha os braços perpendiculares ao chão e os cotovelos fechados.",
+   "Solte o ar e flexione os cotovelos subindo a barra em arco, segurando um segundo no alto.",
+   "Inspire e desça devagar."
+  ],
+  "mistakes": [
+   "Puxar os cotovelos para trás como em uma remada.",
+   "Deixar o peito sair do banco para dar embalo."
+  ]
+ },
+ "Preacher_Curl": {
+  "name_pt": "Rosca Scott com barra W",
+  "aliases": "rosca no banco scott biceps barra ez",
+  "instructions": [
+   "Sente no banco Scott com o peito no apoio e os braços sobre a almofada, segurando a barra W com pegada fechada.",
+   "Comece com a barra perto dos ombros.",
+   "Inspire e desça devagar até quase estender os braços, alongando o bíceps.",
+   "Solte o ar e suba até contrair bem, sem tirar os braços do apoio."
+  ],
+  "mistakes": [
+   "Soltar o peso na descida e estender o cotovelo com tranco.",
+   "Levantar o quadril do banco para vencer a subida."
+  ]
+ },
+ "Reverse_Barbell_Curl": {
+  "name_pt": "Rosca inversa com barra",
+  "aliases": "rosca pronada palmas para baixo antebraco braquiorradial",
+  "instructions": [
+   "Em pé, segure a barra na largura dos ombros com as palmas voltadas para baixo.",
+   "Com os cotovelos junto ao tronco, solte o ar e suba a barra até a altura dos ombros.",
+   "Aperte por um segundo, mantendo os punhos firmes.",
+   "Inspire e desça devagar."
+  ],
+  "mistakes": [
+   "Deixar os punhos caírem sob o peso.",
+   "Abrir os cotovelos e jogar o tronco para trás."
+  ]
+ },
+ "Reverse_Barbell_Preacher_Curls": {
+  "name_pt": "Rosca Scott inversa com barra W",
+  "aliases": "rosca scott pronada antebraco braquial",
+  "instructions": [
+   "Apoie os braços no banco Scott e segure a barra W com as palmas para baixo, na largura dos ombros.",
+   "Comece com os braços estendidos.",
+   "Solte o ar e suba até a altura dos ombros, apertando um segundo.",
+   "Inspire e desça devagar até estender de novo."
+  ],
+  "mistakes": [
+   "Usar a carga da rosca comum e dobrar os punhos.",
+   "Descolar os braços da almofada na subida."
+  ]
+ },
+ "Seated_Close-Grip_Concentration_Barbell_Curl": {
+  "name_pt": "Rosca concentrada sentado com barra",
+  "aliases": "rosca apoiada nas coxas pegada fechada biceps",
+  "instructions": [
+   "Sente no banco com as pernas afastadas e apoie a parte de trás dos braços no lado interno das coxas.",
+   "Segure a barra com as palmas para cima e mãos mais juntas que os ombros, braços estendidos.",
+   "Solte o ar e suba a barra movendo só os antebraços.",
+   "Aperte um instante e desça devagar, inspirando."
+  ],
+  "mistakes": [
+   "Balançar o tronco para trás para ajudar.",
+   "Apoiar os cotovelos em cima dos joelhos, o que fica instável."
+  ]
+ },
+ "Spider_Curl": {
+  "name_pt": "Rosca spider com barra no banco Scott invertido",
+  "aliases": "spider curl peito apoiado biceps barra w",
+  "instructions": [
+   "Deixe a barra no assento do banco Scott e, do lado oposto, apoie o peito na almofada inclinada, com os pés firmes no chão.",
+   "Passe os braços por cima, apoiando-os na face reta da almofada, e segure a barra com as palmas para cima.",
+   "Solte o ar e flexione os cotovelos até contrair bem o bíceps.",
+   "Desça devagar até estender os braços."
+  ],
+  "mistakes": [
+   "Levar os cotovelos para trás ao subir.",
+   "Deixar o tronco deslizar do apoio para facilitar."
+  ]
+ },
+ "Wide-Grip_Standing_Barbell_Curl": {
+  "name_pt": "Rosca direta aberta com barra",
+  "aliases": "rosca pegada larga biceps cabeca curta",
+  "instructions": [
+   "Em pé, segure a barra com pegada mais larga que os ombros e as palmas para cima.",
+   "Mantenha os cotovelos junto ao tronco.",
+   "Solte o ar e suba a barra até a altura dos ombros, apertando um segundo.",
+   "Inspire e desça devagar."
+  ],
+  "mistakes": [
+   "Abrir tanto a pegada que os punhos doem e dobram.",
+   "Embalar o tronco para vencer o começo da subida."
+  ]
+ },
+ "Cable_Preacher_Curl": {
+  "name_pt": "Rosca Scott na polia baixa",
+  "aliases": "rosca banco scott cabo biceps",
+  "instructions": [
+   "Coloque o banco Scott a cerca de 60 cm da polia baixa e apoie bem os braços na almofada.",
+   "Segure a barra reta presa à polia e estenda os braços.",
+   "Solte o ar e puxe em direção aos ombros, apertando o bíceps por um segundo.",
+   "Volte devagar à posição inicial."
+  ],
+  "mistakes": [
+   "Deixar o cabo estender os cotovelos com tranco.",
+   "Posicionar o banco tão perto que o peso encosta no fim."
+  ]
+ },
+ "High_Cable_Curls": {
+  "name_pt": "Rosca nas polias altas com braços abertos",
+  "aliases": "rosca duplo biceps cabo crossover alto",
+  "instructions": [
+   "Fique entre as duas polias altas e segure uma alça em cada mão, palmas voltadas para você.",
+   "Deixe os braços paralelos ao chão.",
+   "Solte o ar e dobre os cotovelos até as mãos chegarem perto das orelhas, apertando um segundo.",
+   "Volte devagar sem baixar os braços."
+  ],
+  "mistakes": [
+   "Deixar os cotovelos caírem durante a puxada.",
+   "Colocar carga que arrasta os ombros para os lados."
+  ]
+ },
+ "Lying_Cable_Curl": {
+  "name_pt": "Rosca deitado na polia baixa",
+  "aliases": "rosca no chao cabo barra biceps",
+  "instructions": [
+   "Deite de costas em um colchonete diante da polia baixa, com os pés apoiados na estrutura e pernas estendidas.",
+   "Segure a barra com as palmas para cima na largura dos ombros, cotovelos junto ao corpo.",
+   "Solte o ar e suba a barra em direção ao peito, apertando no alto.",
+   "Volte devagar até quase estender os braços."
+  ],
+  "mistakes": [
+   "Tirar os cotovelos do lado do corpo.",
+   "Erguer a cabeça e o tronco do chão para ajudar."
+  ]
+ },
+ "Lying_Close-Grip_Bar_Curl_On_High_Pulley": {
+  "name_pt": "Rosca deitado no banco com polia alta",
+  "aliases": "rosca na testa cabo biceps deitado",
+  "instructions": [
+   "Coloque um banco sob a polia alta e deite com a cabeça na ponta voltada para o aparelho.",
+   "Segure a barra com as palmas para cima na largura dos ombros, braços estendidos acima dos ombros.",
+   "Solte o ar e dobre os cotovelos até a barra quase tocar o queixo, com os braços parados.",
+   "Aperte um segundo e estenda devagar."
+  ],
+  "mistakes": [
+   "Mover os braços junto e transformar em puxada.",
+   "Descer a barra depressa em direção ao rosto."
+  ]
+ },
+ "Overhead_Cable_Curl": {
+  "name_pt": "Rosca dupla nas polias em cruz",
+  "aliases": "rosca crossover bracos abertos duplo biceps polia",
+  "instructions": [
+   "Ajuste as duas polias pouco acima dos ombros, com o mesmo peso, e fique no centro.",
+   "Segure as alças com as palmas para cima e os braços estendidos, paralelos ao chão.",
+   "Solte o ar e flexione os cotovelos até os antebraços encostarem no bíceps.",
+   "Inspire e estenda devagar."
+  ],
+  "mistakes": [
+   "Ficar fora do centro e puxar um lado mais que o outro.",
+   "Baixar os cotovelos quando o peso aperta."
+  ]
+ },
+ "Reverse_Cable_Curl": {
+  "name_pt": "Rosca inversa na polia baixa",
+  "aliases": "rosca pronada cabo antebraco",
+  "instructions": [
+   "Em pé diante da polia baixa, segure a barra com as palmas para baixo na largura dos ombros.",
+   "Com os cotovelos junto ao tronco, solte o ar e suba até a altura dos ombros.",
+   "Aperte um segundo com os punhos firmes.",
+   "Inspire e desça devagar, sem deixar as placas baterem."
+  ],
+  "mistakes": [
+   "Flexionar os punhos para puxar a barra.",
+   "Recuar o tronco para vencer o peso."
+  ]
+ },
+ "Standing_Biceps_Cable_Curl": {
+  "name_pt": "Rosca direta na polia baixa",
+  "aliases": "rosca no cabo barra biceps em pe",
+  "instructions": [
+   "Em pé diante da polia baixa, segure a barra na largura dos ombros com as palmas para cima.",
+   "Mantenha os cotovelos junto ao tronco.",
+   "Solte o ar e suba a barra até a altura dos ombros, apertando o bíceps.",
+   "Inspire e volte devagar até estender os braços."
+  ],
+  "mistakes": [
+   "Afastar-se pouco da polia e perder a tensão no começo.",
+   "Trazer os cotovelos à frente para descansar no alto."
+  ]
+ },
+ "Standing_One-Arm_Cable_Curl": {
+  "name_pt": "Rosca unilateral na polia baixa",
+  "aliases": "rosca um braco cabo alca biceps",
+  "instructions": [
+   "Pegue a alça da polia baixa e afaste-se até o braço sustentar o peso, com a outra mão na cintura.",
+   "Deixe o braço vertical, cotovelo junto ao corpo e palma para a frente.",
+   "Solte o ar e suba a alça até o antebraço encostar no bíceps.",
+   "Aperte, desça devagar inspirando e depois troque de braço."
+  ],
+  "mistakes": [
+   "Girar o tronco em direção ao lado que puxa.",
+   "Deixar o cotovelo viajar para a frente."
+  ]
+ },
+ "Alternate_Incline_Dumbbell_Curl": {
+  "name_pt": "Rosca alternada no banco inclinado",
+  "aliases": "rosca halteres banco inclinado um braco de cada vez",
+  "instructions": [
+   "Sente no banco inclinado com um halter em cada mão e os braços estendidos ao lado.",
+   "Solte o ar e suba o halter direito, girando a palma para cima no caminho.",
+   "Aperte por um segundo na altura do ombro e desça inspirando.",
+   "Repita com o esquerdo e siga alternando."
+  ],
+  "mistakes": [
+   "Desencostar os ombros do banco para subir.",
+   "Começar o outro braço antes de o primeiro descer por completo."
+  ]
+ },
+ "Concentration_Curls": {
+  "name_pt": "Rosca concentrada com halter",
+  "aliases": "rosca sentado cotovelo na coxa unilateral",
+  "instructions": [
+   "Sente no banco com as pernas afastadas e apoie a parte de trás do braço na parte interna da coxa.",
+   "Deixe o braço estendido com o halter fora do chão, palma voltada para a frente.",
+   "Suba o halter em direção ao ombro sem balançar o tronco e pare um instante.",
+   "Desça com controle e depois troque o braço."
+  ],
+  "mistakes": [
+   "Levantar o braço da coxa durante a subida.",
+   "Inclinar o corpo para trás para terminar a repetição."
+  ]
+ },
+ "Cross_Body_Hammer_Curl": {
+  "name_pt": "Rosca martelo cruzada com halteres",
+  "aliases": "rosca cross body em direcao ao ombro oposto braquial",
+  "instructions": [
+   "Em pé, um halter em cada mão ao lado do corpo, com as palmas voltadas para dentro.",
+   "Sem girar o punho, solte o ar e suba o halter direito em direção ao ombro esquerdo.",
+   "Segure um segundo no alto e desça pelo mesmo caminho, inspirando.",
+   "Repita com o outro braço e alterne."
+  ],
+  "mistakes": [
+   "Girar o tronco junto com o braço.",
+   "Virar a palma para cima no meio do caminho."
+  ]
+ },
+ "Dumbbell_Prone_Incline_Curl": {
+  "name_pt": "Rosca com halteres de bruços no banco inclinado",
+  "aliases": "rosca peito apoiado spider halteres",
+  "instructions": [
+   "Deite de bruços no banco inclinado com os ombros perto do topo e os braços pendurados à frente.",
+   "Vire as palmas para a frente e mantenha os cotovelos junto ao corpo.",
+   "Solte o ar e flexione os cotovelos até o fim, com os braços parados.",
+   "Desça até estender totalmente."
+  ],
+  "mistakes": [
+   "Balançar os halteres como um pêndulo.",
+   "Puxar os cotovelos para trás na subida."
+  ]
+ },
+ "Flexor_Incline_Dumbbell_Curls": {
+  "name_pt": "Rosca inclinada com pegada deslocada no halter",
+  "aliases": "rosca banco inclinado mao na borda supinacao",
+  "instructions": [
+   "Segure cada halter com a mão encostada no lado de dentro, deixando mais peso para o lado do polegar ou do mínimo.",
+   "Sente no banco a 45°, cotovelos junto ao corpo e palmas para a frente, sem girar durante a série.",
+   "Suba os dois halteres juntos, com os punhos levemente para trás, até contrair o bíceps.",
+   "Desça devagar até estender os braços."
+  ],
+  "mistakes": [
+   "Dobrar os punhos em direção ao antebraço ao subir.",
+   "Girar as mãos durante a repetição."
+  ]
+ },
+ "Hammer_Curls": {
+  "name_pt": "Rosca martelo simultânea em pé",
+  "aliases": "rosca martelo halteres juntos braquiorradial",
+  "instructions": [
+   "Em pé, um halter em cada mão, palmas voltadas para o corpo e cotovelos junto ao tronco.",
+   "Solte o ar e suba os dois juntos até a altura dos ombros, sem girar os punhos.",
+   "Aperte por um instante.",
+   "Inspire e desça devagar."
+  ],
+  "mistakes": [
+   "Jogar o quadril à frente para embalar os dois pesos.",
+   "Deixar os cotovelos subirem e irem à frente."
+  ]
+ },
+ "Incline_Dumbbell_Curl": {
+  "name_pt": "Rosca simultânea no banco inclinado",
+  "aliases": "rosca halteres recostado biceps alongado",
+  "instructions": [
+   "Recoste no banco inclinado com um halter em cada mão, braços estendidos e palmas para a frente.",
+   "Solte o ar e suba os dois até a altura dos ombros, movendo só os antebraços.",
+   "Segure a contração por um segundo.",
+   "Inspire e desça devagar até estender os braços."
+  ],
+  "mistakes": [
+   "Projetar os ombros à frente no alto.",
+   "Deixar os cotovelos avançarem e perder o alongamento."
+  ]
+ },
+ "Incline_Hammer_Curls": {
+  "name_pt": "Rosca martelo no banco inclinado",
+  "aliases": "rosca neutra recostado halteres braquial",
+  "instructions": [
+   "Sente no banco inclinado com as costas bem apoiadas, pés juntos e halteres soltos ao lado, palmas uma para a outra.",
+   "Flexione os cotovelos mantendo os braços parados.",
+   "Pare um instante no alto.",
+   "Desça devagar até a posição inicial."
+  ],
+  "mistakes": [
+   "Descolar as costas do banco.",
+   "Encurtar a descida para não sentir o alongamento."
+  ]
+ },
+ "Incline_Inner_Biceps_Curl": {
+  "name_pt": "Rosca aberta no banco inclinado",
+  "aliases": "rosca para fora halteres banco inclinado cabeca curta",
+  "instructions": [
+   "Recoste no banco inclinado, braços soltos ao lado, com as palmas viradas para fora.",
+   "Solte o ar e suba os halteres para fora, com os antebraços alinhados aos ombros.",
+   "Pare quando os pesos chegarem à altura dos ombros, como em uma pose de duplo bíceps.",
+   "Desça pelo mesmo caminho, inspirando."
+  ],
+  "mistakes": [
+   "Puxar os halteres em direção ao peito e perder a abertura.",
+   "Forçar a rotação do ombro com carga alta."
+  ]
+ },
+ "Lying_Supine_Dumbbell_Curl": {
+  "name_pt": "Rosca deitado no banco reto com halteres",
+  "aliases": "rosca supino abaixo do banco biceps alongado",
+  "instructions": [
+   "Deite no banco reto, leve os halteres para os lados e baixe os braços quase estendidos em direção ao chão.",
+   "Trave os braços no ponto mais baixo confortável, com as palmas viradas para o corpo.",
+   "Solte o ar e flexione os cotovelos, girando as palmas para cima.",
+   "Aperte no alto e desça devagar."
+  ],
+  "mistakes": [
+   "Forçar o ombro além do ponto confortável ao baixar os braços.",
+   "Subir os braços junto com os antebraços."
+  ]
+ },
+ "One_Arm_Dumbbell_Preacher_Curl": {
+  "name_pt": "Rosca Scott unilateral com halter",
+  "aliases": "rosca banco scott um braco biceps",
+  "instructions": [
+   "Apoie o braço no banco Scott ou em um banco inclinado, com o halter perto do ombro.",
+   "Inspire e desça devagar até quase estender o braço.",
+   "Solte o ar e suba até a altura do ombro, deixando o mínimo um pouco mais alto que o polegar.",
+   "Aperte um segundo, complete a série e troque."
+  ],
+  "mistakes": [
+   "Girar o tronco para ajudar na subida.",
+   "Deixar o halter cair no fim da descida."
+  ]
+ },
+ "Preacher_Hammer_Dumbbell_Curl": {
+  "name_pt": "Rosca martelo no banco Scott",
+  "aliases": "rosca scott neutra halteres braquial",
+  "instructions": [
+   "Apoie os dois braços no banco Scott, com os halteres e as palmas voltadas uma para a outra.",
+   "Inspire e desça até quase estender os braços.",
+   "Solte o ar e suba até a altura dos ombros sem girar os punhos.",
+   "Aperte por um segundo e repita."
+  ],
+  "mistakes": [
+   "Tirar os cotovelos da almofada na subida.",
+   "Aproveitar o quique no fim da descida."
+  ]
+ },
+ "Seated_Dumbbell_Curl": {
+  "name_pt": "Rosca sentado com giro de punho",
+  "aliases": "rosca halteres no banco supinacao biceps",
+  "instructions": [
+   "Sente no banco reto com os halteres ao lado, palmas voltadas para o corpo e cotovelos junto ao tronco.",
+   "Suba os dois e, depois que passarem das coxas, gire as palmas para a frente.",
+   "Solte o ar, chegue à altura dos ombros e aperte um segundo.",
+   "Inspire e desça desfazendo o giro."
+  ],
+  "mistakes": [
+   "Bater os halteres nas coxas e subir sem girar.",
+   "Balançar o tronco no banco."
+  ]
+ },
+ "Seated_Dumbbell_Inner_Biceps_Curl": {
+  "name_pt": "Rosca aberta sentado com halteres",
+  "aliases": "rosca para fora sentado cabeca curta",
+  "instructions": [
+   "Sente na ponta do banco, halteres ao lado e palmas voltadas para dentro.",
+   "Solte o ar e suba para cima e para fora, girando as palmas e alinhando os antebraços aos ombros.",
+   "Aperte o bíceps por um segundo na altura dos ombros.",
+   "Inspire e desça voltando as palmas para dentro."
+  ],
+  "mistakes": [
+   "Afastar os cotovelos do tronco para abrir o movimento.",
+   "Fazer uma elevação lateral em vez de dobrar os cotovelos."
+  ]
+ },
+ "Standing_Concentration_Curl": {
+  "name_pt": "Rosca concentrada em pé inclinado",
+  "aliases": "rosca curvada unilateral halter pico do biceps",
+  "instructions": [
+   "Com o halter na mão, incline o tronco à frente e deixe o braço pendurado na vertical, cotovelo para fora.",
+   "Flexione o cotovelo mantendo o braço parado.",
+   "Contraia o bíceps no alto por um instante.",
+   "Desça o halter até estender o braço e depois troque de lado."
+  ],
+  "mistakes": [
+   "Puxar o cotovelo para cima como em uma remada.",
+   "Endireitar o tronco para terminar a subida."
+  ]
+ },
+ "Standing_Dumbbell_Reverse_Curl": {
+  "name_pt": "Rosca inversa em pé com halteres",
+  "aliases": "rosca pronada halteres antebraco",
+  "instructions": [
+   "Em pé, pés na largura dos ombros, segure os halteres com as palmas para baixo e braços estendidos.",
+   "Solte o ar e suba até a altura dos ombros movendo só os antebraços.",
+   "Aperte um segundo sem deixar os punhos caírem.",
+   "Inspire e desça devagar."
+  ],
+  "mistakes": [
+   "Girar as mãos para a posição neutra quando cansa.",
+   "Usar impulso do tronco para subir."
+  ]
+ },
+ "Standing_Inner-Biceps_Curl": {
+  "name_pt": "Rosca aberta em pé com halteres",
+  "aliases": "rosca para fora em pe supinacao cabeca curta",
+  "instructions": [
+   "Em pé, halteres ao lado e palmas voltadas para dentro, pés na largura dos ombros.",
+   "Solte o ar e suba os pesos para fora, girando as palmas para cima.",
+   "Mantenha os antebraços na linha dos ombros e aperte um segundo no alto.",
+   "Inspire e desça voltando ao início."
+  ],
+  "mistakes": [
+   "Deixar os cotovelos se abrirem para longe do tronco.",
+   "Jogar o tronco para trás no alto."
+  ]
+ },
+ "Standing_One-Arm_Dumbbell_Curl_Over_Incline_Bench": {
+  "name_pt": "Rosca unilateral em pé apoiando o braço no banco inclinado",
+  "aliases": "rosca scott no banco inclinado um braco",
+  "instructions": [
+   "Fique atrás do banco inclinado, com o peito na parte de cima do encosto e os pés afastados.",
+   "Apoie o braço sobre o encosto com o halter e a palma para cima, a outra mão na borda.",
+   "Solte o ar e flexione o cotovelo até a altura do ombro, segurando um segundo.",
+   "Desça devagar e depois troque de braço."
+  ],
+  "mistakes": [
+   "Escorregar o braço pelo encosto durante a subida.",
+   "Estender o cotovelo com tranco no fim."
+  ]
+ },
+ "Two-Arm_Dumbbell_Preacher_Curl": {
+  "name_pt": "Rosca Scott com dois halteres",
+  "aliases": "rosca banco scott halteres simultanea",
+  "instructions": [
+   "Apoie os braços no banco Scott com um halter em cada mão, palmas para cima.",
+   "Inspire e desça devagar até os braços quase estenderem.",
+   "Solte o ar e suba os dois juntos até a altura dos ombros.",
+   "Aperte um segundo antes de descer."
+  ],
+  "mistakes": [
+   "Deixar um braço subir antes do outro.",
+   "Levantar o peito da almofada para ganhar força."
+  ]
+ },
+ "Zottman_Curl": {
+  "name_pt": "Rosca Zottman com halteres",
+  "aliases": "rosca supinada volta pronada antebraco",
+  "instructions": [
+   "Em pé, halteres ao lado com as palmas uma para a outra e cotovelos junto ao tronco.",
+   "Solte o ar e suba girando as palmas para cima.",
+   "No alto, aperte o bíceps e gire os punhos até as palmas ficarem para baixo.",
+   "Desça devagar nessa posição e volte à pegada neutra embaixo."
+  ],
+  "mistakes": [
+   "Girar os punhos no meio da descida em vez de no alto.",
+   "Usar carga que não dá para segurar na volta pronada."
+  ]
+ },
+ "Zottman_Preacher_Curl": {
+  "name_pt": "Rosca Zottman no banco Scott",
+  "aliases": "rosca scott giro de punho antebraco halteres",
+  "instructions": [
+   "Apoie os braços no banco Scott, cotovelos dobrados e halteres na altura dos ombros com as palmas para baixo.",
+   "Inspire e desça devagar mantendo as palmas para baixo.",
+   "Embaixo, gire os punhos até as palmas ficarem para cima.",
+   "Solte o ar e suba contraindo o bíceps; no alto, vire de novo."
+  ],
+  "mistakes": [
+   "Girar o punho com o cotovelo totalmente travado e com pressa.",
+   "Descer rápido justamente na fase pronada."
+  ]
+ },
+ "Machine_Bicep_Curl": {
+  "name_pt": "Rosca bíceps na máquina com apoio dos braços",
+  "aliases": "rosca aparelho biceps sentado",
+  "instructions": [
+   "Ajuste o assento, apoie os braços nas almofadas e segure as pegadas.",
+   "Flexione os cotovelos trazendo os antebraços em direção aos braços.",
+   "Pare um instante no alto.",
+   "Volte devagar, sem encostar as placas até o fim da série."
+  ],
+  "mistakes": [
+   "Deixar o eixo do aparelho desalinhado com o cotovelo.",
+   "Erguer os cotovelos da almofada para puxar."
+  ]
+ }
+}

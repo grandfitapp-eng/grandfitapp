@@ -1,0 +1,553 @@
+{
+ "Kettlebell_Turkish_Get-Up_Squat_style": {
+  "name_pt": "Levantamento turco com agachamento e kettlebell",
+  "aliases": "turkish get up tgu estilo squat",
+  "instructions": [
+   "Deitado de costas, empurre o kettlebell até estender o braço e dobre o joelho do mesmo lado.",
+   "Mantendo o braço travado, role para o lado oposto e use o braço livre para chegar a sentar.",
+   "Coloque os pés sob o corpo, agache e levante-se devagar, olhando para o peso.",
+   "Desça pelo caminho inverso até deitar e repita."
+  ],
+  "mistakes": [
+   "Perder o kettlebell de vista durante a subida.",
+   "Dobrar o punho e o cotovelo que sustentam o peso."
+  ]
+ },
+ "One-Arm_Kettlebell_Clean_and_Jerk": {
+  "name_pt": "Clean e arremesso com um kettlebell",
+  "aliases": "clean and jerk kettlebell unilateral",
+  "instructions": [
+   "Faça o clean do kettlebell até o ombro, girando o punho até a palma ficar para frente.",
+   "Dobre os joelhos com o tronco ereto e reverta com força, empurrando pelos calcanhares.",
+   "Entre embaixo do peso num meio agachamento, travando o braço acima da cabeça.",
+   "Fique em pé, desça o peso ao chão e repita."
+  ],
+  "mistakes": [
+   "Puxar o kettlebell com o braço em vez do quadril no clean.",
+   "Deixar o peso bater no antebraço na recepção."
+  ]
+ },
+ "One-Arm_Kettlebell_Jerk": {
+  "name_pt": "Arremesso com um kettlebell",
+  "aliases": "jerk kettlebell unilateral impulso",
+  "instructions": [
+   "Leve o kettlebell ao ombro em um clean, com a palma para frente.",
+   "Faça um mergulho curto com os joelhos, tronco ereto, e suba com força.",
+   "Empurre o peso acima da cabeça e agache um pouco para recebê-lo com o braço travado.",
+   "Levante-se por completo e volte ao ombro para a próxima."
+  ],
+  "mistakes": [
+   "Empurrar antes de usar o impulso das pernas.",
+   "Inclinar o tronco para o lado oposto na trava."
+  ]
+ },
+ "One-Arm_Kettlebell_Military_Press_To_The_Side": {
+  "name_pt": "Desenvolvimento militar lateral com um kettlebell",
+  "aliases": "press para o lado kettlebell ombro estrito",
+  "instructions": [
+   "Faça o clean do kettlebell até o ombro, com a palma voltada para dentro.",
+   "Contraia dorsal, glúteos e abdômen para firmar o corpo.",
+   "Olhando para o peso, empurre-o para cima e para fora até travar o braço.",
+   "Desça com controle até o ombro e, após a série, troque de braço."
+  ],
+  "mistakes": [
+   "Usar impulso dos joelhos.",
+   "Soltar o abdômen e envergar o tronco para o lado."
+  ]
+ },
+ "One-Arm_Kettlebell_Para_Press": {
+  "name_pt": "Desenvolvimento com cotovelo aberto e um kettlebell",
+  "aliases": "para press kettlebell ombro lateral",
+  "instructions": [
+   "Leve o kettlebell ao ombro em um clean, com a palma para frente.",
+   "Abra o cotovelo para o lado, mantendo o antebraço vertical.",
+   "Com o corpo contraído, empurre para cima e para fora até travar.",
+   "Volte ao ombro devagar e depois troque de braço."
+  ],
+  "mistakes": [
+   "Deixar o cotovelo cair à frente durante a subida.",
+   "Arquear a lombar para compensar a falta de mobilidade."
+  ]
+ },
+ "One-Arm_Kettlebell_Push_Press": {
+  "name_pt": "Desenvolvimento com impulso e um kettlebell",
+  "aliases": "push press kettlebell unilateral",
+  "instructions": [
+   "Leve o kettlebell ao ombro em um clean, palma para frente.",
+   "Dobre um pouco os joelhos, com o tronco ereto.",
+   "Reverta de imediato e aproveite o impulso das pernas para estender o braço acima da cabeça.",
+   "Desça ao ombro e repita antes de trocar de lado."
+  ],
+  "mistakes": [
+   "Mergulhar inclinando o tronco para frente.",
+   "Deixar o cotovelo sem travar no alto."
+  ]
+ },
+ "One-Arm_Kettlebell_Snatch": {
+  "name_pt": "Arranco com um kettlebell",
+  "aliases": "snatch kettlebell unilateral swing",
+  "instructions": [
+   "Com o kettlebell entre os pés, sente o quadril para trás, dobre os joelhos e olhe à frente.",
+   "Balance-o para trás, entre as pernas, e reverta estendendo quadril e joelhos com força.",
+   "Quando o peso chegar ao ombro, gire a mão e soque para cima.",
+   "Receba-o com o braço travado acima da cabeça."
+  ],
+  "mistakes": [
+   "Puxar com o braço como numa remada.",
+   "Deixar o kettlebell tombar e bater no punho no alto."
+  ]
+ },
+ "One-Arm_Kettlebell_Split_Jerk": {
+  "name_pt": "Arremesso em tesoura com um kettlebell",
+  "aliases": "split jerk kettlebell unilateral",
+  "instructions": [
+   "Leve o kettlebell ao ombro em um clean, com a palma para frente.",
+   "Faça um mergulho curto com os joelhos e empurre pelos calcanhares.",
+   "Estenda o braço enquanto abre as pernas, um pé à frente e outro atrás.",
+   "Levante-se, junte os pés com o peso no alto e só então desça."
+  ],
+  "mistakes": [
+   "Abrir os pés em linha reta e balançar.",
+   "Baixar o peso antes de juntar os pés."
+  ]
+ },
+ "One-Arm_Kettlebell_Split_Snatch": {
+  "name_pt": "Arranco em tesoura com um kettlebell",
+  "aliases": "split snatch kettlebell afundo",
+  "instructions": [
+   "Segure o kettlebell com uma mão e agache em direção ao chão.",
+   "Reverta estendendo quadril, joelhos e tornozelos para lançar o peso para cima.",
+   "Desça em afundo, um pé à frente e outro atrás, recebendo-o com o braço travado.",
+   "Levante-se, junte os pés ainda com o peso no alto e desça-o."
+  ],
+  "mistakes": [
+   "Fazer o movimento em duas etapas, parando no ombro.",
+   "Receber o peso com o cotovelo dobrado."
+  ]
+ },
+ "Two-Arm_Kettlebell_Clean": {
+  "name_pt": "Clean com dois kettlebells",
+  "aliases": "double clean kettlebell puxada aos ombros",
+  "instructions": [
+   "Coloque dois kettlebells entre os pés, leve o quadril para trás e olhe à frente.",
+   "Estenda pernas e quadril, levando os pesos aos ombros e girando os punhos.",
+   "Desça-os com controle à posição inicial e repita."
+  ],
+  "mistakes": [
+   "Fazer uma rosca para levar os pesos aos ombros.",
+   "Deixar os kettlebells baterem nos antebraços."
+  ]
+ },
+ "Two-Arm_Kettlebell_Jerk": {
+  "name_pt": "Arremesso duplo com kettlebells em agachamento",
+  "aliases": "jerk dois kettlebells dois bracos",
+  "instructions": [
+   "Leve os dois kettlebells aos ombros, com as palmas para frente.",
+   "Agache poucos centímetros e reverta rápido, lançando os pesos para cima.",
+   "Logo após o impulso, agache de novo para entrar embaixo deles.",
+   "Com os braços travados, fique em pé."
+  ],
+  "mistakes": [
+   "Terminar o movimento empurrando devagar com os ombros.",
+   "Receber os pesos com as pernas rígidas."
+  ]
+ },
+ "Two-Arm_Kettlebell_Military_Press": {
+  "name_pt": "Desenvolvimento militar com dois kettlebells",
+  "aliases": "press duplo kettlebell ombro estrito",
+  "instructions": [
+   "Leve os dois kettlebells aos ombros, com as palmas para frente.",
+   "Contraia dorsal, glúteos e abdômen.",
+   "Empurre os pesos para cima e para fora e, ao passarem da cabeça, projete o corpo levemente sob eles.",
+   "Termine com os braços travados e desça aos ombros."
+  ],
+  "mistakes": [
+   "Arquear a lombar para vencer a carga.",
+   "Empurrar os pesos à frente do rosto sem passar a cabeça."
+  ]
+ },
+ "Leverage_Shoulder_Press": {
+  "name_pt": "Desenvolvimento na máquina de alavanca com anilhas",
+  "aliases": "press articulado anilhas ombro",
+  "instructions": [
+   "Coloque as anilhas e ajuste o banco para os pegadores ficarem perto do alto dos ombros.",
+   "Com peito e cabeça erguidos e pegada pronada, estenda os cotovelos.",
+   "Pause no alto e desça até pouco acima do início, sem encostar no batente até o fim da série."
+  ],
+  "mistakes": [
+   "Descolar as costas do encosto para empurrar.",
+   "Descansar o peso no batente a cada repetição."
+  ]
+ },
+ "Reverse_Machine_Flyes": {
+  "name_pt": "Crucifixo inverso na máquina",
+  "aliases": "peck deck invertido deltoide posterior voador",
+  "instructions": [
+   "Ajuste os braços da máquina totalmente para trás e o banco para os pegadores ficarem na altura dos ombros.",
+   "Segure com as palmas voltadas para dentro.",
+   "Abra os braços em arco, para os lados e para trás, com os cotovelos levemente dobrados.",
+   "Pause e volte devagar."
+  ],
+  "mistakes": [
+   "Dobrar e estender os cotovelos, virando uma remada.",
+   "Desencostar o peito do apoio para puxar."
+  ]
+ },
+ "Smith_Machine_One-Arm_Upright_Row": {
+  "name_pt": "Remada alta unilateral no Smith",
+  "aliases": "upright row smith um braco trapezio",
+  "instructions": [
+   "Com a barra na altura das coxas, faça pegada larga, destrave e solte a mão livre.",
+   "Fique ereto, com a cabeça e o peito erguidos.",
+   "Dobre o cotovelo, levando-o para fora, até o braço ficar paralelo ao chão.",
+   "Pause, desça e, ao terminar, trave a barra antes de trocar de braço."
+  ],
+  "mistakes": [
+   "Subir o cotovelo acima do ombro.",
+   "Inclinar o tronco para o lado para ajudar."
+  ]
+ },
+ "Smith_Machine_Overhead_Shoulder_Press": {
+  "name_pt": "Desenvolvimento sentado no Smith",
+  "aliases": "press smith ombro barra guiada",
+  "instructions": [
+   "Coloque um banco com encosto sob o Smith, com a barra alinhada à ponta do nariz.",
+   "Segure com as palmas para frente, destrave e estenda os braços.",
+   "Desça devagar até a altura do queixo, puxando o ar.",
+   "Empurre de volta soltando o ar e trave a barra ao terminar."
+  ],
+  "mistakes": [
+   "Posicionar o banco longe e empurrar para frente.",
+   "Arquear a lombar com carga excessiva."
+  ]
+ },
+ "Backward_Medicine_Ball_Throw": {
+  "name_pt": "Arremesso de bola medicinal para trás",
+  "aliases": "medball por cima da cabeca potencia parceiro",
+  "instructions": [
+   "Fique alguns metros à frente do parceiro, os dois virados para o mesmo lado, com a bola entre as pernas.",
+   "Agache e reverta com força, estendendo o corpo todo.",
+   "Lance a bola por cima da cabeça para o parceiro, que a devolve rolando.",
+   "Sozinho, jogue contra uma parede ou busque a bola."
+  ],
+  "mistakes": [
+   "Curvar as costas na saída do agachamento.",
+   "Lançar sem olhar se há alguém no caminho."
+  ]
+ },
+ "Battling_Ropes": {
+  "name_pt": "Ondas alternadas com corda naval",
+  "aliases": "battle rope corda de batalha condicionamento",
+  "instructions": [
+   "Ancore a corda pelo meio a uns 5 metros e segure uma ponta em cada mão, braços ao lado do corpo.",
+   "Eleve um braço rápido até a altura do ombro.",
+   "Enquanto ele desce, suba o outro.",
+   "Alterne o mais rápido que puder, com joelhos soltos e tronco firme."
+  ],
+  "mistakes": [
+   "Ficar com as pernas travadas e balançar o tronco.",
+   "Deixar as ondas morrerem com movimentos curtos e lentos."
+  ]
+ },
+ "Circus_Bell": {
+  "name_pt": "Levantamento de halter de circo",
+  "aliases": "circus dumbbell strongman halter gigante",
+  "instructions": [
+   "Com o halter gigante entre os pés, segure a pega com as duas mãos.",
+   "Estenda quadril e joelhos para levá-lo a um ombro, soltando a mão extra e encaixando uma cabeça atrás dele.",
+   "Dobre os joelhos e empurre para cima, inclinando-se um pouco para longe do peso.",
+   "Guie-o de volta ao piso emborrachado."
+  ],
+  "mistakes": [
+   "Deixar as duas cabeças à frente do ombro e perder o equilíbrio.",
+   "Soltar o halter do alto sem controle."
+  ]
+ },
+ "Crucifix": {
+  "name_pt": "Sustentação em cruz com braços abertos",
+  "aliases": "crucifix hold strongman isometria ombro",
+  "instructions": [
+   "Em pé, segure um implemento ou halter em cada mão.",
+   "Eleve os braços para os lados até ficarem paralelos ao chão.",
+   "Sustente o máximo que conseguir sem deixar os braços caírem.",
+   "Use uma carga que leve à falha entre 30 e 60 segundos."
+  ],
+  "mistakes": [
+   "Inclinar o tronco para trás para aguentar mais.",
+   "Prender a respiração durante a sustentação."
+  ],
+  "tracking_mode": "duration"
+ },
+ "Front_Plate_Raise": {
+  "name_pt": "Elevação frontal com anilha",
+  "aliases": "front raise anilha ombro anterior",
+  "instructions": [
+   "Em pé, segure a anilha pelas laterais, à frente do quadril, com os cotovelos levemente dobrados.",
+   "Soltando o ar, eleve-a até um pouco acima da altura dos ombros e segure um segundo.",
+   "Puxe o ar e desça devagar, sem mudar o ângulo dos braços."
+  ],
+  "mistakes": [
+   "Balançar o corpo para levantar a anilha.",
+   "Dobrar mais os cotovelos para aliviar o peso."
+  ]
+ },
+ "Log_Lift": {
+  "name_pt": "Levantamento de tora acima da cabeça",
+  "aliases": "log press strongman tronco",
+  "instructions": [
+   "Segure as pegas da tora e puxe-a para junto do corpo, o mais alto que puder.",
+   "Estenda quadril e joelhos para apoiá-la no peito, olhando para cima para criar uma base.",
+   "Faça um mergulho curto e use o impulso para empurrar acima da cabeça.",
+   "Passe a cabeça à frente ao travar e desça a tora com controle."
+  ],
+  "mistakes": [
+   "Arquear a lombar em excesso para empurrar.",
+   "Largar a tora do alto em vez de guiá-la."
+  ]
+ },
+ "Lying_Face_Down_Plate_Neck_Resistance": {
+  "name_pt": "Extensão de pescoço de bruços com anilha",
+  "aliases": "nuca cervical fortalecer anilha banco",
+  "instructions": [
+   "Deite de bruços no banco, com peito alto, pescoço e rosto fora dele, segurando uma anilha atrás da cabeça.",
+   "Puxe o ar e abaixe a cabeça devagar, como ao dizer sim.",
+   "Soltando o ar, suba até o início e segure um segundo."
+  ],
+  "mistakes": [
+   "Usar anilha pesada e mover o pescoço com tranco.",
+   "Soltar as mãos da anilha durante a série."
+  ]
+ },
+ "Lying_Face_Up_Plate_Neck_Resistance": {
+  "name_pt": "Flexão de pescoço deitado de costas com anilha",
+  "aliases": "pescoco frente cervical fortalecer anilha",
+  "instructions": [
+   "Deite de costas no banco, com a cabeça e o pescoço fora dele, segurando uma anilha leve na testa.",
+   "Puxe o ar e incline a cabeça para trás devagar.",
+   "Soltando o ar, traga-a de volta em arco e segure um segundo."
+  ],
+  "mistakes": [
+   "Deixar a cabeça cair para trás sem controle.",
+   "Começar com carga alta antes de adaptar o pescoço."
+  ]
+ },
+ "Medicine_Ball_Scoop_Throw": {
+  "name_pt": "Arremesso em concha de bola medicinal",
+  "aliases": "scoop throw medball potencia saltando",
+  "instructions": [
+   "Em meio agachamento, segure a bola com os braços pendurados perto dos pés.",
+   "Projete o quadril à frente e estenda as pernas, saltando.",
+   "Eleve os braços estendidos por cima da cabeça e solte a bola no ponto mais alto, para trás.",
+   "Busque a maior distância possível."
+  ],
+  "mistakes": [
+   "Dobrar os cotovelos e lançar só com os braços.",
+   "Soltar a bola cedo, jogando-a para cima."
+  ]
+ },
+ "Return_Push_from_Stance": {
+  "name_pt": "Recepção e passe de bola medicinal em movimento",
+  "aliases": "medball passe parceiro agilidade partida",
+  "instructions": [
+   "Com um parceiro, comece em postura atlética, com ou sem uma mão no chão.",
+   "Ao sinal, desloque-se para receber o passe.",
+   "Pegue a bola com as duas mãos e devolva imediatamente.",
+   "Para variar, faça percursos diferentes antes de receber."
+  ],
+  "mistakes": [
+   "Segurar a bola no peito antes de devolver.",
+   "Receber com os braços travados."
+  ]
+ },
+ "Seated_Head_Harness_Neck_Resistance": {
+  "name_pt": "Extensão de pescoço sentado com arreio de cabeça",
+  "aliases": "head harness cervical cinta de pescoco carga",
+  "instructions": [
+   "Sente-se na ponta de um banco, pés bem afastados, e prenda o arreio na cabeça com o peso ainda no chão.",
+   "Suba o tronco quase vertical segurando o peso com as mãos e depois apoie-as nos joelhos.",
+   "Puxe o ar e leve o queixo devagar até o alto do peito.",
+   "Soltando o ar, volte à posição inicial."
+  ],
+  "mistakes": [
+   "Tirar o peso do chão direto com o pescoço.",
+   "Balançar o tronco para mover a carga."
+  ]
+ },
+ "Sled_Overhead_Backward_Walk": {
+  "name_pt": "Caminhada de costas com braços no alto puxando trenó",
+  "aliases": "sled overhead treno ombro andar de re",
+  "instructions": [
+   "Prenda duas alças ao trenó com carga leve e, de frente para ele, recue até a corda esticar.",
+   "Leve as mãos acima da cabeça, com os cotovelos estendidos.",
+   "Ande de costas mantendo os braços no alto, sem trancos."
+  ],
+  "mistakes": [
+   "Arquear a lombar para segurar os braços no alto.",
+   "Andar aos solavancos e deixar a corda afrouxar."
+  ],
+  "tracking_mode": "distance_duration"
+ },
+ "Sled_Reverse_Flye": {
+  "name_pt": "Crucifixo inverso puxando trenó",
+  "aliases": "sled reverse fly treno deltoide posterior",
+  "instructions": [
+   "Com alças presas ao trenó leve, recue até haver tensão, mãos na altura da cintura e joelhos soltos.",
+   "Sem dobrar os cotovelos, puxe as alças para cima e para os lados, terminando com as palmas para frente.",
+   "Volte ao início e dê um ou dois passos atrás para tirar a folga."
+  ],
+  "mistakes": [
+   "Dobrar os braços e puxar como numa remada.",
+   "Inclinar o corpo para trás usando o peso."
+  ]
+ },
+ "Standing_Two-Arm_Overhead_Throw": {
+  "name_pt": "Arremesso de bola medicinal por cima da cabeça à frente",
+  "aliases": "overhead throw medball lateral parede",
+  "instructions": [
+   "Fique com os pés na largura dos ombros, segurando a bola com as duas mãos.",
+   "Leve-a bem atrás da cabeça, dobrando um pouco os joelhos e inclinando para trás.",
+   "Lance com força para frente, usando o corpo inteiro e flexionando o quadril.",
+   "Receba do parceiro ou no rebote da parede."
+  ],
+  "mistakes": [
+   "Lançar só com os braços.",
+   "Arquear demais a lombar ao armar o arremesso."
+  ]
+ },
+ "Band_Skull_Crusher": {
+  "name_pt": "Tríceps testa com elástico",
+  "aliases": "triceps deitado elastico banco",
+  "instructions": [
+   "Prenda o elástico na base do banco ou de um suporte e deite com a cabeça alinhada a ele.",
+   "Segure e erga os cotovelos, com os braços verticais e as mãos acima da cabeça.",
+   "Estenda os cotovelos sem mover os braços.",
+   "Pause e volte devagar."
+  ],
+  "mistakes": [
+   "Abrir os cotovelos para os lados.",
+   "Mover os ombros para ajudar na extensão."
+  ]
+ },
+ "Speed_Band_Overhead_Triceps": {
+  "name_pt": "Tríceps francês veloz com elástico",
+  "aliases": "triceps acima da cabeca elastico velocidade",
+  "instructions": [
+   "Prenda o elástico embaixo, ou pise nele, e leve-o atrás da cabeça com pegada pronada e cotovelos altos.",
+   "Estenda os cotovelos com velocidade, sem mover os braços.",
+   "Pause no alto e volte à posição inicial."
+  ],
+  "mistakes": [
+   "Deixar os cotovelos abrirem e descerem.",
+   "Arquear as costas contra a tensão do elástico."
+  ]
+ },
+ "Bench_Press_-_Powerlifting": {
+  "name_pt": "Supino no estilo powerlifting",
+  "aliases": "bench press competicao arco leg drive",
+  "instructions": [
+   "Deite, leve os pés para baixo do corpo, junte as escápulas e crave o alto das costas no banco.",
+   "Segure a barra com força, como se fosse abri-la, e tire-a do suporte sem soltar as escápulas.",
+   "Desça até a parte baixa do peito, com punho e cotovelo alinhados e cotovelos próximos do tronco.",
+   "Pause e empurre com força."
+  ],
+  "mistakes": [
+   "Soltar a retração das escápulas ao tirar a barra.",
+   "Abrir os cotovelos e desalinhar os punhos."
+  ]
+ },
+ "Bench_Press_with_Chains": {
+  "name_pt": "Supino com correntes",
+  "aliases": "bench press corrente powerlifting",
+  "instructions": [
+   "Ajuste a corrente guia e pendure as correntes nas pontas da barra.",
+   "Deite com as escápulas juntas, as costas firmes e os pés cravados no chão.",
+   "Desça a barra com controle até a parte baixa do peito, com os cotovelos fechados.",
+   "Pause e empurre com força enquanto as correntes aumentam a carga."
+  ],
+  "mistakes": [
+   "Carregar as correntes de forma desigual.",
+   "Descer com pressa e perder o controle do balanço."
+  ]
+ },
+ "Board_Press": {
+  "name_pt": "Supino com tábuas sobre o peito",
+  "aliases": "board press supino parcial powerlifting triceps",
+  "instructions": [
+   "Deite com as escápulas juntas e peça a um parceiro que segure de uma a cinco tábuas sobre o peito.",
+   "Faça pegada normal ou na largura dos ombros, para focar o tríceps, e tire a barra.",
+   "Desça até encostar nas tábuas, com cotovelos fechados e punhos alinhados.",
+   "Empurre com força até travar."
+  ],
+  "mistakes": [
+   "Quicar a barra nas tábuas.",
+   "Relaxar as costas quando a barra encosta."
+  ]
+ },
+ "Close-Grip_EZ-Bar_Press": {
+  "name_pt": "Supino fechado com barra W",
+  "aliases": "triceps supino pegada fechada barra ez",
+  "instructions": [
+   "Deite em um banco reto e segure a barra W com pegada fechada acima do peito, cotovelos para dentro.",
+   "Puxe o ar e desça até a parte baixa do peito, sem abrir os cotovelos.",
+   "Empurre com o tríceps, soltando o ar, até estender os braços."
+  ],
+  "mistakes": [
+   "Abrir os cotovelos e jogar o esforço para o peito.",
+   "Juntar as mãos demais e forçar os punhos."
+  ]
+ },
+ "Decline_Close-Grip_Bench_To_Skull_Crusher": {
+  "name_pt": "Supino fechado declinado com tríceps testa",
+  "aliases": "triceps combinado declinado barra",
+  "instructions": [
+   "Prenda as pernas no banco declinado e segure a barra com pegada fechada, de preferência com ajuda para tirá-la.",
+   "Desça até a parte baixa do peito com os cotovelos fechados e empurre de volta.",
+   "Com os braços parados, dobre só os cotovelos até a barra quase tocar a testa.",
+   "Estenda o tríceps e repita a dupla."
+  ],
+  "mistakes": [
+   "Mover os braços durante a fase de testa.",
+   "Usar no supino uma carga que não dá para controlar na testa."
+  ]
+ },
+ "Decline_EZ_Bar_Triceps_Extension": {
+  "name_pt": "Tríceps testa declinado com barra W",
+  "aliases": "extensao de triceps banco declinado ez",
+  "instructions": [
+   "Prenda as pernas no banco declinado e sustente a barra W acima do corpo, cotovelos para dentro.",
+   "Puxe o ar e, com os braços parados, desça a barra em arco até quase tocar a testa.",
+   "Estenda os cotovelos soltando o ar."
+  ],
+  "mistakes": [
+   "Abrir os cotovelos na descida.",
+   "Treinar sem ajuda e soltar a barra em direção à cabeça."
+  ]
+ },
+ "Floor_Press": {
+  "name_pt": "Supino no chão com barra",
+  "aliases": "floor press triceps deitado no solo",
+  "instructions": [
+   "Ajuste os ganchos da gaiola, deite no chão e junte as escápulas antes de tirar a barra.",
+   "Desça em direção à parte baixa do peito, com os cotovelos fechados.",
+   "Encoste os braços no chão e pause, sem bater.",
+   "Empurre rápido, com barra, punhos e cotovelos alinhados."
+  ],
+  "mistakes": [
+   "Bater os cotovelos no chão para quicar.",
+   "Abrir os braços em ângulo de 90 graus com o tronco."
+  ]
+ },
+ "Floor_Press_with_Chains": {
+  "name_pt": "Supino no chão com correntes",
+  "aliases": "floor press corrente triceps powerlifting",
+  "instructions": [
+   "Pendure as correntes nas pontas da barra, afastadas das anilhas, e deite no chão dentro da gaiola.",
+   "Com as escápulas juntas, tire a barra e desça até os braços apoiarem no chão.",
+   "Pause sem relaxar e empurre com força, mantendo os cotovelos fechados."
+  ],
+  "mistakes": [
+   "Deixar as correntes presas nas anilhas e desiguais.",
+   "Relaxar o tronco quando os braços tocam o chão."
+  ]
+ }
+}

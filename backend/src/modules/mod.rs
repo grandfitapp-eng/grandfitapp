@@ -1,0 +1,17 @@
+pub mod analytics;
+pub mod auth;
+pub mod community;
+pub mod diary;
+pub mod exercises;
+pub mod foods;
+pub mod mailer;
+pub mod off_client;
+pub mod profile;
+pub mod push;
+pub mod recipes;
+pub mod search_indexer;
+pub mod sync;
+pub mod water;
+pub mod weights;
+pub mod workout_generator;
+pub mod workouts;

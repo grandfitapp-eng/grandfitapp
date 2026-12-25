@@ -1,0 +1,557 @@
+{
+ "Lateral_Raise_-_With_Bands": {
+  "name_pt": "Elevação lateral com elástico",
+  "aliases": "deltoide lateral ombro faixa elastica",
+  "instructions": [
+   "Pise no elástico e segure as pontas ao lado das coxas, com os cotovelos levemente dobrados e as costas retas.",
+   "Soltando o ar, eleve os braços para os lados até um pouco acima da linha dos ombros.",
+   "Incline um pouco as mãos, como se despejasse água, e pause um segundo no alto.",
+   "Desça devagar, puxando o ar."
+  ],
+  "mistakes": [
+   "Balançar o tronco para vencer o elástico.",
+   "Elevar os ombros em direção às orelhas."
+  ]
+ },
+ "Shoulder_Press_-_With_Bands": {
+  "name_pt": "Desenvolvimento de ombros com elástico",
+  "aliases": "press militar faixa elastica em pe",
+  "instructions": [
+   "Pise no elástico e leve as mãos à altura dos ombros, com as palmas para frente.",
+   "Mantenha os cotovelos dobrados, alinhados com o tronco.",
+   "Soltando o ar, empurre até estender os braços acima da cabeça.",
+   "Desça devagar até os ombros."
+  ],
+  "mistakes": [
+   "Arquear a lombar para terminar a subida.",
+   "Deixar o elástico puxar os braços para baixo sem controle."
+  ]
+ },
+ "Anti-Gravity_Press": {
+  "name_pt": "Desenvolvimento de bruços no banco inclinado com barra",
+  "aliases": "anti gravity press ombro deitado de barriga",
+  "instructions": [
+   "Deite de bruços no banco inclinado, com a barra no chão atrás da cabeceira, e segure com pegada pronada.",
+   "Dobre os cotovelos, como numa rosca inversa, trazendo a barra perto do peito.",
+   "Estenda os cotovelos empurrando a barra à frente da cabeça, com os braços paralelos ao chão.",
+   "Volte com a barra perto do peito e repita."
+  ],
+  "mistakes": [
+   "Deixar os cotovelos caírem durante a extensão.",
+   "Usar barra pesada e tirar o peito do banco."
+  ]
+ },
+ "Barbell_Incline_Shoulder_Raise": {
+  "name_pt": "Protração de ombros no banco inclinado com barra",
+  "aliases": "serratil empurrar ombros para frente deitado",
+  "instructions": [
+   "Deite no banco inclinado e sustente a barra acima de você, com os braços estendidos e pegada média.",
+   "Sem dobrar os cotovelos, soltando o ar, empurre a barra para cima afastando as escápulas do banco.",
+   "Puxe o ar e deixe as escápulas voltarem ao encosto."
+  ],
+  "mistakes": [
+   "Dobrar os cotovelos e virar um supino.",
+   "Encolher os ombros em direção às orelhas."
+  ]
+ },
+ "Barbell_Rear_Delt_Row": {
+  "name_pt": "Remada curvada aberta para deltoide posterior",
+  "aliases": "rear delt row barra ombro de tras",
+  "instructions": [
+   "Segure a barra com pegada pronada bem aberta e incline o tronco até quase paralelo ao chão, joelhos soltos.",
+   "Deixe os braços pendurados e abra os cotovelos para fora.",
+   "Soltando o ar, puxe a barra em direção ao alto do peito, com os braços perpendiculares ao tronco.",
+   "Desça devagar, puxando o ar."
+  ],
+  "mistakes": [
+   "Fechar os cotovelos junto ao corpo e trabalhar as costas e o bíceps.",
+   "Levantar o tronco a cada puxada."
+  ]
+ },
+ "Bradford_Rocky_Presses": {
+  "name_pt": "Desenvolvimento Bradford sentado com barra",
+  "aliases": "rocky press frente e atras da cabeca ombro",
+  "instructions": [
+   "Sentado no banco, com pegada pronada mais aberta que os ombros, empurre a barra acima da cabeça.",
+   "Desça devagar atrás da cabeça, só até a altura em que o ombro permitir, puxando o ar.",
+   "Empurre de volta para cima soltando o ar.",
+   "Desça pela frente até os ombros: isso conta uma repetição."
+  ],
+  "mistakes": [
+   "Forçar a barra muito baixa atrás do pescoço.",
+   "Usar carga alta e jogar a cabeça à frente para a barra passar."
+  ]
+ },
+ "Car_Drivers": {
+  "name_pt": "Volante com anilha à frente do corpo",
+  "aliases": "car drivers girar anilha ombro antebraco",
+  "instructions": [
+   "Em pé, segure uma anilha pelas laterais, com as palmas uma de frente para a outra.",
+   "Estenda os braços à frente, na altura dos ombros.",
+   "Gire a anilha para um lado o máximo que puder, como um volante.",
+   "Gire para o lado oposto e repita."
+  ],
+  "mistakes": [
+   "Deixar os braços descerem com o cansaço.",
+   "Girar o tronco junto com a anilha."
+  ]
+ },
+ "Clean_and_Jerk": {
+  "name_pt": "Arremesso olímpico completo (clean e jerk)",
+  "aliases": "clean and jerk levantamento olimpico arremesso",
+  "instructions": [
+   "Com a barra junto às canelas, segure por fora das pernas, peito erguido e costas retas.",
+   "Puxe até passar dos joelhos, estenda o corpo com explosão e entre embaixo da barra, recebendo-a nos ombros.",
+   "Levante-se, faça um mergulho curto com os joelhos e empurre com força.",
+   "Abra as pernas em tesoura, trave os braços acima da cabeça e junte os pés."
+  ],
+  "mistakes": [
+   "Puxar a barra com os braços antes de estender o quadril.",
+   "Empurrar a barra à frente e receber com os cotovelos dobrados."
+  ]
+ },
+ "Clean_and_Press": {
+  "name_pt": "Clean seguido de desenvolvimento com barra",
+  "aliases": "clean and press do chao acima da cabeca",
+  "instructions": [
+   "Pés na largura dos ombros, segure a barra junto às canelas, com as costas planas e cotovelos para fora.",
+   "Suba estendendo joelhos e quadril e, ao passar dos joelhos, acelere como num salto, encolhendo os ombros.",
+   "Entre embaixo da barra, receba-a na frente dos ombros e fique em pé.",
+   "Sem mover os pés, empurre acima da cabeça soltando o ar e desça com controle."
+  ],
+  "mistakes": [
+   "Arredondar as costas na saída do chão.",
+   "Arquear a lombar na hora de empurrar."
+  ]
+ },
+ "Jerk_Balance": {
+  "name_pt": "Equilíbrio de arremesso em tesoura",
+  "aliases": "jerk balance educativo olimpico",
+  "instructions": [
+   "Com a barra na frente dos ombros e o tronco ereto, afaste um pouco os pés, um à frente do outro.",
+   "Faça o mergulho com os joelhos e suba com força, usando o impulso das pernas.",
+   "Mantenha o pé de trás no lugar e use-o para levar o corpo à frente, abrindo a tesoura ao empurrar a barra.",
+   "Levante-se com o peso acima da cabeça."
+  ],
+  "mistakes": [
+   "Deslocar o corpo para trás ao entrar embaixo da barra.",
+   "Empurrar com os braços antes do impulso das pernas."
+  ]
+ },
+ "Landmine_Linear_Jammer": {
+  "name_pt": "Agachamento com empurrada explosiva no landmine",
+  "aliases": "jammer landmine barra no canto potencia",
+  "instructions": [
+   "Fixe uma ponta da barra no suporte de landmine ou num canto, com o pegador na outra.",
+   "Leve os pegadores aos ombros em postura atlética.",
+   "Agache levando o quadril para trás, com os braços dobrados.",
+   "Estenda com explosão pernas, quadril e cotovelos ao mesmo tempo e volte."
+  ],
+  "mistakes": [
+   "Empurrar só com os braços, sem usar o quadril.",
+   "Curvar as costas na descida."
+  ]
+ },
+ "Push_Press": {
+  "name_pt": "Desenvolvimento com impulso das pernas",
+  "aliases": "push press barra ombro olimpico",
+  "instructions": [
+   "Apoie a barra na frente dos ombros, com os pés na largura do quadril.",
+   "Mantendo o tronco ereto, dobre um pouco os joelhos.",
+   "Empurre com as pernas e, aproveitando o impulso, estenda os braços acima da cabeça.",
+   "Estabilize no alto e desça com controle até os ombros."
+  ],
+  "mistakes": [
+   "Flexionar os joelhos de novo para entrar embaixo da barra.",
+   "Inclinar o tronco à frente no mergulho."
+  ]
+ },
+ "Push_Press_-_Behind_the_Neck": {
+  "name_pt": "Desenvolvimento com impulso atrás da nuca",
+  "aliases": "push press por tras barra ombro",
+  "instructions": [
+   "Apoie a barra atrás dos ombros, com os pés abaixo do quadril.",
+   "Dobre um pouco os joelhos sem levar o quadril para trás.",
+   "Empurre com força pelos calcanhares, subindo a barra na vertical, e finalize com os braços.",
+   "Volte com controle, amortecendo com as pernas."
+  ],
+  "mistakes": [
+   "Soltar a barra sobre o pescoço na descida.",
+   "Fazer sem mobilidade de ombro e empurrar a cabeça à frente."
+  ]
+ },
+ "Rack_Delivery": {
+  "name_pt": "Educativo de recepção da barra nos ombros",
+  "aliases": "rack delivery clean girar cotovelos tecnica",
+  "instructions": [
+   "Segure a barra com os braços paralelos ao chão e antebraços pendurados, dedos por cima dos polegares.",
+   "Gire os cotovelos em volta da barra, levando-a até os ombros.",
+   "Afrouxe a pegada e projete os ombros, deixando a barra encostar de leve no pescoço.",
+   "Comece leve e aumente a velocidade aos poucos."
+  ],
+  "mistakes": [
+   "Deixar a barra se afastar do corpo durante o giro.",
+   "Manter a pegada apertada e travar os punhos."
+  ]
+ },
+ "Seated_Barbell_Military_Press": {
+  "name_pt": "Desenvolvimento militar sentado com barra",
+  "aliases": "press sentado barra ombro pela frente",
+  "instructions": [
+   "Sente-se no banco e segure a barra com pegada pronada mais aberta que os ombros.",
+   "Leve-a acima da cabeça, um pouco à frente, com os braços estendidos.",
+   "Desça devagar até a clavícula, puxando o ar.",
+   "Empurre de volta soltando o ar."
+  ],
+  "mistakes": [
+   "Arquear demais a lombar, transformando em supino inclinado.",
+   "Parar a barra muito acima e encurtar o movimento."
+  ]
+ },
+ "Single-Arm_Linear_Jammer": {
+  "name_pt": "Empurrada explosiva no landmine com um braço",
+  "aliases": "jammer unilateral landmine potencia ombro",
+  "instructions": [
+   "Fixe a barra no landmine ou num canto e leve a ponta livre até o ombro.",
+   "Afaste bem os pés para ter uma base firme.",
+   "Empurre para cima estendendo o cotovelo com explosão, junto com quadril e joelhos.",
+   "Volte ao ombro com controle e troque de braço no fim da série."
+  ],
+  "mistakes": [
+   "Girar o tronco e jogar o peso para o lado.",
+   "Empurrar parado, sem usar as pernas."
+  ]
+ },
+ "Smith_Incline_Shoulder_Raise": {
+  "name_pt": "Protração de ombros no banco inclinado no Smith",
+  "aliases": "serratil smith empurrar escapulas",
+  "instructions": [
+   "Coloque o banco inclinado sob o Smith, com os ombros alinhados à barra.",
+   "Com pegada pronada na largura dos ombros, destrave e sustente a barra com os braços quase estendidos.",
+   "Soltando o ar, empurre a barra um pouco mais, avançando os ombros, sem dobrar os cotovelos.",
+   "Pause, volte puxando o ar e trave a barra ao terminar."
+  ],
+  "mistakes": [
+   "Flexionar os cotovelos e fazer supino.",
+   "Colocar carga alta e perder o movimento das escápulas."
+  ]
+ },
+ "Standing_Barbell_Press_Behind_Neck": {
+  "name_pt": "Desenvolvimento em pé por trás da nuca",
+  "aliases": "press atras da cabeca barra ombro",
+  "instructions": [
+   "Tire a barra do suporte apoiada atrás dos ombros, com os pés na largura deles.",
+   "Mantenha as costas retas e o abdômen firme.",
+   "Soltando o ar, empurre até estender os braços e segure um segundo.",
+   "Desça com controle, puxando o ar, até onde o ombro permitir sem desconforto."
+  ],
+  "mistakes": [
+   "Descer a barra até a nuca forçando o ombro.",
+   "Projetar a cabeça à frente e curvar o pescoço."
+  ]
+ },
+ "Standing_Bradford_Press": {
+  "name_pt": "Desenvolvimento Bradford em pé",
+  "aliases": "bradford barra frente e atras ombro",
+  "instructions": [
+   "Com a barra na frente dos ombros e pegada na largura deles, empurre acima da cabeça.",
+   "Sem travar os cotovelos, passe a barra para trás e desça até formarem 90 graus.",
+   "Empurre de novo, passe para a frente e volte à posição inicial.",
+   "Alterne assim até completar as repetições."
+  ],
+  "mistakes": [
+   "Travar os cotovelos e perder a tensão nos ombros.",
+   "Bater a barra na cabeça por passar rente demais."
+  ]
+ },
+ "Standing_Front_Barbell_Raise_Over_Head": {
+  "name_pt": "Elevação frontal com barra até acima da cabeça",
+  "aliases": "front raise barra ombro anterior",
+  "instructions": [
+   "Em pé, segure a barra com as palmas para baixo, mãos um pouco mais juntas que os ombros.",
+   "Com os cotovelos levemente dobrados, eleve-a à frente até ficar acima da cabeça, soltando o ar.",
+   "Desça devagar pelo mesmo caminho, puxando o ar."
+  ],
+  "mistakes": [
+   "Balançar o quadril para iniciar a subida.",
+   "Arquear a lombar quando a barra passa dos olhos."
+  ]
+ },
+ "Standing_Military_Press": {
+  "name_pt": "Desenvolvimento militar em pé com pegada aberta",
+  "aliases": "press militar estrito barra ombro",
+  "instructions": [
+   "Tire a barra do suporte com pegada pronada mais aberta que os ombros, apoiada na clavícula.",
+   "Dê um passo atrás, pés na largura dos ombros e joelhos levemente soltos.",
+   "Empurre acima da cabeça, soltando o ar, até travar os braços.",
+   "Desça devagar até a clavícula, puxando o ar."
+  ],
+  "mistakes": [
+   "Usar as pernas para dar impulso.",
+   "Inclinar o tronco para trás e forçar a lombar."
+  ]
+ },
+ "Straight_Raises_on_Incline_Bench": {
+  "name_pt": "Elevação frontal de bruços no banco inclinado",
+  "aliases": "front raise deitado de barriga barra ombro",
+  "instructions": [
+   "Deite de bruços no banco inclinado, com a barra no chão atrás da cabeceira.",
+   "Segure com pegada pronada e deixe-a pendurada, braços estendidos.",
+   "Eleve a barra à frente da cabeça sem dobrar os cotovelos.",
+   "Volte devagar à posição inicial."
+  ],
+  "mistakes": [
+   "Tirar o peito do banco para subir mais.",
+   "Deixar a barra cair no retorno."
+  ]
+ },
+ "Upright_Barbell_Row": {
+  "name_pt": "Remada alta com barra",
+  "aliases": "upright row trapezio ombro barra ao queixo",
+  "instructions": [
+   "Segure a barra com pegada pronada um pouco mais fechada que os ombros, apoiada nas coxas.",
+   "Soltando o ar, puxe a barra junto ao corpo, com os cotovelos indo para cima e para os lados.",
+   "Suba até os cotovelos alcançarem a altura dos ombros, sempre acima dos punhos.",
+   "Pause e desça devagar, puxando o ar."
+  ],
+  "mistakes": [
+   "Puxar os cotovelos muito acima dos ombros e sentir pinçar.",
+   "Balançar o tronco para levantar a barra."
+  ]
+ },
+ "Handstand_Push-Ups": {
+  "name_pt": "Flexão em parada de mãos na parede",
+  "aliases": "handstand push up plantando bananeira ombro",
+  "instructions": [
+   "Apoie as mãos no chão na largura dos ombros e suba com um impulso até os pés tocarem a parede.",
+   "Mantenha o corpo alinhado e os braços estendidos. Nas primeiras vezes, peça ajuda.",
+   "Puxe o ar e desça devagar até a cabeça quase tocar o chão.",
+   "Empurre para subir, soltando o ar, até quase travar os cotovelos."
+  ],
+  "mistakes": [
+   "Descer rápido e bater a cabeça no chão.",
+   "Arquear a lombar e desalinhar o corpo."
+  ]
+ },
+ "Isometric_Neck_Exercise_-_Front_And_Back": {
+  "name_pt": "Isometria de pescoço para frente e para trás",
+  "aliases": "cervical contracao mao na testa e nuca",
+  "instructions": [
+   "Com a cabeça em posição neutra, apoie as mãos na testa.",
+   "Empurre a cabeça contra as mãos, aumentando a força aos poucos, sem deixar que ela se mova.",
+   "Respire normalmente pelo tempo previsto e solte devagar.",
+   "Descanse e repita com as mãos atrás da cabeça."
+  ],
+  "mistakes": [
+   "Fazer força máxima de uma vez.",
+   "Prender a respiração durante a contração."
+  ]
+ },
+ "Isometric_Neck_Exercise_-_Sides": {
+  "name_pt": "Isometria de pescoço para os lados",
+  "aliases": "cervical lateral contracao mao na tempora",
+  "instructions": [
+   "Com a cabeça reta, apoie a mão esquerda no lado esquerdo da cabeça.",
+   "Empurre a cabeça contra a mão, aumentando a força aos poucos, sem movê-la.",
+   "Sustente pelo tempo previsto, respirando, e solte devagar.",
+   "Descanse e repita do lado direito."
+  ],
+  "mistakes": [
+   "Inclinar a cabeça em vez de só contrair.",
+   "Encolher o ombro para ajudar na força."
+  ]
+ },
+ "Kneeling_Arm_Drill": {
+  "name_pt": "Movimento de braços de corrida ajoelhado",
+  "aliases": "arm drill tecnica de corrida tiro velocidade",
+  "instructions": [
+   "Ajoelhe com o pé esquerdo à frente e o joelho direito no chão, pressionando o calcanhar da frente.",
+   "Balance os braços como um pêndulo, depois dobre os cotovelos no ritmo de trote.",
+   "Acelere até o ritmo de tiro, trazendo a mão rápido para frente assim que passar do quadril.",
+   "Troque de joelho e repita."
+  ],
+  "mistakes": [
+   "Cruzar os braços à frente do corpo.",
+   "Girar o tronco junto com o movimento."
+  ]
+ },
+ "Alternating_Cable_Shoulder_Press": {
+  "name_pt": "Desenvolvimento alternado nas polias baixas",
+  "aliases": "press no cabo um braco de cada vez ombro",
+  "instructions": [
+   "Ajuste as polias embaixo e segure os puxadores na altura dos ombros, palmas para frente.",
+   "Com a cabeça e o peito erguidos, estenda um braço acima da cabeça.",
+   "Pause, volte ao ombro e repita com o outro braço."
+  ],
+  "mistakes": [
+   "Inclinar o tronco para o lado oposto ao empurrar.",
+   "Deixar o braço parado cair abaixo do ombro."
+  ]
+ },
+ "Bent_Over_Low-Pulley_Side_Lateral": {
+  "name_pt": "Elevação lateral inclinada na polia baixa",
+  "aliases": "deltoide posterior cabo um braco curvado",
+  "instructions": [
+   "Segure o puxador da polia baixa com uma mão e incline o tronco até quase paralelo ao chão.",
+   "Apoie a outra mão na coxa e deixe o braço que trabalha pendurado, cotovelo levemente dobrado.",
+   "Soltando o ar, eleve-o para o lado até a altura da orelha, paralelo ao chão.",
+   "Desça devagar e, após a série, troque de braço."
+  ],
+  "mistakes": [
+   "Girar o tronco para levantar o peso.",
+   "Puxar o cotovelo para trás como numa remada."
+  ]
+ },
+ "Cable_Internal_Rotation": {
+  "name_pt": "Rotação interna de ombro na polia sentado",
+  "aliases": "manguito rotador cabo subescapular",
+  "instructions": [
+   "Sente-se de lado para a polia baixa e pegue o puxador com o braço mais próximo dela.",
+   "Cole o cotovelo ao corpo, a 90 graus, com o antebraço apontando para a polia.",
+   "Gire o ombro, trazendo o antebraço até cruzar o abdômen.",
+   "Volte devagar e, depois da série, vire-se para treinar o outro braço."
+  ],
+  "mistakes": [
+   "Afastar o cotovelo da lateral do corpo.",
+   "Usar peso alto e torcer o tronco."
+  ]
+ },
+ "Cable_Rope_Rear-Delt_Rows": {
+  "name_pt": "Remada sentado com corda para deltoide posterior",
+  "aliases": "rear delt polia baixa cotovelos abertos",
+  "instructions": [
+   "Sente-se na remada baixa e segure a corda com pegada pronada, braços estendidos paralelos ao chão.",
+   "Mantenha a lombar reta e os joelhos um pouco dobrados.",
+   "Soltando o ar, puxe até o alto do peito, com os cotovelos altos e abertos, um pouco além das costas.",
+   "Volte puxando o ar, deixando os ombros irem à frente."
+  ],
+  "mistakes": [
+   "Baixar os cotovelos e transformar em remada para as costas.",
+   "Inclinar o tronco para trás na puxada."
+  ]
+ },
+ "Cable_Seated_Lateral_Raise": {
+  "name_pt": "Crucifixo inverso sentado nas polias baixas",
+  "aliases": "deltoide posterior cabos cruzados tronco nas coxas",
+  "instructions": [
+   "Coloque um banco entre duas polias baixas, sente na ponta e apoie o tronco nas coxas, costas planas.",
+   "Segure os puxadores cruzados, por baixo dos joelhos, com as palmas uma de frente para a outra.",
+   "Soltando o ar, abra os braços até a altura dos ombros e segure um segundo.",
+   "Desça devagar, mantendo o mesmo ângulo nos cotovelos."
+  ],
+  "mistakes": [
+   "Levantar o tronco para ajudar a subir.",
+   "Dobrar e estender os cotovelos durante a série."
+  ]
+ },
+ "Cable_Shoulder_Press": {
+  "name_pt": "Desenvolvimento em pé nas polias baixas",
+  "aliases": "press no cabo dois bracos ombro",
+  "instructions": [
+   "Fique entre as duas polias baixas e segure os puxadores na altura dos ombros, palmas para frente.",
+   "Com o peito erguido e o abdômen firme, empurre os dois acima da cabeça.",
+   "Pause no alto e volte com controle até os ombros."
+  ],
+  "mistakes": [
+   "Arquear a lombar para empurrar.",
+   "Deixar os cabos puxarem os cotovelos para trás."
+  ]
+ },
+ "External_Rotation_with_Cable": {
+  "name_pt": "Rotação externa de ombro na polia",
+  "aliases": "manguito rotador cabo cotovelo junto em pe",
+  "instructions": [
+   "Ajuste a polia na altura do cotovelo e fique com o lado esquerdo voltado para ela.",
+   "Segure com a mão direita, cotovelo colado ao corpo a 90 graus e mão cruzando a barriga.",
+   "Gire o antebraço para fora, sem mover o cotovelo.",
+   "Pause, volte devagar e depois troque de lado."
+  ],
+  "mistakes": [
+   "Soltar o cotovelo do corpo.",
+   "Usar o giro do tronco para puxar o peso."
+  ]
+ },
+ "Front_Cable_Raise": {
+  "name_pt": "Elevação frontal na polia baixa com um braço",
+  "aliases": "deltoide anterior cabo front raise",
+  "instructions": [
+   "De costas para a polia baixa, segure o puxador com uma mão à frente da coxa, palma para o corpo.",
+   "Sem balançar, eleve o braço à frente com o cotovelo levemente dobrado e a palma para baixo.",
+   "Suba até um pouco acima da linha do chão paralela, soltando o ar, e pause.",
+   "Desça devagar e depois troque de braço."
+  ],
+  "mistakes": [
+   "Inclinar o tronco para trás ao elevar.",
+   "Dobrar muito o cotovelo e virar uma rosca."
+  ]
+ },
+ "Low_Pulley_Row_To_Neck": {
+  "name_pt": "Remada ao pescoço sentado na polia baixa",
+  "aliases": "face pull sentado corda ombro posterior trapezio",
+  "instructions": [
+   "Sente-se na remada baixa e segure a corda com as palmas para baixo, tronco vertical e joelhos soltos.",
+   "Soltando o ar, levante os cotovelos e puxe a corda em direção ao pescoço.",
+   "Leve as mãos até perto das orelhas, com os braços paralelos ao chão.",
+   "Segure um instante e volte puxando o ar."
+  ],
+  "mistakes": [
+   "Balançar o tronco durante a puxada.",
+   "Deixar os cotovelos caírem abaixo dos ombros."
+  ]
+ },
+ "Seated_Cable_Shoulder_Press": {
+  "name_pt": "Desenvolvimento sentado na máquina de cabos",
+  "aliases": "press sentado polia ombro",
+  "instructions": [
+   "Sente-se e segure os puxadores, com braços abertos, cotovelos a 90 graus e peito erguido.",
+   "Estenda os cotovelos, juntando as mãos acima da cabeça.",
+   "Pause e volte à posição inicial sem deixar a placa encostar."
+  ],
+  "mistakes": [
+   "Projetar a cabeça à frente para empurrar.",
+   "Soltar a tensão dos cabos embaixo."
+  ]
+ },
+ "Standing_Low-Pulley_Deltoid_Raise": {
+  "name_pt": "Elevação lateral cruzada na polia baixa",
+  "aliases": "deltoide lateral cabo braco pela frente",
+  "instructions": [
+   "Fique de lado para a polia baixa e, com a mão mais distante, pegue o puxador cruzando o corpo.",
+   "Segure a máquina com a outra mão, costas eretas e pés na largura dos ombros.",
+   "Soltando o ar, eleve o braço para fora até a altura do ombro e segure um segundo.",
+   "Desça devagar e depois troque de braço."
+  ],
+  "mistakes": [
+   "Puxar o peso com um tranco do tronco.",
+   "Elevar o ombro junto com o braço."
+  ]
+ },
+ "Alternating_Deltoid_Raise": {
+  "name_pt": "Elevação alternada frontal e lateral com halteres",
+  "aliases": "ombro halter frente e lado combinado",
+  "instructions": [
+   "Em pé, segure um halter em cada mão ao lado do corpo, cotovelos levemente dobrados.",
+   "Eleve os dois à frente até a altura dos ombros, sem balançar, e desça.",
+   "Na repetição seguinte, eleve para os lados até a mesma altura.",
+   "Continue alternando frente e lado."
+  ],
+  "mistakes": [
+   "Usar impulso do quadril.",
+   "Subir acima dos ombros encolhendo o trapézio."
+  ]
+ },
+ "Bent_Over_Dumbbell_Rear_Delt_Raise_With_Head_On_Bench": {
+  "name_pt": "Crucifixo inverso com a testa apoiada no banco",
+  "aliases": "deltoide posterior halter curvado cabeca apoiada",
+  "instructions": [
+   "De frente para um banco inclinado, incline o tronco até a testa encostar nele, com um halter em cada mão.",
+   "Deixe os braços pendurados, palmas uma de frente para a outra, costas paralelas ao chão.",
+   "Soltando o ar, abra os braços para os lados até ficarem paralelos ao solo.",
+   "Segure um segundo e desça devagar."
+  ],
+  "mistakes": [
+   "Puxar os braços para trás em vez de abrir para os lados.",
+   "Balançar o tronco e descolar a testa."
+  ]
+ }
+}

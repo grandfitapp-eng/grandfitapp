@@ -1,0 +1,392 @@
+{
+ "Linear_Acceleration_Wall_Drill": {
+  "name_pt": "Educativo de aceleração apoiado na parede",
+  "aliases": "wall drill corrida arrancada joelho alto",
+  "instructions": [
+   "Apoie as mãos na parede com o corpo inclinado a cerca de 45°, pés juntos e glúteos contraídos.",
+   "Suba rápido o joelho direito, pare um instante e empurre o pé com força para o chão.",
+   "Faça o mesmo com a outra perna.",
+   "Depois de mais um toque com a direita, alterne as pernas o mais rápido que puder."
+  ],
+  "mistakes": [
+   "Dobrar o quadril e perder a linha do corpo.",
+   "Pousar o pé à frente do quadril."
+  ]
+ },
+ "Moving_Claw_Series": {
+  "name_pt": "Educativo de corrida puxando o calcanhar ao glúteo",
+  "aliases": "claw drill tecnica de sprint passada",
+  "tracking_mode": "duration",
+  "instructions": [
+   "Corra com atenção à passada, dobrando o joelho e levando o calcanhar em direção ao glúteo quando o quadril estende.",
+   "Traga a perna à frente já dobrada.",
+   "Ataque o chão com o pé embaixo do corpo.",
+   "Marque o ritmo com os braços, alternando com vigor."
+  ],
+  "mistakes": [
+   "Esticar a perna muito à frente e pisar de calcanhar.",
+   "Deixar os braços cruzarem o tronco."
+  ]
+ },
+ "Natural_Glute_Ham_Raise": {
+  "name_pt": "Flexão nórdica com os tornozelos presos no aparelho",
+  "aliases": "nordic curl no pulley banco scott posterior",
+  "instructions": [
+   "No aparelho de puxada ou banco Scott, prenda os tornozelos sob o apoio e ajoelhe no assento, de costas para ele.",
+   "Fique ereto, com quadril e tronco alinhados.",
+   "Desça devagar até os joelhos ficarem quase estendidos.",
+   "Volte puxando com os posteriores; se precisar, use elástico, parceiro ou um leve impulso no caixote."
+  ],
+  "mistakes": [
+   "Flexionar o quadril na descida.",
+   "Ajoelhar em um aparelho leve que pode tombar."
+  ]
+ },
+ "Prone_Manual_Hamstring": {
+  "name_pt": "Flexão de joelho deitado com resistência do parceiro",
+  "aliases": "mesa flexora manual dupla posterior",
+  "instructions": [
+   "Deite de bruços com as pernas estendidas e peça ao parceiro para segurar seu calcanhar.",
+   "Dobre o joelho contra a resistência, que começa leve e aumenta ao longo do movimento.",
+   "Pare um instante no alto.",
+   "Volte devagar enquanto o parceiro continua fazendo força, avisando se estiver demais."
+  ],
+  "mistakes": [
+   "Tirar o quadril do chão para vencer a resistência.",
+   "Receber força de tranco, sem combinar antes."
+  ]
+ },
+ "Dumbbell_Clean": {
+  "name_pt": "Clean com halteres",
+  "aliases": "arremesso halteres potencia quadril",
+  "instructions": [
+   "Em pé, pés na largura dos ombros, leve o quadril para trás e desça os halteres até o chão.",
+   "Salte com força estendendo quadril, joelhos e tornozelos, com os braços retos e as palmas uma para a outra.",
+   "Dobre as pernas e receba os halteres nos ombros em um agachamento.",
+   "Levante até ficar em pé."
+  ],
+  "mistakes": [
+   "Fazer uma rosca para levar os pesos aos ombros.",
+   "Arredondar as costas para alcançar o chão."
+  ]
+ },
+ "Vertical_Swing": {
+  "name_pt": "Swing com halter e salto",
+  "aliases": "vertical swing pliometria balanco",
+  "instructions": [
+   "Segure o halter com as duas mãos entre as pernas, costas retas e cabeça erguida.",
+   "Leve o peso para trás dobrando o quadril e um pouco os joelhos.",
+   "Estenda quadril, joelhos e tornozelos com força para saltar, levando o halter acima da cabeça.",
+   "Amorteça a queda com as pernas e traga o peso ao tronco antes de repetir."
+  ],
+  "mistakes": [
+   "Segurar pela anilha solta ou sem firmeza.",
+   "Aterrissar com os joelhos travados e a lombar arqueada."
+  ]
+ },
+ "Alternating_Hang_Clean": {
+  "name_pt": "Clean alternado suspenso com kettlebells",
+  "aliases": "hang clean um de cada vez",
+  "tracking_mode": "weight_reps",
+  "instructions": [
+   "Com dois kettlebells entre os pés, leve o quadril para trás olhando à frente.",
+   "Leve um deles ao ombro estendendo pernas e quadril e girando o punho, enquanto o outro fica pendurado.",
+   "Desça o peso do ombro até a posição suspensa.",
+   "Faça o mesmo com o outro lado e siga alternando."
+  ],
+  "mistakes": [
+   "Puxar só com o braço, sem usar o quadril.",
+   "Deixar o kettlebell bater no antebraço por girar tarde."
+  ]
+ },
+ "Double_Kettlebell_Alternating_Hang_Clean": {
+  "name_pt": "Clean em gangorra com dois kettlebells",
+  "aliases": "hang clean duplo alternado simultaneo",
+  "tracking_mode": "weight_reps",
+  "instructions": [
+   "Com os kettlebells entre os pés, leve o quadril para trás e olhe à frente.",
+   "Leve um deles ao ombro e segure o outro pendurado.",
+   "Em um movimento contínuo, desça o de cima enquanto o de baixo sobe.",
+   "Use o quadril a cada troca e mantenha as costas firmes."
+  ],
+  "mistakes": [
+   "Perder o ritmo e trocar puxando com os braços.",
+   "Deixar o tronco torcer a cada troca."
+  ]
+ },
+ "Kettlebell_Dead_Clean": {
+  "name_pt": "Clean do chão com kettlebell",
+  "aliases": "dead clean parado peso russo",
+  "instructions": [
+   "Coloque o kettlebell entre os pés, leve o quadril para trás e olhe à frente.",
+   "Estenda pernas e quadril levando o peso ao ombro, girando o punho no caminho.",
+   "Desça com as costas retas e o quadril para trás.",
+   "Apoie no chão antes da próxima repetição."
+  ],
+  "mistakes": [
+   "Agachar demais e puxar com a lombar.",
+   "Deixar o peso bater forte no antebraço."
+  ]
+ },
+ "Kettlebell_Hang_Clean": {
+  "name_pt": "Clean suspenso com kettlebell",
+  "aliases": "hang clean um braco sem apoiar",
+  "tracking_mode": "weight_reps",
+  "instructions": [
+   "Com o kettlebell entre os pés, leve o quadril para trás e olhe à frente.",
+   "Leve o peso ao ombro estendendo pernas e quadril e girando o punho.",
+   "Desça até ele ficar pendurado entre as pernas, sem encostar no chão.",
+   "Mantenha a cabeça erguida e emende a próxima; depois troque de mão."
+  ],
+  "mistakes": [
+   "Apoiar o peso no chão e perder a tensão no posterior.",
+   "Afastar o kettlebell do corpo na subida."
+  ]
+ },
+ "Kettlebell_One-Legged_Deadlift": {
+  "name_pt": "Terra em uma perna com kettlebell do mesmo lado",
+  "aliases": "stiff unilateral posterior equilibrio",
+  "instructions": [
+   "Segure o kettlebell com uma mão e apoie-se na perna do mesmo lado, com o joelho levemente dobrado.",
+   "Incline pelo quadril levando a perna livre para trás.",
+   "Desça o peso até o tronco ficar paralelo ao chão.",
+   "Volte à posição ereta, complete a série e troque de lado."
+  ],
+  "mistakes": [
+   "Abrir o quadril para o lado da perna livre.",
+   "Arredondar as costas para descer o peso."
+  ]
+ },
+ "Lunge_Pass_Through": {
+  "name_pt": "Afundo passando o kettlebell por baixo da perna",
+  "aliases": "passada com troca de mao posterior gluteo",
+  "instructions": [
+   "Em pé, tronco ereto, segure o kettlebell na mão direita.",
+   "Dê um passo à frente com o pé esquerdo e desça até o joelho de trás quase tocar o chão.",
+   "No fundo, passe o peso por baixo da perna da frente para a outra mão.",
+   "Empurre pelo calcanhar e volte; repita com o outro lado."
+  ],
+  "mistakes": [
+   "Curvar o tronco para passar o peso.",
+   "Deixar o joelho da frente cair para dentro."
+  ]
+ },
+ "One-Arm_Kettlebell_Clean": {
+  "name_pt": "Clean unilateral com kettlebell",
+  "aliases": "um braco peso russo ombro",
+  "instructions": [
+   "Coloque o kettlebell entre os pés, abaixe levando o quadril para trás e olhe à frente.",
+   "Estenda pernas e quadril para elevar o peso ao ombro.",
+   "Gire o punho durante a subida, com o cotovelo junto ao corpo.",
+   "Devolva à posição inicial com controle e depois troque de lado."
+  ],
+  "mistakes": [
+   "Abrir o cotovelo e deixar o peso descrever um arco largo.",
+   "Inclinar o tronco para trás na recepção."
+  ]
+ },
+ "One-Arm_Kettlebell_Swings": {
+  "name_pt": "Swing unilateral com kettlebell",
+  "aliases": "balanco um braco peso russo posterior",
+  "instructions": [
+   "Pés na largura dos ombros, kettlebell pouco à frente; incline pelo quadril, costas neutras, e segure com uma mão.",
+   "Puxe o peso para trás entre as pernas e estenda o quadril com força para lançá-lo à frente.",
+   "Deixe subir até a altura do peito com o braço longo, sem erguer com o ombro.",
+   "Guie a descida dobrando o quadril e troque de mão ao fim da série."
+  ],
+  "mistakes": [
+   "Agachar em vez de dobrar o quadril.",
+   "Deixar o tronco girar puxado pelo peso."
+  ]
+ },
+ "One-Arm_Open_Palm_Kettlebell_Clean": {
+  "name_pt": "Clean unilateral recebendo o kettlebell na palma",
+  "aliases": "open palm um braco lancamento",
+  "instructions": [
+   "Coloque o kettlebell entre os pés e segure a alça com uma mão.",
+   "Eleve rápido usando o quadril e deixe o peso virar até a bola cair na palma da mão.",
+   "Lance um pouco à frente e pegue a alça com uma mão.",
+   "Leve ao chão, repita e trabalhe os dois braços, em local livre ao redor."
+  ],
+  "mistakes": [
+   "Receber a bola com o punho dobrado para trás.",
+   "Tentar com carga pesada antes de acertar o tempo."
+  ]
+ },
+ "Open_Palm_Kettlebell_Clean": {
+  "name_pt": "Clean recebendo o kettlebell com as duas palmas",
+  "aliases": "open palm duas maos lancamento",
+  "instructions": [
+   "Com o kettlebell entre os pés, estenda pernas e quadril para elevá-lo em direção aos ombros.",
+   "Solte a alça na subida e deixe o peso virar, aparando a bola com as palmas.",
+   "Lance um pouco à frente e pegue a alça com as duas mãos.",
+   "Desça até o início e repita."
+  ],
+  "mistakes": [
+   "Soltar o peso cedo demais, antes de ele ter altura.",
+   "Deixar os pés na linha de queda do kettlebell."
+  ]
+ },
+ "Glute_Ham_Raise": {
+  "name_pt": "Elevação de tronco no aparelho de posterior e glúteo",
+  "aliases": "glute ham raise ghd joelhos",
+  "tracking_mode": "bodyweight_reps",
+  "instructions": [
+   "Ajuste o aparelho, deite de bruços com os pés na placa entre os rolos e os joelhos logo atrás da almofada.",
+   "Comece embaixo, com a lombar firme.",
+   "Empurre a placa com a ponta dos pés e dobre os joelhos até o corpo ficar ereto.",
+   "Desça devagar até a posição inicial."
+  ],
+  "mistakes": [
+   "Dobrar o quadril para subir mais fácil.",
+   "Cair na descida sem segurar com os posteriores."
+  ]
+ },
+ "Reverse_Hyperextension": {
+  "name_pt": "Hiperextensão reversa no aparelho",
+  "aliases": "reverse hyper pernas para tras lombar gluteo",
+  "instructions": [
+   "Coloque a carga, encaixe os pés entre os apoios e deite sobre a almofada, quadril para fora, segurando as pegadas.",
+   "Deixe o quadril flexionar, com as pernas indo à frente.",
+   "Estenda o quadril levando as pernas para trás, parando antes do limite.",
+   "Volte com controle até a frente."
+  ],
+  "mistakes": [
+   "Hiperestender a lombar no alto.",
+   "Deixar o carrinho balançar solto pelo embalo."
+  ]
+ },
+ "Smith_Machine_Hang_Power_Clean": {
+  "name_pt": "Power clean suspenso no Smith",
+  "aliases": "smith hang clean potencia barra guiada",
+  "tracking_mode": "weight_reps",
+  "instructions": [
+   "Ajuste a barra na altura dos joelhos, segure além dos ombros e destrave, com o quadril para trás e o peito alto.",
+   "Estenda quadril e joelhos com força, mantendo os braços retos.",
+   "Na extensão total, dobre as pernas e gire os cotovelos para receber a barra nos ombros.",
+   "Fique em pé, depois desça à posição suspensa."
+  ],
+  "mistakes": [
+   "Puxar com os braços antes de estender o quadril.",
+   "Forçar o corpo contra o trilho fixo na recepção."
+  ]
+ },
+ "Smith_Machine_Stiff-Legged_Deadlift": {
+  "name_pt": "Stiff no Smith",
+  "aliases": "smith stiff posterior lombar barra guiada",
+  "instructions": [
+   "Ajuste a barra no meio das coxas, segure na largura dos ombros e destrave, ficando ereto.",
+   "Mantenha os pés na largura dos ombros ou menos e os joelhos levemente dobrados e parados.",
+   "Desça a barra pelo quadril, com as costas retas, até sentir alongar atrás das coxas.",
+   "Estenda o quadril e volte."
+  ],
+  "mistakes": [
+   "Arredondar as costas para chegar aos pés.",
+   "Dobrar os joelhos a cada repetição."
+  ]
+ },
+ "Standing_Leg_Curl": {
+  "name_pt": "Flexora em pé unilateral na máquina",
+  "aliases": "posterior uma perna aparelho em pe",
+  "instructions": [
+   "Ajuste o aparelho, incline o tronco de 30 a 45° e posicione a almofada atrás de uma perna, abaixo da panturrilha.",
+   "Segure as pegadas e comece com a perna estendida.",
+   "Solte o ar e dobre o joelho o máximo possível sem tirar a coxa do apoio, segurando um segundo.",
+   "Inspire, volte e depois troque de perna."
+  ],
+  "mistakes": [
+   "Ficar ereto e puxar com o quadril.",
+   "Deixar a coxa sair da almofada da frente."
+  ]
+ },
+ "Ball_Leg_Curl": {
+  "name_pt": "Flexão de joelhos na bola suíça",
+  "aliases": "posterior bola de pilates ponte",
+  "tracking_mode": "bodyweight_reps",
+  "instructions": [
+   "Deite de costas com os tornozelos sobre a bola e as pernas estendidas.",
+   "Tire o quadril do chão, apoiado nas escápulas e nos pés.",
+   "Dobre os joelhos puxando a bola o mais perto que puder.",
+   "Pare um instante e estenda devagar, sem baixar o quadril."
+  ],
+  "mistakes": [
+   "Deixar o quadril cair enquanto puxa a bola.",
+   "Estender as pernas depressa e perder o controle da bola."
+  ]
+ },
+ "Box_Jump_Multiple_Response": {
+  "name_pt": "Salto no caixote em repetições seguidas",
+  "aliases": "box jump continuo pliometria",
+  "tracking_mode": "bodyweight_reps",
+  "instructions": [
+   "Fique de frente para o caixote, a um braço de distância, com as pernas levemente dobradas.",
+   "Use os braços e salte para cima e à frente, pousando com os dois pés juntos sobre ele.",
+   "Desça de imediato para o ponto de partida.",
+   "Emende o próximo salto."
+  ],
+  "mistakes": [
+   "Escolher um caixote alto e bater a canela na borda.",
+   "Pousar só com a ponta dos pés na beirada."
+  ]
+ },
+ "Box_Skip": {
+  "name_pt": "Saltos alternados sobre caixotes em sequência",
+  "aliases": "box skip passada saltada pliometria",
+  "tracking_mode": "bodyweight_reps",
+  "instructions": [
+   "Alinhe os caixotes com cerca de 2,5 m entre eles e fique de frente para o primeiro, um pé atrás.",
+   "Empurre com a perna de trás e suba ganhando altura com o quadril.",
+   "Ao pousar no caixote, lance a outra perna à frente e salte dele.",
+   "Aterrisse entre os caixotes com a mesma perna que pousou e siga para o próximo."
+  ],
+  "mistakes": [
+   "Usar caixotes que deslizam no piso.",
+   "Correr sem controle e pisar na quina."
+  ]
+ },
+ "Front_Box_Jump": {
+  "name_pt": "Salto frontal no caixote",
+  "aliases": "box jump pliometria potencia",
+  "tracking_mode": "bodyweight_reps",
+  "instructions": [
+   "Coloque o caixote 30 a 60 cm à frente e fique com os pés na largura dos ombros.",
+   "Faça um agachamento curto levando os braços para trás.",
+   "Salte estendendo quadril, joelhos e tornozelos, com os braços à frente e para cima.",
+   "Pouse com os joelhos dobrados e desça, de preferência, um pé de cada vez."
+  ],
+  "mistakes": [
+   "Aterrissar com as pernas retas.",
+   "Pular de costas para descer de um caixote alto."
+  ]
+ },
+ "Hurdle_Hops": {
+  "name_pt": "Saltos seguidos sobre barreiras",
+  "aliases": "hurdle hops pliometria obstaculos",
+  "tracking_mode": "bodyweight_reps",
+  "instructions": [
+   "Monte uma fila de barreiras baixas separadas por cerca de um metro.",
+   "De pés na largura dos ombros, salte a primeira com os dois pés, balançando os braços.",
+   "Amorteça dobrando os joelhos e rebata logo para a próxima.",
+   "Siga até passar por todas."
+  ],
+  "mistakes": [
+   "Parar e dar saltinhos entre as barreiras.",
+   "Deixar os joelhos caírem para dentro na aterrissagem."
+  ]
+ },
+ "Platform_Hamstring_Slides": {
+  "name_pt": "Flexão de joelho deslizando o calcanhar no chão",
+  "aliases": "slide posterior toalha piso liso",
+  "tracking_mode": "bodyweight_reps",
+  "instructions": [
+   "Em um piso liso, deite de costas com as pernas estendidas e uma toalha sob um calcanhar.",
+   "Dobre o joelho deslizando o calcanhar em sua direção, com a outra perna estendida.",
+   "Chegue até a flexão completa.",
+   "Volte deslizando devagar e depois troque de perna."
+  ],
+  "mistakes": [
+   "Levantar o calcanhar do chão em vez de deslizar.",
+   "Arquear a lombar na puxada."
+  ]
+ }
+}

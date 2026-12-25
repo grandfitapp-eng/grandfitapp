@@ -1,0 +1,565 @@
+{
+ "Wide-Grip_Decline_Barbell_Bench_Press": {
+  "name_pt": "Supino declinado aberto com barra",
+  "aliases": "supino declinado pegada larga peitoral inferior",
+  "instructions": [
+   "Deite no banco declinado, trave bem os pés e segure a barra cerca de 8 cm além dos ombros de cada lado.",
+   "Retire do suporte e comece com os braços estendidos.",
+   "Inspire e desça devagar até a barra tocar a parte baixa do peito.",
+   "Solte o ar, empurre até estender os braços e aperte o peito."
+  ],
+  "mistakes": [
+   "Deixar a barra descer em direção ao pescoço.",
+   "Começar a série sem os pés travados no apoio."
+  ]
+ },
+ "Wide-Grip_Decline_Barbell_Pullover": {
+  "name_pt": "Pullover declinado aberto com barra",
+  "aliases": "pull over banco declinado pegada larga serratil",
+  "instructions": [
+   "Deite no banco declinado com as pernas travadas e segure a barra atrás da cabeça, mãos além da largura dos ombros.",
+   "Leve a barra até os braços ficarem verticais e estendidos.",
+   "Inspire e desça em semicírculo para trás até os braços ficarem paralelos ao chão.",
+   "Solte o ar e volte pelo mesmo arco, mexendo só os ombros."
+  ],
+  "mistakes": [
+   "Dobrar e estender os cotovelos durante o arco.",
+   "Descer até o chão e forçar os ombros."
+  ]
+ },
+ "Clock_Push-Up": {
+  "name_pt": "Flexão explosiva girando em círculo",
+  "aliases": "flexao relogio clock push up pliometria",
+  "instructions": [
+   "Fique em posição de flexão, mãos na largura dos ombros e corpo reto.",
+   "Desça o peito e empurre com força até as mãos saírem do chão.",
+   "No ar, desloque-se cerca de 30 a 45 cm para o lado, movendo os pés para girar o corpo uns 30°.",
+   "Aterrisse com os cotovelos levemente dobrados e siga até completar a volta."
+  ],
+  "mistakes": [
+   "Cair com os braços travados.",
+   "Deixar o quadril afundar no impulso e na aterrissagem."
+  ]
+ },
+ "Decline_Push-Up": {
+  "name_pt": "Flexão declinada",
+  "aliases": "flexao pes no alto caixote peito superior",
+  "instructions": [
+   "Apoie as mãos no chão bem afastadas, cerca de 90 cm, e os pés sobre um caixote ou banco.",
+   "Deixe o corpo em linha reta, com os braços estendidos.",
+   "Inspire e desça até o peito quase tocar o chão.",
+   "Solte o ar e empurre até a posição inicial, apertando o peito."
+  ],
+  "mistakes": [
+   "Deixar a lombar afundar.",
+   "Projetar só a cabeça em direção ao chão."
+  ]
+ },
+ "Incline_Push-Up": {
+  "name_pt": "Flexão inclinada com as mãos no banco",
+  "aliases": "flexao facil apoio alto iniciante caixote",
+  "instructions": [
+   "De frente para um banco firme, apoie as mãos na borda, um pouco além da largura dos ombros.",
+   "Recue os pés até o corpo ficar reto, com os braços perpendiculares ao tronco.",
+   "Dobre os cotovelos até o peito chegar à borda.",
+   "Empurre até estender os braços."
+  ],
+  "mistakes": [
+   "Dobrar o quadril e encurtar o movimento.",
+   "Usar um apoio leve que pode escorregar."
+  ]
+ },
+ "Incline_Push-Up_Medium": {
+  "name_pt": "Flexão inclinada no Smith",
+  "aliases": "flexao no smith pegada media apoio alto barra guiada",
+  "instructions": [
+   "Trave a barra guiada na altura desejada e apoie as mãos na largura dos ombros.",
+   "Afaste os pés até o corpo formar uma linha reta.",
+   "Inspire e desça o peito até a barra.",
+   "Solte o ar e estenda os cotovelos para voltar."
+  ],
+  "mistakes": [
+   "Não travar a barra antes de apoiar o peso.",
+   "Abrir os cotovelos até a altura das orelhas."
+  ]
+ },
+ "Incline_Push-Up_Reverse_Grip": {
+  "name_pt": "Flexão inclinada com pegada supinada",
+  "aliases": "flexao palmas para cima barra biceps peito superior",
+  "instructions": [
+   "Trave a barra guiada e segure com as palmas para cima, mãos na largura dos ombros.",
+   "Recue os pés com o corpo reto e os braços estendidos.",
+   "Desça o peito até a barra, com os cotovelos próximos do corpo.",
+   "Estenda os braços para voltar."
+  ],
+  "mistakes": [
+   "Segurar sem firmeza e deixar os punhos girarem.",
+   "Abrir os cotovelos para os lados."
+  ]
+ },
+ "Incline_Push-Up_Wide": {
+  "name_pt": "Flexão inclinada com as mãos afastadas",
+  "aliases": "flexao aberta no apoio alto smith",
+  "instructions": [
+   "Trave a barra guiada e apoie as mãos bem além da largura dos ombros.",
+   "Recue os pés até o corpo ficar reto e os braços perpendiculares a ele.",
+   "Desça o peito até a barra dobrando os cotovelos.",
+   "Empurre até estender os braços."
+  ],
+  "mistakes": [
+   "Afastar tanto as mãos que o movimento fica curtíssimo.",
+   "Deixar o quadril ficar para trás na subida."
+  ]
+ },
+ "Isometric_Chest_Squeezes": {
+  "name_pt": "Aperto isométrico de peito com as palmas",
+  "aliases": "isometria peito maos juntas sem equipamento",
+  "instructions": [
+   "Sentado ou em pé, una as palmas à frente do peito, dedos para a frente e cotovelos a 90°.",
+   "Empurre uma mão contra a outra contraindo o peito.",
+   "Aumente a força aos poucos e respire normalmente.",
+   "Segure pelo tempo previsto, solte devagar e descanse."
+  ],
+  "mistakes": [
+   "Prender a respiração durante a contração.",
+   "Fazer força com os ombros elevados."
+  ]
+ },
+ "Isometric_Wipers": {
+  "name_pt": "Flexão alternando o peso de um lado para o outro",
+  "aliases": "limpador flexao lateral arqueiro peito",
+  "tracking_mode": "bodyweight_reps",
+  "instructions": [
+   "Fique em posição de flexão, com as mãos um pouco além da largura dos ombros.",
+   "Leve o peso todo para um lado, dobrando o cotovelo desse lado enquanto desce.",
+   "Empurre estendendo o braço flexionado.",
+   "Passe para o outro lado e repita, com o corpo reto."
+  ],
+  "mistakes": [
+   "Girar o quadril em vez de deslocar o tronco.",
+   "Deixar o cotovelo abrir muito sob o peso."
+  ]
+ },
+ "Plyo_Push-up": {
+  "name_pt": "Flexão pliométrica com impulso",
+  "aliases": "flexao explosiva com palma salto",
+  "instructions": [
+   "Fique em posição de flexão, mãos na largura dos ombros e corpo reto.",
+   "Desça o peito em direção ao chão.",
+   "Empurre o mais rápido que puder até as mãos saírem do chão; bata palmas se já dominar.",
+   "Aterrisse com os cotovelos flexionados e emende a próxima."
+  ],
+  "mistakes": [
+   "Aterrissar com os cotovelos estendidos.",
+   "Continuar a série quando já não dá para sair do chão com controle."
+  ]
+ },
+ "Push_Up_to_Side_Plank": {
+  "name_pt": "Flexão com giro para prancha lateral",
+  "aliases": "flexao em t rotacao core",
+  "tracking_mode": "bodyweight_reps",
+  "instructions": [
+   "Fique em posição de flexão, mãos um pouco além dos ombros.",
+   "Faça uma flexão com o corpo reto.",
+   "Na subida, passe o peso para a mão esquerda, gire o corpo e leve o braço direito ao teto.",
+   "Volte a mão ao chão, faça outra flexão e gire para o outro lado."
+  ],
+  "mistakes": [
+   "Deixar o quadril cair na prancha lateral.",
+   "Girar antes de terminar a subida da flexão."
+  ]
+ },
+ "Push-Up_Wide": {
+  "name_pt": "Flexão de braço aberta",
+  "aliases": "flexao maos afastadas peito",
+  "instructions": [
+   "Apoie as mãos bem afastadas e a ponta dos pés, com o corpo reto e os braços estendidos.",
+   "Inspire e desça o peito até perto do chão.",
+   "Solte o ar e empurre usando o peito até estender os cotovelos.",
+   "Pare um instante no alto e repita."
+  ],
+  "mistakes": [
+   "Deixar o quadril afundar.",
+   "Virar as mãos para fora e forçar os punhos."
+  ]
+ },
+ "Push-Ups_With_Feet_Elevated": {
+  "name_pt": "Flexão com os pés apoiados no banco",
+  "aliases": "flexao declinada pes elevados banco reto",
+  "instructions": [
+   "Apoie as mãos no chão, cerca de 90 cm uma da outra, e a ponta dos pés em um banco.",
+   "Inspire e desça até o peito quase tocar o chão.",
+   "Solte o ar e empurre usando o peito até estender os braços.",
+   "Pare um segundo no alto; quanto mais alto o banco, mais difícil."
+  ],
+  "mistakes": [
+   "Levantar o quadril formando um bico.",
+   "Escolher um apoio alto demais antes de dominar o baixo."
+  ]
+ },
+ "Pushups_Close_and_Wide_Hand_Positions": {
+  "name_pt": "Flexão alternando mãos fechadas e afastadas",
+  "aliases": "flexao variada peito triceps pegadas",
+  "instructions": [
+   "Fique em posição de flexão e escolha mãos mais abertas ou mais juntas que os ombros.",
+   "Inspire e desça até o peito quase tocar o chão.",
+   "Solte o ar e empurre até estender os braços, apertando o peito.",
+   "Troque o afastamento das mãos nas repetições seguintes."
+  ],
+  "mistakes": [
+   "Perder a linha reta do corpo ao trocar as mãos.",
+   "Fazer a versão fechada com os cotovelos muito abertos."
+  ]
+ },
+ "Single-Arm_Push-Up": {
+  "name_pt": "Flexão com um braço só",
+  "aliases": "flexao unilateral um braco avancado",
+  "instructions": [
+   "Apoie uma mão embaixo do ombro, com o braço estendido, e coloque a outra nas costas.",
+   "Afaste bem os pés para ganhar base.",
+   "Desça devagar dobrando o cotovelo até quase tocar o chão.",
+   "Estenda o braço para voltar e depois troque de lado."
+  ],
+  "mistakes": [
+   "Girar o tronco e o quadril para facilitar.",
+   "Deixar o cotovelo abrir para longe do corpo."
+  ]
+ },
+ "Cable_Chest_Press": {
+  "name_pt": "Supino sentado na máquina de cabos",
+  "aliases": "supino polia sentado peito chest press",
+  "instructions": [
+   "Ajuste o peso, sente e segure as pegadas com os braços a 45° do tronco e cotovelos a 90°.",
+   "Mantenha o peito aberto e as escápulas para trás.",
+   "Empurre à frente até estender os braços, aproximando as mãos.",
+   "Pare um instante e volte com controle, mantendo os cabos tensos."
+  ],
+  "mistakes": [
+   "Projetar os ombros à frente no fim do movimento.",
+   "Deixar o peso encostar e perder a tensão na volta."
+  ]
+ },
+ "Cable_Iron_Cross": {
+  "name_pt": "Crucifixo em cruz nas polias altas",
+  "aliases": "iron cross crossover bracos estendidos ao lado",
+  "instructions": [
+   "Coloque as polias no alto, pegue uma alça em cada mão e fique no centro, braços abertos em T.",
+   "Mantenha peito e cabeça erguidos.",
+   "Com os cotovelos estendidos, puxe os braços para baixo até as laterais do corpo.",
+   "Pare um instante e volte devagar até a linha dos ombros."
+  ],
+  "mistakes": [
+   "Usar carga alta com os braços estendidos e sobrecarregar os cotovelos.",
+   "Deixar os braços subirem acima dos ombros na volta."
+  ]
+ },
+ "Flat_Bench_Cable_Flyes": {
+  "name_pt": "Crucifixo deitado no banco reto na polia baixa",
+  "aliases": "crucifixo cabo banco peito",
+  "instructions": [
+   "Coloque o banco entre as polias baixas, alinhado com o peito, deite e receba as alças com as palmas para cima.",
+   "Abra os braços com os cotovelos levemente dobrados.",
+   "Solte o ar e suba em semicírculo até as mãos se encontrarem sobre o peito, apertando um segundo.",
+   "Inspire e desça devagar mantendo a mesma flexão nos cotovelos."
+  ],
+  "mistakes": [
+   "Dobrar mais os cotovelos e empurrar como supino.",
+   "Baixar os braços muito além do tronco."
+  ]
+ },
+ "Incline_Cable_Chest_Press": {
+  "name_pt": "Supino inclinado nas polias",
+  "aliases": "supino cabo inclinado peito superior",
+  "instructions": [
+   "Ajuste o peso, apoie as costas no encosto inclinado e segure as alças com os braços a 45° do tronco.",
+   "Mantenha o peito alto e as escápulas retraídas.",
+   "Empurre para cima e à frente, juntando as mãos.",
+   "Pare um instante e volte devagar sem perder a tensão."
+  ],
+  "mistakes": [
+   "Descolar as costas do encosto.",
+   "Abrir os cotovelos até a linha das orelhas."
+  ]
+ },
+ "Incline_Cable_Flye": {
+  "name_pt": "Crucifixo inclinado na polia baixa",
+  "aliases": "crucifixo cabo banco inclinado peito superior",
+  "instructions": [
+   "Coloque o banco a 45° entre as polias no ponto mais baixo, deite e una as alças com os braços estendidos acima do rosto.",
+   "Dobre levemente os cotovelos.",
+   "Inspire e abra os braços em arco até sentir o peito alongar.",
+   "Solte o ar e volte pelo mesmo arco, mexendo só os ombros."
+  ],
+  "mistakes": [
+   "Flexionar e estender os cotovelos durante o arco.",
+   "Abrir além do ponto confortável para o ombro."
+  ]
+ },
+ "Low_Cable_Crossover": {
+  "name_pt": "Crossover na polia baixa",
+  "aliases": "cruzamento de baixo para cima peito superior cabo",
+  "instructions": [
+   "Coloque as polias embaixo, segure as alças e dê um passo à frente, com as mãos abaixo do quadril e palmas para a frente.",
+   "Mantenha uma leve flexão nos cotovelos.",
+   "Suba as mãos em direção ao meio do corpo até se encontrarem à frente do peito, palmas para cima.",
+   "Pare um instante e volte devagar."
+  ],
+  "mistakes": [
+   "Dobrar os cotovelos e fazer uma rosca.",
+   "Jogar o tronco para trás para erguer as alças."
+  ]
+ },
+ "Single-Arm_Cable_Crossover": {
+  "name_pt": "Crossover alternando um braço de cada vez",
+  "aliases": "crucifixo unilateral polia alta peito",
+  "instructions": [
+   "Com as polias no alto, segure as duas alças, avance com um pé à frente, incline o tronco e una as mãos.",
+   "Mantenha um braço parado no centro e abra o outro até a altura do ombro, com o cotovelo levemente dobrado.",
+   "Puxe de volta ao meio do corpo e segure um segundo.",
+   "Repita com o outro lado, alternando."
+  ],
+  "mistakes": [
+   "Girar o tronco acompanhando o braço que abre.",
+   "Relaxar o braço que deveria ficar parado."
+  ]
+ },
+ "Standing_Cable_Chest_Press": {
+  "name_pt": "Supino em pé nas polias",
+  "aliases": "empurrar cabo em pe peito",
+  "instructions": [
+   "Ajuste as polias na altura do peito, segure uma alça em cada mão e avance um ou dois passos, um pé à frente.",
+   "Comece com os braços a 90° e as escápulas juntas.",
+   "Com o corpo parado, estenda os cotovelos empurrando e aproximando as mãos.",
+   "Pare um instante e volte devagar."
+  ],
+  "mistakes": [
+   "Inclinar o corpo inteiro para empurrar com o peso.",
+   "Deixar os cotovelos irem muito atrás do tronco."
+  ]
+ },
+ "Around_The_Worlds": {
+  "name_pt": "Crucifixo circular com halteres",
+  "aliases": "around the world volta ao mundo banco reto peito",
+  "instructions": [
+   "Deite no banco com os halteres ao lado das coxas, palmas para o teto e braços paralelos ao chão.",
+   "Mantenha os cotovelos levemente dobrados.",
+   "Inspire e leve os halteres em semicírculo pelos lados até acima da cabeça, sem sair da horizontal.",
+   "Solte o ar e faça o caminho de volta."
+  ],
+  "mistakes": [
+   "Usar halteres pesados neste arco longo.",
+   "Arquear a lombar quando os braços passam atrás da cabeça."
+  ]
+ },
+ "Bent-Arm_Dumbbell_Pullover": {
+  "name_pt": "Pullover com halter atravessado no banco e cotovelos flexionados",
+  "aliases": "pull over perpendicular peito serratil dorsal",
+  "instructions": [
+   "Apoie só os ombros atravessado no banco, quadril abaixo dele e pés firmes no chão.",
+   "Segure o halter com as duas mãos por baixo da anilha superior, sobre o peito, cotovelos um pouco dobrados.",
+   "Inspire e leve o peso para trás da cabeça sem mudar o ângulo dos cotovelos.",
+   "Solte o ar e volte até ficar sobre o peito."
+  ],
+  "mistakes": [
+   "Usar um halter com anilhas soltas.",
+   "Deixar o quadril subir quando o peso vai para trás."
+  ]
+ },
+ "Decline_Dumbbell_Bench_Press": {
+  "name_pt": "Supino declinado com halteres",
+  "aliases": "supino banco declinado peitoral inferior",
+  "instructions": [
+   "Trave as pernas no banco declinado e deite com os halteres apoiados nas coxas.",
+   "Leve-os à largura dos ombros, palmas voltadas para os pés.",
+   "Inspire e desça devagar ao lado do peito, com os antebraços sempre verticais.",
+   "Solte o ar, empurre até estender os braços e aperte o peito."
+  ],
+  "mistakes": [
+   "Deixar os halteres caírem para fora da linha dos cotovelos.",
+   "Levantar do banco sem cuidado, sem apoiar os pesos nas coxas."
+  ]
+ },
+ "Decline_Dumbbell_Flyes": {
+  "name_pt": "Crucifixo declinado com halteres",
+  "aliases": "crucifixo banco declinado peitoral inferior",
+  "instructions": [
+   "Trave as pernas no banco declinado e estenda os halteres acima do peito, palmas uma para a outra.",
+   "Dobre levemente os cotovelos.",
+   "Inspire e abra os braços em arco amplo até sentir o peito alongar.",
+   "Solte o ar e volte pelo mesmo caminho, mexendo só os ombros."
+  ],
+  "mistakes": [
+   "Estender totalmente os cotovelos embaixo.",
+   "Transformar a volta em um supino."
+  ]
+ },
+ "Dumbbell_Bench_Press_with_Neutral_Grip": {
+  "name_pt": "Supino reto com halteres em pegada neutra",
+  "aliases": "supino palmas uma para a outra martelo",
+  "instructions": [
+   "Deite no banco com os pés no chão, escápulas juntas e os halteres estendidos acima, palmas uma para a outra.",
+   "Dobre os cotovelos e desça os braços ao lado do corpo.",
+   "Pare quando os halteres chegarem à altura do tronco.",
+   "Empurre até estender os cotovelos."
+  ],
+  "mistakes": [
+   "Girar os punhos para a frente no meio da série.",
+   "Perder a retração das escápulas na subida."
+  ]
+ },
+ "Hammer_Grip_Incline_DB_Bench_Press": {
+  "name_pt": "Supino inclinado com halteres em pegada neutra",
+  "aliases": "supino inclinado martelo peito superior",
+  "instructions": [
+   "Sente no banco inclinado, use as coxas para levar um halter de cada vez e deite.",
+   "Posicione os pesos na largura dos ombros, palmas uma para a outra.",
+   "Inspire e desça devagar até os cotovelos formarem cerca de 90°.",
+   "Solte o ar e empurre até estender os braços."
+  ],
+  "mistakes": [
+   "Arquear muito a lombar e virar um supino reto.",
+   "Bater os halteres no alto."
+  ]
+ },
+ "Incline_Dumbbell_Bench_With_Palms_Facing_In": {
+  "name_pt": "Supino inclinado neutro com cotovelos abertos",
+  "aliases": "supino halteres palmas para dentro abertos peito superior",
+  "instructions": [
+   "Deite no banco inclinado levando os halteres com a ajuda das coxas, palmas uma para a outra.",
+   "Abra os cotovelos até os braços ficarem na linha dos ombros, dobrados a 90°.",
+   "Inspire e desça devagar com controle.",
+   "Solte o ar e empurre até estender os braços."
+  ],
+  "mistakes": [
+   "Descer os cotovelos muito abaixo do banco com eles abertos.",
+   "Deixar os antebraços inclinarem para dentro."
+  ]
+ },
+ "Incline_Dumbbell_Flyes_-_With_A_Twist": {
+  "name_pt": "Crucifixo inclinado com giro de punhos",
+  "aliases": "crucifixo halteres rotacao banco inclinado",
+  "instructions": [
+   "Deite no banco inclinado a até 30° e estenda os halteres acima, palmas viradas para você e mínimos juntos.",
+   "Inspire e abra os braços, girando os punhos até as palmas ficarem uma para a outra e depois para o teto.",
+   "Desça só até sentir o peito alongar, com os cotovelos levemente dobrados.",
+   "Solte o ar e volte desfazendo o giro."
+  ],
+  "mistakes": [
+   "Girar de forma brusca no fundo do movimento.",
+   "Carregar como no crucifixo comum e sobrecarregar o ombro."
+  ]
+ },
+ "One_Arm_Dumbbell_Bench_Press": {
+  "name_pt": "Supino unilateral com halter",
+  "aliases": "supino um braco banco reto peito core",
+  "instructions": [
+   "Deite no banco levando o halter com a ajuda da coxa e da outra mão, palma voltada para os pés.",
+   "Firme os pés no chão e o tronco no banco.",
+   "Inspire e desça devagar ao lado do peito.",
+   "Solte o ar e empurre até estender o braço; termine a série e troque."
+  ],
+  "mistakes": [
+   "Deixar o tronco rolar para o lado do peso.",
+   "Apoiar os pés juntos e perder a base."
+  ]
+ },
+ "One-Arm_Flat_Bench_Dumbbell_Flye": {
+  "name_pt": "Crucifixo reto unilateral com halter",
+  "aliases": "crucifixo um braco banco peito",
+  "instructions": [
+   "Deite no banco e estenda um halter acima do peito, palma para dentro, segurando o banco com a outra mão.",
+   "Dobre levemente o cotovelo.",
+   "Inspire e abra o braço em arco até sentir o peito alongar.",
+   "Solte o ar e volte pelo mesmo arco; depois troque de lado."
+  ],
+  "mistakes": [
+   "Girar o corpo junto com o braço.",
+   "Descer o peso além do controle do ombro."
+  ]
+ },
+ "Straight-Arm_Dumbbell_Pullover": {
+  "name_pt": "Pullover com halter e braços estendidos atravessado no banco",
+  "aliases": "pull over braco reto perpendicular serratil",
+  "instructions": [
+   "Apoie só os ombros atravessado no banco, quadril baixo e pés firmes.",
+   "Segure o halter com as duas palmas por baixo da anilha superior, braços estendidos sobre o peito.",
+   "Inspire e leve o peso em arco para trás da cabeça, sem dobrar os cotovelos.",
+   "Solte o ar e volte até sobre o peito."
+  ],
+  "mistakes": [
+   "Descer mais do que o ombro permite sem dor.",
+   "Não conferir se as anilhas do halter estão presas."
+  ]
+ },
+ "Alternating_Floor_Press": {
+  "name_pt": "Supino alternado no chão com kettlebells",
+  "aliases": "floor press peso russo um de cada vez",
+  "instructions": [
+   "Deite no chão e leve um kettlebell de cada vez ao peito, palmas para a frente.",
+   "Estenda os dois braços acima do peito.",
+   "Desça um deles, girando o punho em direção ao braço que ficou estendido.",
+   "Empurre de volta e repita do outro lado."
+  ],
+  "mistakes": [
+   "Baixar o cotovelo batendo no chão.",
+   "Deixar o braço parado cair enquanto o outro trabalha."
+  ]
+ },
+ "Extended_Range_One-Arm_Kettlebell_Floor_Press": {
+  "name_pt": "Supino unilateral no chão com kettlebell e joelho cruzado",
+  "aliases": "floor press amplitude estendida um braco",
+  "instructions": [
+   "Deite no chão com o kettlebell ao lado, seguro pela alça.",
+   "Dobre a perna do mesmo lado e cruze o joelho além do meio do corpo.",
+   "Empurre o peso estendendo o cotovelo e levando o braço em direção ao centro.",
+   "Volte com controle até o braço apoiar e depois troque de lado."
+  ],
+  "mistakes": [
+   "Girar o tronco sem controle e deixar o peso desviar.",
+   "Pegar o kettlebell do chão deitado sem usar as duas mãos."
+  ]
+ },
+ "Leg-Over_Floor_Press": {
+  "name_pt": "Supino no chão com kettlebell e perna cruzada",
+  "aliases": "floor press um braco perna por cima core",
+  "instructions": [
+   "Deite no chão com o kettlebell junto ao peito, seguro pela alça.",
+   "Passe a perna do lado que trabalha por cima da outra, estendida, e abra o braço livre para apoio.",
+   "Empurre até o braço travar acima do peito.",
+   "Desça até o cotovelo tocar o chão, com o peso sempre sobre ele."
+  ],
+  "mistakes": [
+   "Deixar o antebraço inclinar e o peso sair de cima do cotovelo.",
+   "Soltar o braço livre e rolar com o peso."
+  ]
+ },
+ "One-Arm_Kettlebell_Floor_Press": {
+  "name_pt": "Supino unilateral no chão com kettlebell",
+  "aliases": "floor press um braco peso russo",
+  "instructions": [
+   "Deite no chão segurando o kettlebell com uma mão, braço apoiado no piso e palma para dentro.",
+   "Empurre em direção ao teto, girando o punho.",
+   "Desça devagar até o braço tocar o chão.",
+   "Complete a série e troque de lado."
+  ],
+  "mistakes": [
+   "Dobrar o punho para trás sob o peso.",
+   "Quicar o cotovelo no chão."
+  ]
+ },
+ "Plyo_Kettlebell_Pushups": {
+  "name_pt": "Flexão explosiva sobre kettlebell alternando as mãos",
+  "aliases": "flexao pliometrica peso russo troca de lado",
+  "tracking_mode": "bodyweight_reps",
+  "instructions": [
+   "Fique em posição de flexão com uma mão no chão e a outra sobre um kettlebell firme.",
+   "Desça o mais baixo que puder, com as costas retas.",
+   "Empurre com força, passe o corpo para o outro lado do kettlebell e troque a mão apoiada.",
+   "Aterrisse com os cotovelos flexionados e continue de um lado a outro."
+  ],
+  "mistakes": [
+   "Apoiar a mão em um peso de base pequena que tomba.",
+   "Deixar o quadril cair na troca de lado."
+  ]
+ }
+}

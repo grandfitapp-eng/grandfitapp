@@ -1,0 +1,549 @@
+{
+ "One_Knee_To_Chest": {
+  "name_pt": "Puxar um joelho ao peito deitado",
+  "aliases": "alongamento lombar gluteo um joelho",
+  "instructions": [
+   "Deite de costas, deixe uma perna estendida e traga o outro joelho em direção ao peito.",
+   "Segure por baixo do joelho, para proteger a patela.",
+   "Puxe o joelho devagar em direção ao rosto, respire e sustente. Depois troque de lado."
+  ],
+  "mistakes": [
+   "Segurar por cima do joelho e comprimir a patela.",
+   "Deixar a perna estendida sair do chão."
+  ]
+ },
+ "Overhead_Stretch": {
+  "name_pt": "Alongamento em pé com dedos entrelaçados acima da cabeça",
+  "aliases": "espreguicar tronco abdomen costas bracos para cima",
+  "instructions": [
+   "Em pé, entrelace os dedos e vire as palmas para o teto.",
+   "Estenda os braços para cima, mantendo os ombros baixos, longe das orelhas.",
+   "Encaixe o quadril e firme o tronco, alongando a frente e as costas enquanto respira."
+  ],
+  "mistakes": [
+   "Arquear a lombar e empurrar as costelas à frente.",
+   "Encolher os ombros ao estender os braços."
+  ]
+ },
+ "Overhead_Triceps": {
+  "name_pt": "Alongamento de tríceps com braço erguido e parceiro",
+  "aliases": "triceps assistido pnf cotovelo atras da cabeca",
+  "instructions": [
+   "Sente-se no chão com o parceiro atrás. Erga um braço e dobre o cotovelo, levando a mão às costas.",
+   "O parceiro segura seu cotovelo e punho. Tente estender o braço para cima por 10 a 20 segundos, sem que ele se mova.",
+   "Relaxe e deixe o parceiro aprofundar o alongamento com pressão suave no punho.",
+   "Sustente por 10 a 20 segundos e troque de braço."
+  ],
+  "mistakes": [
+   "O parceiro empurrar o cotovelo ou o punho com força.",
+   "Inclinar o tronco e arquear a lombar para compensar."
+  ]
+ },
+ "Pelvic_Tilt_Into_Bridge": {
+  "name_pt": "Báscula pélvica evoluindo para ponte",
+  "aliases": "mobilidade lombar ponte coluna vertebra por vertebra",
+  "instructions": [
+   "Deite de costas com os pés no chão e os calcanhares abaixo dos joelhos.",
+   "Contraia o abdômen e eleve apenas o cóccix, alongando a lombar.",
+   "Para chegar à ponte, continue subindo a coluna aos poucos até apoiar somente ombros e pescoço.",
+   "Desça devagar, apoiando uma vértebra de cada vez."
+  ],
+  "mistakes": [
+   "Subir a coluna inteira de uma vez, sem controlar a pelve.",
+   "Empurrar o peso para o pescoço no alto da ponte."
+  ]
+ },
+ "Rear_Leg_Raises": {
+  "name_pt": "Extensão de perna para trás em quatro apoios",
+  "aliases": "gluteo chute para tras mobilidade quadril quatro apoios",
+  "instructions": [
+   "Apoie mãos e joelhos em um colchonete, com os joelhos a 90 graus e o olhar à frente.",
+   "Estenda uma perna para trás e para cima, abrindo quadril e joelho.",
+   "Volte à posição inicial com controle.",
+   "Faça de 5 a 10 repetições e troque de perna."
+  ],
+  "mistakes": [
+   "Arquear a lombar para levantar a perna mais alto.",
+   "Abrir o quadril para o lado durante a extensão."
+  ]
+ },
+ "Crossover_Reverse_Lunge": {
+  "name_pt": "Afundo para trás com rotação do tronco",
+  "aliases": "avanco reverso girar tronco mobilidade quadril",
+  "instructions": [
+   "Fique em pé com os pés na largura dos ombros.",
+   "Dê um passo para trás e desça no afundo, dobrando quadril e joelho da frente.",
+   "Na descida, gire o tronco por cima da perna da frente.",
+   "Pause, volte à posição inicial e alterne o lado."
+  ],
+  "mistakes": [
+   "Deixar o joelho da frente cair para dentro ao girar.",
+   "Curvar as costas em vez de girar o tronco ereto."
+  ]
+ },
+ "Runners_Stretch": {
+  "name_pt": "Alongamento do corredor",
+  "aliases": "avanco no chao flexor quadril posterior corrida",
+  "instructions": [
+   "Em pé, leve uma perna para trás e desça o tronco, apoiando as mãos no chão ao lado do pé da frente.",
+   "Mantenha o calcanhar da frente no chão. Se ele levantar, afaste mais a perna de trás.",
+   "Suba o quadril em direção ao teto e depois baixe devagar, sentindo posterior e flexor do quadril.",
+   "Repita com a outra perna à frente."
+  ],
+  "mistakes": [
+   "Tirar o calcanhar da frente do chão.",
+   "Deixar o joelho da frente avançar para dentro ou para fora."
+  ]
+ },
+ "Scissor_Kick": {
+  "name_pt": "Tesoura de pernas deitado",
+  "aliases": "abdominal infra pernas alternadas scissor tesourinha",
+  "instructions": [
+   "Deite de costas com os braços abertos, palmas no chão, e erga os calcanhares cerca de 15 cm, com os joelhos levemente dobrados.",
+   "Suba uma perna até uns 45 graus enquanto a outra desce quase até o chão.",
+   "Troque as pernas em movimento alternado, mantendo os braços parados.",
+   "Respire de forma contínua e faça as repetições previstas."
+  ],
+  "mistakes": [
+   "Deixar a lombar descolar do chão.",
+   "Bater os calcanhares no piso ou jogar as pernas sem controle."
+  ],
+  "muscle_group": "core",
+  "tracking_mode": "bodyweight_reps"
+ },
+ "Seated_Biceps": {
+  "name_pt": "Alongamento de bíceps sentado com parceiro",
+  "aliases": "biceps assistido bracos para tras pnf",
+  "instructions": [
+   "Sente-se no chão com os joelhos dobrados e estenda os braços para trás, palmas uma de frente para a outra.",
+   "O parceiro, atrás de você, segura seus punhos.",
+   "Tente dobrar os cotovelos por 10 a 20 segundos, enquanto ele impede o movimento.",
+   "Relaxe enquanto o parceiro ergue suavemente os punhos e avise quando for suficiente."
+  ],
+  "mistakes": [
+   "O parceiro erguer os braços rápido demais.",
+   "Inclinar o tronco à frente para fugir do alongamento."
+  ]
+ },
+ "Seated_Calf_Stretch": {
+  "name_pt": "Alongamento de panturrilha sentado com toalha",
+  "aliases": "panturrilha sentado elastico puxar ponta do pe",
+  "instructions": [
+   "Sente-se ereto em um colchonete, com um pé apoiado no chão e o joelho dobrado.",
+   "Estenda a outra perna e aponte os dedos para cima.",
+   "Puxe a ponta do pé com uma toalha, um elástico ou a mão, se alcançar.",
+   "Segure por 10 a 20 segundos e troque de perna."
+  ],
+  "mistakes": [
+   "Curvar as costas para alcançar o pé.",
+   "Dobrar o joelho da perna que está sendo alongada."
+  ]
+ },
+ "Seated_Floor_Hamstring_Stretch": {
+  "name_pt": "Alongamento de posterior sentado com uma perna estendida",
+  "aliases": "isquiotibiais sentado no chao alcancar tornozelo",
+  "instructions": [
+   "Sente-se em um colchonete com a perna direita estendida e o pé esquerdo encostado na coxa direita.",
+   "Incline o tronco a partir do quadril em direção ao tornozelo até sentir o posterior alongar.",
+   "Segure por 15 segundos, respirando, e repita do outro lado."
+  ],
+  "mistakes": [
+   "Arredondar as costas para encostar no pé.",
+   "Dar trancos para descer mais."
+  ]
+ },
+ "Seated_Front_Deltoid": {
+  "name_pt": "Alongamento de ombro anterior sentado com parceiro",
+  "aliases": "deltoide frontal peito assistido bracos abertos pnf",
+  "instructions": [
+   "Sente-se no chão com as pernas dobradas e abra os braços para os lados, palmas para baixo.",
+   "Leve os braços para trás o quanto puder, com o parceiro segurando seus punhos.",
+   "Sem dobrar os cotovelos, tente trazê-los à frente por 10 a 20 segundos, contra a resistência dele.",
+   "Relaxe e deixe o parceiro aprofundar suavemente por 10 a 20 segundos."
+  ],
+  "mistakes": [
+   "O parceiro puxar os braços além do confortável.",
+   "Arquear a lombar para ganhar amplitude."
+  ]
+ },
+ "Seated_Glute": {
+  "name_pt": "Alongamento de glúteo sentado com parceiro",
+  "aliases": "piriforme figura quatro sentado assistido",
+  "instructions": [
+   "Sentado com os joelhos dobrados, apoie um tornozelo sobre o joelho oposto.",
+   "Incline o tronco à frente, com o parceiro atrás apoiando as mãos nos seus ombros.",
+   "Empurre o tronco para trás por 10 a 20 segundos, sem que ele se mova.",
+   "Relaxe enquanto o parceiro empurra o tronco suavemente à frente e depois troque de perna."
+  ],
+  "mistakes": [
+   "Dobrar a coluna em vez de inclinar a partir do quadril.",
+   "O parceiro empurrar os ombros com o peso do corpo."
+  ]
+ },
+ "Seated_Hamstring": {
+  "name_pt": "Alongamento de posterior sentado com parceiro",
+  "aliases": "isquiotibiais pernas estendidas assistido pnf",
+  "instructions": [
+   "Sente-se com as pernas estendidas e o parceiro em pé atrás de você.",
+   "Incline o tronco à frente, com as mãos dele apoiando seus ombros.",
+   "Empurre o tronco para trás por 10 a 20 segundos, enquanto ele impede o movimento.",
+   "Relaxe e deixe o parceiro levar o tronco um pouco mais à frente por 10 a 20 segundos."
+  ],
+  "mistakes": [
+   "Dobrar os joelhos para descer mais.",
+   "O parceiro forçar a descida com as costas curvadas."
+  ]
+ },
+ "Seated_Overhead_Stretch": {
+  "name_pt": "Inclinação lateral sentado com braço atrás da cabeça",
+  "aliases": "alongamento lateral obliquo sentado plantas dos pes unidas",
+  "instructions": [
+   "Sente-se ereto em um colchonete com as plantas dos pés unidas, cerca de 20 cm à frente do quadril.",
+   "Apoie uma mão no chão ao lado e coloque a outra atrás da cabeça.",
+   "Aponte o cotovelo para o teto e incline o tronco para o lado apoiado.",
+   "Segure por 10 a 20 segundos e troque de lado."
+  ],
+  "mistakes": [
+   "Curvar o tronco para frente em vez de para o lado.",
+   "Puxar a cabeça com a mão que está atrás dela."
+  ]
+ },
+ "Dancers_Stretch": {
+  "name_pt": "Torção sentado com perna cruzada",
+  "aliases": "bailarino coluna gluteo rotacao sentado",
+  "instructions": [
+   "Sente-se no chão, deixe a perna esquerda estendida e cruze a direita por cima, com o joelho dobrado.",
+   "Apoie o braço esquerdo na perna direita e a mão direita no chão.",
+   "Gire o tronco para a direita, segure por 10 a 20 segundos e troque de lado."
+  ],
+  "mistakes": [
+   "Girar apenas o pescoço e deixar o tronco parado.",
+   "Afundar a coluna em vez de crescer antes de girar."
+  ]
+ },
+ "Shoulder_Circles": {
+  "name_pt": "Rotação dos ombros",
+  "aliases": "girar ombros aquecimento trapezio mobilidade",
+  "instructions": [
+   "Com os braços soltos ao lado do corpo, ou no colo se estiver sentado, relaxe os ombros.",
+   "Gire os ombros para frente, para cima, para trás e para baixo, devagar.",
+   "Inverta o sentido. Pode mover os dois juntos ou um de cada vez."
+  ],
+  "mistakes": [
+   "Projetar o pescoço à frente durante o giro.",
+   "Girar rápido e sem completar o círculo."
+  ]
+ },
+ "Shoulder_Raise": {
+  "name_pt": "Elevar os ombros até as orelhas",
+  "aliases": "encolher ombros aquecimento trapezio sem peso",
+  "instructions": [
+   "Fique com os braços relaxados ao lado do corpo.",
+   "Suba os ombros em direção às orelhas enquanto puxa o ar.",
+   "Solte o ar e deixe os ombros descerem até a posição inicial."
+  ],
+  "mistakes": [
+   "Dobrar os cotovelos para ajudar a subir os ombros.",
+   "Projetar o queixo à frente ao encolher."
+  ]
+ },
+ "Shoulder_Stretch": {
+  "name_pt": "Alongamento de ombro com braço cruzado no peito",
+  "aliases": "deltoide posterior braco na frente do corpo",
+  "instructions": [
+   "Cruze o braço esquerdo estendido na frente do peito.",
+   "Com o outro braço, segure-o perto do cotovelo e puxe de leve em direção ao corpo.",
+   "Mantenha o ombro baixo, respire e repita com o braço direito."
+  ],
+  "mistakes": [
+   "Girar o tronco junto com o braço.",
+   "Levantar o ombro em direção à orelha."
+  ]
+ },
+ "Side_Leg_Raises": {
+  "name_pt": "Balanço lateral da perna em pé",
+  "aliases": "mobilidade de quadril abducao adutor swing lateral",
+  "instructions": [
+   "Fique ao lado ou de frente para uma cadeira e segure nela para se equilibrar.",
+   "Em um pé só, eleve a outra perna estendida para o lado o quanto puder.",
+   "Balance a perna de volta, cruzando à frente da perna de apoio.",
+   "Repita de 5 a 10 vezes, aumentando a amplitude, e troque de perna."
+  ],
+  "mistakes": [
+   "Inclinar o tronco para o lado oposto para a perna subir.",
+   "Girar o pé para cima e usar o flexor do quadril."
+  ]
+ },
+ "Side_Lying_Groin_Stretch": {
+  "name_pt": "Alongamento de virilha deitado de lado",
+  "aliases": "adutor posterior perna para cima de lado",
+  "instructions": [
+   "Deite sobre o lado direito com o joelho direito dobrado à frente e a cabeça apoiada na mão.",
+   "Erga a perna esquerda e segure atrás do joelho (mais fácil) ou pelo pé (mais difícil).",
+   "Puxe o joelho em direção ao ombro e, ao mesmo tempo, empurre a perna contra a mão.",
+   "Para intensificar, estenda o joelho. Depois troque de lado."
+  ],
+  "mistakes": [
+   "Rolar o quadril para trás e perder a posição de lado.",
+   "Puxar o pé com força sem controlar a virilha."
+  ]
+ },
+ "Side_Neck_Stretch": {
+  "name_pt": "Alongamento lateral do pescoço",
+  "aliases": "cervical trapezio orelha no ombro",
+  "instructions": [
+   "Fique com os ombros relaxados e o olhar à frente.",
+   "Incline a cabeça devagar, levando a orelha em direção ao ombro.",
+   "Ajude com um puxão leve da mão na lateral da cabeça, segure e troque de lado."
+  ],
+  "mistakes": [
+   "Levantar o ombro para encontrar a orelha.",
+   "Puxar a cabeça com força ou em trancos."
+  ]
+ },
+ "Side_Wrist_Pull": {
+  "name_pt": "Alongamento de dorsal puxando o punho cruzado",
+  "aliases": "costas lateral puxar punho em pe",
+  "instructions": [
+   "Em pé, cruze o braço esquerdo dobrado à frente do corpo e segure o punho com a mão direita, na altura do quadril.",
+   "Estenda o braço aos poucos, puxando e elevando até a altura do ombro.",
+   "Sinta o alongamento nas costas, sem forçar o ombro, e troque de lado."
+  ],
+  "mistakes": [
+   "Puxar o punho com força e sentir a articulação do ombro.",
+   "Girar o quadril junto em vez de alongar as costas."
+  ]
+ },
+ "Side-Lying_Floor_Stretch": {
+  "name_pt": "Alongamento lateral do corpo deitado de lado",
+  "aliases": "obliquo dorsal deitado puxar punho acima da cabeca",
+  "instructions": [
+   "Deite sobre o lado esquerdo e dobre o joelho esquerdo à frente, para firmar o tronco.",
+   "Estenda a perna direita e apoie o pé no chão atrás da esquerda.",
+   "Leve o braço direito acima da cabeça e puxe de leve o punho, alongando todo o lado direito.",
+   "Respire, sustente e troque de lado."
+  ],
+  "mistakes": [
+   "Deixar o tronco rolar para trás ou para frente.",
+   "Puxar o punho com força em vez de alongar aos poucos."
+  ]
+ },
+ "Sit_Squats": {
+  "name_pt": "Meio agachamento dinâmico de aquecimento",
+  "aliases": "agachamento curto aquecimento sem peso",
+  "instructions": [
+   "Fique em pé com os pés na largura dos ombros.",
+   "Dobre joelhos e quadril, sentando para trás.",
+   "Desça até pouco antes das coxas ficarem paralelas ao chão e reverta logo o movimento.",
+   "Faça de 5 a 10 repetições em ritmo contínuo."
+  ],
+  "mistakes": [
+   "Tirar os calcanhares do chão ao descer.",
+   "Deixar os joelhos caírem para dentro."
+  ]
+ },
+ "Standing_Hip_Circles": {
+  "name_pt": "Círculos de quadril em pé com apoio",
+  "aliases": "mobilidade de quadril girar joelho aquecimento",
+  "instructions": [
+   "Fique em um pé só, segurando em um apoio vertical.",
+   "Eleve o outro joelho até 90 graus.",
+   "Abra o quadril e desenhe um círculo grande com o joelho, devagar.",
+   "Após as repetições, troque de perna."
+  ],
+  "mistakes": [
+   "Inclinar o tronco para compensar a abertura do quadril.",
+   "Fazer o círculo depressa, só com o pé."
+  ]
+ },
+ "Standing_Hip_Flexors": {
+  "name_pt": "Alongamento de flexor do quadril em pé",
+  "aliases": "psoas virilha frente do quadril em pe",
+  "instructions": [
+   "Fique ereto com o pé esquerdo um pouco à frente do direito.",
+   "Dobre os dois joelhos e tire o calcanhar de trás do chão.",
+   "Empurre o quadril direito à frente, sem arquear as costas.",
+   "Segure, respire e troque de lado."
+  ],
+  "mistakes": [
+   "Arquear a lombar em vez de levar o quadril à frente.",
+   "Inclinar o tronco sobre a perna da frente."
+  ]
+ },
+ "Standing_Lateral_Stretch": {
+  "name_pt": "Inclinação lateral do tronco em pé",
+  "aliases": "alongamento obliquo lateral braco atras da cabeca",
+  "instructions": [
+   "Fique com os pés um pouco além da largura do quadril e os joelhos levemente dobrados.",
+   "Apoie a mão direita no quadril e leve a mão esquerda atrás da cabeça, com o cotovelo para cima.",
+   "Incline o tronco para a direita, com o peso igual nos dois pés.",
+   "Segure e repita do outro lado."
+  ],
+  "mistakes": [
+   "Jogar o quadril para o lado e tirar o peso de um pé.",
+   "Dobrar o tronco para frente durante a inclinação."
+  ]
+ },
+ "Standing_Pelvic_Tilt": {
+  "name_pt": "Báscula pélvica em pé",
+  "aliases": "mobilidade lombar encaixar quadril pelve",
+  "instructions": [
+   "Fique com os pés na largura do quadril e os joelhos soltos.",
+   "Mova a pelve para frente e para trás algumas vezes.",
+   "Termine com o cóccix encaixado à frente e sustente, respirando."
+  ],
+  "mistakes": [
+   "Travar os joelhos e mexer o corpo inteiro em vez da pelve.",
+   "Empurrar o peito para trás ao encaixar o quadril."
+  ]
+ },
+ "Standing_Soleus_And_Achilles_Stretch": {
+  "name_pt": "Alongamento de sóleo e tendão de Aquiles em pé",
+  "aliases": "panturrilha baixa soleo joelho dobrado aquiles",
+  "instructions": [
+   "Em pé, com os pés na largura do quadril, coloque um pouco à frente do outro.",
+   "Dobre os dois joelhos, mantendo o calcanhar de trás no chão.",
+   "Desça o quadril até sentir a parte baixa da panturrilha, segure e troque de perna."
+  ],
+  "mistakes": [
+   "Estender a perna de trás, o que tira o foco do sóleo.",
+   "Deixar o calcanhar de trás sair do chão."
+  ]
+ },
+ "Standing_Toe_Touches": {
+  "name_pt": "Flexão do tronco em pé tocando os pés",
+  "aliases": "alongamento posterior lombar tocar o chao pernas estendidas",
+  "instructions": [
+   "Fique em pé com espaço à frente e atrás.",
+   "Dobre o tronco a partir da cintura, com as pernas estendidas, e deixe o corpo pender.",
+   "Solte braços e mãos em direção ao chão e segure por 10 a 20 segundos.",
+   "Volte subindo devagar, com os joelhos levemente soltos."
+  ],
+  "mistakes": [
+   "Balançar o tronco para alcançar o chão.",
+   "Subir de uma vez e ficar tonto."
+  ]
+ },
+ "Stomach_Vacuum": {
+  "name_pt": "Vácuo abdominal em pé",
+  "aliases": "stomach vacuum transverso barriga para dentro",
+  "instructions": [
+   "Fique em pé com os pés na largura dos ombros e as mãos no quadril.",
+   "Puxe o ar e depois solte tudo, levando o umbigo em direção à coluna.",
+   "Sustente por cerca de 20 segundos, tentando respirar normalmente.",
+   "Relaxe o abdômen inspirando e, com a prática, aumente para 40 a 60 segundos."
+  ],
+  "mistakes": [
+   "Prender a respiração durante toda a sustentação.",
+   "Curvar os ombros em vez de puxar apenas o abdômen."
+  ],
+  "muscle_group": "core"
+ },
+ "The_Straddle": {
+  "name_pt": "Flexão à frente sentado com pernas afastadas",
+  "aliases": "abertura em v adutor posterior sentado",
+  "instructions": [
+   "Sente-se ereto e abra as pernas estendidas em V.",
+   "Apoie as mãos no chão e incline o tronco à frente a partir do quadril, o quanto conseguir.",
+   "Segure por 10 a 20 segundos, respirando, e volte devagar."
+  ],
+  "mistakes": [
+   "Deixar os joelhos rolarem para dentro.",
+   "Curvar as costas para tentar encostar no chão."
+  ]
+ },
+ "Toe_Touchers": {
+  "name_pt": "Abdominal tocando os pés com pernas elevadas",
+  "aliases": "toe touch abdominal supra pernas para cima",
+  "instructions": [
+   "Deite de costas e eleve as pernas juntas quase na vertical, com os joelhos levemente dobrados.",
+   "Estenda os braços na direção dos pés.",
+   "Solte o ar e suba o tronco buscando tocar os dedos, com a lombar no chão.",
+   "Desça inspirando, sem dobrar os braços."
+  ],
+  "mistakes": [
+   "Balançar as pernas para aproximar os pés das mãos.",
+   "Puxar o pescoço à frente em vez de subir com o abdômen."
+  ],
+  "muscle_group": "core",
+  "tracking_mode": "bodyweight_reps"
+ },
+ "Tricep_Side_Stretch": {
+  "name_pt": "Alongamento de tríceps cruzando o braço sobre o ombro",
+  "aliases": "triceps braco no ombro oposto",
+  "instructions": [
+   "Leve o braço direito à frente do corpo, por cima do ombro esquerdo.",
+   "Segure o cotovelo com a mão esquerda e empurre com delicadeza até sentir o alongamento.",
+   "Respire, sustente e repita com o outro braço."
+  ],
+  "mistakes": [
+   "Girar o tronco para aumentar a amplitude.",
+   "Empurrar pelo punho em vez do cotovelo."
+  ]
+ },
+ "Triceps_Stretch": {
+  "name_pt": "Alongamento de tríceps atrás da cabeça",
+  "aliases": "triceps cotovelo para cima puxar",
+  "instructions": [
+   "Erga um braço e dobre o cotovelo, levando a mão atrás da cabeça.",
+   "Com a outra mão, segure o cotovelo e puxe devagar para o centro.",
+   "Segure por 10 a 20 segundos e troque de braço."
+  ],
+  "mistakes": [
+   "Empurrar a cabeça para frente com o braço.",
+   "Arquear a lombar enquanto puxa o cotovelo."
+  ]
+ },
+ "Upper_Back_Stretch": {
+  "name_pt": "Alongamento da parte alta das costas com mãos entrelaçadas",
+  "aliases": "romboides dorsal alta ombros empurrar a frente",
+  "instructions": [
+   "Entrelace os dedos à frente do corpo, com os polegares para baixo.",
+   "Empurre as mãos para frente e deixe os ombros avançarem, arredondando o alto das costas.",
+   "Segure respirando fundo e solte devagar."
+  ],
+  "mistakes": [
+   "Dobrar os cotovelos e perder o afastamento das escápulas.",
+   "Curvar a lombar e inclinar o corpo inteiro."
+  ]
+ },
+ "Upper_Back-Leg_Grab": {
+  "name_pt": "Abraçar as coxas sentado dobrando o tronco",
+  "aliases": "alongamento costas sentado peito nos joelhos",
+  "instructions": [
+   "Sentado, com os joelhos juntos, abrace as coxas por baixo com os dois braços.",
+   "Estenda as pernas o quanto puder mantendo o peito próximo dos joelhos.",
+   "Para o meio das costas, afaste o dorso dos joelhos sem soltar o abraço e respire."
+  ],
+  "mistakes": [
+   "Soltar o peito das coxas cedo demais.",
+   "Forçar os joelhos travados quando o posterior está curto."
+  ]
+ },
+ "Upward_Stretch": {
+  "name_pt": "Alongamento com palmas unidas acima da cabeça",
+  "aliases": "bracos para cima e para tras ombros peito",
+  "instructions": [
+   "Estenda os braços acima da cabeça e una as palmas.",
+   "Empurre as mãos devagar para cima e para trás, com as costas retas.",
+   "Respire fundo, sustente e volte com calma."
+  ],
+  "mistakes": [
+   "Arquear a lombar para levar as mãos mais atrás.",
+   "Deixar o queixo avançar e os ombros tensos."
+  ]
+ },
+ "Windmills": {
+  "name_pt": "Cruzada de perna alternada deitado de costas",
+  "aliases": "windmill deitado mobilidade coluna quadril rotacao",
+  "instructions": [
+   "Deite de costas com os braços abertos e as pernas estendidas.",
+   "Erga uma perna e cruze-a sobre o corpo, buscando tocar o chão perto da mão oposta.",
+   "Volte à posição inicial e repita com a outra, alternando por 10 a 20 repetições."
+  ],
+  "mistakes": [
+   "Tirar os dois ombros do chão ao cruzar a perna.",
+   "Jogar a perna com impulso e bater no solo."
+  ]
+ }
+}

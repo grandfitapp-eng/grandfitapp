@@ -1,0 +1,577 @@
+{
+ "Dumbbell_Incline_Row": {
+  "name_pt": "Remada com halteres deitado no banco inclinado",
+  "aliases": "remada apoiada de brucos pegada neutra serrote duplo dorsal",
+  "instructions": [
+   "Apoie o peito no banco inclinado, com um halter em cada mão, palmas uma para a outra e braços estendidos.",
+   "Junte as escápulas e dobre os cotovelos, puxando os halteres até a lateral do tronco.",
+   "Pare um instante no alto.",
+   "Desça devagar até estender os braços de novo."
+  ],
+  "mistakes": [
+   "Levantar o peito do banco para puxar mais peso.",
+   "Encolher os ombros até as orelhas em vez de levar os cotovelos para trás."
+  ]
+ },
+ "Middle_Back_Shrug": {
+  "name_pt": "Retração escapular com halteres no banco inclinado",
+  "aliases": "encolhimento de brucos meio das costas romboides trapezio",
+  "instructions": [
+   "Deite de bruços no banco inclinado, com um halter em cada mão, braços soltos para o chão e palmas uma para a outra.",
+   "Solte o ar e junte as escápulas sem dobrar os cotovelos.",
+   "Segure a contração por um segundo.",
+   "Inspire e deixe os ombros descerem devagar."
+  ],
+  "mistakes": [
+   "Puxar com os braços e dobrar os cotovelos.",
+   "Subir os ombros em direção às orelhas em vez de juntar as escápulas."
+  ]
+ },
+ "Standing_Dumbbell_Upright_Row": {
+  "name_pt": "Remada alta com halteres",
+  "aliases": "remada em pe trapezio deltoide puxada ao queixo",
+  "instructions": [
+   "Em pé, segure os halteres à frente das coxas, palmas voltadas para o corpo, mãos um pouco mais juntas que os ombros.",
+   "Solte o ar e suba os halteres rente ao corpo, guiando pelos cotovelos, até perto do queixo.",
+   "Mantenha os cotovelos mais altos que os antebraços e pare um segundo.",
+   "Desça devagar, sem mexer o tronco."
+  ],
+  "mistakes": [
+   "Afastar os halteres do corpo e fazer uma elevação frontal.",
+   "Usar impulso dos joelhos para levantar o peso."
+  ]
+ },
+ "Alternating_Kettlebell_Row": {
+  "name_pt": "Remada alternada com dois kettlebells",
+  "aliases": "remada curvada um braco de cada vez peso russo",
+  "instructions": [
+   "Com dois kettlebells à frente dos pés, dobre um pouco os joelhos, leve o quadril bem para trás e segure as alças.",
+   "Puxe um deles até as costelas, trazendo a escápula para trás, enquanto o outro continua na mão.",
+   "Desça o braço que trabalhou.",
+   "Puxe com o outro lado e siga alternando, com as costas retas."
+  ],
+  "mistakes": [
+   "Rodar o tronco a cada troca de braço.",
+   "Arredondar a lombar para alcançar os pesos."
+  ]
+ },
+ "Alternating_Renegade_Row": {
+  "name_pt": "Remada na posição de flexão com kettlebells",
+  "aliases": "remada renegada prancha alternada core dorsal",
+  "instructions": [
+   "Apoie as mãos nas alças de dois kettlebells na largura dos ombros e estenda o corpo como em uma flexão, com os pés afastados.",
+   "Empurre um kettlebell contra o chão e puxe o outro até a lateral do tronco.",
+   "Devolva ao chão com controle.",
+   "Repita do outro lado sem deixar o quadril girar."
+  ],
+  "mistakes": [
+   "Girar o quadril para levantar o peso.",
+   "Deixar a lombar afundar durante a prancha.",
+   "Juntar os pés e perder a estabilidade."
+  ]
+ },
+ "Kettlebell_Sumo_High_Pull": {
+  "name_pt": "Puxada alta sumô com kettlebell",
+  "aliases": "sumo high pull agachamento aberto remada alta",
+  "instructions": [
+   "Coloque o kettlebell no chão entre os pés bem afastados e segure a alça com as duas mãos.",
+   "Leve o quadril para trás com os joelhos dobrados, mantendo peito e cabeça erguidos.",
+   "Estenda quadril e joelhos com força e puxe o peso até a altura dos ombros, com os cotovelos para cima.",
+   "Faça o caminho de volta até o chão."
+  ],
+  "mistakes": [
+   "Puxar com os braços antes de estender o quadril.",
+   "Curvar as costas ao descer o peso entre as pernas."
+  ]
+ },
+ "One-Arm_Kettlebell_Row": {
+  "name_pt": "Remada unilateral curvada com kettlebell",
+  "aliases": "serrote kettlebell um braco dorsal",
+  "instructions": [
+   "Coloque o kettlebell à frente dos pés, dobre um pouco os joelhos e leve o quadril para trás até alcançá-lo.",
+   "Com as costas retas, puxe o peso em direção à barriga, trazendo a escápula para trás.",
+   "Desça com controle até o braço estender.",
+   "Complete as repetições e troque de braço."
+  ],
+  "mistakes": [
+   "Torcer o tronco para subir o peso.",
+   "Puxar em direção ao ombro, com o cotovelo aberto."
+  ]
+ },
+ "Two-Arm_Kettlebell_Row": {
+  "name_pt": "Remada curvada com dois kettlebells",
+  "aliases": "remada bilateral peso russo dorsal",
+  "instructions": [
+   "Com dois kettlebells à frente dos pés, dobre um pouco os joelhos e leve o quadril bem para trás.",
+   "Segure as duas alças mantendo as costas retas.",
+   "Puxe os pesos juntos até a barriga, aproximando as escápulas.",
+   "Desça com controle até estender os braços."
+  ],
+  "mistakes": [
+   "Levantar o tronco no meio da puxada.",
+   "Deixar os pesos baterem no chão entre as repetições."
+  ]
+ },
+ "Calf-Machine_Shoulder_Shrug": {
+  "name_pt": "Encolhimento de ombros na máquina de panturrilha",
+  "aliases": "trapezio apoio de ombros shrug aparelho em pe",
+  "instructions": [
+   "Entre no aparelho de panturrilha com as almofadas apoiadas sobre os ombros.",
+   "Fique com o tronco reto e os braços soltos ao lado do corpo.",
+   "Solte o ar e eleve os ombros em direção às orelhas, segurando um segundo.",
+   "Inspire e desça devagar."
+  ],
+  "mistakes": [
+   "Empurrar com as pernas para subir o apoio.",
+   "Usar tanta carga que os ombros quase não se movem."
+  ]
+ },
+ "Leverage_High_Row": {
+  "name_pt": "Remada alta na máquina articulada",
+  "aliases": "puxada articulada de cima alavanca anilhas dorsal",
+  "instructions": [
+   "Coloque as anilhas, ajuste o assento para alcançar as alças acima da cabeça e encaixe o apoio das coxas.",
+   "Segure as alças com as palmas para a frente.",
+   "Puxe em direção ao tronco dobrando os cotovelos e juntando as escápulas.",
+   "Pare um instante e volte devagar, sem encostar os braços do aparelho no batente."
+  ],
+  "mistakes": [
+   "Levantar do assento para puxar.",
+   "Soltar a volta de uma vez e perder a tensão nas costas."
+  ]
+ },
+ "Leverage_Iso_Row": {
+  "name_pt": "Remada na máquina articulada com braços independentes",
+  "aliases": "remada iso lateral alavanca anilhas sentado peito apoiado",
+  "instructions": [
+   "Coloque as anilhas e ajuste o assento para as alças ficarem na altura do peito.",
+   "Segure com as palmas uma para a outra ou voltadas para baixo.",
+   "Puxe as alças em direção ao tronco, juntando as escápulas.",
+   "Pare um instante e volte devagar, sem encostar no batente."
+  ],
+  "mistakes": [
+   "Afastar o peito do apoio para ganhar impulso.",
+   "Puxar um lado muito mais que o outro."
+  ]
+ },
+ "Leverage_Shrug": {
+  "name_pt": "Encolhimento de ombros na máquina articulada",
+  "aliases": "trapezio alavanca anilhas shrug aparelho",
+  "instructions": [
+   "Coloque as anilhas, fique entre as alças e segure-as com o quadril abaixado e o peito alto.",
+   "Empurre o chão com os calcanhares e levante até ficar em pé, com os braços estendidos.",
+   "Eleve os ombros direto em direção às orelhas.",
+   "Pare um instante no alto e desça com controle."
+  ],
+  "mistakes": [
+   "Dobrar os cotovelos durante o encolhimento.",
+   "Girar os ombros em vez de movê-los para cima e para baixo."
+  ]
+ },
+ "Smith_Machine_Behind_the_Back_Shrug": {
+  "name_pt": "Encolhimento por trás do corpo no Smith",
+  "aliases": "shrug smith costas trapezio barra guiada",
+  "instructions": [
+   "Ajuste a barra guiada na altura das coxas e fique de costas para ela.",
+   "Segure com as palmas para trás na largura dos ombros, destrave e fique ereto.",
+   "Eleve os ombros direto para cima, sem dobrar braços nem punhos.",
+   "Pare um instante e desça devagar."
+  ],
+  "mistakes": [
+   "Puxar a barra com os cotovelos.",
+   "Inclinar o tronco à frente para a barra não raspar nas pernas."
+  ]
+ },
+ "Smith_Machine_Bent_Over_Row": {
+  "name_pt": "Remada curvada no Smith",
+  "aliases": "remada no smith dorsal pegada pronada barra guiada",
+  "instructions": [
+   "Ajuste a barra cerca de 5 cm abaixo dos joelhos.",
+   "Dobre um pouco os joelhos, incline o tronco quase paralelo ao chão, segure com as palmas para baixo e destrave.",
+   "Solte o ar e puxe a barra com os cotovelos junto ao corpo, apertando as costas.",
+   "Segure um segundo e desça devagar até estender os braços."
+  ],
+  "mistakes": [
+   "Ficar quase em pé e transformar a remada em encolhimento.",
+   "Arredondar as costas para alcançar a barra."
+  ]
+ },
+ "Smith_Machine_Upright_Row": {
+  "name_pt": "Remada alta no Smith",
+  "aliases": "remada em pe smith trapezio deltoide barra guiada",
+  "instructions": [
+   "Ajuste a barra no meio das coxas e segure com as palmas para o corpo na largura dos ombros.",
+   "Destrave e fique ereto, com os cotovelos levemente dobrados.",
+   "Solte o ar e suba a barra rente ao corpo até perto do queixo, guiando pelos cotovelos.",
+   "Pare um segundo e desça devagar."
+  ],
+  "mistakes": [
+   "Subir os ombros com os cotovelos abaixo dos punhos.",
+   "Forçar o movimento acima do ponto confortável para o ombro."
+  ]
+ },
+ "Atlas_Stone_Trainer": {
+  "name_pt": "Levantamento no simulador de pedra atlas",
+  "aliases": "strongman atlas implemento tubo anilhas abraco",
+  "instructions": [
+   "Carregue o implemento, fique com um pé de cada lado, incline pelo quadril e abrace o peso.",
+   "Puxe até passar dos joelhos estendendo o quadril.",
+   "Sente para trás e apoie o peso nas coxas, abraçando firme contra o peito.",
+   "Estenda quadril e joelhos para erguer o mais alto possível e devolva com controle."
+  ],
+  "mistakes": [
+   "Puxar com os braços dobrando os cotovelos sob carga.",
+   "Deixar o peso se afastar do corpo na subida."
+  ]
+ },
+ "Atlas_Stones": {
+  "name_pt": "Levantamento de pedra atlas",
+  "aliases": "strongman bola de pedra carregar plataforma",
+  "instructions": [
+   "Com a pedra entre os pés, incline pelo quadril, abrace por fora e leve os dedos o mais embaixo dela que conseguir.",
+   "Empurre o chão e puxe a pedra contra o corpo até passar dos joelhos.",
+   "Sente bem baixo, apoie a pedra nas coxas e passe os braços por cima dela, junto ao peito.",
+   "Levante estendendo o quadril, aproxime-se da plataforma e coloque a pedra."
+  ],
+  "mistakes": [
+   "Levantar a pedra afastada do tronco.",
+   "Pular o apoio nas coxas e tentar subir de uma vez com as costas."
+  ]
+ },
+ "Axle_Deadlift": {
+  "name_pt": "Levantamento terra com barra grossa",
+  "aliases": "axle strongman pegada grossa terra",
+  "instructions": [
+   "Posicione a barra grossa sobre o meio dos pés, afastados na largura do quadril.",
+   "Segure na largura dos ombros, de preferência com uma palma para a frente e outra para trás, e encoste as canelas.",
+   "Inspire e suba empurrando pelos calcanhares, levando o quadril à frente depois dos joelhos.",
+   "Desça guiando a barra até o chão."
+  ],
+  "mistakes": [
+   "Puxar a barra sem antes firmar a pegada, que falha primeiro na barra grossa.",
+   "Deixar o quadril subir sozinho e arredondar as costas."
+  ]
+ },
+ "Band_Assisted_Pull-Up": {
+  "name_pt": "Barra fixa assistida com elástico",
+  "aliases": "barra com faixa ajuda para iniciante pull up",
+  "tracking_mode": "assisted_reps",
+  "instructions": [
+   "Prenda o elástico no meio da barra fixa e apoie um joelho dobrado na alça, conferindo que não vai escapar.",
+   "Segure com pegada média ou aberta.",
+   "Puxe levando os cotovelos para junto do corpo até o queixo passar a barra.",
+   "Pare um instante e desça devagar até estender os braços."
+  ],
+  "mistakes": [
+   "Balançar o corpo para aproveitar o elástico como mola.",
+   "Tirar o joelho da alça com o elástico ainda esticado."
+  ]
+ },
+ "Bodyweight_Mid_Row": {
+  "name_pt": "Remada com o peso do corpo pendurado na barra fixa",
+  "aliases": "remada horizontal joelhos recolhidos barra meio das costas",
+  "tracking_mode": "bodyweight_reps",
+  "instructions": [
+   "Segure a barra fixa com pegada média ou aberta e as palmas para a frente.",
+   "Recolha os joelhos ao peito, incline o corpo para trás e passe as pernas para o outro lado da barra.",
+   "Com os braços estendidos, puxe juntando as escápulas até as pernas encostarem na barra.",
+   "Pare um instante e volte devagar."
+  ],
+  "mistakes": [
+   "Balançar o corpo para chegar ao alto.",
+   "Puxar só dobrando os braços, sem juntar as escápulas."
+  ]
+ },
+ "Catch_and_Overhead_Throw": {
+  "name_pt": "Arremesso de bola medicinal por cima da cabeça",
+  "aliases": "medicine ball parede parceiro potencia pegar e lancar",
+  "instructions": [
+   "Fique em pé de frente para uma parede firme ou um parceiro, com a bola nas duas mãos.",
+   "Leve a bola para trás da cabeça, alongando o tronco.",
+   "Arremesse com força para a frente e complete o gesto com os braços.",
+   "Prepare-se para receber a volta e emende a próxima repetição."
+  ],
+  "mistakes": [
+   "Arquear demais a lombar ao levar a bola para trás.",
+   "Arremessar longe demais da parede e não conseguir receber a bola."
+  ]
+ },
+ "Gironda_Sternum_Chins": {
+  "name_pt": "Barra fixa supinada até o esterno",
+  "aliases": "gironda barra tronco inclinado peito na barra dorsal",
+  "tracking_mode": "bodyweight_reps",
+  "instructions": [
+   "Segure a barra com as palmas para você, na largura dos ombros, e pendure-se com o peito aberto.",
+   "Incline o tronco para trás e mantenha a coluna arqueada durante toda a repetição.",
+   "Solte o ar e puxe até a barra tocar a parte baixa do peito, com a cabeça afastada dela.",
+   "Segure um segundo e desça devagar, inspirando."
+  ],
+  "mistakes": [
+   "Subir com o corpo vertical, como na barra comum.",
+   "Chutar as pernas para alcançar o peito na barra."
+  ]
+ },
+ "Inverted_Row_with_Straps": {
+  "name_pt": "Remada invertida com cordas suspensas",
+  "aliases": "remada australiana na corda fita calcanhares",
+  "tracking_mode": "bodyweight_reps",
+  "instructions": [
+   "Prenda cordas ou fitas em um suporte firme, segure as pontas e deite o corpo para trás com os braços estendidos.",
+   "Deixe o corpo reto, apoiado nos calcanhares.",
+   "Puxe o peito em direção às mãos, juntando as escápulas.",
+   "Pare um instante no alto e desça com controle."
+  ],
+  "mistakes": [
+   "Deixar o quadril cair e dobrar o corpo.",
+   "Usar um ponto de fixação que se move ou não aguenta o peso."
+  ]
+ },
+ "Keg_Load": {
+  "name_pt": "Carregamento de barril até a plataforma",
+  "aliases": "strongman keg carregar correr",
+  "instructions": [
+   "Coloque os barris a cerca de 10 a 15 metros da plataforma.",
+   "Incline o primeiro, segure a alça próxima e a borda oposta do fundo e levante até o peito.",
+   "Caminhe rápido até a plataforma, com o barril firme e alto junto ao corpo.",
+   "Estenda quadril, joelhos e tornozelos para colocá-lo em cima e volte para o próximo."
+  ],
+  "mistakes": [
+   "Levantar o barril com a lombar curvada.",
+   "Carregar o barril baixo, batendo nas coxas a cada passo."
+  ]
+ },
+ "Kipping_Muscle_Up": {
+  "name_pt": "Subida de força nas argolas com balanço",
+  "aliases": "subida nas argolas kipping ginastica cross",
+  "tracking_mode": "bodyweight_reps",
+  "instructions": [
+   "Segure as argolas com pegada falsa, apoiando a base das palmas sobre elas.",
+   "Leve as pernas um pouco para trás e depois jogue-as para a frente e para cima, puxando com os braços.",
+   "No alto da puxada, traga as argolas às axilas e projete os ombros à frente.",
+   "Estenda os cotovelos até o apoio e desça com cuidado."
+  ],
+  "mistakes": [
+   "Tentar o balanço sem dominar a barra fixa e o mergulho.",
+   "Abrir as argolas na transição e perder o apoio."
+  ]
+ },
+ "London_Bridges": {
+  "name_pt": "Subida na corda com o corpo inclinado",
+  "aliases": "london bridges remada na corda mao ante mao",
+  "tracking_mode": "bodyweight_reps",
+  "instructions": [
+   "Prenda a corda no alto e trave abaixo dela uma barra guiada ou um caixote que não se mova.",
+   "Suba no apoio e segure a corda para se equilibrar.",
+   "Com o corpo reto, deite para trás descendo mão após mão até ficar quase paralelo ao chão.",
+   "Volte subindo mão após mão até ficar em pé."
+  ],
+  "mistakes": [
+   "Dobrar o quadril e sentar durante a descida.",
+   "Usar um apoio que pode escorregar ou tombar."
+  ]
+ },
+ "Mixed_Grip_Chin": {
+  "name_pt": "Barra fixa com pegada mista",
+  "aliases": "uma mao pronada outra supinada pull up",
+  "tracking_mode": "bodyweight_reps",
+  "instructions": [
+   "Segure a barra um pouco além dos ombros, com uma palma para a frente e a outra voltada para você.",
+   "Solte o ar e puxe o corpo para cima, mantendo o cotovelo da mão virada para você junto ao tronco.",
+   "Segure a contração por um segundo.",
+   "Desça devagar, inspirando, e inverta as mãos na série seguinte."
+  ],
+  "mistakes": [
+   "Deixar o corpo girar durante a subida.",
+   "Repetir sempre a mesma mão invertida e nunca alternar."
+  ]
+ },
+ "Muscle_Up": {
+  "name_pt": "Subida de força estrita nas argolas",
+  "aliases": "subida nas argolas sem balanco ginastica",
+  "tracking_mode": "bodyweight_reps",
+  "instructions": [
+   "Segure as argolas com pegada falsa, com a base das palmas sobre elas.",
+   "Puxe o corpo levando os cotovelos para junto do tronco.",
+   "No alto, traga as argolas às axilas e projete os ombros à frente, com os cotovelos para trás.",
+   "Estenda os braços até o apoio e desça com cuidado."
+  ],
+  "mistakes": [
+   "Perder a pegada falsa antes da transição.",
+   "Balançar as pernas em um movimento que deve ser estrito."
+  ]
+ },
+ "One_Arm_Chin-Up": {
+  "name_pt": "Barra fixa unilateral com apoio de toalha",
+  "aliases": "um braco chin up progressao toalha na barra",
+  "tracking_mode": "bodyweight_reps",
+  "instructions": [
+   "Passe uma toalha sobre a barra, segure a barra com uma mão, palma para você, e a toalha com a outra.",
+   "Incline o tronco um pouco para trás, com o peito aberto.",
+   "Solte o ar e puxe até a barra chegar ao alto do peito, fazendo força principalmente no braço da barra.",
+   "Desça devagar até estender o braço e depois troque os lados."
+  ],
+  "mistakes": [
+   "Puxar mais pela toalha do que pela barra.",
+   "Girar o corpo no alto por falta de firmeza no tronco."
+  ]
+ },
+ "Overhead_Slam": {
+  "name_pt": "Arremesso de bola medicinal no chão",
+  "aliases": "slam ball bola ao solo potencia",
+  "instructions": [
+   "Em pé, pés na largura dos ombros, segure a bola com as duas mãos.",
+   "Erga a bola acima da cabeça, estendendo o corpo todo.",
+   "Arremesse no chão logo à sua frente com o máximo de força, flexionando quadril e joelhos.",
+   "Pegue a bola no quique ou no chão e repita."
+  ],
+  "mistakes": [
+   "Curvar a coluna para pegar a bola em vez de agachar.",
+   "Deixar o rosto na direção do quique de uma bola que pula muito."
+  ]
+ },
+ "Rocky_Pull-Ups_Pulldowns": {
+  "name_pt": "Barra fixa alternando pela frente e por trás da nuca",
+  "aliases": "rocky pull up pegada aberta alternada",
+  "tracking_mode": "bodyweight_reps",
+  "instructions": [
+   "Segure a barra com pegada aberta e palmas para a frente.",
+   "Puxe com o tronco inclinado até a barra tocar o alto do peito e desça até estender os braços.",
+   "Na repetição seguinte, mantenha o tronco reto, incline pouco a cabeça e leve a barra até perto da nuca.",
+   "Desça com controle e siga alternando."
+  ],
+  "mistakes": [
+   "Forçar o pescoço na repetição por trás.",
+   "Encurtar a descida para render mais repetições."
+  ]
+ },
+ "Rope_Climb": {
+  "name_pt": "Subida na corda com apoio dos pés",
+  "aliases": "escalar corda rope climb cross",
+  "tracking_mode": "bodyweight_reps",
+  "instructions": [
+   "Segure a corda com as duas mãos acima da cabeça, dê um pequeno salto e passe-a em volta de uma perna, prendendo com os pés.",
+   "Solte os pés, puxe com os braços e traga os joelhos ao peito.",
+   "Trave a corda com os pés de novo, estenda o corpo e suba as mãos.",
+   "Na descida, afrouxe os pés e venha mão após mão."
+  ],
+  "mistakes": [
+   "Subir só com os braços sem usar as pernas.",
+   "Escorregar rápido na descida e queimar as mãos."
+  ]
+ },
+ "Side_To_Side_Chins": {
+  "name_pt": "Barra fixa de um lado para o outro",
+  "aliases": "arqueiro barra aberta alternada dorsal",
+  "tracking_mode": "bodyweight_reps",
+  "instructions": [
+   "Segure a barra com pegada aberta, palmas para a frente, peito aberto e tronco levemente inclinado para trás.",
+   "Solte o ar e puxe levando o corpo para a mão esquerda até a barra quase tocar o peito.",
+   "Inspire ao descer até estender os braços.",
+   "Puxe agora para o lado direito e siga alternando."
+  ],
+  "mistakes": [
+   "Balançar o corpo de um lado para o outro para pegar embalo.",
+   "Subir reto no meio e perder a ênfase em cada lado."
+  ]
+ },
+ "Sled_Row": {
+  "name_pt": "Remada puxando o trenó",
+  "aliases": "sled puxada de treno com alcas corda",
+  "tracking_mode": "distance_duration",
+  "instructions": [
+   "Prenda duas alças ao trenó carregado com corda ou corrente e recue até esticar a linha.",
+   "Dobre um pouco os joelhos, mantenha o peito alto e os braços estendidos.",
+   "Puxe o trenó dobrando os cotovelos e juntando as escápulas.",
+   "Dê um ou dois passos para trás para tensionar de novo e repita."
+  ],
+  "mistakes": [
+   "Jogar o tronco para trás para arrastar o trenó.",
+   "Puxar com a corda frouxa, gerando tranco."
+  ]
+ },
+ "Suspended_Row": {
+  "name_pt": "Remada na fita de suspensão",
+  "aliases": "remada trx suspensa peso do corpo",
+  "tracking_mode": "bodyweight_reps",
+  "instructions": [
+   "Ajuste as fitas na altura do peito, segure uma alça em cada mão e incline o corpo para trás.",
+   "Mantenha o corpo reto, peito e cabeça erguidos e braços estendidos.",
+   "Puxe o corpo dobrando os cotovelos e juntando as escápulas.",
+   "Pare um instante e volte devagar."
+  ],
+  "mistakes": [
+   "Puxar empinando o quadril em vez de mover o corpo inteiro.",
+   "Deixar as fitas frouxas no fim da descida."
+  ]
+ },
+ "Weighted_Ball_Hyperextension": {
+  "name_pt": "Extensão lombar na bola suíça com anilha",
+  "aliases": "hiperextensao bola de pilates peso lombar",
+  "instructions": [
+   "Deite de bruços sobre a bola com a ponta dos pés firme no chão e o tronco paralelo ao piso.",
+   "Segure a anilha sob o queixo ou atrás da nuca.",
+   "Solte o ar e eleve o tronco dobrando pela lombar e cintura.",
+   "Segure um segundo e desça inspirando até a posição inicial."
+  ],
+  "mistakes": [
+   "Subir rápido e hiperestender a lombar.",
+   "Deixar a bola rolar por falta de apoio nos pés."
+  ]
+ },
+ "Weighted_Pull_Ups": {
+  "name_pt": "Barra fixa com peso no cinto",
+  "aliases": "barra com anilha lastro carga pull up",
+  "instructions": [
+   "Prenda a anilha no cinto de lastro e ajuste na cintura.",
+   "Segure a barra com as palmas para a frente, mãos na largura dos ombros, e incline levemente o tronco para trás.",
+   "Solte o ar e puxe até a cabeça passar as mãos, levando as escápulas para baixo.",
+   "Pare um instante e desça inspirando até estender os braços."
+  ],
+  "mistakes": [
+   "Deixar a anilha balançar entre as pernas.",
+   "Fazer meia repetição porque a carga está alta demais."
+  ]
+ },
+ "Barbell_Curls_Lying_Against_An_Incline": {
+  "name_pt": "Rosca direta com barra apoiado no banco inclinado",
+  "aliases": "rosca recostado banco inclinado biceps barra",
+  "instructions": [
+   "Recoste no banco inclinado segurando a barra com as palmas para cima e os braços estendidos para baixo.",
+   "Com os braços parados, solte o ar e suba a barra o máximo que puder.",
+   "Aperte o bíceps por um segundo.",
+   "Inspire e desça devagar até estender totalmente."
+  ],
+  "mistakes": [
+   "Levar os cotovelos à frente para facilitar a subida.",
+   "Não estender os braços embaixo."
+  ]
+ },
+ "Close-Grip_EZ_Bar_Curl": {
+  "name_pt": "Rosca fechada na barra W",
+  "aliases": "rosca direta pegada fechada barra ez biceps",
+  "instructions": [
+   "Em pé, segure a barra W na parte interna, palmas para cima e cotovelos junto ao corpo.",
+   "Solte o ar e dobre os cotovelos até a barra chegar perto dos ombros, sem mover os braços.",
+   "Aperte o bíceps por um segundo.",
+   "Inspire e desça devagar."
+  ],
+  "mistakes": [
+   "Balançar o tronco para subir a barra.",
+   "Dobrar os punhos para trás por forçar a pegada estreita."
+  ]
+ },
+ "Close-Grip_EZ-Bar_Curl_with_Band": {
+  "name_pt": "Rosca fechada na barra W com elástico",
+  "aliases": "rosca barra ez faixa resistencia biceps",
+  "instructions": [
+   "Prenda um elástico em cada ponta da barra W e pise no meio dele.",
+   "Segure a barra com pegada fechada, palmas para cima e cotovelos junto ao corpo.",
+   "Solte o ar e suba até os ombros, resistindo à tensão que cresce no alto.",
+   "Aperte um segundo e desça devagar, inspirando."
+  ],
+  "mistakes": [
+   "Deixar o elástico puxar a barra de volta sem controle.",
+   "Afastar os cotovelos do corpo na parte mais pesada."
+  ]
+ }
+}

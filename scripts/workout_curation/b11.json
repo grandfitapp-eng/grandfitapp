@@ -1,0 +1,164 @@
+{
+ "Standing_One-Arm_Dumbbell_Triceps_Extension": {
+  "name_pt": "Tríceps francês unilateral em pé com halter",
+  "aliases": "triceps um braco atras da cabeca em pe",
+  "instructions": [
+   "Em pé, pés na largura dos ombros, estenda o braço com o halter acima da cabeça, palma para frente.",
+   "Com o braço junto à cabeça e parado, puxe o ar e desça o halter atrás dela até o antebraço tocar o bíceps.",
+   "Estenda soltando o ar e, após a série, troque de braço."
+  ],
+  "mistakes": [
+   "Inclinar o tronco para o lado oposto.",
+   "Deixar o cotovelo cair para frente."
+  ]
+ },
+ "Tate_Press": {
+  "name_pt": "Tate press com halteres",
+  "aliases": "triceps tate cotovelos abertos",
+  "instructions": [
+   "Deite no banco e, com ajuda das coxas, erga os halteres com os braços estendidos, afastados além dos ombros e palmas à frente.",
+   "Abra os cotovelos para os lados, sem mover os braços.",
+   "Puxe o ar e leve os halteres para dentro e para baixo, em arco, até tocarem o alto do peito.",
+   "Estenda pelo mesmo arco, soltando o ar."
+  ],
+  "mistakes": [
+   "Apoiar o peso dos halteres no peito.",
+   "Baixar os cotovelos e transformar em supino."
+  ]
+ },
+ "Kettlebell_Overhead_Triceps_Extension": {
+  "name_pt": "Tríceps francês com kettlebell",
+  "aliases": "triceps acima da cabeca kettlebell duas maos",
+  "instructions": [
+   "Em pé, segure o kettlebell pelas alças e estenda os braços acima da cabeça, com o peso caído atrás das mãos.",
+   "Contraia o abdômen e deixe os braços verticais junto à cabeça.",
+   "Dobre os cotovelos, descendo até onde o ombro permitir sem que eles abram.",
+   "Estenda de volta mantendo os braços parados."
+  ],
+  "mistakes": [
+   "Arquear a lombar na extensão.",
+   "Deixar os cotovelos se abrirem."
+  ]
+ },
+ "Dip_Machine": {
+  "name_pt": "Mergulho na máquina para tríceps",
+  "aliases": "maquina de paralelas sentado dip",
+  "instructions": [
+   "Sente-se firme na máquina, segure os pegadores e mantenha os cotovelos junto ao corpo, a 90 graus.",
+   "Soltando o ar, empurre para baixo até quase estender os braços.",
+   "Puxe o ar e deixe-os subir devagar."
+  ],
+  "mistakes": [
+   "Encolher os ombros ao subir.",
+   "Levantar do assento para empurrar com o peso do corpo."
+  ]
+ },
+ "Machine_Triceps_Extension": {
+  "name_pt": "Extensora de tríceps na máquina",
+  "aliases": "triceps maquina sentado bracos apoiados",
+  "instructions": [
+   "Ajuste o assento, apoie os braços nas almofadas e segure os pegadores.",
+   "Estenda os cotovelos, afastando os antebraços dos braços, e pause.",
+   "Volte devagar, sem encostar as placas até o fim da série."
+  ],
+  "mistakes": [
+   "Tirar os braços do apoio para vencer a carga.",
+   "Soltar o peso de uma vez no retorno."
+  ]
+ },
+ "Smith_Machine_Close-Grip_Bench_Press": {
+  "name_pt": "Supino fechado no Smith",
+  "aliases": "triceps smith supino pegada fechada",
+  "instructions": [
+   "Coloque o banco sob o Smith, deite e destrave a barra com pegada pronada na largura dos ombros.",
+   "Puxe o ar e desça devagar até o meio do peito, cotovelos junto ao tronco.",
+   "Pause e empurre com o tríceps, soltando o ar.",
+   "Ao terminar, trave a barra no suporte."
+  ],
+  "mistakes": [
+   "Fechar demais as mãos e forçar os punhos.",
+   "Abrir os cotovelos para os lados."
+  ]
+ },
+ "Chain_Handle_Extension": {
+  "name_pt": "Tríceps testa com correntes presas em puxadores",
+  "aliases": "triceps corrente puxador banco powerlifting",
+  "instructions": [
+   "Prenda o meio de cada corrente a um puxador e deite no banco reto.",
+   "Comece com os cotovelos apontados para o teto, punhos em pronação.",
+   "Estenda os cotovelos sem mover os braços e pause na trava.",
+   "Volte com controle até o início."
+  ],
+  "mistakes": [
+   "Deixar as correntes balançarem.",
+   "Baixar os cotovelos e empurrar como supino."
+  ]
+ },
+ "Parallel_Bar_Dip": {
+  "name_pt": "Mergulho nas barras paralelas",
+  "aliases": "paralelas triceps peso corporal dips",
+  "instructions": [
+   "Apoie uma mão em cada barra e dê um pequeno salto até ficar com os braços travados.",
+   "Dobre os cotovelos e desça até passarem um pouco de 90 graus, sem balançar.",
+   "Estenda os braços para voltar ao alto."
+  ],
+  "mistakes": [
+   "Balançar as pernas para ganhar impulso.",
+   "Encolher os ombros contra as orelhas."
+  ]
+ },
+ "Ring_Dips": {
+  "name_pt": "Mergulho nas argolas",
+  "aliases": "ring dips paralelas na argola ginastica",
+  "instructions": [
+   "Segure uma argola em cada mão e suba com um pequeno salto até travar os braços.",
+   "Mantenha as argolas junto ao corpo e desça até os cotovelos passarem um pouco de 90 graus.",
+   "Empurre para subir sem balançar."
+  ],
+  "mistakes": [
+   "Deixar as argolas abrirem para os lados.",
+   "Treinar nas argolas antes de dominar as paralelas fixas."
+  ]
+ },
+ "Sled_Overhead_Triceps_Extension": {
+  "name_pt": "Extensão de tríceps acima da cabeça puxando trenó",
+  "aliases": "sled triceps treno alcas",
+  "instructions": [
+   "De costas para o trenó com alças, afaste-se até a corda esticar.",
+   "Leve as mãos juntas atrás da cabeça, palmas se olhando e cotovelos apontados para cima.",
+   "Estenda os braços sem mover a parte de cima deles.",
+   "Dê um passo à frente para tirar a folga e repita, com um pé à frente."
+  ],
+  "mistakes": [
+   "Empurrar com os ombros em vez do tríceps.",
+   "Arquear a lombar contra a tensão."
+  ]
+ },
+ "Supine_Chest_Throw": {
+  "name_pt": "Arremesso de bola medicinal para o alto deitado",
+  "aliases": "medball peito triceps potencia solo",
+  "instructions": [
+   "Deite de costas com os joelhos dobrados e a bola no peito, mãos por baixo dela.",
+   "Estenda os cotovelos com explosão, lançando a bola o mais alto possível.",
+   "Pegue-a com as duas mãos na descida e repita."
+  ],
+  "mistakes": [
+   "Lançar a bola sobre o rosto em vez de acima do peito.",
+   "Receber com os cotovelos travados."
+  ]
+ },
+ "Weighted_Bench_Dip": {
+  "name_pt": "Mergulho entre bancos com peso no colo",
+  "aliases": "triceps banco com halter nas pernas",
+  "instructions": [
+   "Apoie as mãos na beirada de um banco atrás, na largura dos ombros, e os calcanhares em outro banco à frente.",
+   "Peça a um parceiro que coloque o peso sobre o colo.",
+   "Puxe o ar e desça com os cotovelos fechados até formarem pouco menos de 90 graus.",
+   "Suba com o tríceps soltando o ar."
+  ],
+  "mistakes": [
+   "Colocar o peso sozinho e desequilibrar.",
+   "Descer demais e forçar a frente do ombro."
+  ]
+ }
+}

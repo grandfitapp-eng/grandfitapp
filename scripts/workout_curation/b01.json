@@ -1,0 +1,542 @@
+{
+ "Power_Stairs": {
+  "name_pt": "Subida de escada com implemento pesado",
+  "aliases": "strongman escada pedra pneu caixa carregar peso degraus",
+  "instructions": [
+   "Fique de frente para a escada com o implemento entre os pés afastados, segure com as duas mãos e mantenha peito e cabeça erguidos.",
+   "Empurre o chão com os calcanhares e estenda joelhos e quadril para tirar o peso do solo.",
+   "Incline o tronco para trás, balance o implemento e apoie-o no degrau de cima, ajudando com as pernas.",
+   "Suba os degraus repetindo o movimento por 3 a 5 lances, aumentando a carga aos poucos."
+  ],
+  "mistakes": [
+   "Levantar o peso com a lombar curvada em vez de usar pernas e quadril.",
+   "Escolher um implemento pesado demais antes de dominar o movimento com caixa ou pneu leve."
+  ]
+ },
+ "Seated_Band_Hamstring_Curl": {
+  "name_pt": "Flexora sentada no banco com elástico",
+  "aliases": "posterior de coxa elastico banco flexao de joelho",
+  "instructions": [
+   "Prenda o elástico perto do chão e coloque um banco a cerca de meio metro de distância dele.",
+   "Sente-se no banco, passe o elástico atrás dos tornozelos e comece com as pernas estendidas.",
+   "Dobre os joelhos levando os pés em direção ao banco, inclinando um pouco o tronco para os pés não tocarem o chão.",
+   "Segure um instante e estenda as pernas devagar até a posição inicial."
+  ],
+  "mistakes": [
+   "Deixar o elástico puxar as pernas de volta sem frear o retorno.",
+   "Balançar o tronco para trás e para frente para ganhar impulso."
+  ]
+ },
+ "90_90_Hamstring": {
+  "name_pt": "Alongamento de posterior deitado com joelho a 90 graus",
+  "aliases": "alongar posterior coxa isquiotibiais deitado 90 90",
+  "instructions": [
+   "Deite de costas com uma perna estendida no chão e a outra com quadril e joelho dobrados a 90 graus.",
+   "Apoie a coxa da perna elevada com as mãos, se precisar, e mantenha o quadril no chão.",
+   "Estenda o joelho levando o pé em direção ao teto, pause um instante no alto e volte.",
+   "Faça de 10 a 20 repetições, soltando o ar ao estender, e troque de perna."
+  ],
+  "mistakes": [
+   "Tirar o quadril do chão para tentar esticar mais a perna.",
+   "Forçar o joelho com um tranco em vez de estender devagar."
+  ]
+ },
+ "Adductor_Groin": {
+  "name_pt": "Alongamento de adutores deitado com parceiro",
+  "aliases": "virilha adutor pernas para cima assistido pnf",
+  "instructions": [
+   "Deite de costas com as pernas erguidas em direção ao teto e peça ao parceiro que segure seus tornozelos.",
+   "Abra as pernas até onde for confortável e tente fechá-las por 10 segundos, enquanto o parceiro impede o movimento.",
+   "Relaxe a musculatura e deixe o parceiro afastar os pés devagar, sem dor.",
+   "Avise quando o alongamento for suficiente e volte com calma à posição inicial."
+  ],
+  "mistakes": [
+   "Deixar o parceiro empurrar as pernas rápido ou além do confortável.",
+   "Prender a respiração durante a força contra o parceiro."
+  ]
+ },
+ "All_Fours_Quad_Stretch": {
+  "name_pt": "Alongamento de quadríceps em quatro apoios",
+  "aliases": "alongar coxa frente flexor de quadril ajoelhado segurando o pe",
+  "instructions": [
+   "Apoie mãos e joelhos no chão, erga um dos pés para trás e segure-o com a mão do mesmo lado.",
+   "Puxe o calcanhar em direção ao glúteo, mantendo o joelho bem dobrado.",
+   "Empurre o quadril em direção ao chão até sentir a frente da coxa e a virilha alongarem.",
+   "Segure por 10 a 20 segundos, respirando normalmente, e troque de lado."
+  ],
+  "mistakes": [
+   "Arquear demais a lombar em vez de empurrar o quadril para baixo.",
+   "Puxar o pé com força a ponto de sentir dor no joelho."
+  ]
+ },
+ "Split_Squats": {
+  "name_pt": "Afundo com salto alternando as pernas",
+  "aliases": "avanco pulando tesoura pliometria afundo saltado",
+  "instructions": [
+   "Em pé, salte para a posição de afundo, com uma perna à frente e a outra atrás.",
+   "Aterrisse dobrando os joelhos e baixando o quadril, com o tronco ereto.",
+   "Salte logo em seguida, trocando a posição das pernas no ar.",
+   "Faça de 5 a 10 repetições por perna, sempre aterrissando de forma suave."
+  ],
+  "mistakes": [
+   "Aterrissar com as pernas rígidas e fazer barulho no impacto.",
+   "Deixar o joelho da frente cair para dentro na aterrissagem."
+  ],
+  "muscle_group": "quads",
+  "tracking_mode": "bodyweight_reps"
+ },
+ "Ankle_Circles": {
+  "name_pt": "Círculos com o tornozelo",
+  "aliases": "mobilidade de tornozelo girar o pe aquecimento",
+  "instructions": [
+   "Segure em um apoio firme, como um suporte de agachamento, e tire um pé cerca de 5 cm do chão.",
+   "Desenhe círculos grandes com o dedão, movendo apenas o tornozelo e respirando normalmente.",
+   "Conte cada volta como uma repetição e depois troque de pé."
+  ],
+  "mistakes": [
+   "Girar a perna inteira em vez de isolar o tornozelo.",
+   "Fazer círculos pequenos e apressados, sem usar toda a amplitude."
+  ]
+ },
+ "Ankle_On_The_Knee": {
+  "name_pt": "Alongamento de glúteo com tornozelo sobre o joelho",
+  "aliases": "figura quatro piriforme gluteo deitado alongar",
+  "instructions": [
+   "Deite de costas com os joelhos dobrados e os pés no chão.",
+   "Apoie o tornozelo de uma perna sobre o joelho da outra, formando um quatro.",
+   "Segure a coxa da perna de baixo e puxe as duas em direção ao peito.",
+   "Mantenha pescoço e ombros relaxados por 10 a 20 segundos e troque de lado."
+  ],
+  "mistakes": [
+   "Levantar a cabeça e tensionar o pescoço para alcançar a coxa.",
+   "Forçar o joelho cruzado para baixo em vez de puxar a perna de apoio."
+  ]
+ },
+ "Arm_Circles": {
+  "name_pt": "Círculos com os braços estendidos",
+  "aliases": "rotacao de ombros aquecimento mobilidade girar bracos",
+  "instructions": [
+   "Em pé, abra os braços estendidos para os lados, na altura dos ombros.",
+   "Faça círculos de cerca de 30 cm de diâmetro devagar, respirando normalmente.",
+   "Continue por uns 10 segundos e depois inverta o sentido do giro."
+  ],
+  "mistakes": [
+   "Encolher os ombros em direção às orelhas durante os giros.",
+   "Começar com círculos grandes e rápidos sem aquecer os ombros."
+  ]
+ },
+ "Calf_Stretch_Elbows_Against_Wall": {
+  "name_pt": "Alongamento de panturrilha com antebraços na parede",
+  "aliases": "alongar panturrilha cotovelos parede batata da perna",
+  "instructions": [
+   "Fique de frente para a parede, a cerca de meio metro de distância.",
+   "Apoie os antebraços na parede e incline o corpo à frente, mantendo os calcanhares no chão.",
+   "Segure por 10 a 20 segundos. Para intensificar, afaste os pés da parede; para aliviar, aproxime-os."
+  ],
+  "mistakes": [
+   "Tirar os calcanhares do chão ao inclinar o corpo.",
+   "Dobrar o quadril em vez de inclinar o corpo alinhado."
+  ]
+ },
+ "Calf_Stretch_Hands_Against_Wall": {
+  "name_pt": "Alongamento de panturrilha com mãos na parede",
+  "aliases": "alongar panturrilha parede um pe a frente batata da perna",
+  "instructions": [
+   "De frente para a parede, coloque um pé à frente e o outro atrás.",
+   "Apoie as mãos na parede e incline o corpo, alinhando calcanhar de trás, quadril e cabeça.",
+   "Mantenha o calcanhar de trás no chão por 10 a 20 segundos e troque de perna."
+  ],
+  "mistakes": [
+   "Virar o pé de trás para fora, aliviando o alongamento.",
+   "Deixar o calcanhar de trás levantar do chão."
+  ]
+ },
+ "Cat_Stretch": {
+  "name_pt": "Alongamento do gato",
+  "aliases": "gato coluna arredondada quatro apoios lombar costas",
+  "instructions": [
+   "Apoie mãos e joelhos no chão, com as mãos abaixo dos ombros e os joelhos abaixo do quadril.",
+   "Puxe o abdômen para dentro e arredonde a coluna, deixando a cabeça cair.",
+   "Segure por 15 segundos, respirando com calma, e volte à coluna neutra."
+  ],
+  "mistakes": [
+   "Dobrar os cotovelos e levar o peso para trás em vez de arredondar a coluna.",
+   "Prender a respiração enquanto mantém a posição."
+  ]
+ },
+ "Childs_Pose": {
+  "name_pt": "Postura da criança",
+  "aliases": "alongamento costas lombar yoga child pose relaxar",
+  "instructions": [
+   "Em quatro apoios, caminhe com as mãos um pouco à frente.",
+   "Leve o glúteo até os calcanhares, deixando os braços deslizarem pelo chão para alongar toda a coluna.",
+   "Traga as mãos para perto dos pés, apoie a testa no chão e respire em direção às costas. Evite se o joelho incomodar."
+  ],
+  "mistakes": [
+   "Insistir na posição mesmo sentindo dor no joelho.",
+   "Manter o pescoço tenso em vez de descansar a testa no chão."
+  ]
+ },
+ "Chin_To_Chest_Stretch": {
+  "name_pt": "Alongamento de nuca levando o queixo ao peito",
+  "aliases": "pescoco cervical queixo no peito sentado alongar",
+  "instructions": [
+   "Sente-se no chão e entrelace os dedos atrás da cabeça, com os cotovelos apontados para frente.",
+   "Puxe a cabeça devagar em direção ao peito até sentir a nuca alongar.",
+   "Segure por 20 a 30 segundos, respirando normalmente, e solte aos poucos."
+  ],
+  "mistakes": [
+   "Puxar a cabeça com força ou em trancos.",
+   "Curvar as costas inteiras em vez de alongar apenas o pescoço."
+  ]
+ },
+ "Dynamic_Back_Stretch": {
+  "name_pt": "Balanço dos braços à frente para aquecer as costas",
+  "aliases": "alongamento dinamico costas ombros aquecimento elevar bracos",
+  "instructions": [
+   "Fique em pé com os pés na largura dos ombros e os braços estendidos ao lado do corpo.",
+   "Balance os braços estendidos para cima, pela frente do corpo, aumentando a altura a cada vez.",
+   "Repita de 5 a 10 vezes, até os braços passarem da linha da cabeça."
+  ],
+  "mistakes": [
+   "Arquear a lombar para os braços subirem mais.",
+   "Começar já na amplitude máxima, com um tranco nos ombros."
+  ]
+ },
+ "Dynamic_Chest_Stretch": {
+  "name_pt": "Abertura dinâmica dos braços para o peito",
+  "aliases": "alongamento dinamico peitoral palmas aquecimento",
+  "instructions": [
+   "Em pé, estenda os braços à frente com as mãos juntas, na altura dos ombros.",
+   "Com os braços estendidos, leve-os para trás o quanto conseguir e volte, como uma palma exagerada.",
+   "Repita de 5 a 10 vezes, aumentando a velocidade aos poucos."
+  ],
+  "mistakes": [
+   "Jogar os braços com violência logo na primeira repetição.",
+   "Empurrar o quadril à frente e arquear as costas ao abrir os braços."
+  ]
+ },
+ "Elbow_Circles": {
+  "name_pt": "Círculos com os cotovelos e mãos nos ombros",
+  "aliases": "mobilidade de ombro girar cotovelos aquecimento",
+  "instructions": [
+   "Sentado ou em pé, com os pés um pouco afastados, apoie as mãos nos ombros e abra os cotovelos na altura deles.",
+   "Desenhe círculos com os cotovelos, soltando o ar ao começar a volta e puxando ao completá-la.",
+   "Faça algumas voltas em um sentido e depois no outro."
+  ],
+  "mistakes": [
+   "Fazer círculos curtos e rápidos, sem movimentar a escápula.",
+   "Projetar a cabeça à frente durante os giros."
+  ]
+ },
+ "Elbows_Back": {
+  "name_pt": "Alongamento de peito puxando os cotovelos para trás",
+  "aliases": "peitoral ombros maos na lombar abrir peito postura",
+  "instructions": [
+   "Fique em pé, com a coluna ereta.",
+   "Apoie as mãos na lombar, com os dedos para baixo e os cotovelos abertos.",
+   "Puxe os cotovelos para trás com suavidade, tentando aproximá-los, e segure respirando fundo."
+  ],
+  "mistakes": [
+   "Empurrar a barriga à frente e arquear a lombar.",
+   "Elevar os ombros enquanto puxa os cotovelos."
+  ]
+ },
+ "Frog_Hops": {
+  "name_pt": "Salto do sapo à frente",
+  "aliases": "frog jump agachamento com salto pliometria mao na nuca",
+  "instructions": [
+   "Com as mãos atrás da cabeça, agache mantendo o tronco ereto e o olhar à frente.",
+   "Salte para frente, percorrendo distância sem buscar muita altura.",
+   "Aterrisse amortecendo o impacto com as pernas e emende o próximo salto, por 5 a 10 repetições."
+  ],
+  "mistakes": [
+   "Aterrissar com os joelhos estendidos ou caindo para dentro.",
+   "Curvar o tronco à frente e puxar o pescoço com as mãos."
+  ],
+  "muscle_group": "quads",
+  "tracking_mode": "bodyweight_reps"
+ },
+ "Front_Leg_Raises": {
+  "name_pt": "Balanço de perna para frente e para trás",
+  "aliases": "mobilidade de quadril chute alongamento dinamico leg swing",
+  "instructions": [
+   "Fique ao lado de um apoio, como uma cadeira, e segure nele com uma mão.",
+   "Balance a perna de fora, estendida, para frente.",
+   "Deixe a perna voltar e passar para trás até onde a mobilidade permitir.",
+   "Faça de 5 a 10 repetições e troque de perna."
+  ],
+  "mistakes": [
+   "Curvar o tronco para acompanhar a perna.",
+   "Balançar com força além da amplitude que você controla."
+  ]
+ },
+ "Groin_and_Back_Stretch": {
+  "name_pt": "Flexão do tronco sentado com plantas dos pés unidas",
+  "aliases": "borboleta virilha lombar maos na nuca alongamento",
+  "instructions": [
+   "Sente-se no chão com os joelhos dobrados e os pés unidos, com os dedos entrelaçados atrás da cabeça.",
+   "Curve o tronco para baixo, levando os cotovelos à parte interna das coxas.",
+   "Pause um instante e volte com a cabeça erguida e as costas retas.",
+   "Faça de 10 a 20 repetições, soltando o ar na descida."
+  ],
+  "mistakes": [
+   "Puxar a cabeça para baixo com as mãos, forçando o pescoço.",
+   "Descer com impulso e quicar os joelhos."
+  ]
+ },
+ "Groiners": {
+  "name_pt": "Salto dos pés até as mãos em posição de flexão",
+  "aliases": "groiners virilha quadril mobilidade prancha com salto",
+  "instructions": [
+   "Comece na posição de flexão de braço, com o corpo alinhado.",
+   "Salte com os dois pés para frente, aterrissando perto das mãos, com a cabeça erguida.",
+   "Volte os pés à posição inicial e repita em seguida, por 10 a 20 repetições."
+  ],
+  "mistakes": [
+   "Deixar o quadril despencar ao voltar para a prancha.",
+   "Tirar o peso das mãos antes da hora e perder o equilíbrio."
+  ]
+ },
+ "Hip_Circles_prone": {
+  "name_pt": "Círculos de quadril em quatro apoios",
+  "aliases": "mobilidade de quadril girar joelho no chao aquecimento",
+  "instructions": [
+   "Apoie mãos e joelhos no chão e tire um joelho do solo, mantendo-o dobrado.",
+   "Gire a coxa desenhando o maior círculo possível com o joelho, devagar.",
+   "Mantenha o tronco parado e, após as repetições, troque de lado."
+  ],
+  "mistakes": [
+   "Girar o tronco junto com a perna para aumentar o círculo.",
+   "Fazer o giro depressa e sem controle."
+  ]
+ },
+ "Hug_Knees_To_Chest": {
+  "name_pt": "Abraçar os joelhos deitado",
+  "aliases": "alongamento lombar gluteo joelhos no peito",
+  "instructions": [
+   "Deite de costas e traga os dois joelhos em direção ao peito.",
+   "Abrace as pernas por baixo dos joelhos, para não pressionar a articulação.",
+   "Puxe os joelhos devagar em direção aos ombros e respire, sentindo lombar e glúteos alongarem."
+  ],
+  "mistakes": [
+   "Segurar por cima dos joelhos e apertar a articulação.",
+   "Levantar a cabeça e os ombros do chão para puxar mais."
+  ]
+ },
+ "Inchworm": {
+  "name_pt": "Caminhada da lagarta",
+  "aliases": "inchworm minhoca mobilidade posterior andar com as maos",
+  "instructions": [
+   "Em pé, com os pés próximos e as pernas estendidas, desça o tronco e apoie as mãos no chão à frente.",
+   "Caminhe com as mãos, uma de cada vez, até o corpo ficar em posição de flexão de braço.",
+   "Mantendo as mãos no lugar, dê passos curtos com os pés em direção a elas, sem dobrar os joelhos.",
+   "Quando os pés chegarem perto das mãos, repita a caminhada."
+  ],
+  "mistakes": [
+   "Deixar o quadril cair quando chega à posição de flexão.",
+   "Dobrar muito os joelhos e perder o alongamento do posterior."
+  ]
+ },
+ "Iron_Crosses_stretch": {
+  "name_pt": "Rotação deitado de bruços levando o pé à mão oposta",
+  "aliases": "iron cross mobilidade escorpiao coluna quadril",
+  "instructions": [
+   "Deite de bruços com os braços abertos para os lados e as palmas no chão.",
+   "Dobre um joelho e leve a perna por trás do corpo, buscando tocar o chão perto da mão oposta.",
+   "Volte à posição inicial e repita com a outra perna, alternando por 10 a 20 repetições."
+  ],
+  "mistakes": [
+   "Lançar a perna com força e torcer a lombar no tranco.",
+   "Tirar as mãos e o peito do chão para alcançar mais longe."
+  ]
+ },
+ "Knee_Across_The_Body": {
+  "name_pt": "Rotação de coluna deitado com joelho cruzado",
+  "aliases": "alongamento lombar gluteo torcao deitado",
+  "instructions": [
+   "Deite de costas, dobre a perna esquerda e cruze o joelho sobre o corpo, deixando a direita estendida.",
+   "Com a mão direita, conduza o joelho em direção ao chão. Ele não precisa encostar.",
+   "Abra o braço esquerdo, vire a cabeça para a esquerda e solte o peso do quadril enquanto respira.",
+   "Volte devagar e repita do outro lado."
+  ],
+  "mistakes": [
+   "Forçar o joelho até o chão tirando os dois ombros do solo.",
+   "Torcer com um tranco em vez de relaxar aos poucos."
+  ]
+ },
+ "Knee_Circles": {
+  "name_pt": "Círculos com os joelhos em pé",
+  "aliases": "mobilidade de joelho girar aquecimento",
+  "instructions": [
+   "Fique em pé com as pernas juntas e as mãos na cintura.",
+   "Flexione levemente os joelhos e mova-os em círculos, respirando normalmente.",
+   "Complete as repetições em um sentido e depois no outro."
+  ],
+  "mistakes": [
+   "Fazer círculos amplos e rápidos que desconfortam o joelho.",
+   "Tirar os calcanhares do chão durante o giro."
+  ]
+ },
+ "Kneeling_Forearm_Stretch": {
+  "name_pt": "Alongamento de antebraço ajoelhado com dedos para trás",
+  "aliases": "punho antebraco flexores alongar no chao",
+  "instructions": [
+   "Ajoelhe em um colchonete e apoie as palmas no chão com os dedos apontados para os joelhos.",
+   "Leve o quadril para trás devagar, sem descolar as palmas, até sentir punhos e antebraços alongarem.",
+   "Segure por 20 a 30 segundos, respirando com calma."
+  ],
+  "mistakes": [
+   "Jogar o peso de uma vez sobre os punhos.",
+   "Deixar a base das mãos sair do chão."
+  ]
+ },
+ "Kneeling_Hip_Flexor": {
+  "name_pt": "Alongamento de flexor do quadril ajoelhado",
+  "aliases": "psoas iliopsoas virilha frente do quadril",
+  "instructions": [
+   "Ajoelhe em um colchonete, com o pé direito apoiado à frente e a perna esquerda estendida atrás.",
+   "Desloque o peso para frente até sentir a frente do quadril esquerdo alongar, com o tronco ereto.",
+   "Segure por 15 segundos e repita do outro lado."
+  ],
+  "mistakes": [
+   "Arquear a lombar em vez de encaixar o quadril.",
+   "Deixar o joelho da frente passar muito além do pé."
+  ]
+ },
+ "Leg-Up_Hamstring_Stretch": {
+  "name_pt": "Alongamento de posterior com a perna elevada",
+  "aliases": "isquiotibiais deitado perna para cima sozinho",
+  "instructions": [
+   "Deite de costas e apoie um pé no chão, com o joelho dobrado, para estabilizar a coluna.",
+   "Erga a outra perna e estenda o joelho até a sola ficar o mais voltada ao teto que conseguir.",
+   "Puxe a perna elevada em direção ao rosto, mantendo o quadril no chão.",
+   "Segure respirando e troque de lado."
+  ],
+  "mistakes": [
+   "Tirar o quadril do chão para aproximar a perna.",
+   "Travar o joelho à força quando o posterior ainda está encurtado."
+  ]
+ },
+ "Looking_At_Ceiling": {
+  "name_pt": "Postura do camelo ajoelhado olhando para o teto",
+  "aliases": "camelo yoga abrir peito coluna quadriceps alongamento",
+  "instructions": [
+   "Ajoelhe no chão e segure os calcanhares com as mãos.",
+   "Eleve o quadril e leve-o à frente, abrindo o peito e arqueando as costas.",
+   "Incline a cabeça para olhar o teto, respire e volte devagar à posição sentada."
+  ],
+  "mistakes": [
+   "Dobrar apenas a lombar sem levar o quadril à frente.",
+   "Soltar a cabeça para trás de forma brusca."
+  ]
+ },
+ "Lower_Back_Curl": {
+  "name_pt": "Extensão do tronco de bruços sem usar os braços",
+  "aliases": "lombar eretores deitado levantar o peito",
+  "instructions": [
+   "Deite de bruços com os braços abertos para os lados.",
+   "Usando a lombar, erga o peito do chão sem empurrar com os braços.",
+   "Mantenha a cabeça alinhada, desça com controle e faça de 10 a 20 repetições."
+  ],
+  "mistakes": [
+   "Empurrar o chão com as mãos para subir mais.",
+   "Jogar a cabeça para trás e forçar o pescoço."
+  ]
+ },
+ "Lying_Crossover": {
+  "name_pt": "Alongamento cruzado de quadril deitado com parceiro",
+  "aliases": "gluteo lombar perna cruzada assistido pnf",
+  "instructions": [
+   "Deite de costas e cruze uma perna dobrada sobre o corpo, buscando levar o joelho ao chão.",
+   "O parceiro ajoelha ao lado, segura seu ombro com uma mão e controla a perna cruzada com a outra.",
+   "Empurre o joelho para cima contra a mão dele por 10 a 20 segundos, sem deixar a perna se mover.",
+   "Relaxe enquanto o parceiro leva o joelho suavemente ao chão e depois troque de lado."
+  ],
+  "mistakes": [
+   "Deixar o ombro sair do chão durante a torção.",
+   "O parceiro pressionar o joelho com força ou de repente."
+  ]
+ },
+ "Lying_Glute": {
+  "name_pt": "Alongamento de glúteo deitado com parceiro",
+  "aliases": "piriforme quadril assistido pnf gluteo",
+  "instructions": [
+   "Deite de costas e erga uma perna, girando-a até o pé ficar sobre o quadril oposto, com a canela atravessada.",
+   "O parceiro ajoelha ao lado e segura seu joelho e tornozelo.",
+   "Empurre a perna contra o parceiro por 10 a 20 segundos, sem que ela se mova.",
+   "Relaxe por completo enquanto ele leva joelho e tornozelo em direção ao peito, avisando quando for suficiente."
+  ],
+  "mistakes": [
+   "Fazer força máxima contra o parceiro em vez de moderada.",
+   "Tirar o quadril do chão quando a perna é levada ao peito."
+  ]
+ },
+ "Lying_Prone_Quadriceps": {
+  "name_pt": "Alongamento de quadríceps de bruços com parceiro",
+  "aliases": "coxa frente assistido pnf calcanhar no gluteo",
+  "instructions": [
+   "Deite de bruços e dobre um joelho, levando o pé em direção ao glúteo.",
+   "O parceiro ajoelha ao lado e segura seu joelho e tornozelo.",
+   "Tente estender o joelho por 10 a 20 segundos, enquanto ele impede o movimento.",
+   "Relaxe e deixe o parceiro aproximar o pé do glúteo com suavidade. Depois troque de lado."
+  ],
+  "mistakes": [
+   "Arquear a lombar e tirar o quadril do chão.",
+   "O parceiro forçar o calcanhar contra o glúteo sem ouvir você."
+  ]
+ },
+ "Middle_Back_Stretch": {
+  "name_pt": "Torção de tronco em pé com mãos no quadril",
+  "aliases": "alongamento meio das costas girar cintura coluna",
+  "instructions": [
+   "Fique em pé com os pés na largura dos ombros e as mãos no quadril.",
+   "Gire o tronco para um lado até sentir as costas alongarem, mantendo os pés parados.",
+   "Segure por 10 a 15 segundos e gire para o outro lado."
+  ],
+  "mistakes": [
+   "Girar o quadril e os joelhos junto com o tronco.",
+   "Balançar de um lado ao outro sem sustentar a posição."
+  ]
+ },
+ "On_Your_Side_Quad_Stretch": {
+  "name_pt": "Alongamento de quadríceps deitado de lado",
+  "aliases": "coxa frente lateral flexor de quadril segurando o pe",
+  "instructions": [
+   "Deite sobre o lado direito, com o joelho direito dobrado a 90 graus à frente para firmar o tronco.",
+   "Dobre o joelho esquerdo para trás e segure o pé com a mão esquerda.",
+   "Leve o quadril esquerdo à frente enquanto empurra o pé contra a mão, e depois troque de lado."
+  ],
+  "mistakes": [
+   "Rolar o tronco para trás e perder o apoio lateral.",
+   "Puxar o pé e arquear a lombar sem avançar o quadril."
+  ]
+ },
+ "One_Arm_Against_Wall": {
+  "name_pt": "Alongamento de dorsal com um braço na parede",
+  "aliases": "latissimo costas batente da porta alongar",
+  "instructions": [
+   "Em pé, apoie um braço dobrado em uma parede ou batente de porta.",
+   "Incline o corpo devagar em direção ao braço apoiado até sentir a lateral das costas alongar.",
+   "Respire fundo, sustente a posição e repita com o outro braço."
+  ],
+  "mistakes": [
+   "Empurrar o ombro contra a orelha ao se inclinar.",
+   "Apenas girar o tronco sem deixar a lateral das costas alongar."
+  ]
+ },
+ "One_Half_Locust": {
+  "name_pt": "Meio gafanhoto segurando um pé",
+  "aliases": "locust yoga quadriceps peito de brucos alongamento",
+  "instructions": [
+   "Deite de bruços e coloque a mão esquerda sob o osso do quadril esquerdo, para protegê-lo.",
+   "Dobre o joelho direito e segure o pé com a mão direita.",
+   "Eleve o pé e os ombros ao mesmo tempo, sentindo alongar a frente da coxa e o peito.",
+   "Desça com calma e troque de lado."
+  ],
+  "mistakes": [
+   "Subir com um tranco e comprimir a lombar.",
+   "Forçar a posição com os dois lados juntos quando a coluna reclama."
+  ]
+ }
+}

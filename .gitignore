@@ -1,0 +1,43 @@
+# Secrets & local env
+.env
+.env.*
+!.env.example
+!.env.prod.example
+
+# Rust
+backend/target/
+**/*.rs.bk
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.svelte-kit/
+frontend/playwright-report/
+frontend/test-results/
+# Generated animated exercise WebPs (reproducible via scripts/build_workout_catalog.py)
+frontend/public/media/exercises/
+*.log
+
+# AI agent skills cache (tracked declaratively via skills-lock.json)
+.agents/
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.rust-review-results/
+
+# Python
+__pycache__/
+
+# Este repositório é público. O que segue fica só na cópia privada.
+/CHECKLIST.md
+/design/
+/docs/KOTLIN-PLAN.md
+/.env.prod.example
+/compose.prod.yaml
+/frontend/Caddyfile.prod
+/deploy/*
+!/deploy/build-image.sh
+!/deploy/Dockerfile.runtime

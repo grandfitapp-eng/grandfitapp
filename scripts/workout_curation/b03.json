@@ -1,0 +1,550 @@
+{
+ "Worlds_Greatest_Stretch": {
+  "name_pt": "O melhor alongamento do mundo em três etapas",
+  "aliases": "worlds greatest stretch mobilidade quadril avanco completo",
+  "instructions": [
+   "Dê um passo à frente em afundo e desça até o joelho de trás quase tocar o chão, com o tronco ereto, por 10 a 20 segundos.",
+   "Apoie no chão o antebraço do lado da perna da frente, junto ao pé, com a outra mão ao lado, e segure.",
+   "Com as mãos ao lado do pé, erga a ponta dele, estenda a perna da frente e sustente por 10 a 20 segundos.",
+   "Repita a sequência inteira do outro lado."
+  ],
+  "mistakes": [
+   "Passar pelas etapas correndo, sem sustentar cada uma.",
+   "Deixar o joelho da frente cair para dentro no afundo."
+  ]
+ },
+ "Wrist_Circles": {
+  "name_pt": "Círculos com os punhos",
+  "aliases": "mobilidade de punho girar maos aquecimento",
+  "instructions": [
+   "Fique em pé e abra os braços na altura dos ombros, formando um T, com as palmas para baixo.",
+   "Mantendo o corpo parado, gire os dois punhos em círculos para frente, respirando normalmente.",
+   "Complete as repetições e depois faça no sentido contrário."
+  ],
+  "mistakes": [
+   "Mover os braços inteiros em vez de girar só os punhos.",
+   "Deixar os braços caírem abaixo da linha dos ombros."
+  ]
+ },
+ "Adductor": {
+  "name_pt": "Liberação miofascial de adutores com rolo",
+  "aliases": "foam roller parte interna da coxa virilha automassagem",
+  "instructions": [
+   "Deite de bruços com uma perna aberta para o lado, apoiando a parte interna da coxa sobre o rolo.",
+   "Coloque sobre o rolo o peso que conseguir tolerar, mantendo a musculatura relaxada.",
+   "Role entre o quadril e o joelho, parando de 10 a 30 segundos nos pontos tensos.",
+   "Repita com a outra perna."
+  ],
+  "mistakes": [
+   "Rolar depressa sem parar nos pontos de tensão.",
+   "Passar o rolo sobre o joelho ou o osso do púbis."
+  ]
+ },
+ "Anterior_Tibialis-SMR": {
+  "name_pt": "Liberação miofascial do tibial anterior com rolinho",
+  "aliases": "canela canelite automassagem rolo de massagem",
+  "instructions": [
+   "Sente-se no chão com as pernas dobradas e os pés apoiados.",
+   "Com um rolo de massagem ou de macarrão, pressione os músculos da lateral de fora da canela.",
+   "Role de abaixo do joelho até acima do tornozelo, parando de 10 a 30 segundos nos pontos tensos.",
+   "Repita na outra perna."
+  ],
+  "mistakes": [
+   "Apertar o rolo direto sobre o osso da canela.",
+   "Fazer pressão tão forte que a perna fica tensa."
+  ]
+ },
+ "Behind_Head_Chest_Stretch": {
+  "name_pt": "Alongamento de peito com mãos na nuca e parceiro",
+  "aliases": "peitoral cotovelos para tras assistido pnf",
+  "instructions": [
+   "Sente-se no chão, coloque as mãos atrás da cabeça e abra os cotovelos para trás, com o parceiro segurando-os.",
+   "Tente trazer os cotovelos à frente por 10 segundos ou mais, enquanto ele impede o movimento.",
+   "Relaxe e deixe o parceiro puxar os cotovelos para trás até onde for confortável.",
+   "Avise quando o alongamento for suficiente."
+  ],
+  "mistakes": [
+   "O parceiro puxar os cotovelos com força ou de repente.",
+   "Empurrar a cabeça à frente com as mãos."
+  ]
+ },
+ "Brachialis-SMR": {
+  "name_pt": "Liberação miofascial do braquial com rolo",
+  "aliases": "braco lateral biceps foam roller automassagem",
+  "instructions": [
+   "Deite de lado com a parte de fora do bíceps apoiada no rolo, com o braço alinhado ao corpo.",
+   "Eleve o quadril, apoiando o peso no braço e nos pés.",
+   "Sustente de 10 a 30 segundos sobre o ponto tenso e depois troque de lado."
+  ],
+  "mistakes": [
+   "Colocar o rolo sobre o cotovelo ou o ombro.",
+   "Encolher o ombro apoiado em direção à orelha."
+  ]
+ },
+ "Calves-SMR": {
+  "name_pt": "Liberação miofascial da panturrilha com rolo",
+  "aliases": "panturrilha foam roller batata da perna automassagem",
+  "instructions": [
+   "Sente-se no chão com o rolo sob a panturrilha. A outra perna pode ficar cruzada por cima ou apoiada no chão.",
+   "Apoie as mãos atrás e erga o quadril, jogando o peso sobre a panturrilha.",
+   "Role de abaixo do joelho até acima do tornozelo, parando de 10 a 30 segundos nos pontos tensos.",
+   "Repita na outra perna."
+  ],
+  "mistakes": [
+   "Rolar na parte de trás do joelho.",
+   "Deixar os ombros afundarem enquanto sustenta o quadril."
+  ]
+ },
+ "Chair_Leg_Extended_Stretch": {
+  "name_pt": "Abertura de perna estendida sentado na cadeira",
+  "aliases": "alongamento na cadeira quadril adutor escritorio",
+  "instructions": [
+   "Sente-se ereto em uma cadeira e segure as laterais do assento.",
+   "Estenda uma perna à frente com a ponta do pé puxada para você.",
+   "Leve a perna para o lado o máximo que conseguir, volte ao centro e desça.",
+   "Repita com a outra perna."
+  ],
+  "mistakes": [
+   "Recostar e inclinar o tronco para a perna subir.",
+   "Balançar a perna em vez de movê-la devagar."
+  ]
+ },
+ "Chair_Lower_Back_Stretch": {
+  "name_pt": "Inclinação lateral sentado na cadeira",
+  "aliases": "alongamento lombar lateral escritorio cadeira",
+  "instructions": [
+   "Sente-se ereto em uma cadeira.",
+   "Leve um braço acima da cabeça e incline o tronco para o lado oposto, segurando a cadeira com a mão livre.",
+   "Sustente por 10 segundos, respirando, e repita para o outro lado."
+  ],
+  "mistakes": [
+   "Tirar um lado do quadril do assento.",
+   "Inclinar para frente em vez de para o lado."
+  ]
+ },
+ "Chair_Upper_Body_Stretch": {
+  "name_pt": "Alongamento de peito segurando o encosto da cadeira",
+  "aliases": "peitoral ombros cadeira escritorio abrir peito",
+  "instructions": [
+   "Sente-se na beirada de uma cadeira e segure o encosto atrás de você.",
+   "Estenda os braços, mantendo as costas retas.",
+   "Leve o tronco à frente até sentir o peito e os ombros alongarem e segure por 20 a 30 segundos."
+  ],
+  "mistakes": [
+   "Curvar as costas ao avançar o tronco.",
+   "Usar uma cadeira de rodinhas, que pode escorregar."
+  ]
+ },
+ "Chest_And_Front_Of_Shoulder_Stretch": {
+  "name_pt": "Alongamento de peito e ombro levando o bastão atrás da cabeça",
+  "aliases": "cabo de vassoura mobilidade ombro peitoral",
+  "instructions": [
+   "Em pé, com as pernas juntas, segure um bastão à frente, com as palmas para baixo e as mãos além da largura dos ombros.",
+   "Eleve o bastão com cuidado, passando por cima da cabeça.",
+   "Leve-o um pouco atrás dela até sentir o peito alongar, sustente e volte."
+  ],
+  "mistakes": [
+   "Fazer a pegada estreita e forçar os ombros.",
+   "Arquear a lombar para levar o bastão mais atrás."
+  ]
+ },
+ "Chest_Stretch_on_Stability_Ball": {
+  "name_pt": "Alongamento de peito com o braço na bola suíça",
+  "aliases": "peitoral bola de pilates ajoelhado um braco",
+  "instructions": [
+   "Ajoelhe em quatro apoios ao lado da bola suíça.",
+   "Apoie o cotovelo sobre a bola, com o braço aberto para o lado.",
+   "Desça o tronco em direção ao chão, mantendo o cotovelo na bola, por 20 a 30 segundos.",
+   "Repita com o outro braço."
+  ],
+  "mistakes": [
+   "Deixar a bola rolar e perder o apoio do cotovelo.",
+   "Despencar o peso no ombro em vez de descer devagar."
+  ]
+ },
+ "Foot-SMR": {
+  "name_pt": "Liberação miofascial da sola do pé com rolinho",
+  "aliases": "fascia plantar arco do pe massagem cano",
+  "instructions": [
+   "Sente-se sem os calçados e apoie o arco do pé em um rolinho ou pedaço de cano de PVC.",
+   "Pressione com firmeza e role ao longo do arco, parando de 10 a 30 segundos nos pontos tensos.",
+   "Depois troque de pé."
+  ],
+  "mistakes": [
+   "Pressionar com força direto sobre o osso do calcanhar.",
+   "Rolar rápido demais para soltar a musculatura."
+  ]
+ },
+ "Hamstring_Stretch": {
+  "name_pt": "Alongamento de posterior deitado com faixa",
+  "aliases": "isquiotibiais cinto toalha perna para cima panturrilha",
+  "instructions": [
+   "Deite de costas com uma perna no chão e a outra erguida, com o quadril a 90 graus.",
+   "Passe um cinto ou uma faixa pela planta do pé elevado.",
+   "Puxe a faixa até sentir posterior e panturrilha alongarem, por 10 a 30 segundos.",
+   "Repita com a outra perna."
+  ],
+  "mistakes": [
+   "Tirar o quadril do chão ao puxar.",
+   "Levantar a cabeça e tensionar os ombros para puxar a faixa."
+  ]
+ },
+ "Hamstring-SMR": {
+  "name_pt": "Liberação miofascial do posterior de coxa com rolo",
+  "aliases": "isquiotibiais foam roller automassagem",
+  "instructions": [
+   "Sentado, apoie a parte de trás das coxas sobre o rolo, com as mãos no chão atrás de você.",
+   "Eleve o quadril e desloque o peso para uma das pernas, deixando-a relaxada.",
+   "Role de abaixo do quadril até acima do joelho, parando de 10 a 30 segundos nos pontos tensos.",
+   "Repita com a outra perna."
+  ],
+  "mistakes": [
+   "Passar o rolo atrás do joelho.",
+   "Contrair o posterior enquanto rola."
+  ]
+ },
+ "Hug_A_Ball": {
+  "name_pt": "Agachamento profundo abraçando a bola suíça",
+  "aliases": "alongamento lombar quadril bola de pilates cocoras",
+  "instructions": [
+   "Sente-se no chão com a bola suíça entre as pernas e desça o quadril.",
+   "Abrace a bola para apoiar o corpo.",
+   "Ajuste os pés no chão, com os joelhos alinhados sobre os tornozelos.",
+   "Respire e segure firme a bola para ela não rolar e derrubar você para trás."
+  ],
+  "mistakes": [
+   "Soltar a bola e cair sentado para trás.",
+   "Deixar os calcanhares no ar e os joelhos desalinhados."
+  ]
+ },
+ "IT_Band_and_Glute_Stretch": {
+  "name_pt": "Alongamento de glúteo e lateral da coxa com faixa",
+  "aliases": "banda iliotibial cinto perna cruzada deitado",
+  "instructions": [
+   "Deitado de costas, passe uma faixa em um pé.",
+   "Leve essa perna estendida por cima do corpo até o lado oposto.",
+   "Sem apoiar o pé no chão, puxe a faixa para trazer os dedos em sua direção.",
+   "Segure por 10 a 20 segundos e troque de lado."
+  ],
+  "mistakes": [
+   "Tirar os dois ombros do chão ao cruzar a perna.",
+   "Dobrar o joelho e perder o alongamento da lateral."
+  ]
+ },
+ "Iliotibial_Tract-SMR": {
+  "name_pt": "Liberação miofascial da banda iliotibial com rolo",
+  "aliases": "lateral da coxa foam roller trato iliotibial",
+  "instructions": [
+   "Deite de lado com o rolo sob a coxa de baixo, entre o quadril e o joelho, e cruze a outra perna à frente.",
+   "Apoie sobre a perna de baixo o peso que tolerar, com a musculatura relaxada.",
+   "Role do quadril até perto do joelho, parando de 10 a 30 segundos nos pontos tensos.",
+   "Repita com a outra perna."
+  ],
+  "mistakes": [
+   "Rolar sobre o osso do quadril ou a articulação do joelho.",
+   "Colocar o peso todo de uma vez e travar a coxa de dor."
+  ]
+ },
+ "Intermediate_Groin_Stretch": {
+  "name_pt": "Alongamento de virilha deitado abrindo a perna com faixa",
+  "aliases": "adutor cinto perna para o lado",
+  "instructions": [
+   "Deite de costas com as pernas estendidas e passe uma faixa em um pé.",
+   "Leve essa perna para o lado o máximo que conseguir.",
+   "Puxe a faixa com delicadeza até sentir virilha e posterior alongarem, por 10 a 20 segundos.",
+   "Repita do outro lado."
+  ],
+  "mistakes": [
+   "Deixar o quadril oposto sair do chão.",
+   "Puxar a faixa até sentir dor na virilha."
+  ]
+ },
+ "Intermediate_Hip_Flexor_and_Quad_Stretch": {
+  "name_pt": "Alongamento de flexor e quadríceps de bruços com faixa",
+  "aliases": "coxa frente psoas cinto deitado de barriga",
+  "instructions": [
+   "Deite de bruços com uma faixa presa a um dos pés.",
+   "Dobre o joelho e puxe a faixa com as duas mãos, estendendo o quadril.",
+   "Deixe joelho e coxa saírem um pouco do chão até sentir a frente alongar.",
+   "Segure por 10 a 20 segundos e troque de perna."
+  ],
+  "mistakes": [
+   "Arquear demais a lombar para levantar a perna.",
+   "Deixar o joelho abrir para o lado."
+  ]
+ },
+ "Latissimus_Dorsi-SMR": {
+  "name_pt": "Liberação miofascial do dorsal com rolo",
+  "aliases": "grande dorsal axila foam roller automassagem",
+  "instructions": [
+   "Deite de lado com o rolo nas costas, logo atrás da axila.",
+   "Mantenha o braço desse lado estendido para o lado e para trás.",
+   "Jogue o peso sobre o dorsal, com o tronco fora do chão, por 10 a 30 segundos.",
+   "Depois repita do outro lado."
+  ],
+  "mistakes": [
+   "Colocar o rolo dentro da axila, sobre os nervos.",
+   "Prender a respiração quando encontra um ponto dolorido."
+  ]
+ },
+ "Lower_Back-SMR": {
+  "name_pt": "Liberação miofascial da lombar com rolo",
+  "aliases": "lombar foam roller eretores automassagem",
+  "instructions": [
+   "Sentado, posicione o rolo sob a lombar e cruze os braços à frente, afastando as escápulas.",
+   "Eleve o quadril e recline o corpo sobre o rolo.",
+   "Incline o peso um pouco para um lado, sobre a musculatura e fora da coluna.",
+   "Role parando de 10 a 30 segundos nos pontos tensos e repita do outro lado."
+  ],
+  "mistakes": [
+   "Apoiar o rolo direto sobre as vértebras.",
+   "Arquear a lombar com força sobre o rolo."
+  ]
+ },
+ "Lying_Bent_Leg_Groin": {
+  "name_pt": "Borboleta deitado com parceiro",
+  "aliases": "virilha adutor plantas dos pes unidas assistido",
+  "instructions": [
+   "Deite de costas, una as plantas dos pés e deixe os joelhos dobrados, com o parceiro segurando-os.",
+   "Tente fechar os joelhos por 10 a 20 segundos, sem que eles se movam.",
+   "Relaxe e deixe o parceiro empurrá-los suavemente em direção ao chão.",
+   "Avise quando o alongamento for suficiente."
+  ],
+  "mistakes": [
+   "O parceiro empurrar os joelhos com o peso do corpo.",
+   "Arquear a lombar quando os joelhos descem."
+  ]
+ },
+ "Lying_Hamstring": {
+  "name_pt": "Alongamento de posterior deitado com parceiro",
+  "aliases": "isquiotibiais perna erguida assistido pnf",
+  "instructions": [
+   "Deite de costas e erga uma perna, com o parceiro ajoelhado segurando o tornozelo ou apoiando-a no ombro.",
+   "Tente dobrar o joelho por 10 a 20 segundos, contraindo o posterior contra a resistência.",
+   "Relaxe e deixe o parceiro levar a perna em direção à cabeça, sem dor.",
+   "Depois troque de lado."
+  ],
+  "mistakes": [
+   "Tirar o quadril do chão quando a perna sobe.",
+   "O parceiro forçar além do ponto em que você avisa."
+  ]
+ },
+ "Neck-SMR": {
+  "name_pt": "Massagem da nuca com rolinho",
+  "aliases": "cervical pescoco liberacao miofascial automassagem",
+  "instructions": [
+   "Com um rolo de massagem, apoie-o atrás do pescoço, ao lado da coluna, nunca sobre ela.",
+   "Comece no alto do pescoço e role devagar para baixo.",
+   "Pare de 10 a 30 segundos nos pontos tensos, com pressão leve, e faça o outro lado."
+  ],
+  "mistakes": [
+   "Pressionar o rolo sobre a coluna cervical.",
+   "Passar o rolo na frente ou na lateral do pescoço, sobre os vasos."
+  ]
+ },
+ "On-Your-Back_Quad_Stretch": {
+  "name_pt": "Alongamento de quadríceps deitado na beira do banco",
+  "aliases": "coxa frente flexor de quadril banco step",
+  "instructions": [
+   "Deite em um banco ou step deixando uma perna e um braço caírem pela lateral.",
+   "Dobre o joelho e segure o peito do pé, levando o umbigo em direção à coluna.",
+   "Empurre o pé para baixo, contra a mão.",
+   "Para incluir o flexor, eleve o quadril dessa perna e depois troque de lado."
+  ],
+  "mistakes": [
+   "Arquear a lombar enquanto puxa o pé.",
+   "Deitar muito na beirada e perder o equilíbrio."
+  ]
+ },
+ "One_Handed_Hang": {
+  "name_pt": "Pendurar com uma mão na barra com os pés apoiados",
+  "aliases": "alongamento dorsal ombro barra fixa suspensao",
+  "instructions": [
+   "Segure a barra fixa com uma mão, com a palma para frente.",
+   "Mantenha os pés no chão ou em um step.",
+   "Deixe a maior parte do peso pender nessa mão por 10 a 20 segundos.",
+   "Repita com a outra mão."
+  ],
+  "mistakes": [
+   "Tirar os pés do apoio e pendurar todo o peso em um braço.",
+   "Soltar a mão de repente sem firmar os pés antes."
+  ]
+ },
+ "Overhead_Lat": {
+  "name_pt": "Alongamento de dorsal com braço erguido e parceiro",
+  "aliases": "latissimo assistido pnf costas cotovelo para cima",
+  "instructions": [
+   "Sente-se no chão, erga um braço e dobre o cotovelo, levando a mão às costas.",
+   "O parceiro, atrás, segura o braço acima do cotovelo e o punho.",
+   "Tente puxar o braço para o lado do corpo por 10 a 20 segundos, sem que ele se mova.",
+   "Relaxe para o parceiro aprofundar com pressão suave e depois troque de lado."
+  ],
+  "mistakes": [
+   "Inclinar o tronco para o lado e perder o alongamento.",
+   "O parceiro pressionar o braço com força."
+  ]
+ },
+ "Peroneals_Stretch": {
+  "name_pt": "Alongamento dos fibulares com faixa",
+  "aliases": "lateral da canela tornozelo cinto inversao",
+  "instructions": [
+   "Sentado, com a perna estendida e o calcanhar fora do chão, passe uma faixa no pé.",
+   "Puxe de modo que a sola vire para dentro, trazendo a borda interna em sua direção.",
+   "Segure por 10 a 20 segundos e troque de perna."
+  ],
+  "mistakes": [
+   "Puxar com tranco e torcer o tornozelo.",
+   "Girar a perna toda em vez de virar o pé."
+  ]
+ },
+ "Peroneals-SMR": {
+  "name_pt": "Liberação miofascial dos fibulares com rolo",
+  "aliases": "lateral da perna foam roller tornozelo",
+  "instructions": [
+   "Deite de lado, apoiado no antebraço, com o rolo na parte de fora da perna de baixo.",
+   "A outra perna pode ficar por cima ou cruzada à frente.",
+   "Eleve o quadril e role de abaixo do joelho até acima do tornozelo, parando de 10 a 30 segundos nos pontos tensos.",
+   "Repita na outra perna."
+  ],
+  "mistakes": [
+   "Rolar sobre o osso logo abaixo do joelho.",
+   "Deixar o ombro apoiado afundar em direção à orelha."
+  ]
+ },
+ "Piriformis-SMR": {
+  "name_pt": "Liberação miofascial do piriforme com rolo",
+  "aliases": "gluteo foam roller ciatico automassagem",
+  "instructions": [
+   "Sente-se sobre o rolo e cruze uma perna, apoiando o tornozelo sobre o joelho oposto.",
+   "Incline o peso para o lado da perna cruzada e role o glúteo até achar o ponto tenso.",
+   "Se quiser, puxe o joelho em direção ao peito com uma mão.",
+   "Sustente de 10 a 30 segundos e troque de lado."
+  ],
+  "mistakes": [
+   "Apoiar o rolo sobre o cóccix.",
+   "Perder o apoio das mãos e jogar o peso todo de uma vez."
+  ]
+ },
+ "Posterior_Tibialis_Stretch": {
+  "name_pt": "Alongamento do tibial posterior com faixa",
+  "aliases": "parte interna da canela tornozelo cinto eversao",
+  "instructions": [
+   "Sentado, com a perna estendida e o calcanhar fora do chão, passe uma faixa no pé.",
+   "Puxe de modo que a sola vire para fora, trazendo a borda externa em sua direção.",
+   "Sustente por 10 a 20 segundos e troque de perna."
+  ],
+  "mistakes": [
+   "Forçar o tornozelo além do confortável.",
+   "Dobrar o joelho enquanto puxa."
+  ]
+ },
+ "Pyramid": {
+  "name_pt": "Pirâmide sobre a bola suíça",
+  "aliases": "bola de pilates alongamento coluna invertido estabilidade",
+  "instructions": [
+   "Role o tronco à frente sobre a bola suíça até o quadril ficar no ponto mais alto do corpo.",
+   "Apoie mãos e pés no chão, com braços e pernas estendidos ou um pouco dobrados.",
+   "Relaxe a coluna sobre a bola, mantendo o equilíbrio com ombros e tronco."
+  ],
+  "mistakes": [
+   "Usar uma bola murcha ou pequena demais e desabar no chão.",
+   "Tirar uma das mãos antes de estar equilibrado."
+  ]
+ },
+ "Quad_Stretch": {
+  "name_pt": "Alongamento de quadríceps de lado com faixa",
+  "aliases": "coxa frente cinto deitado de lado calcanhar no gluteo",
+  "instructions": [
+   "Deite de lado e passe uma faixa no pé de cima.",
+   "Dobre o joelho e estenda o quadril, levando o pé em direção ao glúteo.",
+   "Com a faixa passada sobre o ombro ou acima da cabeça, puxe devagar para aumentar o alongamento.",
+   "Segure por 10 a 20 segundos e troque de lado."
+  ],
+  "mistakes": [
+   "Deixar o joelho ir à frente do quadril e aliviar a coxa.",
+   "Arquear a lombar ao puxar a faixa."
+  ]
+ },
+ "Quadriceps-SMR": {
+  "name_pt": "Liberação miofascial do quadríceps com rolo",
+  "aliases": "coxa frente foam roller automassagem",
+  "instructions": [
+   "Deite de bruços apoiado nos antebraços, com o rolo sob uma coxa e o pé fora do chão.",
+   "Relaxe a perna e jogue sobre ela o peso que tolerar.",
+   "Role de acima do joelho até abaixo do quadril, parando de 10 a 30 segundos nos pontos tensos.",
+   "Depois repita na outra perna."
+  ],
+  "mistakes": [
+   "Rolar sobre a patela.",
+   "Deixar a lombar afundar e o abdômen solto."
+  ]
+ },
+ "Rhomboids-SMR": {
+  "name_pt": "Liberação miofascial do meio das costas com rolo",
+  "aliases": "romboides trapezio dorsal foam roller escapulas",
+  "instructions": [
+   "Deite com o rolo sob o alto das costas e cruze os braços à frente para afastar as escápulas.",
+   "Eleve o quadril, apoiando o peso no rolo.",
+   "Incline para um lado de cada vez e role do meio ao alto das costas.",
+   "Pare de 10 a 30 segundos nos pontos tensos."
+  ],
+  "mistakes": [
+   "Rolar até o pescoço ou a lombar.",
+   "Puxar a cabeça à frente em vez de deixá-la alinhada."
+  ]
+ },
+ "Round_The_World_Shoulder_Stretch": {
+  "name_pt": "Elevação do bastão por trás do corpo",
+  "aliases": "mobilidade de ombro cabo de vassoura volta ao mundo",
+  "instructions": [
+   "Em pé, com as pernas juntas, segure um bastão atrás do quadril, com as mãos além da largura dos ombros.",
+   "Deixe as palmas para baixo e os polegares para fora.",
+   "Eleve os braços devagar por trás, em direção à cabeça, sem forçar quando travar.",
+   "Volte pelo mesmo caminho."
+  ],
+  "mistakes": [
+   "Forçar o bastão para cima quando o ombro já travou.",
+   "Curvar o tronco à frente para fingir mais amplitude."
+  ]
+ },
+ "Seated_Hamstring_and_Calf_Stretch": {
+  "name_pt": "Alongamento de posterior e panturrilha sentado com faixa",
+  "aliases": "isquiotibiais cinto pernas estendidas puxar o pe",
+  "instructions": [
+   "Passe uma faixa em um dos pés e sente-se com as duas pernas estendidas.",
+   "Incline um pouco o tronco e puxe a faixa para trazer os dedos em sua direção.",
+   "Segure por 10 a 20 segundos e repita com a outra perna."
+  ],
+  "mistakes": [
+   "Arredondar as costas em vez de inclinar a partir do quadril.",
+   "Deixar o joelho dobrar enquanto puxa o pé."
+  ]
+ },
+ "Spinal_Stretch": {
+  "name_pt": "Torção de coluna sentado na cadeira",
+  "aliases": "rotacao de tronco cadeira lombar escritorio",
+  "instructions": [
+   "Sente-se ereto, pés firmes no chão, mãos entrelaçadas na nuca, cotovelos abertos e queixo baixo.",
+   "Gire o tronco para um lado três vezes, chegando até onde conseguir.",
+   "Depois incline à frente e gire, levando o cotovelo em direção ao chão por dentro do joelho.",
+   "Volte à posição ereta e repita do outro lado."
+  ],
+  "mistakes": [
+   "Puxar o pescoço com as mãos durante a torção.",
+   "Fazer o giro com impulso, forçando a lombar."
+  ]
+ },
+ "Standing_Biceps_Stretch": {
+  "name_pt": "Alongamento de bíceps em pé com mãos atrás das costas",
+  "aliases": "biceps ombro dedos entrelacados nas costas",
+  "instructions": [
+   "Una as mãos atrás das costas, palma com palma.",
+   "Estenda os braços e gire-os para que as palmas apontem para baixo.",
+   "Eleve os braços até sentir o bíceps alongar, segure e desça devagar."
+  ],
+  "mistakes": [
+   "Curvar o tronco à frente para os braços subirem.",
+   "Dobrar os cotovelos e perder o alongamento."
+  ]
+ }
+}

@@ -1,0 +1,564 @@
+{
+ "Reverse_Plate_Curls": {
+  "name_pt": "Rosca inversa com anilha",
+  "aliases": "rosca pronada disco antebraco pegada",
+  "instructions": [
+   "Em pé, segure a anilha pelas bordas com as palmas para baixo, dedos no lado áspero e polegares no lado liso.",
+   "Comece com os braços estendidos, pés na largura dos ombros e cotovelos junto ao corpo.",
+   "Solte o ar e suba a anilha até os antebraços encostarem no bíceps.",
+   "Aperte um segundo e desça devagar, inspirando."
+  ],
+  "mistakes": [
+   "Deixar os punhos dobrarem com o peso da anilha.",
+   "Usar uma anilha grande demais e perder a pegada."
+  ]
+ },
+ "Calf_Raises_-_With_Bands": {
+  "name_pt": "Elevação de panturrilha em pé com elástico",
+  "aliases": "gemeos faixa elastica ponta dos pes",
+  "instructions": [
+   "Pise no elástico com a ponta dos pés, deixando o mesmo comprimento dos dois lados.",
+   "Leve as alças até a altura dos ombros, palmas para a frente, como no início de um desenvolvimento.",
+   "Sem mover as mãos, solte o ar e suba na ponta dos pés, apertando um segundo.",
+   "Desça os calcanhares devagar."
+  ],
+  "mistakes": [
+   "Empurrar o elástico com os braços em vez de usar as panturrilhas.",
+   "Quicar no fundo sem controlar a descida."
+  ]
+ },
+ "Barbell_Seated_Calf_Raise": {
+  "name_pt": "Panturrilha sentado com barra sobre as coxas",
+  "aliases": "soleo sentado barra no step",
+  "instructions": [
+   "Coloque um degrau cerca de 30 cm à frente do banco, sente e apoie a ponta dos pés nele.",
+   "Peça ajuda para posicionar a barra sobre as coxas, um pouco acima dos joelhos, e segure-a.",
+   "Solte o ar e eleve os calcanhares o máximo que puder, apertando um segundo.",
+   "Desça devagar até alongar as panturrilhas."
+  ],
+  "mistakes": [
+   "Apoiar a barra em cima dos joelhos.",
+   "Fazer movimento curto, sem baixar os calcanhares além do degrau."
+  ]
+ },
+ "Rocking_Standing_Calf_Raise": {
+  "name_pt": "Panturrilha em pé com balanço para os calcanhares",
+  "aliases": "panturrilha barra nas costas tibial vai e vem",
+  "instructions": [
+   "Na gaiola, apoie a barra nas costas abaixo do pescoço, afaste os pés na largura dos ombros e deixe os joelhos levemente dobrados.",
+   "Solte o ar e suba na ponta dos pés, contraindo as panturrilhas.",
+   "Desça os calcanhares e balance o peso para eles, levantando a ponta dos pés.",
+   "Volte ao apoio completo e repita."
+  ],
+  "mistakes": [
+   "Balançar depressa e perder o equilíbrio com a barra.",
+   "Dobrar o quadril para compensar o vai e vem."
+  ]
+ },
+ "Standing_Barbell_Calf_Raise": {
+  "name_pt": "Panturrilha em pé com barra nas costas",
+  "aliases": "gemeos barra livre gaiola",
+  "instructions": [
+   "Na gaiola, apoie a barra atrás dos ombros e dê um passo atrás, com os pés na largura dos ombros.",
+   "Mantenha a cabeça erguida, costas retas e joelhos levemente dobrados.",
+   "Solte o ar e suba na ponta dos pés o mais alto que puder, segurando um segundo.",
+   "Inspire e desça os calcanhares devagar; um degrau sob a ponta dos pés aumenta a amplitude."
+  ],
+  "mistakes": [
+   "Flexionar e estender os joelhos para impulsionar.",
+   "Olhar para os pés e inclinar o tronco com a barra."
+  ]
+ },
+ "Calf_Raise_On_A_Dumbbell": {
+  "name_pt": "Panturrilha equilibrando sobre a pega do halter",
+  "aliases": "gemeos halter no chao instabilidade equilibrio",
+  "instructions": [
+   "Segure um apoio firme e suba com a parte da frente do pé sobre a pega de um halter estável no chão.",
+   "Deixe o halter rolar um pouco à frente até alongar a panturrilha.",
+   "Solte o ar e suba, rolando o halter levemente para trás, e segure um segundo.",
+   "Inspire e desça devagar."
+  ],
+  "mistakes": [
+   "Tentar o exercício sem se segurar em nada.",
+   "Deixar o halter rolar rápido e torcer o tornozelo."
+  ]
+ },
+ "Dumbbell_Seated_One-Leg_Calf_Raise": {
+  "name_pt": "Panturrilha sentado unilateral com halter",
+  "aliases": "soleo uma perna halter na coxa",
+  "instructions": [
+   "Coloque um degrau cerca de 30 cm à frente do banco, sente e apoie a ponta de um pé nele.",
+   "Apoie o halter sobre essa coxa, um pouco acima do joelho.",
+   "Solte o ar e eleve o calcanhar o máximo possível, segurando um segundo.",
+   "Desça até alongar bem e depois troque de perna."
+  ],
+  "mistakes": [
+   "Puxar o halter com o braço para ajudar a subir.",
+   "Girar o tornozelo para fora durante a subida."
+  ]
+ },
+ "Standing_Dumbbell_Calf_Raise": {
+  "name_pt": "Panturrilha em pé com halteres",
+  "aliases": "gemeos halteres no step",
+  "instructions": [
+   "Segure um halter em cada mão e apoie a ponta dos pés em um degrau firme de 5 a 8 cm.",
+   "Deixe os calcanhares descerem, com os pés apontando para a frente, levemente para dentro ou para fora.",
+   "Solte o ar e suba os calcanhares, segurando um segundo no alto.",
+   "Inspire e desça devagar."
+  ],
+  "mistakes": [
+   "Subir com os joelhos dobrando e esticando.",
+   "Encostar os calcanhares e descansar entre as repetições."
+  ]
+ },
+ "Calf_Press": {
+  "name_pt": "Panturrilha no aparelho empurrando a plataforma",
+  "aliases": "calf press sentado gemeos aparelho",
+  "instructions": [
+   "Ajuste o assento para as pernas ficarem quase estendidas e apoie a ponta dos pés na plataforma.",
+   "Segure as pegadas e estenda os joelhos só até o peso sair das placas.",
+   "Empurre a plataforma com a ponta dos pés o máximo que puder.",
+   "Pare um instante e volte até alongar as panturrilhas."
+  ],
+  "mistakes": [
+   "Travar os joelhos com força durante a série.",
+   "Empurrar com as coxas em vez de mover os tornozelos."
+  ]
+ },
+ "Calf_Press_On_The_Leg_Press_Machine": {
+  "name_pt": "Panturrilha no leg press",
+  "aliases": "gemeos no leg 45 plataforma",
+  "instructions": [
+   "Sente no leg press, estenda as pernas sem travar os joelhos e mantenha as travas de segurança sempre que o aparelho permitir.",
+   "Deslize os pés para a parte de baixo da plataforma, apoiando só a ponta, com os calcanhares para fora.",
+   "Solte o ar e empurre com a ponta dos pés, contraindo as panturrilhas.",
+   "Inspire e volte devagar até alongar."
+  ],
+  "mistakes": [
+   "Deixar os pés escorregarem pela borda da plataforma.",
+   "Destravar o aparelho e flexionar os joelhos sem controle."
+  ]
+ },
+ "Smith_Machine_Calf_Raise": {
+  "name_pt": "Panturrilha em pé no Smith",
+  "aliases": "gemeos smith step anilha barra guiada",
+  "instructions": [
+   "Coloque um degrau ou anilhas sob a barra, suba com a ponta dos pés e apoie a barra atrás dos ombros.",
+   "Segure com as mãos viradas para a frente e gire a barra para destravar.",
+   "Com os joelhos estendidos, eleve os calcanhares o máximo possível e segure um segundo.",
+   "Inspire e desça devagar."
+  ],
+  "mistakes": [
+   "Dobrar os joelhos para ajudar.",
+   "Empilhar anilhas soltas que escorregam sob os pés."
+  ]
+ },
+ "Smith_Machine_Reverse_Calf_Raises": {
+  "name_pt": "Elevação da ponta dos pés no Smith",
+  "aliases": "tibial anterior smith calcanhar no step barra guiada",
+  "instructions": [
+   "Coloque um degrau sob a barra e apoie os calcanhares nele, com a ponta dos pés para fora.",
+   "Apoie a barra atrás dos ombros e fique em pé com os joelhos levemente dobrados; a barra serve de equilíbrio.",
+   "Solte o ar e levante a ponta dos pés o máximo possível.",
+   "Segure um instante e baixe devagar."
+  ],
+  "mistakes": [
+   "Mover quadril e joelhos para erguer os pés.",
+   "Usar carga alta em um movimento de músculo pequeno."
+  ]
+ },
+ "Balance_Board": {
+  "name_pt": "Equilíbrio em pé na prancha instável",
+  "aliases": "balance board propriocepcao tornozelo disco",
+  "tracking_mode": "duration",
+  "instructions": [
+   "Coloque a prancha em um piso firme, perto de um apoio.",
+   "Suba com um pé de cada vez, afastados na largura do quadril.",
+   "Mantenha os joelhos levemente dobrados e o olhar em um ponto fixo, sem deixar as bordas tocarem o chão.",
+   "Segure pelo tempo planejado e desça com cuidado."
+  ],
+  "mistakes": [
+   "Travar os joelhos e endurecer o corpo todo.",
+   "Olhar para os pés durante a sustentação."
+  ]
+ },
+ "Donkey_Calf_Raises": {
+  "name_pt": "Panturrilha burrinho na máquina",
+  "aliases": "donkey inclinado gemeos almofada lombar",
+  "instructions": [
+   "Posicione a almofada sobre a lombar e o cóccix, segure os apoios e coloque a ponta dos pés no degrau.",
+   "Estenda os joelhos sem travar.",
+   "Solte o ar e eleve os calcanhares o máximo possível, segurando um segundo.",
+   "Desça devagar até alongar, sem mexer os joelhos."
+  ],
+  "mistakes": [
+   "Dobrar os joelhos para levantar a carga.",
+   "Deixar a almofada no meio das costas em vez de no quadril."
+  ]
+ },
+ "Shadow_Boxing": {
+  "name_pt": "Boxe no ar (sombra)",
+  "aliases": "shadow boxing socos luta cardio sem equipamento",
+  "instructions": [
+   "Fique em base de boxe, mãos protegendo o rosto e joelhos levemente dobrados.",
+   "Solte combinações de jab, direto, cruzado e gancho no ar, voltando a mão à guarda.",
+   "Movimente os pés, gire e esquive como se houvesse um adversário.",
+   "Mantenha a respiração curta e contínua, soltando o ar a cada golpe."
+  ],
+  "mistakes": [
+   "Estender o cotovelo com tranco no fim do soco.",
+   "Baixar a guarda e ficar parado no lugar."
+  ]
+ },
+ "Trail_Running_Walking": {
+  "name_pt": "Corrida ou caminhada em trilha",
+  "aliases": "trail trekking ar livre subida natureza",
+  "instructions": [
+   "Use um calçado com boa aderência e escolha um trajeto compatível com seu preparo.",
+   "Na subida, incline um pouco o corpo à frente e encurte o passo.",
+   "Na descida, dê passos pequenos, joelhos levemente dobrados e velocidade reduzida.",
+   "Olhe alguns metros à frente para escolher onde pisar."
+  ],
+  "mistakes": [
+   "Descer travando os joelhos e batendo os calcanhares.",
+   "Olhar só para os próprios pés e ser surpreendido por obstáculos."
+  ]
+ },
+ "Elliptical_Trainer": {
+  "name_pt": "Elíptico",
+  "aliases": "transport aparelho aerobico baixo impacto",
+  "instructions": [
+   "Suba nos pedais, segure os apoios e escolha o modo manual ou um programa no painel.",
+   "Pedale em movimento contínuo, empurrando e puxando os braços móveis junto com as pernas.",
+   "Ajuste a carga e a inclinação para mudar a intensidade.",
+   "Mantenha o tronco ereto e reduza o ritmo antes de descer."
+  ],
+  "mistakes": [
+   "Apoiar o peso do corpo nos braços do aparelho.",
+   "Pedalar na ponta dos pés o tempo todo."
+  ]
+ },
+ "Fan_Bike": {
+  "name_pt": "Bicicleta de ar com braços móveis",
+  "aliases": "air bike assault hiit ventilador",
+  "instructions": [
+   "Ajuste o banco para o joelho ficar levemente dobrado no ponto mais baixo da pedalada.",
+   "Segure as alças móveis com firmeza.",
+   "Empurre e puxe com os braços enquanto pedala, para girar a ventoinha.",
+   "Acelere para aumentar a resistência e reduza aos poucos ao terminar."
+  ],
+  "mistakes": [
+   "Curvar as costas e jogar o corpo sobre o guidão.",
+   "Começar no máximo e não sustentar o intervalo planejado."
+  ]
+ },
+ "Jogging_Treadmill": {
+  "name_pt": "Trote na esteira",
+  "aliases": "jogging corrida leve aerobico",
+  "instructions": [
+   "Suba na esteira, escolha o modo manual ou um programa e comece andando.",
+   "Aumente a velocidade até um trote em que ainda seja possível conversar.",
+   "Corra no meio da lona, com tronco ereto e olhar à frente.",
+   "Ajuste a inclinação se quiser mais intensidade e desacelere antes de descer."
+  ],
+  "mistakes": [
+   "Correr segurando nos apoios.",
+   "Dar passadas longas batendo o calcanhar à frente do corpo."
+  ]
+ },
+ "Recumbent_Bike": {
+  "name_pt": "Bicicleta ergométrica horizontal",
+  "aliases": "bike reclinada com encosto aerobico",
+  "instructions": [
+   "Sente, ajuste a distância do banco para o joelho não estender por completo e apoie as costas no encosto.",
+   "Comece a pedalar para ligar o painel e escolha o modo manual ou um programa.",
+   "Mude o nível de carga ao longo do treino conforme o esforço desejado.",
+   "Mantenha o ritmo constante e reduza aos poucos no fim."
+  ],
+  "mistakes": [
+   "Deixar o banco longe e esticar o quadril para alcançar o pedal.",
+   "Afastar as costas do encosto e curvar o tronco."
+  ]
+ },
+ "Stairmaster": {
+  "name_pt": "Simulador de escada com pedais",
+  "aliases": "stairmaster stepper degraus aerobico gluteo",
+  "instructions": [
+   "Suba nos pedais segurando os apoios e escolha o modo manual ou um programa.",
+   "Alterne as pernas em ritmo constante, empurrando cada pedal para baixo sem deixá-lo bater no fim.",
+   "Mantenha o tronco ereto e as mãos apenas para equilíbrio.",
+   "Reduza a velocidade antes de parar."
+  ],
+  "mistakes": [
+   "Pendurar o peso nos braços para aliviar as pernas.",
+   "Dar passos curtinhos e rápidos na ponta dos pés."
+  ]
+ },
+ "Step_Mill": {
+  "name_pt": "Escada rolante de treino",
+  "aliases": "step mill simulador de degraus aerobico subir escada",
+  "instructions": [
+   "Suba no aparelho segurando no corrimão e escolha o modo manual ou um programa.",
+   "Suba os degraus em ritmo constante, apoiando o pé inteiro em cada um.",
+   "Mantenha o tronco ereto, usando o corrimão só para se equilibrar.",
+   "Desacelere até parar antes de descer."
+  ],
+  "mistakes": [
+   "Pisar na borda do degrau e correr o risco de tropeçar.",
+   "Debruçar no painel quando cansar."
+  ]
+ },
+ "Walking_Treadmill": {
+  "name_pt": "Caminhada na esteira",
+  "aliases": "andar esteira aerobico leve inclinacao",
+  "instructions": [
+   "Suba na esteira e escolha o modo manual ou um programa.",
+   "Caminhe em ritmo moderado a rápido, com tronco ereto e braços soltos.",
+   "Aumente a inclinação para elevar o esforço.",
+   "Reduza a velocidade antes de descer."
+  ],
+  "mistakes": [
+   "Segurar no painel e inclinar o corpo para trás na subida.",
+   "Caminhar tão devagar que o esforço quase não aparece."
+  ]
+ },
+ "Aqua_Jogging": {
+  "name_pt": "Corrida na piscina funda",
+  "aliases": "aqua jogging deep running agua flutuador",
+  "instructions": [
+   "Vista o cinto flutuador se precisar e fique na vertical em água funda, sem tocar o fundo.",
+   "Eleve os joelhos e balance os braços como em uma corrida.",
+   "Mantenha o tronco ereto e uma cadência constante, usando a resistência da água.",
+   "Respire de forma contínua durante todo o tempo."
+  ],
+  "mistakes": [
+   "Inclinar o corpo e acabar nadando.",
+   "Mover só as pernas e deixar os braços parados."
+  ]
+ },
+ "Bicycling": {
+  "name_pt": "Ciclismo ao ar livre",
+  "aliases": "bicicleta pedalar rua estrada mtb",
+  "instructions": [
+   "Ajuste a altura do banco para o joelho ficar levemente dobrado no ponto mais baixo do pedal.",
+   "Use capacete e confira freios e pneus antes de sair.",
+   "Pedale em cadência constante, trocando de marcha conforme o terreno.",
+   "Mantenha os cotovelos soltos e o olhar à frente."
+  ],
+  "mistakes": [
+   "Usar o banco baixo demais e sobrecarregar os joelhos.",
+   "Pedalar sempre em marcha pesada com cadência muito lenta."
+  ]
+ },
+ "Kickboard_Swimming": {
+  "name_pt": "Pernada com prancha na piscina",
+  "aliases": "kickboard natacao pernas",
+  "instructions": [
+   "Segure a prancha à frente com as duas mãos e os braços estendidos, de bruços na água.",
+   "Deixe o corpo alinhado na horizontal.",
+   "Bata as pernas a partir do quadril, quase estendidas e com os tornozelos soltos.",
+   "Mantenha o rosto na água e erga a cabeça só para respirar."
+  ],
+  "mistakes": [
+   "Dobrar muito os joelhos e pedalar na água.",
+   "Manter a cabeça alta o tempo todo e afundar o quadril."
+  ]
+ },
+ "Prowler_Sprint": {
+  "name_pt": "Corrida empurrando o trenó",
+  "aliases": "prowler sprint sled push tiro",
+  "instructions": [
+   "Coloque o trenó em piso adequado, com carga que exija esforço sem travar a corrida.",
+   "Segure as hastes altas ou baixas com os braços estendidos e incline o corpo à frente.",
+   "Empurre o chão com passos curtos e alternados, com as costas firmes.",
+   "Acelere o máximo por uma distância curta e descanse."
+  ],
+  "mistakes": [
+   "Carregar tanto que os passos viram arrasto lento.",
+   "Arredondar as costas e levantar o quadril acima dos ombros."
+  ]
+ },
+ "Rowing_On_Water": {
+  "name_pt": "Remo ou canoagem na água",
+  "aliases": "caiaque canoa barco remar aerobico",
+  "instructions": [
+   "Sente no barco, segure o remo com as duas mãos e use colete salva-vidas.",
+   "Alcance à frente com os braços estendidos e os joelhos dobrados.",
+   "Empurre com as pernas, incline um pouco para trás e puxe as mãos em direção ao corpo.",
+   "Faça o retorno em sequência suave e repita."
+  ],
+  "mistakes": [
+   "Puxar só com os braços sem usar pernas e tronco.",
+   "Encurvar as costas no alcance à frente."
+  ]
+ },
+ "Skating": {
+  "name_pt": "Patinação sobre rodas",
+  "aliases": "patins roller ar livre equilibrio",
+  "instructions": [
+   "Coloque capacete e proteções e aprenda antes a frear e virar.",
+   "Flexione os joelhos, incline um pouco o tronco e empurre com um pé para o lado e para trás.",
+   "Deslize sobre o outro pé e alterne as passadas em ritmo confortável.",
+   "Para intervalos, patine forte por 2 minutos e recupere por 3."
+  ],
+  "mistakes": [
+   "Ficar com as pernas retas e o peso nos calcanhares.",
+   "Sair sem equipamento de proteção."
+  ]
+ },
+ "Swimming_Backstroke": {
+  "name_pt": "Natação nado costas",
+  "aliases": "costas piscina crawl de costas",
+  "instructions": [
+   "Flutue de barriga para cima, com o corpo alinhado e as orelhas na água.",
+   "Alterne os braços em giro contínuo, um puxando dentro da água e o outro voltando por cima.",
+   "Bata as pernas a partir do quadril, quase estendidas.",
+   "Mantenha o quadril perto da superfície e a cabeça parada."
+  ],
+  "mistakes": [
+   "Sentar na água e deixar o quadril afundar.",
+   "Balançar a cabeça de um lado para o outro."
+  ]
+ },
+ "Swimming_Breaststroke": {
+  "name_pt": "Natação nado peito",
+  "aliases": "peito piscina bracada de sapo",
+  "instructions": [
+   "De bruços, estenda os braços à frente.",
+   "Afaste e puxe os braços em círculo enquanto recolhe as pernas, erguendo a cabeça para respirar.",
+   "Chute para fora e una as pernas enquanto os braços voltam à frente.",
+   "Deslize um instante antes do próximo ciclo."
+  ],
+  "mistakes": [
+   "Chutar junto com a puxada dos braços, sem coordenação.",
+   "Pular o deslize e gastar energia à toa."
+  ]
+ },
+ "Swimming_Butterfly": {
+  "name_pt": "Natação nado borboleta",
+  "aliases": "golfinho piscina butterfly",
+  "instructions": [
+   "De bruços, comece com os dois braços estendidos à frente.",
+   "Puxe os dois juntos para fora e para trás enquanto o quadril ondula.",
+   "Dê duas pernadas de golfinho a cada ciclo de braços, com as pernas unidas.",
+   "Eleve a cabeça para respirar quando os braços voltarem por cima da água."
+  ],
+  "mistakes": [
+   "Bater as pernas separadas e sem ondular o quadril.",
+   "Levantar demais o tronco para respirar."
+  ]
+ },
+ "Swimming_Freestyle": {
+  "name_pt": "Natação nado crawl",
+  "aliases": "livre freestyle piscina bracada",
+  "instructions": [
+   "Impulsione-se na borda e fique de bruços, com o corpo alongado na horizontal.",
+   "Estenda um braço à frente enquanto o outro puxa a água, girando o tronco a cada braçada.",
+   "Bata as pernas a partir do quadril, quase estendidas.",
+   "Vire a cabeça para o lado para respirar a cada duas ou três braçadas."
+  ],
+  "mistakes": [
+   "Levantar a cabeça para a frente ao respirar.",
+   "Cruzar o braço além da linha do meio na entrada na água."
+  ]
+ },
+ "Bench_Press_-_With_Bands": {
+  "name_pt": "Supino com elástico no banco reto",
+  "aliases": "supino faixa elastica peito",
+  "instructions": [
+   "Prenda o elástico sob o pé do banco do lado da cabeça, segure as alças e deite.",
+   "Estenda os braços na largura dos ombros, palmas voltadas para os pés.",
+   "Desça devagar até os cotovelos formarem 90°.",
+   "Solte o ar, empurre até estender os braços, aperte o peito um segundo e volte com calma."
+  ],
+  "mistakes": [
+   "Deixar o elástico puxar os braços para trás sem controle.",
+   "Desalinhar os punhos e dobrá-los para trás."
+  ]
+ },
+ "Cross_Over_-_With_Bands": {
+  "name_pt": "Crucifixo em pé com elástico",
+  "aliases": "crossover faixa elastica peito poste",
+  "instructions": [
+   "Prenda o elástico em um poste firme, fique de costas para ele e avance até haver tensão.",
+   "Abra os braços na altura dos ombros, palmas para a frente e cotovelos levemente dobrados.",
+   "Solte o ar e feche os braços em arco à frente do peito, apertando um segundo.",
+   "Inspire e volte devagar."
+  ],
+  "mistakes": [
+   "Dobrar os cotovelos e empurrar como em um supino.",
+   "Deixar os braços passarem muito atrás da linha do tronco."
+  ]
+ },
+ "Barbell_Guillotine_Bench_Press": {
+  "name_pt": "Supino guilhotina com barra",
+  "aliases": "guillotine press peito superior pescoco",
+  "instructions": [
+   "Deite no banco, segure a barra com pegada média e tenha alguém ao lado ou use travas de segurança.",
+   "Comece com os braços estendidos e a barra sobre a parte alta do peito, com carga leve.",
+   "Inspire e desça devagar, com os cotovelos abertos, até pouco acima das clavículas, sem encostar no pescoço.",
+   "Solte o ar e empurre até estender os braços."
+  ],
+  "mistakes": [
+   "Fazer sem ajuda nem travas de segurança.",
+   "Usar a mesma carga do supino reto e perder o controle perto do pescoço."
+  ]
+ },
+ "Bodyweight_Flyes": {
+  "name_pt": "Crucifixo no chão com barras que rolam",
+  "aliases": "crucifixo peso do corpo barra w rolando flexao aberta",
+  "tracking_mode": "bodyweight_reps",
+  "instructions": [
+   "Coloque duas barras W com anilhas iguais lado a lado no chão, livres para rolar.",
+   "Fique em posição de flexão segurando as barras, com o corpo reto.",
+   "Inspire e deixe as mãos se afastarem devagar, só até onde conseguir voltar.",
+   "Solte o ar e puxe as barras de volta para junto."
+  ],
+  "mistakes": [
+   "Abrir demais e não conseguir retornar.",
+   "Deixar o quadril cair durante a abertura."
+  ]
+ },
+ "Front_Raise_And_Pullover": {
+  "name_pt": "Elevação frontal com pullover deitado",
+  "aliases": "barra arco 180 graus peito ombro serratil",
+  "instructions": [
+   "Deite no banco, segure a barra com as palmas para baixo, mãos a cerca de 40 cm, apoiada nas coxas.",
+   "Com os braços quase estendidos, inspire e leve a barra em semicírculo até atrás da cabeça.",
+   "Pare quando os braços ficarem na linha do tronco, palmas voltadas para o teto.",
+   "Solte o ar e volte pelo mesmo arco."
+  ],
+  "mistakes": [
+   "Usar carga que obriga a dobrar os cotovelos.",
+   "Arquear a lombar quando a barra passa atrás da cabeça."
+  ]
+ },
+ "Neck_Press": {
+  "name_pt": "Supino com barra na linha do pescoço",
+  "aliases": "neck press peito superior cotovelos abertos",
+  "instructions": [
+   "Deite no banco, segure a barra com pegada média e use travas de segurança ou um ajudante.",
+   "Posicione a barra com os braços estendidos acima da base do pescoço, com carga leve.",
+   "Inspire e desça devagar até pouco antes do pescoço, sem tocá-lo nem forçar o ombro.",
+   "Solte o ar e empurre até estender os braços."
+  ],
+  "mistakes": [
+   "Encostar ou apoiar a barra no pescoço.",
+   "Descer rápido com os cotovelos abertos e sentir o ombro fisgar."
+  ]
+ },
+ "Wide-Grip_Barbell_Bench_Press": {
+  "name_pt": "Supino reto aberto com barra",
+  "aliases": "supino pegada larga peito",
+  "instructions": [
+   "Deite no banco com os pés firmes e segure a barra bem além da largura dos ombros, cerca de 8 cm a mais de cada lado.",
+   "Retire do suporte e segure com os braços estendidos sobre o peito.",
+   "Inspire e desça devagar até a barra tocar o meio do peito.",
+   "Solte o ar e empurre até estender os braços."
+  ],
+  "mistakes": [
+   "Abrir tanto as mãos que os punhos e ombros doem.",
+   "Quicar a barra no peito para subir."
+  ]
+ }
+}
