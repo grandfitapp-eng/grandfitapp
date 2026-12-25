@@ -1,5 +1,5 @@
 import AxeBuilder from '@axe-core/playwright';
-import { expect, test } from './test';
+import { expect, settled, test } from './test';
 
 const SHOT_DIR = process.env.E2E_SHOT_DIR || '';
 
@@ -110,6 +110,7 @@ test.describe('GrandFit PWA — Mobile E2E, Locked Flows, Offline Sync & WCAG 2.
     await expect(page.locator('#hero-micro-details')).toHaveAttribute('aria-hidden', 'false');
 
     // 2. WCAG 2.2 AA audit on Light Mode Diary (with SplitAccordion expanded)
+    await settled(page);
     const axeLight = await new AxeBuilder({ page })
       .withTags(['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa'])
       .analyze();
@@ -270,6 +271,7 @@ test.describe('GrandFit PWA — Mobile E2E, Locked Flows, Offline Sync & WCAG 2.
     await expect(summaryDialog).toBeHidden();
 
     // WCAG 2.2 AA audit on Light Mode Workout Hub
+    await settled(page);
     const axeLightWorkout = await new AxeBuilder({ page })
       .withTags(['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa'])
       .analyze();
@@ -326,6 +328,7 @@ test.describe('GrandFit PWA — Mobile E2E, Locked Flows, Offline Sync & WCAG 2.
     await capture('09-comunidade-jornal');
     await page.getByRole('radio', { name: 'Álbum' }).click();
     await expect(page.getByText('Álbum de refeições')).toBeVisible();
+    await settled(page);
     const axeCommunity = await new AxeBuilder({ page })
       .withTags(['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa'])
       .analyze();
@@ -339,6 +342,7 @@ test.describe('GrandFit PWA — Mobile E2E, Locked Flows, Offline Sync & WCAG 2.
     await expect(secDialog.getByText('Verificado', { exact: true })).toBeVisible();
     await secDialog.getByRole('radio', { name: 'Sessões' }).click();
     await expect(secDialog.getByText('Este aparelho', { exact: true })).toBeVisible({ timeout: 10_000 });
+    await settled(page);
     const axeSecurity = await new AxeBuilder({ page })
       .withTags(['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa'])
       .analyze();
@@ -353,6 +357,8 @@ test.describe('GrandFit PWA — Mobile E2E, Locked Flows, Offline Sync & WCAG 2.
     await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
     await capture('06-perfil-dark');
 
+    await settled(page);
+
     const axeDarkProfile = await new AxeBuilder({ page })
       .withTags(['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa'])
       .analyze();
@@ -365,6 +371,7 @@ test.describe('GrandFit PWA — Mobile E2E, Locked Flows, Offline Sync & WCAG 2.
     await page.getByRole('navigation', { name: 'Navegação principal' }).getByRole('button', { name: 'Treino' }).click();
     await expect(page.getByRole('heading', { name: 'Treino', exact: true })).toBeVisible();
     await capture('10-treino-hub-dark');
+    await settled(page);
     const axeDarkWorkout = await new AxeBuilder({ page })
       .withTags(['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa'])
       .analyze();
@@ -376,6 +383,8 @@ test.describe('GrandFit PWA — Mobile E2E, Locked Flows, Offline Sync & WCAG 2.
     // Offline -> add water -> Online -> syncs cleanly to "Em dia" without duplicates!
     await page.getByRole('navigation', { name: 'Navegação principal' }).getByRole('button', { name: 'Diário' }).click();
     await capture('01-diario-dark');
+
+    await settled(page);
 
     const axeDarkDiary = await new AxeBuilder({ page })
       .withTags(['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa'])

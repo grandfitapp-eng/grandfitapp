@@ -34,3 +34,12 @@ export async function createAccount(page: Page, displayName: string, configured 
   }
   return { email, headers };
 }
+
+/** Espera as animações de entrada: no meio delas o texto está meio transparente e o contraste medido não é o real. */
+export async function settled(page: Page): Promise<void> {
+  await page.waitForFunction(() =>
+    document
+      .getAnimations()
+      .every((a) => a.playState !== 'running' || a.effect?.getComputedTiming().iterations === Infinity)
+  );
+}
