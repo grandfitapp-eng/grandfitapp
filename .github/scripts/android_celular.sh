@@ -19,10 +19,13 @@ curl -sf http://127.0.0.1:8081/health/ready > /dev/null
 
 rodar() { # classe [prefixo das fotos]
   echo "::group::$1 ${2:-}"
-  adb shell am instrument -w -r -e class "app.grandfit.$1" ${2:+-e prefixo "$2"} "$app.test/androidx.test.runner.AndroidJUnitRunner" | tee -a "capturas/$parte.txt" | grep -vE '^INSTRUMENTATION_STATUS: (class|current|id|numtests|stream)=|^$' || true
+  timeout 900 adb shell am instrument -w -r -e class "app.grandfit.$1" ${2:+-e prefixo "$2"} "$app.test/androidx.test.runner.AndroidJUnitRunner" | tee -a "capturas/$parte.txt" | grep -vE '^INSTRUMENTATION_STATUS: (class|current|id|numtests|stream)=|^$' || true
   echo "::endgroup::"
   if ! tail -n 40 "capturas/$parte.txt" | grep -q '^OK ('; then falhou=1; fi
 }
+
+# Se o celular virtual cair no meio, a rodada termina na hora em vez de ficar esperando por ele.
+vivo() { [ "$(timeout 20 adb get-state 2>/dev/null)" = device ]; }
 
 falhou=0
 adb logcat -c || true
@@ -41,6 +44,7 @@ case $parte in
     rodar NomesTest letra-grande-
     ;;
 esac
+if ! vivo; then echo "O celular virtual caiu."; exit 1; fi
 adb pull "/sdcard/Android/media/$app/capturas" capturas/ > /dev/null 2>&1 || true
 adb logcat -d -v brief '*:E' | grep -E "AndroidRuntime|TestRunner|$app" | tail -n 80 > capturas/erros.txt || true
 if [ "$falhou" = 1 ]; then grep -E "AndroidRuntime" capturas/erros.txt | head -n 30 || true; fi

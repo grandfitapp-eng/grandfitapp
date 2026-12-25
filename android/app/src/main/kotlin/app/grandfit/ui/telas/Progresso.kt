@@ -56,6 +56,7 @@ import app.grandfit.ui.Cores
 import app.grandfit.ui.Divisa
 import app.grandfit.ui.Entrando
 import app.grandfit.ui.Icones
+import app.grandfit.ui.LadoALado
 import app.grandfit.ui.LinhaDoTempo
 import app.grandfit.ui.LocalLoja
 import app.grandfit.ui.MEDIA
@@ -193,8 +194,10 @@ private fun Calorias(r: Resumo, periodo: String) {
                 for (par in r.mealBreakdown.chunked(2)) Row(horizontalArrangement = Arrangement.spacedBy(16.dp)) {
                     for (m in par) Row(Modifier.weight(1f), Arrangement.spacedBy(8.dp), Alignment.CenterVertically) {
                         Bolinha(corDaRefeicao(m.slug, c))
-                        Texto(m.name, 13f, Modifier.weight(1f), cor = c.inkSecondary)
-                        Texto("${arredondar(m.pct)}%", 13f, peso = 600)
+                        LadoALado(Modifier.weight(1f), 8.dp, 0.dp) {
+                            Texto(m.name, 13f, cor = c.inkSecondary)
+                            Texto("${arredondar(m.pct)}%", 13f, peso = 600)
+                        }
                     }
                     if (par.size == 1) Spacer(Modifier.weight(1f))
                 }

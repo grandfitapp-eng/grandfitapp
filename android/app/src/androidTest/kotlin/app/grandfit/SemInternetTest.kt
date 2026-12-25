@@ -1,5 +1,6 @@
 package app.grandfit
 
+import android.os.SystemClock
 import app.grandfit.dados.Alteracao
 import app.grandfit.dados.Diario
 import app.grandfit.dados.Treino
@@ -71,6 +72,11 @@ class SemInternetTest : NaTela() {
         val como = if (ligar) "enable" else "disable"
         comando("svc wifi $como")
         comando("svc data $como")
-        esperar(if (ligar) "voltar a internet" else "ficar sem internet", 90_000) { loja.internet.ligada == ligar }
+        // A troca de Wi-Fi para dados liga e desliga em seguida: só vale depois de firmar.
+        var desde = SystemClock.uptimeMillis()
+        esperar(if (ligar) "voltar a internet" else "ficar sem internet", 90_000) {
+            if (loja.internet.ligada != ligar) desde = SystemClock.uptimeMillis()
+            SystemClock.uptimeMillis() - desde > 3_000
+        }
     }
 }

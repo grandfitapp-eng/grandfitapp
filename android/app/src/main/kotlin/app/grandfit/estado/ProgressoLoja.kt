@@ -67,8 +67,8 @@ class ProgressoLoja(private val loja: Loja) {
     suspend fun receber(novo: Resumo) {
         resumo = novo
         pesagens = novo.weightSeries
-        loja.arquivos.guardar(RESUMO, novo)
-        loja.arquivos.guardar(PESOS, pesagens)
+        loja.arquivos.guardarLogo(RESUMO, novo)
+        loja.arquivos.guardarLogo(PESOS, pesagens)
     }
 
     suspend fun escolherPeriodo(novo: String) {
@@ -84,8 +84,13 @@ class ProgressoLoja(private val loja: Loja) {
         try {
             loja.enviar()
             val pedido = periodo
+            val marca = loja.fila.marca
             val novo = loja.api.ler<Resumo>("/analytics/summary?range=$pedido")
-            if (periodo == pedido) receber(novo)
+            when {
+                periodo != pedido -> Unit
+                loja.mudouDesde(marca) -> resumo = calcular()
+                else -> receber(novo)
+            }
             conquistas = loja.api.ler("/milestones")
         } catch (_: SemConexao) {
             resumo = calcular()
@@ -99,7 +104,7 @@ class ProgressoLoja(private val loja: Loja) {
         pesagens = (pesagens.filterNot { it.logDate == p.logDate } + nova).sortedBy { it.logDate }
         if (pesagens.last() === nova) loja.trocarPerfil(loja.perfil.copy(currentWeightKg = p.weightKg))
         refazer()
-        loja.arquivos.guardar(PESOS, pesagens)
+        loja.arquivos.guardarLogo(PESOS, pesagens)
         loja.avisar("Peso ${decimal(p.weightKg)} kg salvo")
         loja.registrar(
             "weight.upsert",

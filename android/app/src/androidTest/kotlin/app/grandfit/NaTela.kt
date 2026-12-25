@@ -10,6 +10,7 @@ import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.test.SemanticsMatcher
 import androidx.compose.ui.test.hasClickAction
 import androidx.compose.ui.test.hasContentDescription
+import androidx.compose.ui.test.hasScrollToNodeAction
 import androidx.compose.ui.test.hasSetTextAction
 import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.isEnabled
@@ -18,6 +19,7 @@ import androidx.compose.ui.test.junit4.createAndroidComposeRule
 import androidx.compose.ui.test.onFirst
 import androidx.compose.ui.test.onLast
 import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.performScrollToNode
 import androidx.compose.ui.test.performSemanticsAction
 import androidx.compose.ui.test.performTextReplacement
 import androidx.compose.ui.text.TextLayoutResult
@@ -82,9 +84,17 @@ abstract class NaTela {
         }
     }
 
+    /** Numa lista comprida, o que está longe só existe depois de rolar. */
+    private fun rolarAte(m: SemanticsMatcher): Boolean {
+        val listas = tela.onAllNodes(hasScrollToNodeAction())
+        return (0 until listas.fetchSemanticsNodes(false).size).any { i -> runCatching { listas[i].performScrollToNode(m) }.isSuccess }
+    }
+
     /** Aciona o botão com este nome, mesmo que a tela precise rolar até ele. */
     fun tocar(texto: String, parte: Boolean = false) {
         val m = com(texto, parte) and hasClickAction() and isEnabled()
+        val fim = SystemClock.uptimeMillis() + 5_000
+        while (!existe(m) && !rolarAte(m) && SystemClock.uptimeMillis() < fim) SystemClock.sleep(100)
         esperarNo("botão \"$texto\"", m)
         tela.onAllNodes(m).onLast().performSemanticsAction(SemanticsActions.OnClick)
         tela.waitForIdle()
@@ -148,7 +158,8 @@ abstract class NaTela {
             buildList {
                 // A medida pode ser mais larga que o texto: o que vale é cada linha caber no espaço que ele ganhou.
                 val linhas = (0 until r.lineCount).maxOfOrNull { r.multiParagraph.getLineWidth(it) } ?: 0f
-                val folga = if (r.lineCount == 1) 1 else 12 // espaço no fim da linha quebrada
+                // Uma linha quebrada conta também o espaço que ficou no fim dela.
+                val folga = if (r.lineCount == 1) 1f else r.multiParagraph.getLineHeight(0) * 0.3f
                 if (r.multiParagraph.didExceedMaxLines || r.multiParagraph.height > no.size.height + 1 || linhas > no.size.width + folga) add("cortado: \"$texto\"")
                 if ('@' !in texto) for (linha in 0 until r.lineCount - 1) {
                     val fim = r.getLineEnd(linha)

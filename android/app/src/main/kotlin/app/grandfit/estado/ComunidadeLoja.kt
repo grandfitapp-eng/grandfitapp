@@ -79,8 +79,8 @@ class ComunidadeLoja(private val loja: Loja) {
                 album = a.await()
                 pessoas = p.await()
             }
-            loja.arquivos.guardar(FEED, feed)
-            loja.arquivos.guardar(JORNAL, jornal)
+            loja.arquivos.guardarLogo(FEED, feed)
+            loja.arquivos.guardarLogo(JORNAL, jornal)
         } catch (_: SemConexao) {
         } catch (_: RecusaApi) {
         } finally {

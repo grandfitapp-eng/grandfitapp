@@ -2,8 +2,11 @@ package app.grandfit.dados
 
 import android.content.Context
 import android.util.AtomicFile
+import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.NonCancellable
+import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import kotlinx.serialization.serializer
 import java.io.File
@@ -17,6 +20,7 @@ class Arquivos(context: Context) {
     val pasta = File(context.filesDir, "conta")
     val disco = Dispatchers.IO.limitedParallelism(1)
     private val leitura = Dispatchers.IO.limitedParallelism(4)
+    private val escopo = CoroutineScope(SupervisorJob() + Dispatchers.Main.immediate)
 
     suspend inline fun <reified T> ler(nome: String): T? = withContext(Dispatchers.Default) {
         lerTexto(nome)?.let { abrir<T>(it) }
@@ -28,10 +32,20 @@ class Arquivos(context: Context) {
     suspend inline fun <reified T> guardar(nome: String, valor: T) =
         guardarTexto(nome) { json.encodeToString(serializer<T>(), valor) }
 
+    /**
+     * Grava sem esperar, na ordem dos pedidos. Quem muda algo na tela registra a mudança na fila no
+     * mesmo instante: uma resposta do servidor não cai no meio e esconde o que a pessoa acabou de fazer.
+     */
+    inline fun <reified T> guardarLogo(nome: String, valor: T) = logo { guardar(nome, valor) }
+
+    fun apagarLogo(nome: String) = logo { apagar(nome) }
+
     /** A pasta passa a ter só estes arquivos. */
-    suspend inline fun <reified T> trocarTodos(nome: String, novos: Map<String, T>) {
-        for (sobra in nomes(nome) - novos.keys) apagar("$nome/$sobra")
-        for ((arquivo, valor) in novos) guardar("$nome/$arquivo", valor)
+    inline fun <reified T> trocarTodosLogo(nome: String, novos: Map<String, T>) =
+        logo { trocarTextos(nome, novos.mapValues { (_, valor) -> { json.encodeToString(serializer<T>(), valor) } }) }
+
+    fun logo(acao: suspend () -> Unit) {
+        escopo.launch { acao() }
     }
 
     /** Um arquivo de outra versão do app não impede a abertura: os dados voltam do servidor. */
@@ -50,7 +64,14 @@ class Arquivos(context: Context) {
         }
     }
 
-    suspend fun guardarTexto(nome: String, texto: () -> String) = withContext(disco + NonCancellable) {
+    suspend fun trocarTextos(nome: String, novos: Map<String, () -> String>) = withContext(disco + NonCancellable) {
+        File(pasta, nome).list()?.filter { it !in novos }?.forEach { AtomicFile(File(pasta, "$nome/$it")).delete() }
+        for ((arquivo, texto) in novos) escrever("$nome/$arquivo", texto)
+    }
+
+    suspend fun guardarTexto(nome: String, texto: () -> String) = withContext(disco + NonCancellable) { escrever(nome, texto) }
+
+    private fun escrever(nome: String, texto: () -> String) {
         val destino = File(pasta, nome)
         destino.parentFile?.mkdirs()
         val arquivo = AtomicFile(destino)

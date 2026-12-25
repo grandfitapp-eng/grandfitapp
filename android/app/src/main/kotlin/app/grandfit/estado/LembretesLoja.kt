@@ -33,7 +33,7 @@ class LembretesLoja(private val loja: Loja, private val app: Application) {
 
     private suspend fun guardar(nova: List<Lembrete>) {
         lista = nova.sortedBy { it.timeHhmm }
-        loja.arquivos.guardar(LEMBRETES, lista)
+        loja.arquivos.guardarLogo(LEMBRETES, lista)
         if (ligados) Avisos.marcarLembretes(app, lista)
     }
 

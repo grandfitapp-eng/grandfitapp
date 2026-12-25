@@ -164,13 +164,19 @@ class TreinoLoja(private val loja: Loja, private val app: Application) {
     }
 
     suspend fun buscar() {
-        fichas = loja.api.ler("/workouts/routines")
-        loja.arquivos.trocarTodos(FICHAS, fichas.associateBy { "${it.id}.json" })
+        val marca = loja.fila.marca
+        val fichasDaConta = loja.api.ler<List<Ficha>>("/workouts/routines")
+        if (loja.mudouDesde(marca)) return
+        fichas = fichasDaConta
+        loja.arquivos.trocarTodosLogo(FICHAS, fichas.associateBy { "${it.id}.json" })
         val recentes = loja.api.ler<List<Treino>>("/workouts/sessions?limit=25")
+        if (loja.mudouDesde(marca)) return
         treinos = recentes
-        loja.arquivos.trocarTodos(TREINOS, treinos.associateBy { "${it.id}.json" })
-        preferencias = loja.api.ler("/workouts/prefs")
-        loja.arquivos.guardar(PREFERENCIAS, preferencias)
+        loja.arquivos.trocarTodosLogo(TREINOS, treinos.associateBy { "${it.id}.json" })
+        val escolhas = loja.api.ler<PreferenciasTreino>("/workouts/prefs")
+        if (loja.mudouDesde(marca)) return
+        preferencias = escolhas
+        loja.arquivos.guardarLogo(PREFERENCIAS, preferencias)
         baixarCatalogo()
         baixarExercicios()
     }
@@ -180,7 +186,7 @@ class TreinoLoja(private val loja: Loja, private val app: Application) {
         if (loja.conta != null && loja.internet.ligada) {
             try {
                 val novo = loja.api.ler<Catalogo>("/workouts/generator/catalog")
-                if (novo.version != catalogo?.version) loja.arquivos.guardar(CATALOGO, novo)
+                if (novo.version != catalogo?.version) loja.arquivos.guardarLogo(CATALOGO, novo)
                 catalogo = novo
             } catch (_: SemConexao) {
             } catch (_: RecusaApi) {
@@ -191,6 +197,7 @@ class TreinoLoja(private val loja: Loja, private val app: Application) {
 
     /** A biblioteca inteira, com favoritos, notas e últimas cargas da pessoa. */
     private suspend fun baixarExercicios() {
+        val marca = loja.fila.marca
         val todos = LinkedHashMap<String, Exercicio>()
         var pagina = 1
         do {
@@ -198,10 +205,10 @@ class TreinoLoja(private val loja: Loja, private val app: Application) {
             r.items.associateByTo(todos) { it.id }
             pagina += 1
         } while (r.items.size == POR_PAGINA && todos.size < r.total)
-        if (loja.fila.pendentes > 0) return // a pessoa favoritou ou anotou algo durante a busca
+        if (loja.mudouDesde(marca)) return // a pessoa favoritou ou anotou algo durante a busca
         exercicios = todos
         if (filtro.texto.isBlank()) filtrarAqui()
-        loja.arquivos.guardar(EXERCICIOS, todos.values.toList())
+        loja.arquivos.guardarLogo(EXERCICIOS, todos.values.toList())
     }
 
     fun exercicio(id: String): Exercicio? = exercicios[id]
@@ -277,7 +284,7 @@ class TreinoLoja(private val loja: Loja, private val app: Application) {
         val porId = novos.associateBy { it.id }
         achados = achados.map { porId[it.id] ?: it }
         detalhe = detalhe?.let { d -> d.copy(exercise = porId[d.exercise.id] ?: d.exercise) }
-        loja.arquivos.guardar(EXERCICIOS, exercicios.values.toList())
+        loja.arquivos.guardarLogo(EXERCICIOS, exercicios.values.toList())
     }
 
     fun abrirDetalhe(ex: Exercicio, rotulo: String? = null, aoEscolher: ((Exercicio) -> Unit)? = null) {
@@ -336,7 +343,7 @@ class TreinoLoja(private val loja: Loja, private val app: Application) {
                 "trackingMode" to registro, "instructionsPt" to novo.instructionsPt,
             ),
         )
-        loja.arquivos.guardar(EXERCICIOS, exercicios.values.toList())
+        loja.arquivos.guardarLogo(EXERCICIOS, exercicios.values.toList())
         loja.avisar("Exercício \"${novo.namePt}\" criado")
         return novo
     }
@@ -344,7 +351,7 @@ class TreinoLoja(private val loja: Loja, private val app: Application) {
     /** [mudancas] leva só o que mudou. */
     suspend fun mudarPreferencias(novas: PreferenciasTreino, mudancas: JsonObject) {
         preferencias = novas
-        loja.arquivos.guardar(PREFERENCIAS, novas)
+        loja.arquivos.guardarLogo(PREFERENCIAS, novas)
         loja.registrar("workout_prefs.update", mudancas)
     }
 
@@ -363,7 +370,7 @@ class TreinoLoja(private val loja: Loja, private val app: Application) {
 
     private suspend fun guardarFicha(f: Ficha) {
         fichas = if (fichas.any { it.id == f.id }) fichas.map { if (it.id == f.id) f else it } else fichas + f
-        loja.arquivos.guardar("$FICHAS/${f.id}.json", f)
+        loja.arquivos.guardarLogo("$FICHAS/${f.id}.json", f)
         loja.registrar("workout_routine.upsert", corpoDaFicha(f))
     }
 
@@ -406,7 +413,7 @@ class TreinoLoja(private val loja: Loja, private val app: Application) {
 
     suspend fun apagarFicha(f: Ficha) {
         fichas = fichas.filterNot { it.id == f.id }
-        loja.arquivos.apagar("$FICHAS/${f.id}.json")
+        loja.arquivos.apagarLogo("$FICHAS/${f.id}.json")
         loja.registrar("workout_routine.delete", corpo("id" to f.id))
         loja.avisar("Ficha \"${f.name}\" excluída", 2400)
     }
@@ -473,7 +480,7 @@ class TreinoLoja(private val loja: Loja, private val app: Application) {
 
     private suspend fun mudarTreino(novo: TreinoAoVivo?) {
         aoVivo = novo
-        if (novo == null) loja.arquivos.apagar(AO_VIVO) else loja.arquivos.guardar(AO_VIVO, novo)
+        if (novo == null) loja.arquivos.apagarLogo(AO_VIVO) else loja.arquivos.guardarLogo(AO_VIVO, novo)
     }
 
     private suspend fun mudarExercicio(posicao: Int, como: (ExercicioAoVivo) -> ExercicioAoVivo) {
@@ -642,7 +649,7 @@ class TreinoLoja(private val loja: Loja, private val app: Application) {
                 local
             }
             treinos = listOf(resultado.session) + treinos.filterNot { it.id == resultado.session.id }
-            loja.arquivos.guardar("$TREINOS/${resultado.session.id}.json", resultado.session)
+            loja.arquivos.guardarLogo("$TREINOS/${resultado.session.id}.json", resultado.session)
             if (preferencias.syncToDiary && resultado.kcalBurned > 0) {
                 loja.diario.receberTreino(
                     ExercicioFeito(

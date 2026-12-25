@@ -129,6 +129,8 @@ jobs:
         include:
           - { android: 12, parte: primeiro-uso }
           - { android: 12, parte: sem-internet }
+          # A câmera de mentira derruba o celular virtual do Android 16: lá o leitor roda sem câmera.
+          - { android: 12, parte: leitor }
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
@@ -173,7 +175,7 @@ jobs:
           profile: pixel_6
           ram-size: 3072M
           disable-animations: false
-          emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim -camera-back emulated -timezone America/Sao_Paulo
+          emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim -camera-back ${{ matrix.android == 12 && 'emulated' || 'none' }} -timezone America/Sao_Paulo
           script: ./.github/scripts/android_celular.sh ${{ matrix.parte }}
       - name: Erros do servidor
         if: always()

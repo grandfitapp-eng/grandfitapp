@@ -22,6 +22,7 @@ fun MacrobenchmarkScope.prepararConta() {
     achar(By.desc("E-mail")).text = "medida-${System.nanoTime()}@exemplo.com"
     achar(By.desc("Senha (mínimo 8 caracteres)")).text = "senha-de-teste-123"
     achar(By.text("Criar conta e continuar")).click()
+    achar(By.text("Confirmar depois")).click()
     achar(By.text("Continuar depois")).click()
     achar(By.text("Refeições"))
 }

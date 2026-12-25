@@ -115,8 +115,8 @@ class DiarioLoja(private val loja: Loja) {
     suspend fun receber(novo: Diario) {
         dias[novo.date] = novo
         if (novo.date == dia.toString()) mostrar(novo)
-        loja.arquivos.guardar(arquivo(novo.date), novo)
-        loja.arquivos.guardar(ORDEM, ordem)
+        loja.arquivos.guardarLogo(arquivo(novo.date), novo)
+        loja.arquivos.guardarLogo(ORDEM, ordem)
     }
 
     /** Soma de novo com o perfil atual. */
@@ -129,8 +129,8 @@ class DiarioLoja(private val loja: Loja) {
         dias[feito.date] = hoje
         ordem = hoje.meals.semAlimentos()
         loja.progresso.refazer()
-        loja.arquivos.guardar(arquivo(feito.date), hoje)
-        loja.arquivos.guardar(ORDEM, ordem)
+        loja.arquivos.guardarLogo(arquivo(feito.date), hoje)
+        loja.arquivos.guardarLogo(ORDEM, ordem)
     }
 
     private suspend fun mudarItens(refeicaoId: String, como: (List<ItemRefeicao>) -> List<ItemRefeicao>) = mudar { d ->
@@ -390,7 +390,7 @@ class DiarioLoja(private val loja: Loja) {
         if (outro.exercises.any { it.id == feito.id }) return
         val novo = outro.copy(exercises = outro.exercises + feito).somado(loja.perfil)
         dias[data] = novo
-        loja.arquivos.guardar(arquivo(data), novo)
+        loja.arquivos.guardarLogo(arquivo(data), novo)
     }
 
     private companion object {

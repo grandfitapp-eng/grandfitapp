@@ -190,7 +190,7 @@ class Loja(app: Application, val api: Api, val arquivos: Arquivos, private val s
 
     suspend fun trocarPerfil(novo: Perfil) {
         perfil = novo
-        arquivos.guardar(PERFIL, novo)
+        arquivos.guardarLogo(PERFIL, novo)
     }
 
     /**
@@ -239,6 +239,9 @@ class Loja(app: Application, val api: Api, val arquivos: Arquivos, private val s
         fila.enviar()
         if (buscarDepois && fila.pendentes == 0) sincronizar()
     }
+
+    /** O que o servidor respondeu a um pedido feito em [marca] já está velho? */
+    fun mudouDesde(marca: Long): Boolean = (fila.marca != marca || fila.pendentes > 0).also { if (it) buscarOutraVez() }
 
     /** Houve registro durante a busca: a resposta já está velha. Envia o novo e busca outra vez. */
     fun buscarOutraVez() {

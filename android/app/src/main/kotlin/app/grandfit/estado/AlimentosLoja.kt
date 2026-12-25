@@ -76,7 +76,7 @@ class AlimentosLoja(private val loja: Loja) {
 
     suspend fun receber(novas: List<Receita>, alimentos: List<Alimento>) {
         receitas = novas
-        loja.arquivos.guardar(RECEITAS, novas)
+        loja.arquivos.guardarLogo(RECEITAS, novas)
         juntar(alimentos)
         if (texto.isBlank()) resultados = locais()
     }
@@ -84,7 +84,10 @@ class AlimentosLoja(private val loja: Loja) {
     private suspend fun juntar(novos: List<Alimento>) {
         if (novos.isEmpty()) return
         for (a in novos) conhecidos[a.id] = a
-        loja.arquivos.guardar(GUARDADOS, conhecidos.values.toList().takeLast(LIMITE))
+        // O alimento da tabela, com o número do servidor, substitui o que veio dentro do app.
+        val daTabela = novos.mapTo(HashSet()) { semAcento(it.name) }
+        conhecidos.values.removeAll { it.id.startsWith("local-taco") && semAcento(it.name) in daTabela }
+        loja.arquivos.guardarLogo(GUARDADOS, conhecidos.values.toList().takeLast(LIMITE))
     }
 
     fun aoAbrirBusca() {
@@ -172,7 +175,7 @@ class AlimentosLoja(private val loja: Loja) {
 
     private suspend fun lembrar(termo: String) {
         recentes = (listOf(termo) + recentes.filterNot { it.equals(termo, ignoreCase = true) }).take(6)
-        loja.arquivos.guardar(TERMOS, recentes)
+        loja.arquivos.guardarLogo(TERMOS, recentes)
     }
 
     fun repetirBusca(termo: String) {
@@ -290,7 +293,7 @@ class AlimentosLoja(private val loja: Loja) {
             ),
         )
         receitas = listOf(salva) + receitas
-        loja.arquivos.guardar(RECEITAS, receitas)
+        loja.arquivos.guardarLogo(RECEITAS, receitas)
         if (refeicaoId != null) lancar(salva, refeicaoId)
         loja.nav.irPara(Aba.Diario)
     }
@@ -321,7 +324,7 @@ class AlimentosLoja(private val loja: Loja) {
 
     suspend fun apagarReceita(receita: Receita) {
         receitas = receitas - receita
-        loja.arquivos.guardar(RECEITAS, receitas)
+        loja.arquivos.guardarLogo(RECEITAS, receitas)
         loja.registrar("recipe.delete", corpo("id" to receita.id))
         loja.avisar("Receita removida", 2200)
     }
