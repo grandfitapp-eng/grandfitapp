@@ -21,15 +21,18 @@ private fun MacrobenchmarkScope.achar(s: BySelector, ms: Long = 30_000): UiObjec
         error("Não apareceu: $s")
     }
 
+/** O nome do campo chega como uma parte de dentro dele. */
+private fun MacrobenchmarkScope.campo(nome: String) = achar(By.clazz("android.widget.EditText").hasDescendant(By.desc(nome)))
+
 /** Cria uma conta pela tela, se ainda não houver, e deixa o Diário pronto. */
 fun MacrobenchmarkScope.prepararConta() {
     pressHome()
     startActivityAndWait()
     if (device.wait(Until.hasObject(By.text("Refeições")), 4_000)) return
     achar(By.text("Criar conta")).click()
-    achar(By.desc("Seu nome")).text = "Marina"
-    achar(By.desc("E-mail")).text = "medida-${System.nanoTime()}@exemplo.com"
-    achar(By.desc("Senha (mínimo 8 caracteres)")).text = "senha-de-teste-123"
+    campo("Seu nome").text = "Marina"
+    campo("E-mail").text = "medida-${System.nanoTime()}@exemplo.com"
+    campo("Senha (mínimo 8 caracteres)").text = "senha-de-teste-123"
     achar(By.text("Criar conta e continuar")).click()
     achar(By.text("Confirmar depois")).click()
     achar(By.text("Continuar depois")).click()
