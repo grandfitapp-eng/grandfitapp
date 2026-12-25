@@ -41,7 +41,7 @@ object Fotos {
                 d.setTargetSize((info.size.width * escala).roundToInt().coerceAtLeast(1), (info.size.height * escala).roundToInt().coerceAtLeast(1))
             }
             // O servidor aceita até 350 mil letras: a qualidade cai até caber.
-            intArrayOf(78, 60, 45, 30).firstNotNullOfOrNull { qualidade -> emTexto(foto, qualidade).takeIf { it.length <= LIMITE } }
+            listOf(78, 60, 45, 30).firstNotNullOfOrNull { qualidade -> emTexto(foto, qualidade).takeIf { it.length <= LIMITE } }
         } catch (_: IOException) {
             null
         } catch (_: SecurityException) {
