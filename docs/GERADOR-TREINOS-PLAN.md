@@ -569,7 +569,7 @@ O servidor entrega o catálogo, confere e guarda. Ele não gera.
 | `saveRoutine`, `buildInitialSets`, `precacheRoutineMedia` em `workoutState.svelte.ts` | Salvar, iniciar e baixar imagens |
 | Botões de filtro de `ExerciseLibraryScreen.svelte` | Mesmo visual e mesmo `aria-pressed` |
 
-Os ícones necessários já existem em `frontend/src/lib/icons/paths.ts`: `barbell-duotone`, `arrows-clockwise-duotone`, `arrows-left-right-duotone`, `timer-duotone`, `play-fill`, `arrow-left-bold`. Nenhum ícone, cor ou estilo novo.
+Os ícones necessários já existem em `frontend/src/lib/icons/paths.ts`: `barbell`, `arrows-clockwise`, `arrows-left-right`, `timer`, `play-fill`, `arrow-left-bold`. Nenhum ícone, cor ou estilo novo.
 
 ### 9.2 Criar
 

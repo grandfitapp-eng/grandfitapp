@@ -23,7 +23,7 @@ grand-fit/
 ├── AGENTS.md                   # Regras obrigatórias (Skills + Trava Design/Fluxo + Checklist)
 ├── CLAUDE.md                   # Ponteiro obrigatório para AGENTS.md
 ├── CHECKLIST.md                # Checklist mestre [x]/[ ] de tarefas e issues
-├── ICONS.md                    # Spec travada Phosphor Duotone & Fill
+├── ICONS.md                    # Spec travada da família ilustrada do GrandFit
 ├── compose.yaml                # Postgres 17 + Meilisearch v1.13 + API Rust
 ├── compose.override.yaml       # Override local de desenvolvimento
 ├── .env.example                # Variáveis de ambiente documentadas (sem segredos)
@@ -67,7 +67,7 @@ grand-fit/
         │   ├── db/             # IndexedDB local-first + sync_outbox + UUIDv7
         │   ├── state/          # Stores reativos Svelte 5 Runes (.svelte.ts)
         │   ├── scanner/        # Lazy dynamic import: BarcodeDetector + zxing-wasm Worker
-        │   ├── icons/          # SVGs inline Phosphor Duotone & Fill (ICONS.md)
+        │   ├── icons/          # SVGs inline da família ilustrada do GrandFit (ICONS.md)
         │   └── components/     # FloatingTabBar, GlassModalSheet, MealSummaryRow, SVG Charts...
         └── routes/             # Telas travadas: Diário, Buscar, Scanner, Progresso, Perfil, Cadastrar
 ```
@@ -91,8 +91,8 @@ grand-fit/
 - **Skills obrigatórias:** `rust-best-practices`, `rust-async-patterns`, `rust-testing`, `postgresql-table-design`, `api-and-interface-design`.
 - **Portão de saída:** `POST /api/v1/sync/batch` testado sob retries concorrentes com garantia de zero duplicatas (`409`/`422`/replay exato) e todos os testes do backend passando.
 
-### Fase 4 — Frontend PWA Shell, Tokens OKLCH, Phosphor Duotone & IndexedDB (`T-401`–`T-407`)
-- **Objetivo:** montar a base ultraleve em Svelte 5 + Tailwind v4 com visual **Verde Vivo & Limão · Apple Liquid Glass**, kit **Phosphor Duotone/Fill** inline, safe areas reais e armazenamento local-first no `IndexedDB`.
+### Fase 4 — Frontend PWA Shell, Tokens OKLCH, Ícones & IndexedDB (`T-401`–`T-407`)
+- **Objetivo:** montar a base ultraleve em Svelte 5 + Tailwind v4 com visual **Verde Vivo & Limão · Apple Liquid Glass**, kit de ícones inline da **família ilustrada do GrandFit**, safe areas reais e armazenamento local-first no `IndexedDB`.
 - **Skills obrigatórias:** `svelte5-best-practices`, `svelte-core-bestpractices`, `svelte-code-writer`, `tailwind-4-docs`, `tailwind-design-system`, `design-tokens`, `oklch-skill`, `safe-area-handling`, `pwa-development`, `apple-design`, `liquid-glass-design`, `emil-design-eng`, `animation-performance`.
 - **Portão de saída:** app shell carregando em `< 16 ms` do IndexedDB, alternância Claro/Escuro sem flash, Manifesto PWA instalável e bundle base bem abaixo do teto de `65 KB` gzip.
 
@@ -131,7 +131,7 @@ grand-fit/
 
 | Risco | Mitigação no Plano |
 | :--- | :--- |
-| **Bundle pesado no iOS/Android antigo** | Zero libs de gráfico (SVG puro), ícones Phosphor inline seletivos, `zxing-wasm` via `dynamic import()` em Web Worker apenas ao tocar em `Escanear`. |
+| **Bundle pesado no iOS/Android antigo** | Zero libs de gráfico (SVG puro), ícones próprios inline, `zxing-wasm` via `dynamic import()` em Web Worker apenas ao tocar em `Escanear`. |
 | **Fonte TACO/TBCA com dados inconsistentes (`ISS-002`)** | Script de normalização + validação estrita (`kcal <= 950/100g`, valores não-negativos) antes de gerar o seed SQL/JSON. |
 | **Duplicação de registros no 4G instável** | `Idempotency-Key` gerado uma vez no `IndexedDB` + `PRIMARY KEY (user_id, key)` atômico no PostgreSQL. |
 | **Queda ou lentidão do Open Food Facts** | Cache-aside no Postgres + `Semaphore(10)` + timeout 3s + fallback imediato para `07 · Cadastrar` com código preenchido. |

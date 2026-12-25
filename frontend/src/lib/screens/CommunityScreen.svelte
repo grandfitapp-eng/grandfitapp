@@ -214,7 +214,7 @@
         style:color="var(--ink-primary)"
         style:border-color="var(--line-hairline)"
       >
-        <Icon name="magnifying-glass-duotone" size={19} />
+        <Icon name="magnifying-glass" size={19} />
       </button>
       <button
         type="button"
@@ -224,7 +224,7 @@
         style:background="var(--accent-fill)"
         style:color="var(--on-accent)"
       >
-        <Icon name="camera-duotone" size={19} />
+        <Icon name="camera" size={19} mono />
       </button>
     </div>
   </header>
@@ -270,7 +270,7 @@
       style:background="var(--accent-soft)"
       style:color="var(--accent)"
     >
-      <Icon name="shield-check-duotone" size={17} />
+      <Icon name="shield-check" size={17} />
       <span>Seus registros são privados por padrão. Você escolhe o que publicar.</span>
     </div>
 
@@ -287,7 +287,7 @@
           style:background="var(--accent-fill)"
           style:color="var(--on-accent)"
         >
-          <Icon name="camera-duotone" size={16} />
+          <Icon name="camera" size={16} mono />
           <span>Publicar agora</span>
         </button>
       </div>
@@ -358,7 +358,7 @@
               >
                 {#key post.likedByMe}
                   <span class="save-pop inline-flex">
-                    <Icon name={post.likedByMe ? 'heart-fill' : 'heart-duotone'} size={18} />
+                    <Icon name={post.likedByMe ? 'heart-fill' : 'heart'} size={18} />
                   </span>
                 {/key}
                 <span>{post.likesCount}</span>
@@ -369,7 +369,7 @@
                 class="pressable inline-flex items-center gap-1.5 min-h-[36px] text-[13px] font-semibold"
                 style:color="var(--ink-secondary)"
               >
-                <Icon name="chat-circle-duotone" size={18} />
+                <Icon name="chat-circle" size={18} />
                 <span>{post.commentsCount}</span>
               </button>
             </div>
@@ -452,7 +452,7 @@
                   aria-label="Excluir publicação"
                   style:color="var(--ink-tertiary)"
                 >
-                  <Icon name="trash-duotone" size={16} />
+                  <Icon name="trash" size={16} />
                 </button>
               </div>
               <p class="text-[14.5px]">{post.caption}</p>
@@ -474,7 +474,7 @@
         class="pressable inline-flex items-center gap-1.5 text-[13.5px] font-semibold"
         style:color="var(--accent)"
       >
-        <Icon name="camera-duotone" size={16} />
+        <Icon name="camera" size={16} />
         <span>Adicionar foto</span>
       </button>
     </div>
@@ -496,7 +496,7 @@
           style:background="var(--accent-fill)"
           style:color="var(--on-accent)"
         >
-          <Icon name="camera-duotone" size={16} />
+          <Icon name="camera" size={16} mono />
           <span>Registrar primeira foto</span>
         </button>
       </div>
@@ -565,7 +565,7 @@
       style:color="var(--accent)"
       style:background="var(--accent-soft)"
     >
-      <Icon name="camera-duotone" size={19} />
+      <Icon name="camera" size={19} />
       <span>{compressingPhoto ? 'Otimizando foto...' : photoData ? 'Trocar foto' : 'Escolher ou tirar foto'}</span>
       <input type="file" accept="image/*" capture="environment" class="sr-only" onchange={handlePhotoSelected} />
     </label>

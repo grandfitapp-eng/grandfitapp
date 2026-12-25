@@ -64,7 +64,7 @@ fun Corpo() {
             Modifier.fillMaxWidth().toque { loja.nav.abrir(Janela.Conquistas) }.grupo().heightIn(min = 60.dp).padding(horizontal = 16.dp, vertical = 10.dp),
             Arrangement.spacedBy(12.dp), Alignment.CenterVertically,
         ) {
-            Quadro(Icones.trophyDuotone, c.signalFireSoft, c.signalFire, 32, 10, 17)
+            Quadro(Icones.trophy, c.signalFireSoft, c.signalFire, 32, 10, 17)
             Column(Modifier.weight(1f)) {
                 Texto("Marcos de consistência", 15f, peso = 500)
                 Texto("${p.conquistas.count { it.achieved }} de ${p.conquistas.size} conquistados", 12.5f, cor = c.inkSecondary)

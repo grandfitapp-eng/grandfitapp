@@ -216,7 +216,7 @@
       <article class="ios-group p-4 space-y-2.5">
         <div class="flex items-center gap-1.5">
           <span style:color="var(--meal-amber)">
-            <Icon name="trophy-duotone" size={18} />
+            <Icon name="trophy" size={18} />
           </span>
           <h2 class="text-[15.5px] font-semibold">Recordes pessoais recentes</h2>
         </div>

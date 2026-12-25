@@ -83,8 +83,8 @@ fun Comunidade() {
         item("titulo") {
             Row(Modifier.padding(top = 4.dp, bottom = 16.dp), Arrangement.spacedBy(8.dp), Alignment.CenterVertically) {
                 TituloDaTela("Comunidade", Modifier.weight(1f))
-                BotaoIcone(Icones.magnifyingGlassDuotone, "Encontrar pessoas", tamanho = 19, cor = c.inkPrimary, fundo = c.bgSurface, borda = c.lineHairline) { loja.nav.abrir(Janela.Pessoas) }
-                BotaoIcone(Icones.cameraDuotone, "Nova publicação ou foto de refeição", tamanho = 19, cor = c.onAccent, fundo = c.accentFill) { loja.nav.abrir(Janela.Publicar()) }
+                BotaoIcone(Icones.magnifyingGlass, "Encontrar pessoas", tamanho = 19, cor = c.inkPrimary, fundo = c.bgSurface, borda = c.lineHairline) { loja.nav.abrir(Janela.Pessoas) }
+                BotaoIcone(Icones.camera, "Nova publicação ou foto de refeição", tamanho = 19, cor = c.onAccent, fundo = c.accentFill) { loja.nav.abrir(Janela.Publicar()) }
             }
         }
         item("partes") { Segmentos(Parte.entries.map { it to it.nome }, parte, "Seções da comunidade", Modifier.padding(bottom = 16.dp)) { parte = it } }
@@ -109,13 +109,13 @@ private fun LazyListScope.feed(com: ComunidadeLoja, alcance: String, nav: Navega
             Modifier.padding(bottom = 16.dp).fillMaxWidth().fundo(cores.accentSoft, 14).padding(horizontal = 14.dp, vertical = 10.dp),
             Arrangement.spacedBy(10.dp), Alignment.CenterVertically,
         ) {
-            Simbolo(Icones.shieldCheckDuotone, 17, cores.accent)
+            Simbolo(Icones.shieldCheck, 17, cores.accent)
             Texto("Seus registros são privados por padrão. Você escolhe o que publicar.", 12.5f, peso = 500, cor = cores.accent)
         }
     }
     if (com.feed.isEmpty()) item("vazio") {
-        if (alcance == "following") QuadroVazio("Nada por aqui ainda", "As publicações de quem você segue aparecem aqui.", Icones.magnifyingGlassDuotone, "Encontrar pessoas") { nav.abrir(Janela.Pessoas) }
-        else QuadroVazio("Nenhuma publicação ainda", "Compartilhe uma refeição, marco de peso ou salve fotos privadas no seu álbum.", Icones.cameraDuotone, "Publicar agora") { nav.abrir(Janela.Publicar()) }
+        if (alcance == "following") QuadroVazio("Nada por aqui ainda", "As publicações de quem você segue aparecem aqui.", Icones.magnifyingGlass, "Encontrar pessoas") { nav.abrir(Janela.Pessoas) }
+        else QuadroVazio("Nenhuma publicação ainda", "Compartilhe uma refeição, marco de peso ou salve fotos privadas no seu álbum.", Icones.camera, "Publicar agora") { nav.abrir(Janela.Publicar()) }
     }
     items(com.feed, { "feed-${it.id}" }) { Cartao(it, Modifier.animateItem().padding(bottom = 12.dp)) }
 }
@@ -167,9 +167,9 @@ private fun Cartao(p: Publicacao, modifier: Modifier) {
         Divisa()
         Row(Modifier.padding(horizontal = 6.dp), verticalAlignment = Alignment.CenterVertically) {
             Contador(p.likesCount, if (p.likedByMe) "Descurtir. ${p.likesCount} curtidas" else "Curtir. ${p.likesCount} curtidas", { cor ->
-                IconeQueTroca(if (p.likedByMe) Icones.heartFill else Icones.heartDuotone, 18, cor)
+                IconeQueTroca(if (p.likedByMe) Icones.heartFill else Icones.heart, 18, cor)
             }, if (p.likedByMe) c.accent else c.inkSecondary) { loja.fazer { loja.comunidade.curtir(p) } }
-            Contador(p.commentsCount, "Comentários: ${p.commentsCount}", { Simbolo(Icones.chatCircleDuotone, 18, it) }, c.inkSecondary) { loja.nav.abrir(Janela.Comentarios(p)) }
+            Contador(p.commentsCount, "Comentários: ${p.commentsCount}", { Simbolo(Icones.chatCircle, 18, it) }, c.inkSecondary) { loja.nav.abrir(Janela.Comentarios(p)) }
         }
     }
 }
@@ -200,7 +200,7 @@ private fun LazyListScope.jornal(com: ComunidadeLoja, nav: Navegacao) {
         Column(Modifier.animateItem().padding(bottom = 10.dp).fillMaxWidth().grupo().padding(start = 16.dp, end = 6.dp, top = 6.dp, bottom = 14.dp)) {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Texto("${haQuanto(p.createdAt)} · ${nomeDaVisibilidade(p.visibility)}", 12f, Modifier.weight(1f), cor = cores.inkSecondary)
-                BotaoIcone(Icones.trashDuotone, "Excluir publicação", tamanho = 16, cor = cores.inkTertiary) { loja.fazer { loja.comunidade.apagar(p.id) } }
+                BotaoIcone(Icones.trash, "Excluir publicação", tamanho = 16, cor = cores.inkTertiary) { loja.fazer { loja.comunidade.apagar(p.id) } }
             }
             Texto(p.caption, 14.5f, Modifier.padding(end = 10.dp))
         }
@@ -249,7 +249,7 @@ private fun LazyListScope.album(com: ComunidadeLoja, nav: Navegacao) {
         Box(Modifier.padding(bottom = 10.dp)) { TituloDoGrupo("Álbum de refeições", "Adicionar foto", Icones.plusBold) { nav.abrir(Janela.Publicar()) } }
     }
     if (com.album.isEmpty()) item("sem-fotos") {
-        QuadroVazio("Seu álbum está vazio", "Fotografe suas refeições (mesmo em modo privado) para manter um diário visual leve.", Icones.cameraDuotone, "Registrar primeira foto") {
+        QuadroVazio("Seu álbum está vazio", "Fotografe suas refeições (mesmo em modo privado) para manter um diário visual leve.", Icones.camera, "Registrar primeira foto") {
             nav.abrir(Janela.Publicar("private"))
         }
     }

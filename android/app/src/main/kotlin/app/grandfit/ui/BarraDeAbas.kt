@@ -35,14 +35,14 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.max
 import app.grandfit.estado.Aba
 
-private class Item(val aba: Aba, val nome: String, val icone: Icone, val cheio: Icone)
+private class Item(val aba: Aba, val nome: String, val icone: Icone)
 
 private val ITENS = listOf(
-    Item(Aba.Dieta, "Dieta", Icones.forkKnifeDuotone, Icones.forkKnifeFill),
-    Item(Aba.Treino, "Treino", Icones.barbellDuotone, Icones.barbellFill),
-    Item(Aba.Corpo, "Corpo", Icones.personArmsSpreadDuotone, Icones.personArmsSpreadFill),
-    Item(Aba.Comunidade, "Comunidade", Icones.usersThreeDuotone, Icones.usersThreeFill),
-    Item(Aba.Perfil, "Perfil", Icones.userDuotone, Icones.userFill),
+    Item(Aba.Dieta, "Dieta", Icones.forkKnife),
+    Item(Aba.Treino, "Treino", Icones.barbell),
+    Item(Aba.Corpo, "Corpo", Icones.personArmsSpread),
+    Item(Aba.Comunidade, "Comunidade", Icones.usersThree),
+    Item(Aba.Perfil, "Perfil", Icones.user),
 )
 
 /** Com conta, as cinco abas. Sem conta, só as que funcionam: nenhuma leva a uma tela bloqueada. */
@@ -71,7 +71,7 @@ fun BarraDeAbas(ativa: Aba, abas: List<Aba>, modifier: Modifier = Modifier, aoEs
                 Alignment.Center,
             ) {
                 Column(verticalArrangement = Arrangement.spacedBy(2.dp), horizontalAlignment = Alignment.CenterHorizontally) {
-                    Simbolo(if (aqui) item.cheio else item.icone, 21, cor, Modifier.graphicsLayer { scaleX = escala; scaleY = escala })
+                    Simbolo(item.icone, 21, cor, Modifier.graphicsLayer { scaleX = escala; scaleY = escala })
                     Texto(item.nome, letra, peso = 600, cor = cor, altura = JUSTA, espaco = -0.01f, alinhar = TextAlign.Center)
                 }
             }

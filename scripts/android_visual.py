@@ -7,7 +7,6 @@ Com --check, falha se os arquivos gerados estiverem diferentes.
 
 from __future__ import annotations
 
-import json
 import math
 import re
 import sys
@@ -73,13 +72,30 @@ def colors() -> str:
 
 
 def icons() -> str:
+    source = ICONS.read_text(encoding="utf-8")
+    table = dict(re.findall(r"^  ([a-z]): '#([0-9A-F]{6})'", source, re.M))
     body = []
-    for name, paths in re.findall(r"^  '([a-z0-9-]+)': (\[.*\]),?$", ICONS.read_text(encoding="utf-8"), re.M):
-        parts = ", ".join(f'Traco("{p["d"]}", {float(p["op"])}f)' for p in json.loads(paths))
-        body.append(f"    val {camel(name)} = Icone({parts})\n")
-    if len(body) < 60:
+    for name, parts in re.findall(r"^  '([a-z0-9-]+)': \[(.*)\],?$", source, re.M):
+        strokes = []
+        for part in re.findall(r"\{ (d: .*?) \}", parts):
+            field = dict(re.findall(r"(\w): '?([^',]+)'?", part))
+            args = [f'"{field["d"]}"']
+            if "c" in field:
+                args.append("cor = 0" if field["c"] == "f" else f"cor = 0xFF{table[field['c']]}")
+            args += [f"largura = {field['w']}f"] if "w" in field else []
+            args += [f"opacidade = {field['o']}f"] if "o" in field else []
+            strokes.append(f"Traco({', '.join(args)})")
+        body.append((name, "32f", strokes))
+    body += [(name, "256f", [f'Traco("{d}")']) for name, d in re.findall(r"^  '([a-z0-9-]+)': '([^']+)',?$", source, re.M)]
+    if len(body) < 60 or not all(strokes for _, _, strokes in body):
         raise SystemExit("Ícones não reconhecidos em paths.ts")
-    return HEAD + "/** Phosphor Duotone, Fill e Bold, os mesmos do app do navegador. */\nobject Icones {\n" + "".join(body) + "}\n"
+    # Cada ícone só é montado quando aparece pela primeira vez.
+    lines = "".join(
+        f"    val {camel(name)} by lazy(LazyThreadSafetyMode.NONE) {{\n        Icone(\n            {side},\n"
+        + "".join(f"            {s},\n" for s in strokes) + "        )\n    }\n"
+        for name, side, strokes in body
+    )
+    return HEAD + "/** Os ícones do GrandFit, os mesmos do app do navegador. */\nobject Icones {\n" + lines + "}\n"
 
 
 def main() -> int:

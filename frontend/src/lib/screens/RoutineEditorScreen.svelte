@@ -154,7 +154,7 @@
         class="pressable flex items-center justify-center w-11 h-11 rounded-full"
         style:color="var(--signal-over)"
       >
-        <Icon name="trash-duotone" size={19} />
+        <Icon name="trash" size={19} />
       </button>
     {:else}
       <span class="w-11" aria-hidden="true"></span>
@@ -305,7 +305,7 @@
                     class="pressable w-9 h-9 rounded-full flex items-center justify-center"
                     style:color="var(--signal-over)"
                   >
-                    <Icon name="trash-duotone" size={16} />
+                    <Icon name="trash" size={16} />
                   </button>
                 </div>
               </div>
@@ -369,7 +369,7 @@
                     style:background={linkedNext ? 'var(--accent-soft)' : 'var(--bg-well)'}
                     style:color={linkedNext ? 'var(--accent)' : 'var(--ink-secondary)'}
                   >
-                    <Icon name="link-simple-duotone" size={14} />
+                    <Icon name="link-simple" size={14} />
                     <span>Bi-set</span>
                   </button>
                 {/if}
@@ -391,7 +391,7 @@
           style:background="var(--bg-surface)"
           style:color="var(--ink-primary)"
         >
-          <Icon name="download-simple-duotone" size={16} />
+          <Icon name="download-simple" size={16} />
           <span>{workout.cachingRoutineId === existing.id ? 'Salvando...' : 'Baixar offline'}</span>
         </button>
 
@@ -402,7 +402,7 @@
           style:background="var(--bg-surface)"
           style:color="var(--ink-primary)"
         >
-          <Icon name="copy-duotone" size={16} />
+          <Icon name="copy" size={16} />
           <span>Duplicar ficha</span>
         </button>
       </div>

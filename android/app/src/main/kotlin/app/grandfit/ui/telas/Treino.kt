@@ -91,9 +91,9 @@ fun AbaTreino() {
             Row(Modifier.padding(top = 4.dp), Arrangement.spacedBy(8.dp), Alignment.CenterVertically) {
                 TituloDaTela("Treino", Modifier.weight(1f))
                 Pilula(
-                    "Exercícios", Modifier.contorno(c.lineHairline, 22), Icones.listBulletsDuotone, 17, c.bgSurface, lados = 14.dp,
+                    "Exercícios", Modifier.contorno(c.lineHairline, 22), Icones.listBullets, 17, c.bgSurface, lados = 14.dp,
                 ) { treino.abrirBiblioteca(app.grandfit.estado.Escolher.SoVer) }
-                BotaoIcone(Icones.slidersHorizontalDuotone, "Equipamentos e treino", tamanho = 19, cor = c.inkPrimary, fundo = c.bgSurface, borda = c.lineHairline) {
+                BotaoIcone(Icones.slidersHorizontal, "Equipamentos e treino", tamanho = 19, cor = c.inkPrimary, fundo = c.bgSurface, borda = c.lineHairline) {
                     loja.nav.abrir(Janela.PreferenciasTreino)
                 }
             }
@@ -129,7 +129,7 @@ private fun EmAndamento(t: TreinoAoVivo) {
     val c = cores
     Column(Modifier.fillMaxWidth().grupo().contorno(c.accent, 22).padding(16.dp), Arrangement.spacedBy(12.dp)) {
         Row(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalAlignment = Alignment.CenterVertically) {
-            Quadro(Icones.lightningDuotone, c.accentSoft, c.accent)
+            Quadro(Icones.lightning, c.accentSoft, c.accent)
             Column(Modifier.weight(1f)) {
                 Texto("Treino em andamento", 12f, peso = 600, cor = c.accent)
                 Titulo(t.title, 17f, peso = 700)
@@ -234,7 +234,7 @@ private fun OutraAtividade() {
         }.grupo().heightIn(min = 64.dp).padding(horizontal = 16.dp, vertical = 10.dp),
         Arrangement.spacedBy(12.dp), Alignment.CenterVertically,
     ) {
-        Quadro(Icones.personSimpleRunDuotone, c.signalExerciseSoft, c.signalExercise, 40, 13, 20)
+        Quadro(Icones.personSimpleRun, c.signalExerciseSoft, c.signalExercise, 40, 13, 20)
         Column(Modifier.weight(1f)) {
             Texto("Outra atividade", 15f, peso = 600, altura = MEDIA)
             Texto(if (gastas > 0) "${inteiro(gastas)} kcal gastas hoje" else "Caminhada, corrida, bike", 12.5f, Modifier.padding(top = 2.dp), cor = c.inkSecondary)
@@ -253,7 +253,7 @@ private fun FichasProntas() {
         }
         Column(Modifier.grupo()) {
             LinhaComAcao(
-                "Gerar treino", "Escolha os músculos e o app monta para você", "Gerar", Icones.lightningDuotone, "Gerar treino", 13,
+                "Gerar treino", "Escolha os músculos e o app monta para você", "Gerar", Icones.lightning, "Gerar treino", 13,
             ) { loja.nav.abrir(Tela.Gerador(EstadoGerador(loja))) }
             for (m in loja.treino.modelos) {
                 Divisa()
@@ -276,7 +276,7 @@ private fun Recentes(treinos: List<Treino>) {
                 if (i > 0) Divisa()
                 LinhaComAcao(
                     t.title, "${dataDeIso(t.logDate)} · ${minutosDe(t.durationSec)} · ${series(t.totalSets)} · ${inteiro(t.totalVolumeKg)} kg",
-                    "Repetir", Icones.arrowsClockwiseDuotone, "Repetir ${t.title}", 14, corAcao = c.inkPrimary,
+                    "Repetir", Icones.arrowsClockwise, "Repetir ${t.title}", 14, corAcao = c.inkPrimary,
                     aoAbrir = { loja.nav.abrir(Janela.DetalheTreino(t)) }, rotuloAbrir = "Ver séries de ${t.title}, ${dataDeIso(t.logDate)}",
                     depoisDoTitulo = if (t.prCount == 0) null else {
                         {
@@ -284,7 +284,7 @@ private fun Recentes(treinos: List<Treino>) {
                                 Modifier.fundo(c.mealBreakfastSoft, Pilula).padding(horizontal = 8.dp, vertical = 2.dp),
                                 Arrangement.spacedBy(3.dp), Alignment.CenterVertically,
                             ) {
-                                Simbolo(Icones.trophyDuotone, 11, c.mealBreakfast)
+                                Simbolo(Icones.trophy, 11, c.mealBreakfast)
                                 Texto("${t.prCount} PR", 11f, peso = 700, cor = c.mealBreakfast, altura = CURTA)
                             }
                         }

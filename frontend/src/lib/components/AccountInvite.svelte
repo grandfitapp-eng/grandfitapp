@@ -7,9 +7,9 @@
   const returning = app.usedAccountHere();
 
   const unlocks: ReadonlyArray<{ icon: IconName; name: string; detail: string }> = [
-    { icon: 'fork-knife-duotone', name: 'Dieta', detail: 'Refeições, água e calorias' },
-    { icon: 'person-arms-spread-duotone', name: 'Corpo', detail: 'Peso, IMC e marcos' },
-    { icon: 'users-three-duotone', name: 'Comunidade', detail: 'Fotos, jornal e outras pessoas' }
+    { icon: 'fork-knife', name: 'Dieta', detail: 'Refeições, água e calorias' },
+    { icon: 'person-arms-spread', name: 'Corpo', detail: 'Peso, IMC e marcos' },
+    { icon: 'users-three', name: 'Comunidade', detail: 'Fotos, jornal e outras pessoas' }
   ];
 </script>
 

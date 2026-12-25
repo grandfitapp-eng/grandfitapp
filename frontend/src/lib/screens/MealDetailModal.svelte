@@ -16,7 +16,7 @@
 <!--
   02 · Modal da Refeição (LOCKED CONTRACT — AGENTS.md & grandfit.pen)
   - Apple Liquid Glass Pop-up with meal macros & organized food items
-  - Portion editing via sliders-horizontal-duotone button
+  - Portion editing via sliders-horizontal button
   - STRICTLY 1 PRIMARY CTA IN FOOTER: "+ Adicionar alimento"
   - PROHIBITED: placing an "Escanear" button inside this modal!
 -->
@@ -49,7 +49,7 @@
             style:background="var(--bg-well)"
             style:color="var(--ink-primary)"
           >
-            <Icon name="copy-duotone" size={16} />
+            <Icon name="copy" size={16} />
             <span>Copiar de ontem</span>
           </button>
           <button
@@ -59,7 +59,7 @@
             style:background="var(--bg-well)"
             style:color="var(--ink-primary)"
           >
-            <Icon name="note-pencil-duotone" size={16} />
+            <Icon name="note-pencil" size={16} />
             <span>Renomear</span>
           </button>
         </div>
@@ -116,7 +116,7 @@
                 style:background="var(--bg-well)"
                 style:color="var(--ink-secondary)"
               >
-                <Icon name="sliders-horizontal-duotone" size={17} />
+                <Icon name="sliders-horizontal" size={17} />
               </button>
 
               <!-- Duplicate Item (F06) -->
@@ -127,7 +127,7 @@
                 class="pressable flex items-center justify-center w-10 h-10 min-w-[44px] min-h-[44px] rounded-full"
                 style:color="var(--ink-secondary)"
               >
-                <Icon name="copy-duotone" size={17} />
+                <Icon name="copy" size={17} />
               </button>
 
               <!-- Delete Item with 5s Undo Toast (F06) -->
@@ -138,7 +138,7 @@
                 class="pressable flex items-center justify-center w-10 h-10 min-w-[44px] min-h-[44px] rounded-full"
                 style:color="var(--signal-over)"
               >
-                <Icon name="trash-duotone" size={17} />
+                <Icon name="trash" size={17} />
               </button>
             </div>
           </li>
@@ -152,7 +152,7 @@
           class="pressable inline-flex items-center gap-1.5 min-h-[36px] px-3 rounded-full text-[13px] font-semibold"
           style:color="var(--ink-secondary)"
         >
-          <Icon name="note-pencil-duotone" size={15} />
+          <Icon name="note-pencil" size={15} />
           <span>Renomear</span>
         </button>
         <button
@@ -161,7 +161,7 @@
           class="pressable inline-flex items-center gap-1.5 min-h-[36px] px-3 rounded-full text-[13px] font-semibold"
           style:color="var(--ink-secondary)"
         >
-          <Icon name="copy-duotone" size={15} />
+          <Icon name="copy" size={15} />
           <span>Copiar de ontem</span>
         </button>
       </div>

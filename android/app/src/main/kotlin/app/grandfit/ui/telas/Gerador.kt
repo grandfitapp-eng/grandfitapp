@@ -224,7 +224,7 @@ private fun TreinoGerado(e: EstadoGerador, p: Plano) {
         Pagina(embaixo = if (p.itens.isEmpty()) 24.dp else 160.dp, rolagem = rolagem) {
             Row(Modifier.fillMaxWidth().padding(top = 4.dp), Arrangement.SpaceBetween, Alignment.CenterVertically) {
                 Voltar("Escolhas", c.inkSecondary) { e.voltarAsEscolhas() }
-                if (p.itens.isNotEmpty()) Pilula("Gerar outro", icone = Icones.arrowsClockwiseDuotone, fundo = c.accentSoft, cor = c.accent, lados = 14.dp) { e.gerarOutro() }
+                if (p.itens.isNotEmpty()) Pilula("Gerar outro", icone = Icones.arrowsClockwise, fundo = c.accentSoft, cor = c.accent, lados = 14.dp) { e.gerarOutro() }
             }
             if (p.itens.isEmpty()) NadaCoube(e, p, minutos) else {
                 Apresentacao(e, p, minutos)

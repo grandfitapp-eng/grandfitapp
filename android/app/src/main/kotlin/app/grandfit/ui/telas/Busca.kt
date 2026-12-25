@@ -105,7 +105,7 @@ fun Busca() {
                 Entrando {
                     FlowRow(Modifier.padding(bottom = 14.dp), Arrangement.spacedBy(6.dp), Arrangement.spacedBy(6.dp)) {
                         for (termo in a.recentes) {
-                            Pilula(termo, icone = Icones.clockCounterClockwiseDuotone, tamanhoIcone = 14, fundo = c.bgWell, cor = c.inkSecondary, tamanho = 12.5f, altura = 38.dp) {
+                            Pilula(termo, icone = Icones.clockCounterClockwise, tamanhoIcone = 14, fundo = c.bgWell, cor = c.inkSecondary, tamanho = 12.5f, altura = 38.dp) {
                                 a.filtrar(Filtro.Todos)
                                 a.repetirBusca(termo)
                             }
@@ -225,7 +225,7 @@ private fun BarraDeBusca() {
         Modifier.padding(bottom = 14.dp).fillMaxWidth().vidro(Pilula).heightIn(min = 54.dp).padding(start = 16.dp, end = 6.dp),
         Arrangement.spacedBy(8.dp), Alignment.CenterVertically,
     ) {
-        Simbolo(Icones.magnifyingGlassDuotone, 20, c.inkSecondary)
+        Simbolo(Icones.magnifyingGlass, 20, c.inkSecondary)
         BasicTextField(
             a.texto, a::escrever, Modifier.weight(1f).comTeclado().semantics { contentDescription = "Buscar alimento ou marca" },
             textStyle = estilo(16f, c.inkPrimary), singleLine = true, cursorBrush = SolidColor(c.accent),
@@ -237,7 +237,7 @@ private fun BarraDeBusca() {
             }
         }
         if (a.texto.isNotEmpty()) BotaoIcone(Icones.xBold, "Limpar busca", lado = 40, tamanho = 13, cor = c.inkTertiary) { a.escrever("") }
-        Pilula("Escanear", icone = Icones.barcodeDuotone, tamanhoIcone = 18, fundo = c.accentSoft, cor = c.accent, lados = 14.dp, rotulo = "Escanear código de barras") { loja.nav.abrir(Tela.Leitor()) }
+        Pilula("Escanear", icone = Icones.barcode, tamanhoIcone = 18, fundo = c.accentSoft, cor = c.accent, lados = 14.dp, rotulo = "Escanear código de barras") { loja.nav.abrir(Tela.Leitor()) }
     }
 }
 
@@ -272,11 +272,11 @@ private fun LinhaDoAlimento(f: Alimento, marcado: Boolean, aoMarcar: () -> Unit)
         Box(
             Modifier.semantics { stateDescription = if (marcado) "Marcado" else "Não marcado" }
                 .toque("Selecionar ${f.name} para adicionar em lote", papel = Role.Checkbox, aoTocar = aoMarcar).padding(11.dp),
-        ) { Simbolo(if (marcado) Icones.checkSquareDuotone else Icones.squareDuotone, 22, if (marcado) c.accent else c.inkTertiary) }
+        ) { Simbolo(if (marcado) Icones.checkSquare else Icones.square, 22, if (marcado) c.accent else c.inkTertiary) }
         Column(Modifier.weight(1f).toque { loja.nav.abrir(Janela.Porcao(f)) }.heightIn(min = 44.dp).padding(vertical = 2.dp), Arrangement.Center) {
             Row(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalAlignment = Alignment.CenterVertically) {
                 Texto(f.name, 15f, Modifier.weight(1f, false), peso = 600, altura = MEDIA)
-                if (f.isVerified) Simbolo(Icones.shieldCheckDuotone, 15, c.accent, Modifier.semantics { contentDescription = "Tabela verificada" })
+                if (f.isVerified) Simbolo(Icones.shieldCheck, 15, c.accent, Modifier.semantics { contentDescription = "Tabela verificada" })
             }
             Texto(
                 "${f.brand?.let { "$it · " }.orEmpty()}${f.medidaPadrao?.let { medidaEmPortugues(it.label) } ?: "100 ${f.baseUnit}"} · ${inteiro(kcalDaMedida(f))} kcal",
@@ -286,7 +286,7 @@ private fun LinhaDoAlimento(f: Alimento, marcado: Boolean, aoMarcar: () -> Unit)
         Box(
             Modifier.semantics { stateDescription = if (f.isFavorite) "Favorito" else "Não é favorito" }
                 .toque(if (f.isFavorite) "Remover ${f.name} dos favoritos" else "Favoritar ${f.name}") { loja.fazer { loja.alimentos.favoritar(f) } }.padding(13.dp),
-        ) { IconeQueTroca(if (f.isFavorite) Icones.starFill else Icones.starDuotone, 18, if (f.isFavorite) c.mealBreakfast else c.inkTertiary) }
+        ) { IconeQueTroca(if (f.isFavorite) Icones.starFill else Icones.star, 18, if (f.isFavorite) c.mealBreakfast else c.inkTertiary) }
         Adicionar("Adicionar ${f.name} em ${loja.diario.alvo.name}") { loja.diario.adicionar(f) }
     }
 }
@@ -306,7 +306,7 @@ private fun LinhaDaReceita(r: Receita) {
             }
             Texto("${inteiro(r.kcalPerServing)} kcal · P ${arredondar(r.proteinPerServing)} g · ${quantos(r.items.size, "item", "itens")}", 12.5f, Modifier.padding(top = 2.dp), cor = c.inkSecondary)
         }
-        BotaoIcone(Icones.trashDuotone, "Excluir ${r.name}", tamanho = 16, cor = c.inkTertiary) { loja.fazer { loja.alimentos.apagarReceita(r) } }
+        BotaoIcone(Icones.trash, "Excluir ${r.name}", tamanho = 16, cor = c.inkTertiary) { loja.fazer { loja.alimentos.apagarReceita(r) } }
         Adicionar("Adicionar ${r.name} em ${loja.diario.alvo.name}") { loja.alimentos.lancar(r) }
     }
 }

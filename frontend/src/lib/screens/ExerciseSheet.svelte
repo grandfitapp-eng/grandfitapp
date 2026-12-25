@@ -7,10 +7,9 @@
   import { addDaysIso, fmtInt, ptDateHeader, todayIso } from '../utils/format';
 
   let mode = $state<'met' | 'manual'>('met');
-  // O servidor escreve `caminhada_rapida`; a lista do aparelho, `caminhada-rapida`.
-  let selectedSlug = $state(
-    (app.exerciseCatalog.find((e) => /^caminhada.rapida/.test(e.slug)) ?? app.exerciseCatalog[0])?.slug ?? ''
-  );
+  // A lista do servidor pode chegar com a janela aberta e escreve `caminhada_rapida`; a do aparelho, `caminhada-rapida`.
+  const plain = (slug: string) => slug.replaceAll('_', '-');
+  let pickedSlug = $state('caminhada-rapida');
   let durationMin = $state<number>(45);
   let manualName = $state('Treino / Smartwatch');
   let manualKcal = $state<number>(300);
@@ -25,7 +24,7 @@
   });
 
   const selectedCatalog = $derived(
-    app.exerciseCatalog.find((e) => e.slug === selectedSlug) ?? app.exerciseCatalog[0]
+    app.exerciseCatalog.find((e) => plain(e.slug).startsWith(pickedSlug)) ?? app.exerciseCatalog[0]
   );
   const estimatedKcal = $derived(
     selectedCatalog
@@ -117,7 +116,7 @@
               class="flex items-center justify-center w-10 h-10 rounded-full"
               style:color="var(--signal-over)"
             >
-              <Icon name="trash-duotone" size={16} />
+              <Icon name="trash" size={16} />
             </button>
           </li>
         {/each}
@@ -142,7 +141,8 @@
           </label>
           <select
             id="ex-select"
-            bind:value={selectedSlug}
+            value={selectedCatalog?.slug}
+            onchange={(e) => (pickedSlug = plain(e.currentTarget.value))}
             class="w-full h-[48px] px-3.5 rounded-[14px] border text-[16px]"
             style:background="var(--bg-surface)"
           >
@@ -188,7 +188,7 @@
           style:color="var(--signal-exercise)"
         >
           <span class="inline-flex items-center gap-2 text-[13.5px] font-semibold">
-            <Icon name="person-simple-run-duotone" size={17} />
+            <Icon name="person-simple-run" size={17} />
             <span>Gasto estimado</span>
           </span>
           {#key estimatedKcal}

@@ -316,7 +316,7 @@
         class="pressable inline-flex items-center gap-1.5 min-h-[36px] px-2.5 text-[12.5px] font-medium"
         style:color="var(--ink-secondary)"
       >
-        <Icon name="flag-duotone" size={14} />
+        <Icon name="flag" size={14} />
         <span>Reportar erro nutricional</span>
       </button>
     </div>

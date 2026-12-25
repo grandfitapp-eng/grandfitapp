@@ -228,7 +228,7 @@ fun Conta(vista: Entrar) {
                 Entrar.ConfirmarEmail -> Unit
             }
             Recado(p.erro, erro = true)
-            Recado(p.recado, erro = false, Icones.envelopeSimpleDuotone)
+            Recado(p.recado, erro = false, Icones.envelopeSimple)
             when (agora) {
                 Entrar.CriarConta -> {
                     CampoConta("Seu nome", nome, { nome = it }, ContentType.PersonFullName, "Ex.: Marina Silva")
@@ -241,11 +241,11 @@ fun Conta(vista: Entrar) {
                         "Senha", senha, { senha = it }, ContentType.Password, tipo = KeyboardType.Password, aoConcluir = ::enviar,
                         depois = { Pilula("Esqueci minha senha", cor = cores.accent, tamanho = 13f, altura = 32.dp, lados = 0.dp) { ir(Entrar.Esqueci) } },
                     )
-                    Pilula("Entrar com código por e-mail", Modifier.align(Alignment.CenterHorizontally), Icones.envelopeSimpleDuotone, 18, cor = cores.accent, tamanho = 14f) { ir(Entrar.Codigo) }
+                    Pilula("Entrar com código por e-mail", Modifier.align(Alignment.CenterHorizontally), Icones.envelopeSimple, 18, cor = cores.accent, tamanho = 14f) { ir(Entrar.Codigo) }
                 }
                 Entrar.ConfirmarEmail -> {
                     Row(Modifier.fillMaxWidth().grupo().padding(14.dp), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
-                        Quadro(Icones.envelopeSimpleDuotone, cores.accentSoft, cores.accent, 40, tamanho = 20)
+                        Quadro(Icones.envelopeSimple, cores.accentSoft, cores.accent, 40, tamanho = 20)
                         Column {
                             Texto(email, 13.5f, peso = 600)
                             Texto("Digite o código de 6 dígitos enviado para sua caixa de entrada", 12.5f, cor = cores.inkSecondary, altura = MEDIA)
@@ -323,7 +323,7 @@ fun CampoCodigo(valor: String, aoMudar: (String) -> Unit, rotulo: String = "Cód
         Row(Modifier.fillMaxWidth().heightIn(min = 32.dp), Arrangement.spacedBy(8.dp), Alignment.CenterVertically) {
             NomeDoCampo(rotulo, Modifier.weight(1f))
             if (valor.isEmpty() && ligado) {
-                Pilula("Colar código", icone = Icones.copyDuotone, tamanhoIcone = 13, fundo = c.accentSoft, cor = c.accent, tamanho = 12f, altura = 32.dp, lados = 10.dp) {
+                Pilula("Colar código", icone = Icones.copy, tamanhoIcone = 13, fundo = c.accentSoft, cor = c.accent, tamanho = 12f, altura = 32.dp, lados = 10.dp) {
                     escopo.launch {
                         val texto = copiados.getClipEntry()?.clipData?.takeIf { it.itemCount > 0 }?.getItemAt(0)?.text
                         if (texto != null && limpo(texto).isNotEmpty()) aoMudar(limpo(texto))

@@ -1,7 +1,7 @@
 # GrandFit — Design System (`DESIGN.md`)
 
 > **Direção Visual Aprovada:** **Verde Vivo & Limão · Apple Glass iOS** (aprovada em 2026-12-25; antes, Cobalto & Giz)  
-> **Iconografia Aprovada:** **Phosphor Duotone (`ph:*-duotone`) + Fill (`ph:*-fill`)** — especificação completa em [ICONS.md](../ICONS.md)  
+> **Iconografia Aprovada:** **Família ilustrada do GrandFit** — especificação completa em [ICONS.md](../ICONS.md)  
 > **Tema Padrão:** Automático do sistema (`prefers-color-scheme`) com alternância manual persistida (`[data-theme="light" | "dark"]`)  
 > **Referência Funcional:** [docs/funcionalidades.md](./funcionalidades.md) · **Arquitetura:** [docs/system-design.md](./system-design.md)
 
@@ -138,8 +138,8 @@ Seguindo `ios-hig-design` e `web-typography`:
 ### 4.3 Componentes-Chave
 1. **Floating Liquid Glass Tab Bar (Navegação Inferior Pura — 5 abas aprovadas em 2026-12-25):**
    - Pílula flutuante única centralizada em **vidro translúcido** (`height: 58px`, `border-radius: 9999px`) contendo 5 abas com ícone + rótulo curto: **Dieta**, **Treino**, **Corpo**, **Comunidade**, **Perfil** — sem aba fixa `Buscar` nem botão solto de scanner na barra inferior.
-   - O botão discreto **`Buscar`** (`ph:magnifying-glass-duotone`) e o **`Calendário mensal`** (`ph:calendar-dots-duotone`) ficam no canto superior direito da `Dieta`; o **Scanner de código de barras** segue integrado na borda direita da barra de busca da tela de **Buscar & Adicionar**.
-   - A aba **`Treino`** (`ph:barbell-duotone` / `ph:barbell-fill`) concentra fichas, biblioteca animada WebP, execução ao vivo e sincroniza automaticamente o gasto calórico na `Dieta`. A força (1RM) e o volume ficam na **`Evolução`** da própria aba.
+   - O botão discreto **`Buscar`** (`magnifying-glass`) e o **`Calendário mensal`** (`calendar-dots`) ficam no canto superior direito da `Dieta`; o **Scanner de código de barras** segue integrado na borda direita da barra de busca da tela de **Buscar & Adicionar**.
+   - A aba **`Treino`** (`barbell`) concentra fichas, biblioteca animada WebP, execução ao vivo e sincroniza automaticamente o gasto calórico na `Dieta`. A força (1RM) e o volume ficam na **`Evolução`** da própria aba.
    - **Chave `Hoje | Evolução`** (`Dieta` e `Treino`): Segmented Control sobre `--bg-well`. O período `7 | 30 | 90 dias` usa a versão discreta (`--bg-surface` + `--accent-soft`), para as duas fileiras não parecerem a mesma coisa.
 2. **Faixa Semanal + Hero Calórico com Anel Óptico & Telemetria:**
    - Faixa de dias da semana (`Seg`–`Dom`) com indicador de aderência por dia.
@@ -147,7 +147,7 @@ Seguindo `ios-hig-design` e `web-typography`:
 3. **Refeições Limpas (`02 · Minimalismo Apple Health`) + Pop-up / Modal Apple Glass da Refeição:**
    - Na `Dieta`, quando a refeição está **vazia**, exibe uma única linha limpa com ícone `#07 Comida Real` + título + botão `+` (zero texto repetitivo `"Toque para registrar"` e zero `0 kcal` morto). Assim que há alimentos lançados, expande para 2 linhas com resumo curto + calorias reais + botão `+` — **nunca** lista corrida inline de alimentos truncada.
    - Tocar na refeição abre um **Pop-up / Modal Apple Glass** organizado com os itens adicionados (porção, kcal, edição) e **uma única ação primária clara (`+ Adicionar alimento`)**, que abre o fluxo unificado de busca + scanner.
-   - **Ordem livre:** segurar uma refeição (`320 ms`) e arrastar muda a ordem na própria `Dieta`. A janela `Organizar refeições` (`ph:list-bullets-duotone` no título da seção) repete o gesto e oferece setas para quem não arrasta, apagar com `Desfazer`, `Trazer de volta` e `Nova refeição`.
+   - **Ordem livre:** segurar uma refeição (`320 ms`) e arrastar muda a ordem na própria `Dieta`. A janela `Organizar refeições` (`list-bullets` no título da seção) repete o gesto e oferece setas para quem não arrasta, apagar com `Desfazer`, `Trazer de volta` e `Nova refeição`.
    - **Refeição apagada:** some de todos os dias, menos dos que têm alimentos nela, para o total do dia não mudar. Sempre resta ao menos uma refeição.
 4. **Gráficos Profissionais (Data Visualization Real — Zero Gráfico Genérico de IA):**
    - Curva de tendência de peso (SVG suave + área degradê + linha tracejada da meta + eixo Y + ponto anotado).
@@ -155,9 +155,9 @@ Seguindo `ios-hig-design` e `web-typography`:
    - Barra empilhada proporcional 100% para distribuição de macros.
 5. **Visor de Scanner em Tela Cheia:**
    - Feed da câmera edge-to-edge com mira minimalista e controles inferiores em **vidro escuro translúcido** (**Lanterna** e **Digitar código**).
-6. **Iconografia Humana (Phosphor Duotone + Fill — [ICONS.md](../ICONS.md)):**
-   - Zero ícones wireframe finos/genéricos (`Lucide`). Todos os ícones de produto usam **Phosphor Duotone** (camada base `0.2` + contorno/corpo sólido arredondado) e **Phosphor Fill** na aba ativa da Tab Bar.
-   - Refeições recebem badges tonais suaves (*Soft Tinted*) para reconhecimento instantâneo sem poluição visual.
+6. **Iconografia Humana (família ilustrada do GrandFit — [ICONS.md](../ICONS.md)):**
+   - Zero ícones wireframe finos/genéricos (`Lucide`). Todos os ícones de produto são desenhos próprios, cheios e planos, em verde e limão, com outra cor só quando ela é do assunto (água, fogo, prêmio).
+   - Refeições ficam sobre fundo neutro (`--bg-well`), com o prato em cores naturais.
 
 ---
 

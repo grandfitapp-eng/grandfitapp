@@ -114,7 +114,7 @@ private fun Alimento(r: RascunhoAlimento) {
             Campo(r.codigo, { r.codigo = it.filter(Char::isDigit) }, "Código de barras", dica = "789...", tipo = KeyboardType.Number, limite = 14, raio = 14, fundo = c.bgCanvas) {
                 Box(
                     Modifier.toque("Ler código de barras com a câmera") { loja.nav.abrir(Tela.Leitor(r)) }.fundo(c.accentSoft, 11).padding(11.dp),
-                ) { app.grandfit.ui.Simbolo(Icones.barcodeDuotone, 19, c.accent) }
+                ) { app.grandfit.ui.Simbolo(Icones.barcode, 19, c.accent) }
             }
         }
     }
@@ -194,7 +194,7 @@ private fun Receita(r: RascunhoAlimento) {
                                 tamanho = 14f, peso = 600, altura = 44.dp, raio = 10, fundo = c.bgCanvas, alinhar = TextAlign.End, lados = 10.dp,
                             )
                             Texto(i.alimento.baseUnit, 12f, cor = c.inkTertiary)
-                            BotaoIcone(Icones.trashDuotone, "Remover ${i.alimento.name}", tamanho = 16, cor = c.signalOver) { r.ingredientes.remove(i) }
+                            BotaoIcone(Icones.trash, "Remover ${i.alimento.name}", tamanho = 16, cor = c.signalOver) { r.ingredientes.remove(i) }
                         }
                     }
                 }

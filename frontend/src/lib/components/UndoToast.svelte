@@ -34,7 +34,7 @@
               style:background="var(--accent-fill)"
               style:color="var(--on-accent)"
             >
-              <Icon name="clock-counter-clockwise-duotone" size={14} />
+              <Icon name="clock-counter-clockwise" size={14} mono />
               <span>{toast.undoLabel}</span>
             </button>
           {:else}

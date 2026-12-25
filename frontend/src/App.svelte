@@ -79,7 +79,7 @@
       style:color="var(--ink-primary)"
     >
       <span style:color="var(--accent)" class="shrink-0">
-        <Icon name="lightning-duotone" size={16} />
+        <Icon name="lightning" size={16} />
       </span>
       <span class="wrap-break-word">{app.minimizedWorkoutBanner.title}</span>
       <span class="tnum shrink-0 font-bold" style:color="var(--accent)">Retomar</span>

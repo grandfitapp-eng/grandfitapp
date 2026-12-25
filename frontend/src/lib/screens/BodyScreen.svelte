@@ -304,7 +304,7 @@
       style:background="var(--signal-fire-soft)"
       style:color="var(--signal-fire)"
     >
-      <Icon name="trophy-duotone" size={17} />
+      <Icon name="trophy" size={17} />
     </span>
     <span class="flex-1 min-w-0">
       <span class="block text-[15px] font-medium">Marcos de consistência</span>

@@ -319,7 +319,7 @@ private fun Volume(f: ResumoForca) = Cartao {
 private fun RecordesRecentes(f: ResumoForca) = Cartao(10) {
     val c = cores
     Row(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalAlignment = Alignment.CenterVertically) {
-        Simbolo(Icones.trophyDuotone, 18, c.mealBreakfast)
+        Simbolo(Icones.trophy, 18, c.mealBreakfast)
         Titulo("Recordes pessoais recentes", 15.5f)
     }
     f.recentPrs.forEachIndexed { i, r ->

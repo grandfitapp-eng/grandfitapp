@@ -135,7 +135,7 @@
   <!-- Unified Liquid Glass Search Bar (`command-search` focus elevation + trailing "Escanear") -->
   <div class="glass-surface search-command-bar flex items-center gap-2 rounded-full pl-4 pr-1.5 h-[54px]">
     <span style:color="var(--ink-secondary)">
-      <Icon name="magnifying-glass-duotone" size={20} />
+      <Icon name="magnifying-glass" size={20} />
     </span>
 
     <label for="food-search-input" class="sr-only">Buscar alimento ou marca</label>
@@ -169,7 +169,7 @@
       style:background="var(--accent-soft)"
       style:color="var(--accent)"
     >
-      <Icon name="barcode-duotone" size={18} />
+      <Icon name="barcode" size={18} />
       <span>Escanear</span>
     </button>
   </div>
@@ -205,7 +205,7 @@
           style:background="var(--bg-well)"
           style:color="var(--ink-secondary)"
         >
-          <Icon name="clock-counter-clockwise-duotone" size={14} />
+          <Icon name="clock-counter-clockwise" size={14} />
           <span>{term}</span>
         </button>
       {/each}
@@ -260,7 +260,7 @@
                   class="pressable flex items-center justify-center w-10 h-10 min-w-[44px] min-h-[44px] rounded-full"
                   style:color="var(--ink-tertiary)"
                 >
-                  <Icon name="trash-duotone" size={16} />
+                  <Icon name="trash" size={16} />
                 </button>
                 <button
                   type="button"
@@ -373,7 +373,7 @@
                 class="pressable flex items-center justify-center w-10 h-10 min-w-[44px] min-h-[44px] rounded-full shrink-0"
                 style:color={checked ? 'var(--accent)' : 'var(--ink-tertiary)'}
               >
-                <Icon name={checked ? 'check-square-duotone' : 'square-duotone'} size={21} />
+                <Icon name={checked ? 'check-square' : 'square'} size={21} />
               </button>
 
               <!-- Tap food to customize portion or report -->
@@ -390,7 +390,7 @@
                       style:color="var(--accent)"
                       title="Tabela verificada (TACO/TBCA)"
                     >
-                      <Icon name="shield-check-duotone" size={15} />
+                      <Icon name="shield-check" size={15} />
                     </span>
                   {/if}
                 </span>
@@ -412,7 +412,7 @@
               >
                 {#key food.isFavorite}
                   <span class="save-pop inline-flex">
-                    <Icon name={food.isFavorite ? 'star-fill' : 'star-duotone'} size={18} />
+                    <Icon name={food.isFavorite ? 'star-fill' : 'star'} size={18} />
                   </span>
                 {/key}
               </button>

@@ -95,7 +95,7 @@ fun EditarFicha(r: RascunhoFicha) {
             Texto("Cancelar", 15f, Modifier.toque { loja.nav.voltar() }.heightIn(min = 44.dp).padding(end = 8.dp, top = 11.dp), peso = 600, cor = c.inkSecondary)
             Titulo(if (r.ficha != null) "Editar ficha" else "Nova ficha", 18f, Modifier.weight(1f), peso = 700, altura = CURTA, espaco = -0.02f, alinhar = TextAlign.Center)
             if (r.ficha != null) {
-                BotaoIcone(Icones.trashDuotone, "Excluir ficha", tamanho = 19, cor = c.signalOver) {
+                BotaoIcone(Icones.trash, "Excluir ficha", tamanho = 19, cor = c.signalOver) {
                     loja.nav.voltar()
                     loja.fazer { loja.treino.apagarFicha(r.ficha) }
                 }
@@ -188,7 +188,7 @@ private fun Linha(r: RascunhoFicha, i: Int) {
             if (i < r.linhas.lastIndex) {
                 val junta = r.juntaComProxima(i)
                 Pilula(
-                    "Bi-set", Modifier.semantics { stateDescription = if (junta) "Marcado" else "Não marcado" }, Icones.linkSimpleDuotone, 14,
+                    "Bi-set", Modifier.semantics { stateDescription = if (junta) "Marcado" else "Não marcado" }, Icones.linkSimple, 14,
                     if (junta) c.accentSoft else c.bgWell, if (junta) c.accent else c.inkSecondary, 12f, 40.dp, 10.dp,
                 ) { r.juntar(i) }
             }
@@ -196,7 +196,7 @@ private fun Linha(r: RascunhoFicha, i: Int) {
         Row(Modifier.fillMaxWidth(), Arrangement.End) {
             Mover(Icones.caretUpBold, "Mover ${ex.namePt} para cima", i > 0) { r.mover(i, i - 1) }
             Mover(Icones.caretDownBold, "Mover ${ex.namePt} para baixo", i < r.linhas.lastIndex) { r.mover(i, i + 1) }
-            BotaoIcone(Icones.trashDuotone, "Remover ${ex.namePt}", tamanho = 16, cor = c.signalOver) { r.linhas.removeAt(i) }
+            BotaoIcone(Icones.trash, "Remover ${ex.namePt}", tamanho = 16, cor = c.signalOver) { r.linhas.removeAt(i) }
         }
     }
 }
@@ -218,14 +218,14 @@ private fun Extras(f: Ficha) {
     val c = cores
     var baixando by remember { mutableStateOf(false) }
     Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-        BotaoCalmo(if (baixando) "Baixando..." else "Baixar offline", Modifier.weight(1f), Icones.downloadSimpleDuotone, c.bgSurface, tamanho = 13f, borda = c.lineHairline, ligado = !baixando) {
+        BotaoCalmo(if (baixando) "Baixando..." else "Baixar offline", Modifier.weight(1f), Icones.downloadSimple, c.bgSurface, tamanho = 13f, borda = c.lineHairline, ligado = !baixando) {
             baixando = true
             loja.fazer {
                 baixarFicha(context.applicationContext, loja, f)
                 baixando = false
             }
         }
-        BotaoCalmo("Duplicar ficha", Modifier.weight(1f), Icones.copyDuotone, c.bgSurface, tamanho = 13f, borda = c.lineHairline) {
+        BotaoCalmo("Duplicar ficha", Modifier.weight(1f), Icones.copy, c.bgSurface, tamanho = 13f, borda = c.lineHairline) {
             loja.nav.voltar()
             loja.fazer { loja.treino.duplicarFicha(f) }
         }

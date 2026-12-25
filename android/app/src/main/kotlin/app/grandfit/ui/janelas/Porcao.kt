@@ -166,7 +166,7 @@ fun Porcao(alimento: Alimento?, item: ItemRefeicao?) {
 
         if (alimento != null) {
             Row(Modifier.fillMaxWidth(), Arrangement.End) {
-                Pilula("Reportar erro nutricional", icone = Icones.flagDuotone, tamanhoIcone = 14, cor = c.inkSecondary, tamanho = 12.5f, lados = 10.dp) {
+                Pilula("Reportar erro nutricional", icone = Icones.flag, tamanhoIcone = 14, cor = c.inkSecondary, tamanho = 12.5f, lados = 10.dp) {
                     fechar()
                     loja.nav.abrir(Janela.AvisarErro(alimento))
                 }

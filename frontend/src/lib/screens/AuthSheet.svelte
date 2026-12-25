@@ -266,7 +266,7 @@
         style:background="var(--accent-soft)"
         style:color="var(--accent)"
       >
-        <span class="shrink-0 mt-0.5"><Icon name="envelope-simple-duotone" size={18} /></span>
+        <span class="shrink-0 mt-0.5"><Icon name="envelope-simple" size={18} /></span>
         <span>{infoMsg}</span>
       </div>
     {/if}
@@ -370,7 +370,7 @@
           class="inline-flex items-center gap-2 min-h-[44px] px-3 text-[14px] font-semibold"
           style:color="var(--accent)"
         >
-          <Icon name="envelope-simple-duotone" size={18} />
+          <Icon name="envelope-simple" size={18} />
           Entrar com código por e-mail
         </button>
       </div>
@@ -381,7 +381,7 @@
           style:background="var(--accent-soft)"
           style:color="var(--accent)"
         >
-          <Icon name="envelope-simple-duotone" size={20} />
+          <Icon name="envelope-simple" size={20} />
         </span>
         <div class="min-w-0">
           <p class="text-[13.5px] font-semibold wrap-break-word">{app.user?.email || email}</p>

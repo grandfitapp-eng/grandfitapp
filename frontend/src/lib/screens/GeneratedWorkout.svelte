@@ -203,7 +203,7 @@
         style:background="var(--accent-soft)"
         style:color="var(--accent)"
       >
-        <Icon name="arrows-clockwise-duotone" size={16} />
+        <Icon name="arrows-clockwise" size={16} />
         <span>Gerar outro</span>
       </button>
     {/if}

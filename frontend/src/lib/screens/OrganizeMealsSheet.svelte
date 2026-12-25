@@ -80,7 +80,7 @@
             class="pressable flex items-center justify-center w-11 h-11 rounded-full disabled:opacity-30"
             style:color="var(--signal-over)"
           >
-            <Icon name="trash-duotone" size={17} />
+            <Icon name="trash" size={17} />
           </button>
         </span>
       </li>

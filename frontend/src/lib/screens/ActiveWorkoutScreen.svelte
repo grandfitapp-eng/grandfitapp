@@ -145,7 +145,7 @@
         <div class="flex items-center justify-between gap-2">
           <div class="flex items-center gap-2">
             <span style:color="var(--accent)">
-              <Icon name="timer-duotone" size={19} />
+              <Icon name="timer" size={19} />
             </span>
             <span class="text-[13px] font-semibold" style:color="var(--ink-secondary)">Descanso</span>
             <span class="tnum text-[18px] font-bold" style:color="var(--accent)">{formattedRest}</span>
@@ -252,7 +252,7 @@
                 class="pressable shrink-0 inline-flex items-center justify-center w-10 h-10 rounded-full"
                 style:color="var(--ink-tertiary)"
               >
-                <Icon name="trash-duotone" size={16} />
+                <Icon name="trash" size={16} />
               </button>
             </div>
 
@@ -270,7 +270,7 @@
                 style:background="var(--bg-well)"
                 style:color="var(--ink-secondary)"
               >
-                <Icon name="arrows-left-right-duotone" size={14} />
+                <Icon name="arrows-left-right" size={14} />
                 <span>Substituir</span>
               </button>
 
@@ -282,7 +282,7 @@
                   style:background="var(--bg-well)"
                   style:color="var(--ink-secondary)"
                 >
-                  <Icon name="calculator-duotone" size={14} />
+                  <Icon name="calculator" size={14} />
                   <span>Anilhas</span>
                 </button>
               {/if}
@@ -294,7 +294,7 @@
                 style:background={ex.notes ? 'var(--accent-soft)' : 'var(--bg-well)'}
                 style:color={ex.notes ? 'var(--accent)' : 'var(--ink-secondary)'}
               >
-                <Icon name="note-pencil-duotone" size={14} />
+                <Icon name="note-pencil" size={14} />
                 <span>Nota</span>
               </button>
 
@@ -306,7 +306,7 @@
                   style:background={linkedNext ? 'var(--accent-soft)' : 'var(--bg-well)'}
                   style:color={linkedNext ? 'var(--accent)' : 'var(--ink-secondary)'}
                 >
-                  <Icon name="link-simple-duotone" size={14} />
+                  <Icon name="link-simple" size={14} />
                   <span>Bi-set</span>
                 </button>
               {/if}
@@ -341,7 +341,7 @@
                 style:background="var(--accent-soft)"
                 style:color="var(--accent)"
               >
-                <Icon name="sparkle-duotone" size={14} />
+                <Icon name="sparkle" size={14} />
                 <span>{hint}</span>
               </div>
             {/if}

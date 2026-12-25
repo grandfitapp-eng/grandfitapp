@@ -30,7 +30,7 @@
           style:background="var(--accent-soft)"
           style:color="var(--accent)"
         >
-          <Icon name="download-simple-duotone" size={17} />
+          <Icon name="download-simple" size={17} />
           <span>Baixar JSON</span>
         </button>
         <button
@@ -39,7 +39,7 @@
           class="pressable min-h-[46px] rounded-[13px] text-[14px] font-semibold flex items-center justify-center gap-1.5"
           style:background="var(--bg-well)"
         >
-          <Icon name="download-simple-duotone" size={17} />
+          <Icon name="download-simple" size={17} />
           <span>Baixar CSV</span>
         </button>
       </div>

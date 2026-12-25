@@ -62,7 +62,7 @@
           style:background="var(--signal-success-soft)"
           style:color="var(--signal-success)"
         >
-          <Icon name="check-circle-duotone" size={18} />
+          <Icon name="check-circle" size={18} />
           <span class="tnum font-semibold">
             +{fmtInt(res.kcalBurned)} kcal registradas na Dieta
           </span>
@@ -73,7 +73,7 @@
       {#if res.prs.length > 0}
         <div class="rounded-[18px] p-3.5 space-y-2" style:background="var(--meal-amber-soft)">
           <div class="flex items-center gap-1.5 text-[14px] font-bold" style:color="var(--meal-amber)">
-            <Icon name="trophy-duotone" size={18} />
+            <Icon name="trophy" size={18} />
             <span>
               {res.prs.length === 1 ? 'Novo recorde pessoal' : `${res.prs.length} novos recordes pessoais`}
             </span>
@@ -113,7 +113,7 @@
           style:background="var(--bg-well)"
           style:color="var(--accent)"
         >
-          <Icon name="users-three-duotone" size={17} />
+          <Icon name="users-three" size={17} />
           <span>{sharing ? 'Publicando...' : 'Compartilhar no Meu Jornal'}</span>
         </button>
 

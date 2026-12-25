@@ -52,7 +52,7 @@ fun Perfil() = Pagina {
     if (!loja.temConta) {
         Convite()
         Column(Modifier.fillMaxWidth().grupo()) {
-            Ajuste(Icones.calculatorDuotone, c.accent, c.accentSoft, "Simular IMC e calorias", "") { loja.nav.abrir(Janela.Simulacao) }
+            Ajuste(Icones.calculator, c.accent, c.accentSoft, "Simular IMC e calorias", "") { loja.nav.abrir(Janela.Simulacao) }
             Divisa()
             Aparencia()
             Divisa()
@@ -68,13 +68,13 @@ fun Perfil() = Pagina {
             val ligados = loja.lembretes.lista.count { it.enabled }
             val falta = loja.conta?.emailVerified == false
             Ajuste(
-                Icones.bellDuotone, c.mealBreakfast, c.mealBreakfastSoft, "Lembretes",
+                Icones.bell, c.mealBreakfast, c.mealBreakfastSoft, "Lembretes",
                 if (!loja.lembretes.ligados || ligados == 0) "Desligados" else quantos(ligados, "ativo", "ativos"),
             ) { loja.nav.abrir(Janela.Lembretes) }
             Divisa()
             Aparencia()
             Divisa()
-            Ajuste(Icones.lockKeyDuotone, c.accent, c.accentSoft, "Conta e segurança", if (falta) "Confirmar e-mail" else "", falta) { loja.nav.abrir(Janela.Seguranca) }
+            Ajuste(Icones.lockKey, c.accent, c.accentSoft, "Conta e segurança", if (falta) "Confirmar e-mail" else "", falta) { loja.nav.abrir(Janela.Seguranca) }
             Divisa()
             Dados()
         }
@@ -83,9 +83,9 @@ fun Perfil() = Pagina {
 }
 
 private val COM_CONTA = listOf(
-    Triple(Icones.forkKnifeDuotone, "Dieta", "Refeições, água e calorias"),
-    Triple(Icones.personArmsSpreadDuotone, "Corpo", "Peso, IMC e marcos"),
-    Triple(Icones.usersThreeDuotone, "Comunidade", "Fotos, jornal e outras pessoas"),
+    Triple(Icones.forkKnife, "Dieta", "Refeições, água e calorias"),
+    Triple(Icones.personArmsSpread, "Corpo", "Peso, IMC e marcos"),
+    Triple(Icones.usersThree, "Comunidade", "Fotos, jornal e outras pessoas"),
 )
 
 /** O único convite do app para criar conta (RepeticaoTest). */
@@ -190,7 +190,7 @@ private fun Aparencia() {
     val loja = LocalLoja.current
     val c = cores
     Row(Modifier.fillMaxWidth().heightIn(min = 60.dp).padding(start = 16.dp, end = 12.dp, top = 6.dp, bottom = 6.dp), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
-        Quadro(Icones.moonStarsDuotone, c.mealDinnerSoft, c.mealDinner, 32, 10, 17)
+        Quadro(Icones.moonStars, c.mealDinnerSoft, c.mealDinner, 32, 10, 17)
         LadoALado(Modifier.weight(1f), fatia = 2.2f / 3.2f) {
             Texto("Tema", 15f, peso = 500)
             Segmentos(listOf("light" to "Claro", "dark" to "Escuro", "system" to "Auto"), loja.tema, "Escolher tema de aparência", aoMudar = loja::mudarTema)
@@ -201,7 +201,7 @@ private fun Aparencia() {
 @Composable
 private fun Dados() {
     val loja = LocalLoja.current
-    Ajuste(Icones.shieldCheckDuotone, cores.signalExercise, cores.signalExerciseSoft, "Privacidade e dados", "") { loja.nav.abrir(Janela.Privacidade) }
+    Ajuste(Icones.shieldCheck, cores.signalExercise, cores.signalExerciseSoft, "Privacidade e dados", "") { loja.nav.abrir(Janela.Privacidade) }
 }
 
 @Composable
@@ -222,7 +222,7 @@ private fun Rodape() {
             Modifier.toque("Sincronização: $situacao") { loja.fazer { loja.sincronizar() } }.heightIn(min = 44.dp),
             Arrangement.spacedBy(6.dp), Alignment.CenterVertically,
         ) {
-            Simbolo(if (ligada) Icones.cloudCheckDuotone else Icones.cloudSlashDuotone, 17, if (ligada) c.signalSuccess else c.inkTertiary)
+            Simbolo(if (ligada) Icones.cloudCheck else Icones.cloudSlash, 17, if (ligada) c.signalSuccess else c.inkTertiary)
             Texto(situacao, 13.5f, cor = c.inkSecondary)
         }
         Pilula("Sair da conta", cor = c.signalOver, lados = 0.dp) { loja.fazer { loja.sair() } }

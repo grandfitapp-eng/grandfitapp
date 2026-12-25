@@ -77,8 +77,8 @@ fun RefeicaoAberta(id: String) {
                 }
             }
             Row(Modifier.fillMaxWidth().padding(top = 12.dp), Arrangement.spacedBy(4.dp, Alignment.End)) {
-                Pilula("Renomear", icone = Icones.notePencilDuotone, tamanhoIcone = 15, cor = c.inkSecondary, tamanho = 13f) { loja.nav.abrir(Janela.RenomearRefeicao(r.id)) }
-                Pilula("Copiar de ontem", icone = Icones.copyDuotone, tamanhoIcone = 15, cor = c.inkSecondary, tamanho = 13f) { loja.fazer { loja.diario.copiarDeOntem(r.id) } }
+                Pilula("Renomear", icone = Icones.notePencil, tamanhoIcone = 15, cor = c.inkSecondary, tamanho = 13f) { loja.nav.abrir(Janela.RenomearRefeicao(r.id)) }
+                Pilula("Copiar de ontem", icone = Icones.copy, tamanhoIcone = 15, cor = c.inkSecondary, tamanho = 13f) { loja.fazer { loja.diario.copiarDeOntem(r.id) } }
             }
         }
     }
@@ -94,8 +94,8 @@ private fun SemAlimentos(r: Refeicao) {
         Texto("Nenhum alimento registrado ainda", 15f, peso = 600, alinhar = TextAlign.Center)
         Texto("Adicione alimentos ou copie a refeição de ontem em um toque.", 13.5f, cor = c.inkSecondary, alinhar = TextAlign.Center)
         FlowRow(Modifier.padding(top = 4.dp), Arrangement.spacedBy(8.dp, Alignment.CenterHorizontally), Arrangement.spacedBy(8.dp)) {
-            Pilula("Copiar de ontem", icone = Icones.copyDuotone, fundo = c.bgWell) { loja.fazer { loja.diario.copiarDeOntem(r.id) } }
-            Pilula("Renomear", icone = Icones.notePencilDuotone, fundo = c.bgWell) { loja.nav.abrir(Janela.RenomearRefeicao(r.id)) }
+            Pilula("Copiar de ontem", icone = Icones.copy, fundo = c.bgWell) { loja.fazer { loja.diario.copiarDeOntem(r.id) } }
+            Pilula("Renomear", icone = Icones.notePencil, fundo = c.bgWell) { loja.nav.abrir(Janela.RenomearRefeicao(r.id)) }
         }
     }
 }
@@ -126,9 +126,9 @@ private fun LinhaDoItem(item: ItemRefeicao) {
                 },
                 14.5f, Modifier.weight(1f), peso = 600,
             )
-            BotaoIcone(Icones.slidersHorizontalDuotone, "Editar porção de ${item.foodName}", fundo = c.bgWell) { loja.nav.abrir(Janela.EditarPorcao(item)) }
-            BotaoIcone(Icones.copyDuotone, "Duplicar ${item.foodName}") { loja.fazer { loja.diario.duplicar(item) } }
-            BotaoIcone(Icones.trashDuotone, "Remover ${item.foodName}", cor = c.signalOver) { loja.fazer { loja.diario.remover(item) } }
+            BotaoIcone(Icones.slidersHorizontal, "Editar porção de ${item.foodName}", fundo = c.bgWell) { loja.nav.abrir(Janela.EditarPorcao(item)) }
+            BotaoIcone(Icones.copy, "Duplicar ${item.foodName}") { loja.fazer { loja.diario.duplicar(item) } }
+            BotaoIcone(Icones.trash, "Remover ${item.foodName}", cor = c.signalOver) { loja.fazer { loja.diario.remover(item) } }
         }
     }
 }
@@ -192,7 +192,7 @@ fun OrganizarRefeicoes() {
                     val ultima = i == ativas.lastIndex
                     BotaoIcone(Icones.caretUpBold, "Subir ${r.name}", Modifier.alpha(if (primeira) 0.5f else 1f), lado = 40, tamanho = 14, ligado = !primeira) { passo(i, i - 1) }
                     BotaoIcone(Icones.caretDownBold, "Descer ${r.name}", Modifier.alpha(if (ultima) 0.5f else 1f), lado = 40, tamanho = 14, ligado = !ultima) { passo(i, i + 1) }
-                    BotaoIcone(Icones.trashDuotone, "Apagar ${r.name}", cor = c.signalOver, ligado = ativas.size > 1) { loja.fazer { loja.diario.apagarRefeicao(r.id) } }
+                    BotaoIcone(Icones.trash, "Apagar ${r.name}", cor = c.signalOver, ligado = ativas.size > 1) { loja.fazer { loja.diario.apagarRefeicao(r.id) } }
                 }
                 if (i < ativas.lastIndex) Divisa()
             }

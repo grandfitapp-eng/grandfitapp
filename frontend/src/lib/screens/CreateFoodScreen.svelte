@@ -281,7 +281,7 @@
                   style:background="var(--accent-soft)"
                   style:color="var(--accent)"
                 >
-                  <Icon name="barcode-duotone" size={19} />
+                  <Icon name="barcode" size={19} />
                 </button>
               </div>
             </div>
@@ -514,7 +514,7 @@
                         class="flex items-center justify-center w-9 h-9 rounded-full"
                         style:color="var(--signal-over)"
                       >
-                        <Icon name="trash-duotone" size={16} />
+                        <Icon name="trash" size={16} />
                       </button>
                     </div>
                   </li>

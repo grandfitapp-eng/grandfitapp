@@ -156,7 +156,7 @@
           style:color="var(--signal-fire)"
           aria-label="Sequência de {d.streakDays} dias"
         >
-          <Icon name="fire-duotone" size={14} />
+          <Icon name="fire" size={14} />
           <span class="tnum">{d.streakDays} {d.streakDays === 1 ? 'dia' : 'dias'}</span>
         </span>
       </div>
@@ -175,7 +175,7 @@
           style:color={calendarOpen ? 'var(--accent)' : 'var(--ink-primary)'}
           style:border-color={calendarOpen ? 'transparent' : 'var(--line-hairline)'}
         >
-          <Icon name="calendar-dots-duotone" size={20} />
+          <Icon name="calendar-dots" size={20} />
         </button>
 
         <button
@@ -187,7 +187,7 @@
           style:color="var(--ink-primary)"
           style:border-color="var(--line-hairline)"
         >
-          <Icon name="magnifying-glass-duotone" size={20} />
+          <Icon name="magnifying-glass" size={20} />
         </button>
       </div>
     {/if}
@@ -413,7 +413,7 @@
           style:color="var(--ink-secondary)"
         >
           <span class="mt-0.5 shrink-0" style:color="var(--accent)">
-            <Icon name="sparkle-duotone" size={15} />
+            <Icon name="sparkle" size={15} />
           </span>
           <span>{d.insight}</span>
         </div>
@@ -484,7 +484,7 @@
             class="pressable inline-flex items-center gap-1 min-h-[44px] px-2.5 rounded-full text-[13px] font-semibold"
             style:color="var(--ink-secondary)"
           >
-            <Icon name="list-bullets-duotone" size={15} />
+            <Icon name="list-bullets" size={15} />
             <span>Organizar</span>
           </button>
           <button
@@ -524,7 +524,7 @@
           style:background="var(--signal-water-soft)"
           style:color="var(--signal-water)"
         >
-          <Icon name="drop-duotone" size={20} />
+          <Icon name="drop" size={20} />
         </span>
         <span class="min-w-0">
           <span class="block text-[15.5px] font-semibold leading-tight">Água</span>

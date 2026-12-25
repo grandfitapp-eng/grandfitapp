@@ -84,7 +84,7 @@
 
 {#snippet appearance()}
   <div class="flex items-center gap-3 pl-4 pr-3 min-h-[60px]">
-    {@render label('moon-stars-duotone', 'meal-indigo', 'Tema')}
+    {@render label('moon-stars', 'meal-indigo', 'Tema')}
     <div class="ml-auto w-[196px] shrink-0">
       <SegmentedControl
         options={themeOptions}
@@ -98,12 +98,12 @@
 
 {#snippet install()}
   {#if !app.isStandalonePwa}
-    {@render row('device-mobile-duotone', 'accent', 'Instalar no celular', '', () => app.promptInstallPwa())}
+    {@render row('device-mobile', 'accent', 'Instalar no celular', '', () => app.promptInstallPwa())}
   {/if}
 {/snippet}
 
 {#snippet privacy()}
-  {@render row('shield-check-duotone', 'signal-exercise', 'Privacidade e dados', '', () => (app.showLgpdSheet = true))}
+  {@render row('shield-check', 'signal-exercise', 'Privacidade e dados', '', () => (app.showLgpdSheet = true))}
 {/snippet}
 
 <!--
@@ -119,7 +119,7 @@
   {#if !app.hasAccount}
     <AccountInvite />
     <div class="ios-group overflow-hidden divide-y">
-      {@render row('calculator-duotone', 'accent', 'Simular IMC e calorias', '', () => (app.showSimulationSheet = true))}
+      {@render row('calculator', 'accent', 'Simular IMC e calorias', '', () => (app.showSimulationSheet = true))}
       {@render appearance()}
       {@render install()}
       {@render privacy()}
@@ -182,7 +182,7 @@
       <h2 class="text-[13.5px] font-semibold px-2" style:color="var(--ink-secondary)">Configurações</h2>
       <div class="ios-group overflow-hidden divide-y">
         {@render row(
-          'bell-duotone',
+          'bell',
           'meal-amber',
           'Lembretes',
           activeReminders === 0 ? 'Desligados' : `${activeReminders} ${activeReminders === 1 ? 'ativo' : 'ativos'}`,
@@ -191,7 +191,7 @@
         {@render appearance()}
         {@render install()}
         {@render row(
-          'lock-key-duotone',
+          'lock-key',
           'accent',
           'Conta e segurança',
           needsEmail ? 'Confirmar e-mail' : '',
@@ -211,7 +211,7 @@
         style:color="var(--ink-secondary)"
       >
         <span style:color={app.isOnline ? 'var(--signal-success)' : 'var(--ink-tertiary)'}>
-          <Icon name={app.isOnline ? 'cloud-check-duotone' : 'cloud-slash-duotone'} size={17} />
+          <Icon name={app.isOnline ? 'cloud-check' : 'cloud-slash'} size={17} />
         </span>
         <span>{sync}</span>
       </button>

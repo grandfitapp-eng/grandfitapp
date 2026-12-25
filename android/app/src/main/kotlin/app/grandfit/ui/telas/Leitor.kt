@@ -229,7 +229,7 @@ fun Leitor(rascunho: RascunhoAlimento?) {
                         Modifier.height(IntrinsicSize.Min).fundo(ESCURO, CircleShape).border(1.dp, Color.White.copy(alpha = 0.16f), CircleShape).padding(4.dp),
                         verticalAlignment = Alignment.CenterVertically,
                     ) {
-                        Comando("Lanterna", Icones.flashlightDuotone, lanterna) {
+                        Comando("Lanterna", Icones.flashlight, lanterna) {
                             val c = camera
                             if (c == null || !c.cameraInfo.hasFlashUnit()) {
                                 loja.avisar("Lanterna indisponível neste aparelho", 2200)
@@ -239,7 +239,7 @@ fun Leitor(rascunho: RascunhoAlimento?) {
                             }
                         }
                         Spacer(Modifier.width(1.dp).height(20.dp).background(Color.White.copy(alpha = 0.15f)))
-                        Comando("Digitar código", Icones.keyboardDuotone, digitando) { digitando = estado != EstadoDaCamera.Ligada || !digitando }
+                        Comando("Digitar código", Icones.keyboard, digitando) { digitando = estado != EstadoDaCamera.Ligada || !digitando }
                     }
                     if (digitando) Digitar(buscando, ::procurar)
                 }

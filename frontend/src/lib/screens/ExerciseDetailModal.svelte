@@ -61,7 +61,7 @@
           style:background={ex.isFavorite ? 'var(--meal-amber-soft)' : 'var(--bg-well)'}
           style:color={ex.isFavorite ? 'var(--meal-amber)' : 'var(--ink-secondary)'}
         >
-          <Icon name={ex.isFavorite ? 'star-fill' : 'star-duotone'} size={17} />
+          <Icon name={ex.isFavorite ? 'star-fill' : 'star'} size={17} />
           <span>{ex.isFavorite ? 'Favorito' : 'Favoritar'}</span>
         </button>
 
@@ -72,7 +72,7 @@
           style:background={ex.pinnedNote ? 'var(--accent-soft)' : 'var(--bg-well)'}
           style:color={ex.pinnedNote ? 'var(--accent)' : 'var(--ink-secondary)'}
         >
-          <Icon name="note-pencil-duotone" size={17} />
+          <Icon name="note-pencil" size={17} />
           <span>{ex.pinnedNote ? 'Editar nota' : 'Nota técnica'}</span>
         </button>
       </div>
@@ -117,7 +117,7 @@
           style:background="var(--accent-soft)"
           style:color="var(--accent)"
         >
-          <Icon name="note-pencil-duotone" size={16} />
+          <Icon name="note-pencil" size={16} />
           <span>{ex.pinnedNote}</span>
         </div>
       {/if}

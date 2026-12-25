@@ -308,7 +308,7 @@
               style:background={torchOn ? 'rgba(65, 228, 102, 0.25)' : 'transparent'}
               style:color={torchOn ? '#93F29A' : '#F5F7FA'}
             >
-              <Icon name="flashlight-duotone" size={18} />
+              <Icon name="flashlight" size={18} />
               <span>Lanterna</span>
             </button>
             <span class="w-px h-5 bg-white/15" aria-hidden="true"></span>
@@ -319,7 +319,7 @@
               style:background={manualOpen ? 'rgba(65, 228, 102, 0.25)' : 'transparent'}
               style:color={manualOpen ? '#93F29A' : '#F5F7FA'}
             >
-              <Icon name="keyboard-duotone" size={18} />
+              <Icon name="keyboard" size={18} />
               <span>Digitar código</span>
             </button>
           </div>

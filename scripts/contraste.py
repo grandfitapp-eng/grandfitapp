@@ -19,6 +19,7 @@ SUAVES = {
 }
 TEXTO = [(t, f) for t in ("inkPrimary", "inkSecondary", "inkTertiary") for f in (*FUNDOS, "bgWell")]
 TEXTO += [(t, f) for t in (*SUAVES, "macroProtein", "macroCarb", "macroFat") for f in FUNDOS]
+TEXTO += [(t, "bgWell") for t in ("macroProtein", "macroCarb", "macroFat", "signalWater", "signalSuccess", "signalExercise")]
 TEXTO += [*SUAVES.items(), ("accent", "bgWell"), ("inkPrimary", "accentSoft"), ("onAccent", "accentFill")]
 FORMAS = [("toggleOn", "bgSurface"), ("musclePrimary", "bgSurface"), ("muscleSupport", "bgSurface")]
 

@@ -19,37 +19,31 @@
     id: TabId;
     label: string;
     icon: IconName;
-    activeIcon: IconName;
   }> = [
     {
       id: 'diet',
       label: 'Dieta',
-      icon: 'fork-knife-duotone',
-      activeIcon: 'fork-knife-fill'
+      icon: 'fork-knife'
     },
     {
       id: 'workout',
       label: 'Treino',
-      icon: 'barbell-duotone',
-      activeIcon: 'barbell-fill'
+      icon: 'barbell'
     },
     {
       id: 'body',
       label: 'Corpo',
-      icon: 'person-arms-spread-duotone',
-      activeIcon: 'person-arms-spread-fill'
+      icon: 'person-arms-spread'
     },
     {
       id: 'community',
       label: 'Comunidade',
-      icon: 'users-three-duotone',
-      activeIcon: 'users-three-fill'
+      icon: 'users-three'
     },
     {
       id: 'profile',
       label: 'Perfil',
-      icon: 'user-duotone',
-      activeIcon: 'user-fill'
+      icon: 'user'
     }
   ];
 
@@ -86,7 +80,7 @@
         style:color={active ? 'var(--accent)' : 'var(--ink-secondary)'}
       >
         <span class="tab-icon-wrap inline-flex" class:is-active={active}>
-          <Icon name={active ? tab.activeIcon : tab.icon} size={21} />
+          <Icon name={tab.icon} size={21} />
         </span>
         <span class="text-[clamp(9px,2.8vw,11px)] font-semibold leading-none tracking-[-0.01em]">{tab.label}</span>
       </button>

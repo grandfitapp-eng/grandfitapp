@@ -221,7 +221,7 @@
               style:background="var(--signal-success-soft)"
               style:color="var(--signal-success)"
             >
-              <Icon name="check-circle-duotone" size={14} />
+              <Icon name="check-circle" size={14} />
               Verificado
             </span>
           {:else}

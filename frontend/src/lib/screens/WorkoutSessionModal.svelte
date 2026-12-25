@@ -87,7 +87,7 @@
               <span class="tnum font-semibold inline-flex items-center gap-1.5 text-right">
                 {#if set.isPr}
                   <span class="inline-flex items-center gap-1 text-[12px]" style:color="var(--meal-amber)">
-                    <Icon name="trophy-duotone" size={13} />
+                    <Icon name="trophy" size={13} />
                     <span>Recorde</span>
                   </span>
                 {/if}

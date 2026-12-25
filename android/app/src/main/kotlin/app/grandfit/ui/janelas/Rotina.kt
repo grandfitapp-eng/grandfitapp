@@ -104,12 +104,12 @@ fun Lembretes() {
             }
             Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
                 if (lembretes.ligados) {
-                    BotaoCalmo("Desativar notificações neste aparelho", icone = Icones.bellDuotone, altura = 44.dp, tamanho = 13.5f) {
+                    BotaoCalmo("Desativar notificações neste aparelho", icone = Icones.bell, altura = 44.dp, tamanho = 13.5f) {
                         lembretes.desligar()
                         loja.avisar("Notificações desativadas neste aparelho", 2800)
                     }
                 } else {
-                    BotaoCalmo(if (negado) "Abrir ajustes do celular" else "Ativar notificações neste aparelho", icone = Icones.bellDuotone, altura = 44.dp, tamanho = 13.5f, aoTocar = ::ligar)
+                    BotaoCalmo(if (negado) "Abrir ajustes do celular" else "Ativar notificações neste aparelho", icone = Icones.bell, altura = 44.dp, tamanho = 13.5f, aoTocar = ::ligar)
                 }
                 Texto(
                     when {
@@ -140,7 +140,7 @@ private fun LinhaDoLembrete(l: Lembrete) {
             Texto(nomeDosDias(l.daysMask), 12f, cor = c.inkSecondary)
         }
         Chave(l.enabled, "Ativar lembrete ${l.mealName}") { loja.fazer { loja.lembretes.alternar(l) } }
-        BotaoIcone(Icones.trashDuotone, "Excluir lembrete ${l.mealName}", cor = c.inkTertiary) { loja.fazer { loja.lembretes.remover(l) } }
+        BotaoIcone(Icones.trash, "Excluir lembrete ${l.mealName}", cor = c.inkTertiary) { loja.fazer { loja.lembretes.remover(l) } }
     }
 }
 
@@ -173,8 +173,8 @@ fun Conquistas() {
                             if (i > 0) Divisa()
                             Row(Modifier.padding(horizontal = 16.dp, vertical = 14.dp).semantics(true) { }, Arrangement.spacedBy(12.dp)) {
                                 Quadro(
-                                    if (m.achieved) Icones.trophyDuotone else Icones.medalDuotone,
-                                    if (m.achieved) c.signalFireSoft else c.bgWell, if (m.achieved) c.signalFire else c.inkTertiary, 40, tamanho = 20,
+                                    if (m.achieved) Icones.trophy else Icones.medal,
+                                    if (m.achieved) c.signalFireSoft else c.bgWell, if (m.achieved) c.signalFire else c.inkTertiary, 40, tamanho = 20, umaCor = !m.achieved,
                                 )
                                 Column(Modifier.weight(1f), Arrangement.spacedBy(6.dp)) {
                                     Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {

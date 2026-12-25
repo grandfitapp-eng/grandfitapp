@@ -213,7 +213,7 @@ private fun EmailAtual(conta: Conta, codigo: String, aoMudar: (String) -> Unit, 
                 Texto("E-mail atual", 12f, peso = 500, cor = c.inkSecondary)
                 Texto(conta.email, 15f, peso = 600)
             }
-            if (conta.emailVerified) Selo("Verificado", c.signalSuccessSoft, c.signalSuccess, Icones.checkCircleDuotone)
+            if (conta.emailVerified) Selo("Verificado", c.signalSuccessSoft, c.signalSuccess, Icones.checkCircle)
             else Selo("Pendente", c.mealBreakfastSoft, c.mealBreakfast)
         }
         if (!conta.emailVerified) {
@@ -300,8 +300,8 @@ fun Privacidade() {
                 Titulo("Exportar seus dados", 15f)
                 Texto("Baixe todo o histórico de refeições, treinos, pesos e medidas em formato aberto.", 13f, cor = c.inkSecondary, altura = MEDIA)
                 Row(Modifier.height(IntrinsicSize.Min), Arrangement.spacedBy(10.dp)) {
-                    BotaoCalmo("Baixar JSON", Modifier.weight(1f).fillMaxHeight(), Icones.downloadSimpleDuotone, c.accentSoft, c.accent, ligado = !ocupado) { emJson.launch("grandfit-dados.json") }
-                    BotaoCalmo("Baixar CSV", Modifier.weight(1f).fillMaxHeight(), Icones.downloadSimpleDuotone, ligado = !ocupado) { emCsv.launch("grandfit-dados.csv") }
+                    BotaoCalmo("Baixar JSON", Modifier.weight(1f).fillMaxHeight(), Icones.downloadSimple, c.accentSoft, c.accent, ligado = !ocupado) { emJson.launch("grandfit-dados.json") }
+                    BotaoCalmo("Baixar CSV", Modifier.weight(1f).fillMaxHeight(), Icones.downloadSimple, ligado = !ocupado) { emCsv.launch("grandfit-dados.csv") }
                 }
             }
             Column(Modifier.fillMaxWidth().grupo().padding(16.dp), Arrangement.spacedBy(12.dp)) {

@@ -85,7 +85,7 @@
           style:background="var(--bg-surface)"
           style:color="var(--ink-primary)"
         >
-          <Icon name="list-bullets-duotone" size={17} />
+          <Icon name="list-bullets" size={17} />
           <span>Exercícios</span>
         </button>
         <button
@@ -96,7 +96,7 @@
           style:background="var(--bg-surface)"
           style:color="var(--ink-primary)"
         >
-          <Icon name="sliders-horizontal-duotone" size={19} />
+          <Icon name="sliders-horizontal" size={19} />
         </button>
       </div>
     </header>
@@ -133,7 +133,7 @@
                 style:background="var(--accent-soft)"
                 style:color="var(--accent)"
               >
-                <Icon name="lightning-duotone" size={19} />
+                <Icon name="lightning" size={19} />
               </span>
               <div class="min-w-0">
                 <span class="block text-[12px] font-semibold" style:color="var(--accent)">
@@ -299,7 +299,7 @@
             style:background="var(--signal-exercise-soft)"
             style:color="var(--signal-exercise)"
           >
-            <Icon name="person-simple-run-duotone" size={20} />
+            <Icon name="person-simple-run" size={20} />
           </span>
           <span class="flex-1 min-w-0">
             <span class="block text-[15px] font-semibold leading-snug">Outra atividade</span>
@@ -334,7 +334,7 @@
               style:background="var(--bg-well)"
               style:color="var(--accent)"
             >
-              <Icon name="lightning-duotone" size={13} />
+              <Icon name="lightning" size={13} />
               <span>Gerar</span>
             </button>
           </div>
@@ -395,7 +395,7 @@
                         style:background="var(--meal-amber-soft)"
                         style:color="var(--meal-amber)"
                       >
-                        <Icon name="trophy-duotone" size={11} />
+                        <Icon name="trophy" size={11} />
                         <span>{s.prCount} PR</span>
                       </span>
                     {/if}
@@ -413,7 +413,7 @@
                   style:background="var(--bg-well)"
                   style:color="var(--ink-primary)"
                 >
-                  <Icon name="arrows-clockwise-duotone" size={14} />
+                  <Icon name="arrows-clockwise" size={14} />
                   <span>Repetir</span>
                 </button>
               </div>

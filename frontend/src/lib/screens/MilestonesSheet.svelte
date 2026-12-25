@@ -70,7 +70,7 @@
               style:background={m.achieved ? 'var(--signal-fire-soft)' : 'var(--bg-well)'}
               style:color={m.achieved ? 'var(--signal-fire)' : 'var(--ink-tertiary)'}
             >
-              <Icon name={m.achieved ? 'trophy-duotone' : 'medal-duotone'} size={20} />
+              <Icon name={m.achieved ? 'trophy' : 'medal'} size={20} mono={!m.achieved} />
             </span>
 
             <div class="flex-1 min-w-0 space-y-1.5">

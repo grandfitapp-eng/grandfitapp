@@ -234,7 +234,7 @@ private fun TreinoEmAndamento(modifier: Modifier) {
             .vidro(Pilula).border(1.dp, c.accent, Pilula).heightIn(min = 42.dp).padding(horizontal = 16.dp, vertical = 8.dp),
         Arrangement.spacedBy(8.dp), Alignment.CenterVertically,
     ) {
-        Simbolo(Icones.lightningDuotone, 16, c.accent)
+        Simbolo(Icones.lightning, 16, c.accent)
         Texto(treino.title, 13f, Modifier.weight(1f, false), peso = 600)
         Texto("Retomar", 13f, peso = 700, cor = c.accent)
     }

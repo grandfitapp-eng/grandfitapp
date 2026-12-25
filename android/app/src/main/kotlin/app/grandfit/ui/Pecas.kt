@@ -192,8 +192,8 @@ fun BotaoIcone(
 
 /** Quadradinho colorido com ícone, no começo das linhas. */
 @Composable
-fun Quadro(icone: Icone, fundo: Color, cor: Color, lado: Int = 36, raio: Int = 12, tamanho: Int = 19) =
-    Box(Modifier.size(lado.dp).fundo(fundo, raio), Alignment.Center) { Simbolo(icone, tamanho, cor) }
+fun Quadro(icone: Icone, fundo: Color, cor: Color, lado: Int = 36, raio: Int = 12, tamanho: Int = 19, umaCor: Boolean = false) =
+    Box(Modifier.size(lado.dp).fundo(fundo, raio), Alignment.Center) { Simbolo(icone, tamanho, cor, umaCor = umaCor) }
 
 /** Opção que liga e desliga, em pílula. */
 @Composable

@@ -136,7 +136,7 @@ fun Atividade() {
                                 Texto(e.activityName, 14.5f, peso = 600)
                                 Texto("${e.durationMin?.let { "$it min · " }.orEmpty()}${inteiro(e.kcalBurned)} kcal", 12f, cor = c.inkSecondary)
                             }
-                            BotaoIcone(Icones.trashDuotone, "Remover ${e.activityName}", tamanho = 16, cor = c.signalOver) { loja.fazer { loja.diario.removerExercicio(e.id) } }
+                            BotaoIcone(Icones.trash, "Remover ${e.activityName}", tamanho = 16, cor = c.signalOver) { loja.fazer { loja.diario.removerExercicio(e.id) } }
                         }
                     }
                 }
@@ -155,7 +155,7 @@ fun Atividade() {
                     }
                 }
                 Row(Modifier.fillMaxWidth().fundo(c.signalExerciseSoft, 14).padding(horizontal = 16.dp, vertical = 12.dp), Arrangement.spacedBy(8.dp), Alignment.CenterVertically) {
-                    Simbolo(Icones.personSimpleRunDuotone, 17, c.signalExercise)
+                    Simbolo(Icones.personSimpleRun, 17, c.signalExercise)
                     Texto("Gasto estimado", 13.5f, Modifier.weight(1f), peso = 600, cor = c.signalExercise)
                     Texto("${inteiro(estimadas)} kcal", 18f, peso = 700, cor = c.signalExercise)
                 }

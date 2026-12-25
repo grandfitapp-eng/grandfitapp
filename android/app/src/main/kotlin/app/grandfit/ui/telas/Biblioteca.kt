@@ -107,7 +107,7 @@ fun Biblioteca(modo: Escolher) {
         item("busca") { BuscaDeExercicios(f) }
         item("equipamentos") {
             Tira("Filtrar por equipamento", 14.dp) {
-                Opcao("Favoritos", f.soFavoritos, if (f.soFavoritos) c.mealBreakfastSoft else c.bgSurface, if (f.soFavoritos) c.mealBreakfast else c.inkSecondary, icone = if (f.soFavoritos) Icones.starFill else Icones.starDuotone) {
+                Opcao("Favoritos", f.soFavoritos, if (f.soFavoritos) c.mealBreakfastSoft else c.bgSurface, if (f.soFavoritos) c.mealBreakfast else c.inkSecondary, icone = if (f.soFavoritos) Icones.starFill else Icones.star) {
                     t.filtrar(f.copy(soFavoritos = !f.soFavoritos))
                 }
                 if (t.preferencias.availableEquipment.isNotEmpty()) DeEquipamento("Meus equip.", f.meusEquipamentos) {
@@ -153,7 +153,7 @@ private fun BuscaDeExercicios(f: FiltroExercicios) {
         Modifier.padding(bottom = 14.dp).fillMaxWidth().vidro(app.grandfit.ui.canto(16)).heightIn(min = 48.dp).padding(start = 14.dp, end = 6.dp),
         Arrangement.spacedBy(10.dp), Alignment.CenterVertically,
     ) {
-        Simbolo(Icones.magnifyingGlassDuotone, 18, c.inkTertiary)
+        Simbolo(Icones.magnifyingGlass, 18, c.inkTertiary)
         BasicTextField(
             f.texto, { t.filtrar(f.copy(texto = it)) },
             Modifier.weight(1f).comTeclado().semantics { contentDescription = "Buscar exercícios" },
@@ -212,7 +212,7 @@ private fun LinhaDoExercicio(ex: Exercicio, troca: Boolean, aoAbrir: () -> Unit,
             }
         }
         if (aoEscolher != null) {
-            BotaoIcone(if (troca) Icones.arrowsLeftRightDuotone else Icones.plusBold, "Selecionar ${ex.namePt}", tamanho = 16, cor = c.accent, fundo = c.accentSoft, aoTocar = aoEscolher)
+            BotaoIcone(if (troca) Icones.arrowsLeftRight else Icones.plusBold, "Selecionar ${ex.namePt}", tamanho = 16, cor = c.accent, fundo = c.accentSoft, aoTocar = aoEscolher)
         } else {
             BotaoIcone(Icones.caretRightBold, "Ver execução de ${ex.namePt}", lado = 40, tamanho = 14, cor = c.inkTertiary, aoTocar = aoAbrir)
         }

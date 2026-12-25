@@ -65,7 +65,7 @@
         style:background="var(--accent-soft)"
         style:color="var(--accent)"
       >
-        <Icon name="copy-duotone" size={13} />
+        <Icon name="copy" size={13} />
         <span>Colar código</span>
       </button>
     {/if}

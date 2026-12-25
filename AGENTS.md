@@ -27,12 +27,12 @@ O design visual, a arquitetura de telas, a iconografia e o fluxo de ações apro
 1. **Direção Visual:** **Verde Vivo & Limão · Apple Liquid Glass iOS** (Modo Claro, Escuro e Automático do sistema via tokens OKLCH em [docs/DESIGN.md](./docs/DESIGN.md)). Vidro translúcido (`backdrop-filter`) apenas na camada flutuante/chrome — nunca em dezenas de linhas de lista. **Modais travados como Pop-up Centralizado Liquid Glass Regular** (`Variante 1` aprovada: card flutuante arredondado nos 4 cantos `26px`, fundo desfocado com `backdrop-filter: blur(12px) saturate(140%)`, entrada composta `scale(0.94) -> 1` — proibido reverter para sheet colado na metade inferior da tela). **Fundo Ambiental Travado (`06 · Halos Orbitais · Refração Liquid Glass`, aprovado em 2026-12-17):** `AmbientBackdrop.svelte` com 3 halos OKLCH suaves (`--ambient-halo-1/2/3`, cobalto/índigo frio/celeste) em órbita contínua (`16s`) + pulso respiratório (`7,4s`) 100% composto na GPU (`transform`/`opacity`, zero `filter: blur`, suspenso no Scanner e respeitando `prefers-reduced-motion` / `prefers-reduced-transparency`).
 2. **ZERO cara de "vibe coding" / template genérico de IA:**
    - Proibido cards brancos genéricos idênticos empilhados, gradientes roxo/azul, preto + verde neon, creme + terracota clichê, emojis na UI, barras arco-íris, strings decorativas (`A · B · C` em títulos, `WORD — subtexto`, etiquetas `ALL-CAPS` acima de todo cabeçalho ou pontinho colorido ao lado do logo).
-3. **Iconografia Travada (`#07 Comida Real` nas Refeições + `#05 Phosphor Duotone & Fill` na UI):**
-   - **Refeições (aprovado em 2026-12-16):** usar exclusivamente **`MealIcon.svelte` (`#07 · Comida Real · Flat-Craft`)** em container neutro `--bg-well` (Café da manhã: xícara quente; Almoço: tigela cobalto de refeição; Lanches: maçã fresca com folha; Jantar: tigela índigo de sopa; Personalizada: bowl terracota), conforme [ICONS.md](./ICONS.md).
-   - **Navegação, utilidades e ações:** usar exclusivamente **Phosphor Duotone** (`ph:*-duotone`) no conteúdo/ações e **Phosphor Fill** (`ph:*-fill`) na aba ativa da Tab Bar, conforme [ICONS.md](./ICONS.md).
+3. **Iconografia Travada (família ilustrada do GrandFit, aprovada pelo usuário em 2026-12-25):**
+   - **Refeições:** usar exclusivamente **`MealIcon.svelte`** (desenhos `meal-*`) em container neutro `--bg-well`, com o prato em cores naturais, conforme [ICONS.md](./ICONS.md).
+   - **Navegação, utilidades e ações:** usar exclusivamente os desenhos de `frontend/src/lib/icons/paths.ts`, iguais no site e no Android; sinais simples (mais, fechar, setas, tocar) de uma cor só, conforme [ICONS.md](./ICONS.md).
    - Proibido usar `Lucide` wireframe ou emojis na UI do produto.
 4. **Navegação Inferior Travada (Tab Bar Pura — 5 Abas, aprovada pelo usuário em 2026-12-25):**
-   - Cápsula flutuante única Apple Liquid Glass com **Dieta · Treino · Corpo · Comunidade · Perfil** (ícones Phosphor Fill na aba ativa e Duotone nas inativas).
+   - Cápsula flutuante única Apple Liquid Glass com **Dieta · Treino · Corpo · Comunidade · Perfil** (o mesmo ícone ilustrado nos dois estados; a aba ativa ganha a cápsula `--accent-soft` e o nome em `--accent`).
    - **Cada área é completa** (escolhido pelo usuário em 2026-12-25): `Dieta` só tem comida e água, `Treino` só tem exercício, e `Corpo` guarda o resultado dos dois. `Dieta` e `Treino` têm a chave **`Hoje | Evolução`** logo abaixo do título (num outro dia, a primeira opção da `Dieta` mostra qual é: `Ontem`, `16 dez`). **Proibido** pôr registro de exercício ou peso na `Dieta`, comida no `Treino` ou gráfico de uma área na outra (`e2e/areas.spec.ts`).
    - **Sem conta, a barra mostra só `Treino` e `Perfil`** (aprovado em 2026-12-25). As cinco aparecem ao entrar, e o app abre na `Dieta`. **Proibido** mostrar aba que só leva a um pedido de conta.
    - **Proibido** adicionar aba fixa `Buscar`, botão solto de scanner/câmera ou FAB flutuante na barra inferior.
@@ -71,7 +71,7 @@ O design visual, a arquitetura de telas, a iconografia e o fluxo de ações apro
    - **Gestalt & IA:** existe algum card órfão ou métrica irmã separada em regiões distantes? Se sim, **unificar antes de entregar**.
    - **Repetição (`uma-vez-so`):** com **todas as abas lado a lado**, sem conta e com conta, alguma mensagem, cartão ou convite aparece em mais de um lugar? Se sim, **deixar só um antes de entregar**.
    - **Hierarquia & Fluxo:** existe mais de 1 CTA primário na visão, botão duplicado ou ação fora do lugar? Se sim, **corrigir antes de entregar**.
-   - **Microcopy & Visual:** existe abreviação dev (`×N`), jargão técnico, emoji, ícone fora de Phosphor Duotone/Fill ou cara de template de IA? Se sim, **eliminar antes de entregar**.
+   - **Microcopy & Visual:** existe abreviação dev (`×N`), jargão técnico, emoji, ícone fora da família ilustrada do GrandFit ou cara de template de IA? Se sim, **eliminar antes de entregar**.
    - **Engenharia & Qualidade:** validar `cargo clippy --all-targets -- -D warnings`, `cargo test`, `svelte-check`, bundle JS inicial `< 65 KB` gzip, `docker compose config --quiet`, Playwright E2E mobile e `axe-core` WCAG 2.2 AA (0 violações Claro/Escuro).
 4. **Subagentes:** qualquer subagente delegado para implementar, projetar ou revisar algo também DEVE ler e cumprir ao pé da letra todas as skills correspondentes, a trava de design/Gestalt/fluxo e o protocolo do `CHECKLIST.md`.
 
@@ -138,7 +138,7 @@ Sempre que o agente precisar fazer uma pergunta, esclarecer uma dúvida ou solic
 
 ## 6. Visão do Produto & Stack Travada
 - **Produto:** **GrandFit** — PWA instalável (iOS e Android) focado em contagem de calorias, macros, scanner de código de barras, água, exercícios, metas calóricas (TMB/TDEE) e acompanhamento de peso para o mercado brasileiro, leve em celulares antigos (`< 65 KB` JS inicial gzip).
-- **Frontend (`frontend/`):** Svelte 5 (Runes) + Vite + Tailwind CSS v4 + `vite-plugin-pwa` + SVGs inline **Phosphor Duotone/Fill** ([ICONS.md](./ICONS.md)) + `BarcodeDetector` / `zxing-wasm` lazy em Web Worker + `IndexedDB` local-first.
+- **Frontend (`frontend/`):** Svelte 5 (Runes) + Vite + Tailwind CSS v4 + `vite-plugin-pwa` + SVGs inline da **família ilustrada do GrandFit** ([ICONS.md](./ICONS.md)) + `BarcodeDetector` / `zxing-wasm` lazy em Web Worker + `IndexedDB` local-first.
 - **Backend (`backend/`):** Rust (Axum + Tokio + SQLx) + PostgreSQL 17 + Meilisearch + Open Food Facts cache-aside.
 - **Base de Alimentos:** TACO / TBCA + Open Food Facts sob demanda (com cache no Postgres) + comunidade.
 - **Idioma da Interface:** Português do Brasil (`pt-BR`), microcopy claro, direto e sem julgamento.

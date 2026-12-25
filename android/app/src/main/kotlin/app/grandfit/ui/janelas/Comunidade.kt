@@ -163,7 +163,7 @@ private fun EscolherFoto(jaTem: Boolean, preparando: Boolean, aoEscolher: (Uri) 
     Box {
         BotaoCalmo(
             if (preparando) "Preparando a foto..." else if (jaTem) "Trocar foto" else "Escolher ou tirar foto",
-            icone = Icones.cameraDuotone, fundo = c.accentSoft, cor = c.accent, borda = c.accent, altura = 48.dp, raio = 14, ligado = !preparando,
+            icone = Icones.camera, fundo = c.accentSoft, cor = c.accent, borda = c.accent, altura = 48.dp, raio = 14, ligado = !preparando,
         ) { menu = true }
         if (menu) MenuDeOpcoes(listOf(true to "Tirar foto", false to "Escolher da galeria"), null, { menu = false }) { tirar ->
             if (tirar == true) permissao.launch(Manifest.permission.CAMERA) else galeria.launch(PickVisualMediaRequest(PickVisualMedia.ImageOnly))

@@ -2,7 +2,7 @@
 
 > **Referência de Coreografia:** **Watermelon UI** (`https://ui.watermelon.sh` · MCP oficial `watermelon-ui` conectado em `https://mcp.watermelon.sh/mcp`)  
 > **Implementação no GrandFit:** **Porte nativo 100% em Svelte 5 (Runes) + Tailwind CSS v4 + CSS/WAAPI**  
-> **Contrato Visual Travado:** **Verde Vivo & Limão · Apple Liquid Glass iOS** ([DESIGN.md](./DESIGN.md)), iconografia **Phosphor Duotone/Fill** ([ICONS.md](../ICONS.md)), **Gestalt *One card, one subject*** e regras de [AGENTS.md](../AGENTS.md).
+> **Contrato Visual Travado:** **Verde Vivo & Limão · Apple Liquid Glass iOS** ([DESIGN.md](./DESIGN.md)), iconografia **família ilustrada do GrandFit** ([ICONS.md](../ICONS.md)), **Gestalt *One card, one subject*** e regras de [AGENTS.md](../AGENTS.md).
 
 ---
 
@@ -66,7 +66,7 @@ Todos os 30 slugs abaixo foram verificados no catálogo oficial do Watermelon UI
 
 | # | Slug Watermelon UI | Aplicação Implementada no GrandFit | Status |
 | :---: | :--- | :--- | :---: |
-| 19 | `save-toggle` | Pop spring tátil ao favoritar (`star-duotone` → `star-fill`) em `SearchScreen` e curtir (`heart`) em `CommunityScreen`. | Concluída (`T-1401`) |
+| 19 | `save-toggle` | Pop spring tátil ao favoritar (`star` → `star-fill`) em `SearchScreen` e curtir (`heart`) em `CommunityScreen`. | Concluída (`T-1401`) |
 | 20 | `quick-option-picker` | Popover ancorado Liquid Glass com rotação da seta e lista escalonada em `MealSelectorPill` (`Almoço ⌄`). | Concluída (`T-1401`) |
 | 21 | `progressive-input-stack` | Seções escalonadas, prévia calórica animada e `MorphButton` em `OnboardingSheet`. | Concluída (`T-1402`) |
 | 22 | `adaptive-slider` | Faixa calórica adaptativa por objetivo + barra visual proporcional P/C/G em `GoalsSheet`. | Concluída (`T-1402`) |

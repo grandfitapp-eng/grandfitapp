@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Desenha os ícones instaláveis do site com as cores de frontend/public/favicon.svg.
+"""Desenha os ícones instaláveis do site com as cores e o símbolo de frontend/public/favicon.svg.
 
 Uso: python3 scripts/icones_app.py  (precisa do Pillow)
 """
@@ -13,10 +13,13 @@ from pathlib import Path
 from PIL import Image, ImageDraw
 
 PUBLICO = Path(__file__).resolve().parents[1] / "frontend/public"
+SVG = (PUBLICO / "favicon.svg").read_text(encoding="utf-8")
 CORES = [
     tuple(int(c[i : i + 2], 16) for i in (0, 2, 4))
-    for c in re.findall(r'stop-color="#([0-9A-F]{6})"', (PUBLICO / "favicon.svg").read_text(encoding="utf-8"))
+    for c in re.findall(r'stop-color="#([0-9A-F]{6})"', SVG)
 ]
+
+HALTER = [tuple(map(float, r)) for r in re.findall(r'<rect x="([\d.]+)" y="([\d.]+)" width="([\d.]+)" height="([\d.]+)" rx="([\d.]+)"', SVG)]
 
 
 def fundo(lado: int) -> Image.Image:
@@ -39,16 +42,19 @@ def icone(lado: int, escala: float = 1, cantos: bool = False) -> Image.Image:
     clara = Image.new("L", (grande, grande))
     desenho = ImageDraw.Draw(clara)
 
-    def disco(x: float, y: float, raio: float, tom: int) -> None:
-        desenho.ellipse((x - raio, y - raio, x + raio, y + raio), fill=tom)
+    def ponto(x: float, y: float) -> tuple[float, float]:
+        return centro + (x - 32) * u, centro + (y - 32) * u
 
-    disco(centro, centro, 21 * u, 71)
-    arco = math.degrees(math.atan2(7.8, -16.2))
-    desenho.pieslice((centro - 21 * u, centro - 21 * u, centro + 21 * u, centro + 21 * u), -90, arco, fill=255)
-    disco(centro, centro, 15 * u, 0)
-    for graus in (-90, arco):
-        disco(centro + 18 * u * math.cos(math.radians(graus)), centro + 18 * u * math.sin(math.radians(graus)), 3 * u, 255)
-    disco(centro, centro, 4.5 * u, 255)
+    # O G: um arco com pontas redondas e o halter no lugar da barra da letra.
+    raio, meia = 18.5, 3.5
+    inicio, fim = (math.degrees(math.atan2(y - 32, x - 32)) for x, y in ((50.4, 34), (45.9, 19.8)))
+    desenho.pieslice((*ponto(32 - raio - meia, 32 - raio - meia), *ponto(32 + raio + meia, 32 + raio + meia)), inicio, fim, fill=255)
+    desenho.ellipse((*ponto(32 - raio + meia, 32 - raio + meia), *ponto(32 + raio - meia, 32 + raio - meia)), fill=0)
+    for graus in (inicio, fim):
+        x, y = (32 + raio * eixo(math.radians(graus)) for eixo in (math.cos, math.sin))
+        desenho.ellipse((*ponto(x - meia, y - meia), *ponto(x + meia, y + meia)), fill=255)
+    for x, y, largura, altura, canto in HALTER:
+        desenho.rounded_rectangle((*ponto(x, y), *ponto(x + largura, y + altura)), canto * u, fill=255)
 
     imagem = fundo(lado)
     imagem.paste((255, 255, 255), mask=clara.resize((lado, lado), Image.Resampling.LANCZOS))

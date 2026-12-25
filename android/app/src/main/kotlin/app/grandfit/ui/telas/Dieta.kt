@@ -112,18 +112,18 @@ private fun Cabecalho(dia: LocalDate, sequencia: Int, calendario: Boolean, evolu
                     Modifier.semantics(true) { contentDescription = "Sequência de ${quantos(sequencia, "dia", "dias")}" },
                     Arrangement.spacedBy(4.dp), Alignment.CenterVertically,
                 ) {
-                    Simbolo(Icones.fireDuotone, 14, c.signalFire)
+                    Simbolo(Icones.fire, 14, c.signalFire)
                     Texto(quantos(sequencia, "dia", "dias"), 12.5f, peso = 600, cor = c.signalFire)
                 }
             }
         }
         if (!evolucao) {
             BotaoIcone(
-                Icones.calendarDotsDuotone, if (calendario) "Recolher calendário mensal" else "Abrir calendário mensal",
+                Icones.calendarDots, if (calendario) "Recolher calendário mensal" else "Abrir calendário mensal",
                 tamanho = 20, cor = if (calendario) c.accent else c.inkPrimary, fundo = if (calendario) c.accentSoft else c.bgSurface,
                 borda = if (calendario) Color.Transparent else c.lineHairline, aoTocar = aoAbrirCalendario,
             )
-            BotaoIcone(Icones.magnifyingGlassDuotone, "Buscar alimentos", tamanho = 20, cor = c.inkPrimary, fundo = c.bgSurface, borda = c.lineHairline) {
+            BotaoIcone(Icones.magnifyingGlass, "Buscar alimentos", tamanho = 20, cor = c.inkPrimary, fundo = c.bgSurface, borda = c.lineHairline) {
                 loja.diario.abrirBuscaDaHora()
             }
         }
@@ -222,7 +222,7 @@ private fun Resumo(d: Diario) {
         }
         d.insight?.let {
             Row(Modifier.fillMaxWidth().fundo(c.bgWell, 13).padding(horizontal = 12.dp, vertical = 8.dp), Arrangement.spacedBy(8.dp)) {
-                Simbolo(Icones.sparkleDuotone, 15, c.accent, Modifier.padding(top = 2.dp))
+                Simbolo(Icones.sparkle, 15, c.accent, Modifier.padding(top = 2.dp))
                 Texto(it, 12.5f, cor = c.inkSecondary, altura = MEDIA)
             }
         }
@@ -293,7 +293,7 @@ private fun Refeicoes(refeicoes: List<Refeicao>) {
     Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
         Row(Modifier.padding(horizontal = 4.dp), verticalAlignment = Alignment.CenterVertically) {
             Titulo("Refeições", 16.5f, Modifier.weight(1f), espaco = -0.015f)
-            Pilula("Organizar", icone = Icones.listBulletsDuotone, tamanhoIcone = 15, cor = c.inkSecondary, tamanho = 13f, lados = 10.dp) {
+            Pilula("Organizar", icone = Icones.listBullets, tamanhoIcone = 15, cor = c.inkSecondary, tamanho = 13f, lados = 10.dp) {
                 loja.nav.abrir(Janela.OrganizarRefeicoes)
             }
             Pilula("Nova", icone = Icones.plusBold, tamanhoIcone = 12, cor = c.accent, tamanho = 13f, lados = 10.dp) { loja.nav.abrir(Janela.NovaRefeicao) }
@@ -363,7 +363,7 @@ private fun Agua(d: Diario) {
             Modifier.weight(1f).toque("Abrir detalhes de hidratação") { loja.nav.abrir(Janela.Agua) }.heightIn(min = 44.dp),
             Arrangement.spacedBy(12.dp), Alignment.CenterVertically,
         ) {
-            Quadro(Icones.dropDuotone, c.signalWaterSoft, c.signalWater, 40, 13, 20)
+            Quadro(Icones.drop, c.signalWaterSoft, c.signalWater, 40, 13, 20)
             Column(Modifier.weight(1f)) {
                 Texto("Água", 15.5f, peso = 600, altura = MEDIA)
                 Texto("${inteiro(d.waterMl)} de ${inteiro(d.waterTargetMl)} ml", 13f, Modifier.padding(top = 2.dp), cor = c.inkSecondary)

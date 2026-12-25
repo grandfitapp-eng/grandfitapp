@@ -139,7 +139,7 @@
               class="pressable flex items-center justify-center w-9 h-9 rounded-full"
               style:color="var(--ink-tertiary)"
             >
-              <Icon name="trash-duotone" size={17} />
+              <Icon name="trash" size={17} />
             </button>
           </div>
         </div>
@@ -198,7 +198,7 @@
           style:background="var(--bg-well)"
           style:color="var(--ink-primary)"
         >
-          <Icon name="bell-duotone" size={17} />
+          <Icon name="bell" size={17} />
           <span>
             {#if !app.user}
               Entrar para receber alertas

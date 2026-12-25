@@ -368,7 +368,7 @@ fun DetalheDoTreino(t: Treino) {
                         Row(Modifier.fillMaxWidth().padding(horizontal = 14.dp, vertical = 10.dp), Arrangement.spacedBy(8.dp), Alignment.CenterVertically) {
                             Texto("Série ${i + 1}${TIPOS[s.setType]?.let { " · $it" }.orEmpty()}", 13.5f, Modifier.weight(1f), cor = c.inkSecondary)
                             if (s.isPr) {
-                                Simbolo(Icones.trophyDuotone, 13, c.mealBreakfast)
+                                Simbolo(Icones.trophy, 13, c.mealBreakfast)
                                 Texto("Recorde", 12f, peso = 600, cor = c.mealBreakfast)
                             }
                             Texto(textoDaSerie(s), 13.5f, peso = 600, alinhar = TextAlign.End)
@@ -401,7 +401,7 @@ fun ResumoDoTreino() {
                 Modifier.fillMaxWidth().fundo(c.signalSuccessSoft, 15).padding(horizontal = 14.dp, vertical = 10.dp),
                 Arrangement.spacedBy(10.dp), Alignment.CenterVertically,
             ) {
-                Simbolo(Icones.checkCircleDuotone, 18, c.signalSuccess)
+                Simbolo(Icones.checkCircle, 18, c.signalSuccess)
                 Texto("+${inteiro(r.kcalBurned)} kcal registradas na Dieta", 13f, peso = 600, cor = c.signalSuccess)
             }
             if (r.prs.isNotEmpty()) Recordes(r.prs)
@@ -415,7 +415,7 @@ fun ResumoDoTreino() {
                         }
                     }
                 }
-                BotaoCalmo(if (publicando) "Publicando..." else "Compartilhar no Meu Jornal", icone = Icones.usersThreeDuotone, cor = c.accent, ligado = !publicando) {
+                BotaoCalmo(if (publicando) "Publicando..." else "Compartilhar no Meu Jornal", icone = Icones.usersThree, cor = c.accent, ligado = !publicando) {
                     publicando = true
                     loja.fazer {
                         loja.treino.compartilharNoJornal()
@@ -432,7 +432,7 @@ private fun Recordes(lista: List<Recorde>) {
     val c = cores
     Column(Modifier.fillMaxWidth().fundo(c.mealBreakfastSoft, 18).padding(14.dp), Arrangement.spacedBy(8.dp)) {
         Row(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalAlignment = Alignment.CenterVertically) {
-            Simbolo(Icones.trophyDuotone, 18, c.mealBreakfast)
+            Simbolo(Icones.trophy, 18, c.mealBreakfast)
             Titulo(if (lista.size == 1) "Novo recorde pessoal" else quantos(lista.size, "", "novos recordes pessoais"), 14f, peso = 700)
         }
         for (r in lista) Row(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalAlignment = Alignment.CenterVertically) {

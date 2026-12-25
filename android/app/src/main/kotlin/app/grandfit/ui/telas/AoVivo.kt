@@ -145,7 +145,7 @@ private fun Descanso() {
                 Modifier.fillMaxWidth().vidroForte(canto(18), 8.dp).contorno(c.accent, 18).padding(12.dp), Arrangement.spacedBy(8.dp),
             ) {
                 Row(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalAlignment = Alignment.CenterVertically) {
-                    Simbolo(Icones.timerDuotone, 19, c.accent)
+                    Simbolo(Icones.timer, 19, c.accent)
                     Texto("Descanso", 13f, Modifier.semantics { liveRegion = LiveRegionMode.Polite }, peso = 600, cor = c.inkSecondary)
                     Texto(relogio(restam), 18f, Modifier.weight(1f), peso = 700, cor = c.accent)
                     Pilula("-15s", fundo = c.bgWell, tamanho = 12.5f, altura = 40.dp, lados = 10.dp, rotulo = "Tirar 15 segundos") { treino.ajustarDescanso(-15) }
@@ -201,15 +201,15 @@ private fun Cartao(ex: ExercicioAoVivo, posicao: Int, ultimo: Boolean, comProxim
                     )
                 }
             }
-            BotaoIcone(Icones.trashDuotone, "Remover ${ex.exercise.namePt}", tamanho = 16, cor = c.inkTertiary) { loja.fazer { treino.retirar(posicao) } }
+            BotaoIcone(Icones.trash, "Remover ${ex.exercise.namePt}", tamanho = 16, cor = c.inkTertiary) { loja.fazer { treino.retirar(posicao) } }
         }
         FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
-            Ferramenta("Substituir", Icones.arrowsLeftRightDuotone) { treino.abrirBiblioteca(Escolher.Trocar(posicao, ex.exercise.muscleGroup)) }
-            if (!ex.exercise.porTempo) Ferramenta("Anilhas", Icones.calculatorDuotone) {
+            Ferramenta("Substituir", Icones.arrowsLeftRight) { treino.abrirBiblioteca(Escolher.Trocar(posicao, ex.exercise.muscleGroup)) }
+            if (!ex.exercise.porTempo) Ferramenta("Anilhas", Icones.calculator) {
                 loja.nav.abrir(Janela.Anilhas(ex.sets.firstNotNullOfOrNull { s -> s.weightKg?.takeIf { it > 0 } } ?: 60.0))
             }
-            Ferramenta("Nota", Icones.notePencilDuotone, ex.notes.isNotEmpty()) { anotando = !anotando }
-            if (!ultimo) Ferramenta("Bi-set", Icones.linkSimpleDuotone, comProximo) { loja.fazer { treino.juntarComProximo(posicao) } }
+            Ferramenta("Nota", Icones.notePencil, ex.notes.isNotEmpty()) { anotando = !anotando }
+            if (!ultimo) Ferramenta("Bi-set", Icones.linkSimple, comProximo) { loja.fazer { treino.juntarComProximo(posicao) } }
         }
         if (anotando) {
             Campo(ex.notes, { loja.fazer { treino.anotarNoTreino(posicao, it) } }, "Nota de ${ex.exercise.namePt}", dica = "Ex.: Banco furo 4, pegada supinada", limite = 240, tamanho = 13.5f, altura = 44.dp, raio = 11, fundo = c.bgWell, aoConcluir = { anotando = false })
@@ -220,7 +220,7 @@ private fun Cartao(ex: ExercicioAoVivo, posicao: Int, ultimo: Boolean, comProxim
         if (sugestao != null) Row(
             Modifier.fillMaxWidth().fundo(c.accentSoft, 11).padding(horizontal = 12.dp, vertical = 6.dp), Arrangement.spacedBy(6.dp), Alignment.CenterVertically,
         ) {
-            Simbolo(Icones.sparkleDuotone, 14, c.accent)
+            Simbolo(Icones.sparkle, 14, c.accent)
             Texto(sugestao, 12f, peso = 600, cor = c.accent)
         }
         Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {

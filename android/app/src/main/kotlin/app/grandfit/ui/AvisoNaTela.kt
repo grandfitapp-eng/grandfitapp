@@ -44,7 +44,7 @@ fun AvisoNaTela(aviso: Aviso?, baixo: Boolean, modifier: Modifier = Modifier, ao
                     ) {
                         Texto(aviso.texto, 14f, Modifier.weight(1f), peso = 500)
                         if (aviso.acao != null) {
-                            Pilula(aviso.acao, icone = Icones.clockCounterClockwiseDuotone, tamanhoIcone = 14, fundo = c.accentFill, cor = c.onAccent, altura = 36.dp, lados = 14.dp) {
+                            Pilula(aviso.acao, icone = Icones.clockCounterClockwise, tamanhoIcone = 14, fundo = c.accentFill, cor = c.onAccent, altura = 36.dp, lados = 14.dp) {
                                 aoFechar()
                                 aviso.aoTocar()
                             }

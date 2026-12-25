@@ -1,66 +1,44 @@
 # GrandFit — Especificação de Iconografia (`ICONS.md`)
 
-> **Família Aprovada:**
-> - **Refeições (Dieta, Seletor e Modal):** **#07 Comida Real (Flat-Craft)** via `MealIcon.svelte` (`viewBox="0 0 32 32"`, formas geométricas planas autorais sem emojis nem IDs duplicados) — escolhido pelo usuário em 2026-12-16 para trazer calor humano e conexão imediata com alimentação real.
-> - **Navegação, Utilidades & Ações:** **Phosphor Duotone (`ph:*-duotone`) + Phosphor Fill (`ph:*-fill`)** (Direção #05 — Editorial Orgânico), harmonizando com **Verde Vivo & Limão · Apple Liquid Glass iOS**.
+> **Família aprovada em 2026-12-25: ilustrados do GrandFit.** Desenhados do zero para o app, no estilo "Comida Real" das refeições, com a paleta Verde Vivo & Limão. Valem no site e no Android. Só mudam com permissão do usuário.
+> **Ícone do app:** o G do GrandFit segurando um halter, em branco sobre o degradê do verde ao limão (`frontend/public/favicon.svg`).
 
 ---
 
-## 1. Regras de Construção & Hierarquia
-- **ViewBox padrão:** `0 0 256 256` (geometria vetorial oficial Phosphor).
-- **Camadas Duotone:**
-  - Camada base translúcida (`opacity: 0.2`) trazendo volume e calor humano sem poluir.
-  - Camada principal sólida (`fill="currentColor"`, `opacity: 1.0`) com terminais arredondados e peso óptico calmo.
-- **Estados na Tab Bar (Apple HIG):**
-  - **Aba ativa:** variante **Fill** (`ph:*-fill`) em `--accent` sobre cápsula `--accent-soft`.
-  - **Aba inativa:** variante **Duotone** (`ph:*-duotone`) em `--ink-secondary` (`#586278` claro / `#97A2B8` escuro).
-- **Tiles de Refeição (`#07 Comida Real · Flat-Craft` — `MealIcon.svelte`, `viewBox="0 0 32 32"`):**
-  - Container neutro limpo (`w-10 h-10 rounded-[13px]`, `background: var(--bg-well)` + hairline sutil) destacando as cores naturais de comida tanto no Claro quanto no Escuro (substituindo os quadrados escuros monocromáticos anteriores).
-  - **Café da manhã (`breakfast`):** caneca de cerâmica creme quente (`#EAE0CF` / `#C9B79B`) com café espresso (`#7C441B`), pires suave e vapor âmbar (`#E29A3F`).
-  - **Almoço (`lunch`):** tigela cobalto (`#2F6DF2`) com arroz (`#F8FAFC` / `#CBD5E1`), proteína grelhada (`#E89B4A`), folha verde (`#2DBE83`) e tomate (`#E05A47`).
-  - **Lanches (`snacks`):** maçã fresca (`#E6534E`), folha verde (`#2DB97E`), cabinho madeira (`#8A5A32`) e brilho sutil no topo esquerdo.
-  - **Jantar (`dinner`):** tigela índigo (`#5856B8`) com caldo dourado (`#F2B050`), detalhe cremoso e vapor lilás (`#9D9AF2`).
-  - **Refeição personalizada (`custom`):** bowl terracota (`#D9822B`) com folhas e grãos.
-  - **Regra técnica (`draw-icons`):** zero `<defs>`, `<mask>`, `<clipPath>` ou `<filter>` com IDs repetíveis; 100% inline SVG leve (`< 0,6 KB` gzip).
+## 1. Regras de Construção
+- **Onde ficam:** `frontend/src/lib/icons/paths.ts`. Depois de mudar: `python3 scripts/android_visual.py`. Ícone do app: `python3 scripts/icones_app.py`.
+- **Quadro:** 32 por 32, com folga de 3 a 4 em volta. Vistos de frente.
+- **Construção:** formas cheias e planas; traço só em hastes, setas e braços, de 1,8 a 4, com pontas redondas.
+- **Tons:** a forma principal em verde `g` e a segunda em limão `l` ou verde vivo `v`. Azul, ciano, laranja, âmbar e vermelho só quando a cor é do assunto (água, corrida, fogo, prêmio, curtir). Branco só em brilho ou detalhe interno.
+- **Leitura:** a forma principal tem contraste mínimo de 3:1 com o fundo; limão nunca carrega o sentido sozinho.
+- **Uma cor só (`mono` no site, `umaCor` no Android):** sobre botão colorido e no que ainda não foi alcançado.
+- **Sinais:** mais, menos, fechar, confirmar, setas, tocar e pausar são simples, de uma cor só (Phosphor Bold e Fill, licença MIT), para não disputar atenção.
+- **Aba ativa:** o mesmo desenho sobre a cápsula `--accent-soft`, com o nome em `--accent`.
+- **Refeições:** container neutro `--bg-well`, com o prato em cores naturais.
+- **Proibido:** emoji, Lucide, degradê dentro de ícone e desenho de outra família no meio desta.
 
 ---
 
-## 2. Mapa Oficial de Metáforas
+## 2. Mapa Oficial
 
-| Função na UI | Ícone Phosphor (Padrão) | Ícone Ativo / Alternativo | Tamanho |
-| :--- | :--- | :--- | :---: |
-| **Aba Dieta** | `ph:fork-knife-duotone` | `ph:fork-knife-fill` | `20px` |
-| **Aba Treino** | `ph:barbell-duotone` | `ph:barbell-fill` | `20px` |
-| **Aba Corpo** | `ph:person-arms-spread-duotone` | `ph:person-arms-spread-fill` | `20px` |
-| **Aba Perfil** | `ph:user-duotone` | `ph:user-fill` | `20px` |
-| **Treino / Execução** | `ph:timer-duotone`, `ph:play-fill`, `ph:pause-fill` | `ph:lightning-duotone`, `ph:arrows-clockwise-duotone` | `16–20px` |
-| **Fichas / Ferramentas** | `ph:list-bullets-duotone`, `ph:arrows-left-right-duotone`, `ph:calculator-duotone` | `ph:note-pencil-duotone`, `ph:link-simple-duotone`, `ph:caret-up-bold` | `16–18px` |
-| **Busca (Topo Dieta)** | `ph:magnifying-glass-duotone` | `ph:magnifying-glass-fill` | `19px` |
-| **Calendário Mensal** | `ph:calendar-dots-duotone` | — | `19px` |
-| **Multi-seleção** | `ph:square-duotone` | `ph:check-square-duotone` | `20px` |
-| **Histórico de busca** | `ph:clock-counter-clockwise-duotone` | — | `15px` |
-| **Lembretes / Marcos** | `ph:bell-duotone`, `ph:trophy-duotone` | `ph:medal-duotone` | `18px` |
-| **Comunidade / Álbum** | `ph:users-three-duotone`, `ph:images-duotone`, `ph:camera-duotone` | `ph:heart-fill`, `ph:chat-circle-duotone` | `18px` |
-| **Instalar PWA** | `ph:device-mobile-duotone` | — | `18px` |
-| **Café da manhã** | `MealIcon` (`breakfast` · Comida Real) | — | `30px` (`20px` seletor) |
-| **Almoço** | `MealIcon` (`lunch` · Comida Real) | — | `30px` (`20px` seletor) |
-| **Lanches** | `MealIcon` (`snacks` · Comida Real) | — | `30px` (`20px` seletor) |
-| **Jantar** | `MealIcon` (`dinner` · Comida Real) | — | `30px` (`20px` seletor) |
-| **Refeição custom** | `MealIcon` (`custom` · Comida Real) | — | `30px` (`20px` seletor) |
-| **Scanner EAN** | `ph:barcode-duotone` | — | `20px` |
-| **Hidratação** | `ph:drop-duotone` | — | `19px` |
-| **Streak / Fogo** | `ph:fire-duotone` | — | `16px` |
-| **Sync Offline** | `ph:cloud-check-duotone` | — | `16px` |
-| **Lanterna (Scanner)** | `ph:flashlight-duotone` | — | `19px` |
-| **Digitar EAN** | `ph:keyboard-duotone` | — | `17px` |
-| **Renomear refeição** | `ph:note-pencil-duotone` | — | `15–16px` |
-| **Organizar refeições** | `ph:list-bullets-duotone`, `ph:caret-up-bold`, `ph:caret-down-bold`, `ph:trash-duotone` | — | `14–17px` |
-| **Editar porção** | `ph:sliders-horizontal-duotone` | — | `16px` |
-| **Autenticação & Segurança** | `ph:envelope-simple-duotone`, `ph:lock-key-duotone` | `ph:check-circle-duotone` | `18–20px` |
-| **Ações estruturais** | `ph:plus-bold`, `ph:x-bold`, `ph:caret-right-bold` | — | `14–16px` |
+| Função | Ícones | Tamanho |
+| :--- | :--- | :---: |
+| **Abas Dieta, Treino, Corpo, Comunidade e Perfil** | `fork-knife`, `barbell`, `person-arms-spread`, `users-three`, `user` | `21px` |
+| **Refeições** | `meal-breakfast`, `meal-lunch`, `meal-snacks`, `meal-dinner`, `meal-custom` | `20–38px` |
+| **Água, atividade, dias seguidos** | `drop`, `person-simple-run`, `fire` | `14–20px` |
+| **Marcos e recordes** | `trophy`, `medal` | `11–20px` |
+| **Gerador e treino em andamento** | `lightning`, `timer`, `sparkle`, `arrows-clockwise` | `13–19px` |
+| **Ferramentas do treino** | `arrows-left-right`, `calculator`, `note-pencil`, `link-simple`, `sliders-horizontal`, `list-bullets` | `14–19px` |
+| **Busca e leitor** | `magnifying-glass`, `barcode`, `clock-counter-clockwise`, `flashlight`, `keyboard` | `14–20px` |
+| **Calendário, lembretes, tema, instalar** | `calendar-dots`, `bell`, `moon-stars`, `device-mobile` | `17–20px` |
+| **Comunidade** | `camera`, `chat-circle`, `heart`, `heart-fill` | `16–19px` |
+| **Conta e segurança** | `envelope-simple`, `lock-key`, `shield-check`, `check-circle`, `cloud-check`, `cloud-slash` | `14–20px` |
+| **Escolha e favorito** | `square`, `check-square`, `star`, `star-fill` | `12–22px` |
+| **Ações** | `copy`, `download-simple`, `flag`, `trash` | `13–19px` |
+| **Sinais** | `plus-bold`, `minus-bold`, `x-bold`, `check-bold`, `caret-*-bold`, `arrow-left-bold`, `dots-three-bold`, `play-fill`, `pause-fill` | `11–18px` |
 
 ---
 
 ## 3. Decisões Travadas
-- **Por que `Phosphor Duotone` em vez de `Lucide`?** Lucide usa traço fino monocromático uniforme que dá cara genérica de template web/IA; Phosphor Duotone combina traço humano calmo com preenchimento interno de 20% que harmoniza com superfícies *Apple Liquid Glass* tanto no Claro quanto no Escuro.
-- **No Frontend Svelte 5:** renderizar como componentes SVG inline (`currentColor`) leves sem carregar pacotes gigantes de ícones inteiros no bundle.
+- **2026-12-25:** entre cinco famílias mostradas em prévia (dois tons, degradê, linha, placas e ilustrados), o usuário escolheu a dos ilustrados e o G com halter para o ícone do app. Antes, o app usava Phosphor Duotone.
+- **Site e Android** desenham do mesmo arquivo, sem pacote de ícones.

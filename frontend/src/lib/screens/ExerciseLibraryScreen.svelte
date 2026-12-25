@@ -105,7 +105,7 @@
   <!-- Liquid Glass Search Bar -->
   <div class="glass-surface search-command-bar flex items-center gap-2.5 h-[48px] rounded-[16px] px-3.5">
     <span style:color="var(--ink-tertiary)">
-      <Icon name="magnifying-glass-duotone" size={18} />
+      <Icon name="magnifying-glass" size={18} />
     </span>
     <input
       type="search"
@@ -138,7 +138,7 @@
       style:background={workout.favoritesOnly ? 'var(--meal-amber-soft)' : 'var(--bg-surface)'}
       style:color={workout.favoritesOnly ? 'var(--meal-amber)' : 'var(--ink-secondary)'}
     >
-      <Icon name={workout.favoritesOnly ? 'star-fill' : 'star-duotone'} size={13} />
+      <Icon name={workout.favoritesOnly ? 'star-fill' : 'star'} size={13} />
       <span>Favoritos</span>
     </button>
 
@@ -272,7 +272,7 @@
               style:background="var(--accent-soft)"
               style:color="var(--accent)"
             >
-              <Icon name={mode.kind === 'substituteActive' ? 'arrows-left-right-duotone' : 'plus-bold'} size={16} />
+              <Icon name={mode.kind === 'substituteActive' ? 'arrows-left-right' : 'plus-bold'} size={16} />
             </button>
           {:else}
             <button

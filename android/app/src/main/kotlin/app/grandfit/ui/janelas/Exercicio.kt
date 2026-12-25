@@ -105,10 +105,10 @@ private fun FavoritoENota(ex: Exercicio) {
     var editando by remember { mutableStateOf(false) }
     var nota by remember { mutableStateOf("") }
     Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-        Acao(if (ex.isFavorite) "Favorito" else "Favoritar", if (ex.isFavorite) Icones.starFill else Icones.starDuotone, ex.isFavorite, c.mealBreakfast, c.mealBreakfastSoft) {
+        Acao(if (ex.isFavorite) "Favorito" else "Favoritar", if (ex.isFavorite) Icones.starFill else Icones.star, ex.isFavorite, c.mealBreakfast, c.mealBreakfastSoft) {
             loja.fazer { loja.treino.favoritar(ex) }
         }
-        Acao(if (ex.pinnedNote != null) "Editar nota" else "Nota técnica", Icones.notePencilDuotone, ex.pinnedNote != null, c.accent, c.accentSoft) {
+        Acao(if (ex.pinnedNote != null) "Editar nota" else "Nota técnica", Icones.notePencil, ex.pinnedNote != null, c.accent, c.accentSoft) {
             nota = ex.pinnedNote.orEmpty()
             editando = !editando
         }
@@ -127,7 +127,7 @@ private fun FavoritoENota(ex: Exercicio) {
         }
     } else if (ex.pinnedNote != null) {
         Row(Modifier.fillMaxWidth().fundo(c.accentSoft, 14).padding(horizontal = 14.dp, vertical = 10.dp), Arrangement.spacedBy(8.dp)) {
-            Simbolo(Icones.notePencilDuotone, 16, c.accent)
+            Simbolo(Icones.notePencil, 16, c.accent)
             Texto(ex.pinnedNote, 13f, cor = c.accent)
         }
     }
