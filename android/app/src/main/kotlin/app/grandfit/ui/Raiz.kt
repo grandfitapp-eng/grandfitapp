@@ -126,7 +126,7 @@ fun Raiz() {
                 .graphicsLayer { renderEffect = if (borrado > 0f) borrao((12.dp.toPx() * borrado).coerceAtLeast(0.1f), 1f + 0.4f * borrado) else null },
         ) {
             Box(Modifier.fillMaxSize().then(if (barraVisivel) Modifier.guardarPara(atras) else Modifier)) {
-                if (tela !is Tela.Leitor) FundoComHalos()
+                if (tela !is Tela.Leitor) FundoComHalos(parado = comJanela)
                 if (tela == null) key(nav.aba, loja.temConta) { TelaDaAba(nav.aba) } else key(tela) { TelaInteira(tela) }
             }
             if (tela !is Tela.Leitor) VeuDasBarras()

@@ -5,25 +5,23 @@ import android.graphics.ColorMatrixColorFilter
 import android.graphics.RenderEffect
 import android.graphics.Shader
 import androidx.compose.animation.core.CubicBezierEasing
-import androidx.compose.animation.core.LinearEasing
-import androidx.compose.animation.core.RepeatMode
-import androidx.compose.animation.core.animateFloat
-import androidx.compose.animation.core.infiniteRepeatable
-import androidx.compose.animation.core.rememberInfiniteTransition
-import androidx.compose.animation.core.tween
+import androidx.compose.animation.core.withInfiniteAnimationFrameMillis
 import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.requiredSize
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableLongStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.MotionDurationScale
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.drawBehind
 import androidx.compose.ui.draw.drawWithCache
@@ -49,28 +47,43 @@ import androidx.compose.ui.unit.max
 import androidx.compose.ui.unit.min
 import androidx.compose.ui.unit.toIntSize
 
-/** Halos que giram devagar atrás das telas. Só transformação e opacidade, na placa de vídeo. */
+private const val VOLTA = 16_000f
+private const val PULSO = 7_400f
+private const val ENTRE_QUADROS = 32L
+private val VaiEVem = CubicBezierEasing(0.37f, 0f, 0.63f, 1f)
+
+/**
+ * Halos que giram devagar atrás das telas. Só transformação e opacidade, na placa de vídeo.
+ * O movimento é lento e difuso: 30 quadros por segundo bastam e poupam bateria. [parado]: há uma janela na frente.
+ */
 @Composable
-fun FundoComHalos() {
+fun FundoComHalos(parado: Boolean) {
     val c = cores
-    val tempo = rememberInfiniteTransition(label = "halos")
-    val giro by tempo.animateFloat(0f, 360f, infiniteRepeatable(tween(16_000, easing = LinearEasing)), label = "giro")
-    val pulso by tempo.animateFloat(
-        0f, 1f,
-        infiniteRepeatable(tween(3_700, easing = CubicBezierEasing(0.37f, 0f, 0.63f, 1f)), RepeatMode.Reverse),
-        label = "pulso",
-    )
+    var tempo by remember { mutableLongStateOf(0L) }
+    LaunchedEffect(parado) {
+        // Com as animações desligadas nos ajustes do celular, o fundo também não se mexe.
+        if (parado || coroutineContext[MotionDurationScale]?.scaleFactor == 0f) return@LaunchedEffect
+        var antes = withInfiniteAnimationFrameMillis { it }
+        while (true) withInfiniteAnimationFrameMillis { agora ->
+            if (agora - antes >= ENTRE_QUADROS) {
+                tempo += agora - antes
+                antes = agora
+            }
+        }
+    }
     BoxWithConstraints(Modifier.fillMaxSize(), Alignment.Center) {
         val lado = min(max(maxWidth * 1.38f, maxHeight * 0.84f), 760.dp)
         Spacer(
             Modifier
                 .requiredSize(lado)
                 .graphicsLayer {
+                    val ida = tempo % PULSO / (PULSO / 2)
+                    val pulso = VaiEVem.transform(if (ida > 1f) 2f - ida else ida)
                     val escala = 0.93f + 0.15f * pulso
                     scaleX = escala
                     scaleY = escala
                     alpha = 0.74f + 0.26f * pulso
-                    rotationZ = giro
+                    rotationZ = tempo % VOLTA / VOLTA * 360f
                 }
                 .drawWithCache {
                     val halos = listOf(
