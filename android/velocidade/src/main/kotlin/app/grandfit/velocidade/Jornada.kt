@@ -8,6 +8,7 @@ import androidx.test.uiautomator.Direction
 import androidx.test.uiautomator.UiObject2
 import androidx.test.uiautomator.Until
 import java.io.File
+import kotlin.math.abs
 
 const val APP = "app.grandfit.medida"
 
@@ -24,18 +25,18 @@ private fun MacrobenchmarkScope.achar(s: BySelector, ms: Long = 120_000): UiObje
 /** O nome do campo chega como uma parte de dentro dele. */
 private fun MacrobenchmarkScope.campo(nome: String) = achar(By.clazz("android.widget.EditText").hasDescendant(By.desc(nome)))
 
-/** Cria uma conta pela tela, se ainda não houver, e deixa o Diário pronto. */
+/** Entra na conta que `velocidade_android.sh` deixou pronta no servidor de teste, se ainda não entrou. */
 fun MacrobenchmarkScope.prepararConta() {
     pressHome()
     startActivityAndWait()
     if (device.wait(Until.hasObject(By.text("Refeições")), 10_000)) return
     achar(By.text("Criar conta")).click()
-    campo("Seu nome").text = "Marina"
-    campo("E-mail").text = "medida-${System.nanoTime()}@exemplo.com"
-    campo("Senha (mínimo 8 caracteres)").text = "senha-de-teste-123"
-    achar(By.text("Criar conta e continuar")).click()
-    achar(By.text("Confirmar depois")).click()
-    achar(By.text("Continuar depois")).click()
+    achar(By.text("Já tenho conta")).click()
+    achar(By.text("Esqueci minha senha"))
+    campo("E-mail").text = checkNotNull(InstrumentationRegistry.getArguments().getString("email"))
+    campo("Senha").text = "senha-de-teste-123"
+    // O título da janela tem o mesmo nome do botão, que fica embaixo.
+    device.findObjects(By.text("Entrar")).maxBy { it.visibleBounds.top }.click()
     achar(By.text("Refeições"))
 }
 
@@ -51,9 +52,11 @@ fun MacrobenchmarkScope.usarOApp() {
     for (nome in listOf("Progresso", "Comunidade", "Perfil", "Diário")) aba(nome)
 }
 
+/** Outras partes da tela têm os mesmos nomes: vale o que está na altura da barra de abas. */
 fun MacrobenchmarkScope.aba(nome: String) {
-    achar(By.text(nome).pkg(APP))
-    device.findObjects(By.text(nome)).maxBy { it.visibleBounds.top }.click()
+    achar(By.text("Comunidade"))
+    val altura = device.findObjects(By.text("Comunidade")).maxOf { it.visibleCenter.y }
+    device.findObjects(By.text(nome)).minBy { abs(it.visibleCenter.y - altura) }.click()
     device.waitForIdle()
 }
 
