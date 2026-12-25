@@ -7,8 +7,13 @@ app=app.grandfit.teste
 mkdir -p capturas
 
 # Tela pequena de propósito: 360 x 640 pontos. Se couber aqui, cabe nos outros.
-adb shell wm size 1080x1920
-adb shell wm density 480
+if [ "$parte" = leitor ]; then # no Android 16 o leitor derruba o desenho rápido do celular virtual: vai no lento
+  adb shell wm size 720x1280
+  adb shell wm density 320
+else
+  adb shell wm size 1080x1920
+  adb shell wm density 480
+fi
 adb shell settings put global window_animation_scale 0
 adb shell settings put global transition_animation_scale 0
 adb shell settings put secure immersive_mode_confirmations confirmed

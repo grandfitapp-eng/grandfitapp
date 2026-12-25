@@ -54,8 +54,8 @@ import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.drawscope.Stroke
-import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalFocusManager
 import androidx.compose.ui.semantics.LiveRegionMode
 import androidx.compose.ui.semantics.liveRegion
 import androidx.compose.ui.semantics.semantics
@@ -111,6 +111,7 @@ fun Leitor(rascunho: RascunhoAlimento?) {
     val context = LocalContext.current
     val dono = LocalLifecycleOwner.current
     val escopo = rememberCoroutineScope()
+    val foco = LocalFocusManager.current
     var estado by remember { mutableStateOf(EstadoDaCamera.Abrindo) }
     var permitida by remember { mutableStateOf<Boolean?>(null) }
     var imagem by remember { mutableStateOf<SurfaceRequest?>(null) }
@@ -134,6 +135,7 @@ fun Leitor(rascunho: RascunhoAlimento?) {
                 } else {
                     desconhecido = codigo
                 }
+                foco.clearFocus() // o teclado dá lugar ao resultado
             } finally {
                 buscando = false
             }
@@ -189,7 +191,8 @@ fun Leitor(rascunho: RascunhoAlimento?) {
                 Box(Modifier.weight(1f), Alignment.CenterEnd) { SeletorDeRefeicao(escuro = true) }
             }
             Column(Modifier.weight(1f).fillMaxWidth().padding(horizontal = 24.dp), Arrangement.Center, Alignment.CenterHorizontally) {
-                Mira(estado == EstadoDaCamera.Ligada && achado == null)
+                // Com o teclado aberto numa tela pequena, quem encolhe é a moldura, não o texto.
+                Mira(estado == EstadoDaCamera.Ligada && achado == null, Modifier.weight(1f, false))
                 Texto(
                     when {
                         buscando -> "Buscando informações nutricionais..."
@@ -262,8 +265,8 @@ private fun LetrasClarasNoAlto() {
 }
 
 @Composable
-private fun Mira(varrendo: Boolean) = Box(
-    Modifier.size(264.dp, 160.dp).border(1.dp, Color.White.copy(alpha = 0.25f), canto(22)).drawBehind {
+private fun Mira(varrendo: Boolean, modifier: Modifier) = Box(
+    modifier.size(264.dp, 160.dp).border(1.dp, Color.White.copy(alpha = 0.25f), canto(22)).drawBehind {
         // Os quatro cantos marcados.
         val l = 3.dp.toPx()
         val raio = 18.dp.toPx()
@@ -288,10 +291,10 @@ private fun Mira(varrendo: Boolean) = Box(
         val passo by rememberInfiniteTransition(label = "varredura")
             .animateFloat(-1f, 1f, infiniteRepeatable(tween(2200, easing = FastOutSlowInEasing), RepeatMode.Reverse), label = "linha")
         Spacer(
-            Modifier.padding(horizontal = 16.dp).fillMaxWidth().height(2.dp).graphicsLayer {
-                translationY = 48.dp.toPx() * passo
-                alpha = 0.85f + 0.15f * passo
-            }.fundo(Color(0xFF5C8FFF), CircleShape),
+            Modifier.padding(horizontal = 16.dp).fillMaxSize().drawBehind {
+                val y = size.height * (0.5f + 0.3f * passo)
+                drawLine(Color(0xFF5C8FFF), Offset(0f, y), Offset(size.width, y), 2.dp.toPx(), StrokeCap.Round, alpha = 0.85f + 0.15f * passo)
+            },
         )
     }
 }

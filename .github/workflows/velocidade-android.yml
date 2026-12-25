@@ -70,10 +70,8 @@ jobs:
           arch: x86_64
           profile: pixel_6
           ram-size: 3072M
-          # 36.2.12: a 37.3.10 cai sozinha no meio da medição.
-          emulator-build: 14214601
           disable-animations: false
-          emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim -timezone America/Sao_Paulo
+          emulator-options: -no-window -gpu software -no-snapshot -noaudio -no-boot-anim -timezone America/Sao_Paulo
           script: ./.github/scripts/velocidade_android.sh ${{ matrix.tipo }}
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         if: always()

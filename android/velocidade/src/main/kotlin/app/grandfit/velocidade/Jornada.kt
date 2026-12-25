@@ -11,7 +11,7 @@ import java.io.File
 
 const val APP = "app.grandfit.medida"
 
-private fun MacrobenchmarkScope.achar(s: BySelector, ms: Long = 30_000): UiObject2 =
+private fun MacrobenchmarkScope.achar(s: BySelector, ms: Long = 120_000): UiObject2 =
     device.wait(Until.findObject(s), ms) ?: run {
         // Uma foto e a lista do que estava na tela dizem o motivo.
         val pasta = InstrumentationRegistry.getInstrumentation().context.externalMediaDirs.first()
@@ -28,7 +28,7 @@ private fun MacrobenchmarkScope.campo(nome: String) = achar(By.clazz("android.wi
 fun MacrobenchmarkScope.prepararConta() {
     pressHome()
     startActivityAndWait()
-    if (device.wait(Until.hasObject(By.text("Refeições")), 4_000)) return
+    if (device.wait(Until.hasObject(By.text("Refeições")), 10_000)) return
     achar(By.text("Criar conta")).click()
     campo("Seu nome").text = "Marina"
     campo("E-mail").text = "medida-${System.nanoTime()}@exemplo.com"

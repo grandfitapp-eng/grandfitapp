@@ -69,10 +69,9 @@ class SemInternetTest : NaTela() {
     }
 
     private fun internet(ligar: Boolean) {
-        val como = if (ligar) "enable" else "disable"
-        comando("svc wifi $como")
-        comando("svc data $como")
-        // A troca de Wi-Fi para dados liga e desliga em seguida: só vale depois de firmar.
+        // Modo avião: desligando só o Wi-Fi e os dados, o Android 16 religa sozinho.
+        comando("cmd connectivity airplane-mode ${if (ligar) "disable" else "enable"}")
+        // A volta da rede liga e desliga em seguida: só vale depois de firmar.
         var desde = SystemClock.uptimeMillis()
         esperar(if (ligar) "voltar a internet" else "ficar sem internet", 90_000) {
             if (loja.internet.ligada != ligar) desde = SystemClock.uptimeMillis()

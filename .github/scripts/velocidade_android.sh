@@ -4,6 +4,9 @@ set -euo pipefail
 tipo=$1
 classe=$([ "$tipo" = perfil ] && echo PerfilDeAbertura || echo Velocidade)
 mkdir -p resultado
+# O celular virtual não tem placa de vídeo: menos pontos por tela, o mesmo tamanho de letra.
+adb shell wm size 540x1200
+adb shell wm density 210
 adb install -r "$(ls android/app/build/outputs/apk/"$tipo"/*.apk)"
 adb install -r "$(ls android/velocidade/build/outputs/apk/"$tipo"/*.apk)"
 timeout 1500 adb shell am instrument -w -r -e class "app.grandfit.velocidade.$classe" -e androidx.benchmark.suppressErrors EMULATOR \

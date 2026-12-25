@@ -174,10 +174,8 @@ jobs:
           arch: x86_64
           profile: pixel_6
           ram-size: 3072M
-          # 36.2.12: a 37.3.10 cai sozinha no meio dos testes.
-          emulator-build: 14214601
           disable-animations: false
-          emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim -camera-back ${{ matrix.android == 12 && 'emulated' || 'none' }} -camera-front none -timezone America/Sao_Paulo
+          emulator-options: -no-window -gpu ${{ matrix.android == 16 && matrix.parte == 'leitor' && 'software' || 'swiftshader_indirect' }} -no-snapshot -noaudio -no-boot-anim -camera-back ${{ matrix.android == 12 && 'emulated' || 'none' }} -camera-front none -timezone America/Sao_Paulo
           script: ./.github/scripts/android_celular.sh ${{ matrix.parte }}
       - name: Erros do servidor
         if: always()
