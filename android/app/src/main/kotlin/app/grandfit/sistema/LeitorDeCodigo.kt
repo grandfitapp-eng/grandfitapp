@@ -19,10 +19,6 @@ import java.util.concurrent.Executors
 
 /** Lê códigos de barras de embalagens com a câmera de trás. Tudo acontece no aparelho. */
 class LeitorDeCodigo(private val context: Context) {
-    private val formatos = setOf(
-        BarcodeReader.Format.EAN_13, BarcodeReader.Format.EAN_8, BarcodeReader.Format.UPC_A, BarcodeReader.Format.UPC_E,
-    )
-
     /**
      * Mantém a câmera aberta até ser cancelado. [aoLer] vem em outra linha de execução,
      * só depois de duas leituras iguais seguidas.
@@ -39,7 +35,7 @@ class LeitorDeCodigo(private val context: Context) {
                     .build(),
             )
             .build()
-        val leitor = BarcodeReader(BarcodeReader.Options(formats = formatos, tryHarder = true, tryRotate = true, maxNumberOfSymbols = 1))
+        val leitor = novoLeitor()
         var ultimo = ""
         analise.setAnalyzer(fila) { quadro ->
             val codigo = quadro.use { decifrar(leitor, it) }
@@ -64,4 +60,12 @@ class LeitorDeCodigo(private val context: Context) {
 
     private fun decifrar(leitor: BarcodeReader, quadro: ImageProxy): String? =
         leitor.read(quadro).firstOrNull()?.text?.filter(Char::isDigit)?.takeIf { it.length in 8..14 }
+
+    companion object {
+        private val FORMATOS = setOf(
+            BarcodeReader.Format.EAN_13, BarcodeReader.Format.EAN_8, BarcodeReader.Format.UPC_A, BarcodeReader.Format.UPC_E,
+        )
+
+        fun novoLeitor() = BarcodeReader(BarcodeReader.Options(formats = FORMATOS, tryHarder = true, tryRotate = true, maxNumberOfSymbols = 1))
+    }
 }

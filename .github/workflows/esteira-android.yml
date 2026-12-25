@@ -12,6 +12,7 @@ on:
       - 'frontend/src/lib/db/**'
       - 'frontend/src/lib/workout-generator/**'
       - '.github/workflows/esteira-android.yml'
+      - '.github/scripts/android_*'
   workflow_dispatch:
 
 permissions:
@@ -29,6 +30,8 @@ env:
   TZ: America/Sao_Paulo
   NODE_VERSION: 24
   GRADLE_VERSION: 9.9.4
+  RUST_VERSION: 1.100.1
+  MEDIA_TAG: midias-20261225
 
 jobs:
   compilar:
@@ -64,4 +67,125 @@ jobs:
         with:
           name: relatorios
           path: android/app/build/reports
+          retention-days: 3
+
+  pacotes:
+    name: App e testes para o celular virtual
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+        with:
+          distribution: temurin
+          java-version: 21
+      - uses: gradle/actions/setup-gradle@e8fca55a592a1b6a1217db26eec54c8faaf5aceb # v6.5.0
+        with:
+          gradle-version: ${{ env.GRADLE_VERSION }}
+      - name: Montar
+        working-directory: android
+        env:
+          GRANDFIT_API_URL: http://10.0.2.2:8081
+        run: |
+          gradle --console=plain :app:assembleDebug :app:assembleDebugAndroidTest
+          mkdir ../pacotes && cp app/build/outputs/apk/debug/app-debug.apk app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk ../pacotes/
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: pacotes
+          path: pacotes
+          retention-days: 1
+
+  servidor:
+    name: Servidor de teste
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Rust
+        run: rustup toolchain install "$RUST_VERSION" --profile minimal && rustup default "$RUST_VERSION"
+      - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
+        with:
+          workspaces: backend
+      - name: Compilar
+        working-directory: backend
+        run: cargo build --locked --bin grandfit-api && strip -o grandfit-api target/debug/grandfit-api
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: servidor-android
+          path: backend/grandfit-api
+          retention-days: 1
+
+  celular:
+    name: Celular virtual (Android ${{ matrix.android }}, ${{ matrix.parte }})
+    needs: [pacotes, servidor]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        android: [16]
+        parte: [primeiro-uso, treino, leitor, sem-internet, nomes, nomes-letra-grande]
+        # O mais antigo que o app aceita.
+        include:
+          - { android: 12, parte: primeiro-uso }
+          - { android: 12, parte: sem-internet }
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: pacotes
+          path: pacotes
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: servidor-android
+          path: backend
+      - name: Animações guardadas
+        id: midias
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: midias.tar
+          key: ${{ env.MEDIA_TAG }}
+      - name: Baixar animações
+        if: steps.midias.outputs.cache-hit != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release download "$MEDIA_TAG" --pattern midias.tar
+      - name: Ligar o servidor
+        run: |
+          mkdir -p midias && tar -xf midias.tar -C midias
+          cp .env.example .env && docker compose up -d --wait
+          chmod +x backend/grandfit-api
+          set -a; . ./.env; set +a
+          VAPID_PRIVATE_KEY=$(openssl rand 32 | base64 | tr '+/' '-_' | tr -d '=\n'); export VAPID_PRIVATE_KEY
+          (cd backend && nohup ./grandfit-api > ../api.log 2>&1 &)
+          docker run -d --network host -v "$PWD/midias:/midias:ro" -v "$PWD/.github/scripts/Caddyfile.teste:/etc/caddy/Caddyfile:ro" caddy:2-alpine
+          timeout 120 bash -c 'until curl -sf http://127.0.0.1:8081/health/ready; do sleep 1; done'
+      - name: Aceleração do celular virtual
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+      - name: Testes no celular
+        uses: ReactiveCircus/android-emulator-runner@a421e43855164a8197daf9d8d40fe71c6996bb0d # v2.38.0
+        with:
+          api-level: ${{ matrix.android == 12 && 31 || 36 }}
+          target: google_apis
+          arch: x86_64
+          profile: pixel_6
+          ram-size: 3072M
+          disable-animations: false
+          emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim -camera-back emulated -timezone America/Sao_Paulo
+          script: ./.github/scripts/android_celular.sh ${{ matrix.parte }}
+      - name: Erros do servidor
+        if: always()
+        run: |
+          grep '"ERROR"' api.log | cut -c1-400 || true
+          test "$(grep -c '"ERROR"' api.log)" = 0
+      - name: Guardar capturas e registros
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: celular-${{ matrix.android }}-${{ matrix.parte }}
+          path: |
+            capturas
+            api.log
           retention-days: 3
