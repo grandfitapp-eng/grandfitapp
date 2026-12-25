@@ -30,7 +30,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - id: t
         run: echo "tarefa=$(python3 -c "import json;print(json.dumps([dict(i=i,nome=x['nome']) for i,x in enumerate(json.load(open('scripts/exercise_motion/tarefa.json')))]))")" >> "$GITHUB_OUTPUT"
-      - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+      - uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         id: base
         with:
           path: ${{ env.GRANDFIT_MOTION_CACHE }}
@@ -38,6 +38,11 @@ jobs:
       - name: Blender e corpo
         if: steps.base.outputs.cache-hit != 'true'
         run: bash scripts/exercise_motion/setup.sh
+      - uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        if: steps.base.outputs.cache-hit != 'true'
+        with:
+          path: ${{ env.GRANDFIT_MOTION_CACHE }}
+          key: demo-base-${{ hashFiles('scripts/exercise_motion/setup.sh') }}
       - name: Encaixar os músculos
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq libxi6 libxxf86vm1 libxfixes3 libxrender1 libxkbcommon0 libsm6 libgl1 libegl1 >/dev/null

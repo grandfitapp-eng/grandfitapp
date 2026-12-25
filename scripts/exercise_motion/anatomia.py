@@ -241,6 +241,18 @@ def noise(a, b, seed):
     return (h(i, j) * (1 - u) + h(i + 1, j) * u) * (1 - v) + (h(i, j + 1) * (1 - u) + h(i + 1, j + 1) * u) * v
 
 
+def below(*tops):
+    """Peso de um osso e de todos os que saem dele (cabeça inteira, mão com dedos, pé com dedos)."""
+    out = np.zeros(len(E.V))
+    for b in E.BONES:
+        x = b
+        while x and x not in tops:
+            x = E.PARENT[x]
+        if x:
+            out += E.W[:, E.IX[b]]
+    return out
+
+
 def main(size, out):
     uv, fuv, g = [], [], ""
     for line in open(E.MH / "base.obj"):
@@ -252,7 +264,7 @@ def main(size, out):
             fuv.append([int(a.split("/")[1]) - 1 for a in line.split()[1:]])
     uv = np.array(uv)
     lat, lum = E.lat, E.lumbar
-    attrs = np.column_stack([E.V, E.NB, lat, lum, E.wsum("head", "neck03"), E.wsum("wrist"), E.wsum("foot"), E.T_AT, E.AX])
+    attrs = np.column_stack([E.V, E.NB, lat, lum, below("head"), below("wrist.L", "wrist.R"), below("foot.L", "foot.R"), E.T_AT, E.AX])
     ok, tex = raster(size, E.V, E.BODY, [uv[t] for t in fuv], attrs)
     P, N = tex[ok][:, :3].astype(float), tex[ok][:, 3:6].astype(float)
     N /= np.linalg.norm(N, axis=1, keepdims=True) + 1e-9
