@@ -2,52 +2,97 @@
  {
   "nome": "Atleta",
   "args": [
-   "--style atleta --width 1100 --samples 32",
-   "--style atleta --width 1500 --samples 32 --t 1 barbell-curl",
-   "--style atleta --width 1500 --samples 32 --t 1 barbell-squat",
-   "--style atleta --width 1500 --samples 32 --t 1 --el 34 barbell-bench-press-medium-grip",
-   "--style atleta --width 1500 --samples 32 --t 1 wide-grip-pulldown-behind-the-neck",
-   "--style atleta --width 1200 --samples 32 --t 1 --close --radius 0.27 barbell-curl"
+   "--style atleta --width 1920 --samples 48 --t 1 --el 34 barbell-bench-press-medium-grip",
+   "--style atleta --width 1920 --samples 48 --t 1 barbell-squat",
+   "--style atleta --width 1920 --samples 48 --t 1 wide-grip-pulldown-behind-the-neck",
+   "--style atleta --width 1920 --samples 48 --t 1 --close --radius 0.27 barbell-curl",
+   "--style atleta --width 1920 --samples 48 --t 1 --close --radius 0.40 --az -40 barbell-squat"
+  ]
+ },
+ {
+  "nome": "Atleta em movimento",
+  "args": [
+   "--style atleta --width 840 --samples 24 --frames 10 barbell-curl"
+  ]
+ },
+ {
+  "nome": "Atleta com fibras",
+  "args": [
+   "--style fibra --width 1920 --samples 48 --t 1 --el 34 barbell-bench-press-medium-grip",
+   "--style fibra --width 1920 --samples 48 --t 1 barbell-squat",
+   "--style fibra --width 1920 --samples 48 --t 1 wide-grip-pulldown-behind-the-neck",
+   "--style fibra --width 1920 --samples 48 --t 1 --close --radius 0.27 barbell-curl",
+   "--style fibra --width 1920 --samples 48 --t 1 --close --radius 0.40 --az -40 barbell-squat"
+  ]
+ },
+ {
+  "nome": "Atleta com fibras em movimento",
+  "args": [
+   "--style fibra --width 840 --samples 24 --frames 10 barbell-curl"
   ]
  },
  {
   "nome": "Anatômico",
   "args": [
-   "--style anatomico --width 1500 --samples 32 --t 1 barbell-curl",
-   "--style anatomico --width 1500 --samples 32 --t 1 barbell-squat",
-   "--style anatomico --width 1500 --samples 32 --t 1 --el 34 barbell-bench-press-medium-grip",
-   "--style anatomico --width 1500 --samples 32 --t 1 wide-grip-pulldown-behind-the-neck",
-   "--style anatomico --width 1200 --samples 32 --t 1 --close --radius 0.27 barbell-curl"
+   "--style anatomico --width 1920 --samples 48 --t 1 --el 34 barbell-bench-press-medium-grip",
+   "--style anatomico --width 1920 --samples 48 --t 1 barbell-squat",
+   "--style anatomico --width 1920 --samples 48 --t 1 wide-grip-pulldown-behind-the-neck",
+   "--style anatomico --width 1920 --samples 48 --t 1 --close --radius 0.27 barbell-curl",
+   "--style anatomico --width 1920 --samples 48 --t 1 --close --radius 0.40 --az -40 barbell-squat"
+  ]
+ },
+ {
+  "nome": "Anatômico em movimento",
+  "args": [
+   "--style anatomico --width 840 --samples 24 --frames 10 barbell-curl"
   ]
  },
  {
   "nome": "Vinil",
   "args": [
-   "--style vinil --width 1500 --samples 32 --t 1 barbell-curl",
-   "--style vinil --width 1500 --samples 32 --t 1 barbell-squat",
-   "--style vinil --width 1500 --samples 32 --t 1 --el 34 barbell-bench-press-medium-grip",
-   "--style vinil --width 1500 --samples 32 --t 1 wide-grip-pulldown-behind-the-neck",
-   "--style vinil --width 1200 --samples 32 --t 1 --close --radius 0.27 barbell-curl"
+   "--style vinil --width 1920 --samples 48 --t 1 --el 34 barbell-bench-press-medium-grip",
+   "--style vinil --width 1920 --samples 48 --t 1 barbell-squat",
+   "--style vinil --width 1920 --samples 48 --t 1 wide-grip-pulldown-behind-the-neck",
+   "--style vinil --width 1920 --samples 48 --t 1 --close --radius 0.27 barbell-curl",
+   "--style vinil --width 1920 --samples 48 --t 1 --close --radius 0.40 --az -40 barbell-squat"
+  ]
+ },
+ {
+  "nome": "Vinil em movimento",
+  "args": [
+   "--style vinil --width 840 --samples 24 --frames 10 barbell-curl"
   ]
  },
  {
   "nome": "Neon",
   "args": [
-   "--style neon --width 1500 --samples 32 --t 1 barbell-curl",
-   "--style neon --width 1500 --samples 32 --t 1 barbell-squat",
-   "--style neon --width 1500 --samples 32 --t 1 --el 34 barbell-bench-press-medium-grip",
-   "--style neon --width 1500 --samples 32 --t 1 wide-grip-pulldown-behind-the-neck",
-   "--style neon --width 1200 --samples 32 --t 1 --close --radius 0.27 barbell-curl"
+   "--style neon --width 1920 --samples 48 --t 1 --el 34 barbell-bench-press-medium-grip",
+   "--style neon --width 1920 --samples 48 --t 1 barbell-squat",
+   "--style neon --width 1920 --samples 48 --t 1 wide-grip-pulldown-behind-the-neck",
+   "--style neon --width 1920 --samples 48 --t 1 --close --radius 0.27 barbell-curl",
+   "--style neon --width 1920 --samples 48 --t 1 --close --radius 0.40 --az -40 barbell-squat"
+  ]
+ },
+ {
+  "nome": "Neon em movimento",
+  "args": [
+   "--style neon --width 840 --samples 24 --frames 10 barbell-curl"
   ]
  },
  {
   "nome": "Raio-x",
   "args": [
-   "--style raiox --width 1500 --samples 32 --t 1 barbell-curl",
-   "--style raiox --width 1500 --samples 32 --t 1 barbell-squat",
-   "--style raiox --width 1500 --samples 32 --t 1 --el 34 barbell-bench-press-medium-grip",
-   "--style raiox --width 1500 --samples 32 --t 1 wide-grip-pulldown-behind-the-neck",
-   "--style raiox --width 1200 --samples 32 --t 1 --close --radius 0.27 barbell-curl"
+   "--style raiox --width 1920 --samples 48 --t 1 --el 34 barbell-bench-press-medium-grip",
+   "--style raiox --width 1920 --samples 48 --t 1 barbell-squat",
+   "--style raiox --width 1920 --samples 48 --t 1 wide-grip-pulldown-behind-the-neck",
+   "--style raiox --width 1920 --samples 48 --t 1 --close --radius 0.27 barbell-curl",
+   "--style raiox --width 1920 --samples 48 --t 1 --close --radius 0.40 --az -40 barbell-squat"
+  ]
+ },
+ {
+  "nome": "Raio-x em movimento",
+  "args": [
+   "--style raiox --width 840 --samples 24 --frames 10 barbell-curl"
   ]
  }
 ]

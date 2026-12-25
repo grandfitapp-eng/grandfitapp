@@ -262,6 +262,9 @@ STYLES = {
     # pele de verdade, tênis e cabelo; o músculo acende sobre a pele
     "atleta": dict(skin="photo", relief=0.62, line=0.10, pri="#19D45B", sec="#A6E3B4", glow=0.35, fiber=0.55, short="#15191D", hair="#2A1D16",
                    shoes="#F2F5F3", world=("#EAF2FF", 0.55), key=1.0, rim=1.0),
+    # o mesmo atleta, com o músculo trabalhado à mostra, em fibras
+    "fibra": dict(skin="photo", relief=0.75, line=0.10, pri="#D3281F", sec="#E08A76", glow=0.05, fiber=1.3, short="#15191D", hair="#2A1D16",
+                  shoes="#F2F5F3", world=("#EAF2FF", 0.55), key=1.0, rim=1.0),
     # corpo de anatomia: músculos separados, neutros, e o trabalhado em cor forte
     "anatomico": dict(skin="muscle", line=0.55, body="#D9D3CB", tendon="#F4F0E8", relief=1.35, pri="#E4322B", sec="#F2A08F", glow=0.12, fiber=1.0,
                       short="#2B3036", hair=None, shoes=None, world=("#F2F4F7", 0.55), key=1.0, rim=0.9),
@@ -269,10 +272,10 @@ STYLES = {
     "vinil": dict(skin="clay", body="#E9EDEB", relief=0.55, line=0.05, pri="#12C957", sec="#B9EDC9", glow=0.10, fiber=0.0, short="#1B2420", hair="#1B2420",
                   shoes="#FFFFFF", world=("#F3FBF6", 0.7), key=0.9, rim=0.8),
     # corpo escuro com o músculo aceso
-    "neon": dict(skin="clay", body="#4A545D", relief=1.1, line=0.30, pri="#5CFF5A", sec="#1E8F4E", glow=2.6, fiber=0.8, short="#20262B", hair="#20262B",
+    "neon": dict(skin="clay", body="#4A545D", relief=1.1, line=0.30, pri="#35F24E", sec="#157A3F", glow=0.85, fiber=0.8, short="#20262B", hair="#20262B",
                  shoes="#59636C", world=("#7FA8C9", 0.16), key=0.55, rim=2.6, dark=True),
     # corpo transparente, músculo por dentro
-    "raiox": dict(skin="glass", line=0.2, body="#BFE9FF", relief=1.0, pri="#B8F500", sec="#2FB9A0", glow=3.0, fiber=1.0, short=None, hair=None,
+    "raiox": dict(skin="glass", line=0.2, body="#BFE9FF", relief=1.0, pri="#A8F000", sec="#1FA58D", glow=0.9, fiber=1.0, short=None, hair=None,
                   shoes=None, world=("#6FB6E8", 0.25), key=0.5, rim=1.6, dark=True),
     # conferência: cada músculo de uma cor
     "mapa": dict(skin="map", line=0.3, relief=1.2, pri="#000000", sec="#000000", glow=0, fiber=0.0, short="#404040", hair=None, shoes=None,
@@ -344,7 +347,7 @@ def body_material(st):
         on = n.math("MAXIMUM", n.range(pri, 0.42, 0.58), n.math("MULTIPLY", n.range(sec, 0.42, 0.58), 0.8))
         geo = n.new("NewGeometry")
         seen = n.math("SUBTRACT", 1.0, geo.outputs["Backfacing"])  # só a face da frente, para não aparecer a boca por dentro
-        n.put(b.inputs["Alpha"], n.math("MAXIMUM", on, n.math("MULTIPLY", seen, n.math("MAXIMUM", n.math("MULTIPLY", edge, 0.85), 0.14))))
+        n.put(b.inputs["Alpha"], n.math("MAXIMUM", on, n.math("MULTIPLY", seen, n.math("MAXIMUM", n.math("MULTIPLY", edge, 1.0), 0.20))))
     return n.mat
 
 
@@ -449,7 +452,7 @@ RIG = []
 
 def setup(width, samples, st):
     E.setup_render(width, samples)
-    S.view_settings.view_transform, S.view_settings.look = "AgX" if st.get("dark") else "Khronos PBR Neutral", "None"
+    S.view_settings.view_transform, S.view_settings.look = "Khronos PBR Neutral", "None"
     S.cycles.use_adaptive_sampling, S.cycles.adaptive_threshold = True, 0.03
     S.cycles.max_bounces, S.cycles.transparent_max_bounces = 5, 24
     bg = S.world.node_tree.nodes["Background"]

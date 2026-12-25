@@ -361,7 +361,14 @@ def main(size, out):
     flip = np.sign((ax * [0.3, 0.2, 1]).sum(-1, keepdims=True))
     ax *= np.where(flip == 0, 1, flip)
     nn, pp = np.zeros_like(ax), np.zeros_like(ax)
-    nn[ok], pp[ok] = N, P
+    center = np.zeros((len(P), 3))
+    lab, left_side = who[ok], P[:, 0] > 0
+    for i in np.unique(lab):  # fibras contadas a partir do meio de cada músculo, para correrem retas
+        for s in (left_side, ~left_side):
+            k = (lab == i) & s
+            if k.any():
+                center[k] = P[k].mean(0)
+    nn[ok], pp[ok] = N, P - center
     along = ax - nn * (ax * nn).sum(-1, keepdims=True)
     along /= np.linalg.norm(along, axis=-1, keepdims=True) + 1e-6
     across = np.cross(nn, along)
