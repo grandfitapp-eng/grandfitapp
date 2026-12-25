@@ -306,16 +306,16 @@ def main(size, out):
     names = np.array(NAMES + [""])[label]
     A, z, hip, sho = np.abs(P[:, 0]), P[:, 2], E.HIP[2], E.SHO[2]
     t = (z - hip) / (sho - hip)
-    half = np.interp(t, (0.02, 0.2, 0.55, 0.72), (0.030, 0.052, 0.068, 0.060)) * (E.HIP[0] / 0.09)
+    half = np.interp(t, (0.02, 0.2, 0.55, 0.72), (0.030, 0.052, 0.066, 0.058)) * (E.HIP[0] / 0.09)
     front = N[:, 1] < -0.25
-    line = 0.0035 + 0.0
-    top = 0.70 + 0.05 * (A / 0.06)
-    abs_ = front & (A < half) & (A > line) & (t > 0.02) & (t < top)
+    line = 0.0045
+    top = 0.74
+    abs_ = front & ~np.char.startswith(names, "pectoralis") & (A < half) & (A > line) & (t > 0.02) & (t < top)
     cut = np.zeros(len(P), bool)
     for c in (0.27, 0.40, 0.53):
         cut |= np.abs(t - c - 0.012 * (A / 0.06)) < 0.0065
     label[abs_ & ~cut], label[abs_ & cut] = ix["rectus_abdominis"], -1
-    label[front & (A <= line) & (t > 0.02) & (t < 0.72)] = -1
+    label[front & (A <= line) & (t > 0.02) & (t < 0.97)] = -1
     depth[abs_] = np.clip(depth[abs_], 0.002, 0.006)
     depth[front & (A < half) & (t > 0.02) & (t < top) & (cut | (A <= line))] = 0.014
     axis[abs_] = (0, 0, 1)
@@ -334,12 +334,12 @@ def main(size, out):
     best, who = np.zeros((size, size), np.float32), np.full((size, size), -1, int)
     dome = np.zeros((size // 2, size // 2), np.float32)
     ok2 = ok[::2, ::2]
-    near, far = blur(ok.astype(np.float32), size / 2048 * 3), blur(ok2.astype(np.float32), size / 2048 * 6)
+    near, far = blur(ok.astype(np.float32), size / 2048 * 6), blur(ok2.astype(np.float32), size / 2048 * 6)
     for i in range(-1, len(NAMES)):
         m = (img == i) & ok
         if not m.any():
             continue
-        q = blur(m.astype(np.float32), size / 2048 * 3) / np.maximum(near, 1e-3)
+        q = blur(m.astype(np.float32), size / 2048 * 6) / np.maximum(near, 1e-3)
         k = q > best
         best[k], who[k] = q[k], i
         if i >= 0:  # cada músculo é um volume próprio, mais alto no meio

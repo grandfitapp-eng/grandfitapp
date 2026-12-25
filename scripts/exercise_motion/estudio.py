@@ -260,22 +260,22 @@ def textured(name, path, tint=None, rough=0.6, alpha=False, gain=1.0):
 
 STYLES = {
     # pele de verdade, tênis e cabelo; o músculo acende sobre a pele
-    "atleta": dict(skin="photo", relief=0.75, pri="#19D45B", sec="#A6E3B4", glow=0.35, fiber=0.55, short="#15191D", hair="#2A1D16",
+    "atleta": dict(skin="photo", relief=0.62, line=0.10, pri="#19D45B", sec="#A6E3B4", glow=0.35, fiber=0.55, short="#15191D", hair="#2A1D16",
                    shoes="#F2F5F3", world=("#EAF2FF", 0.55), key=1.0, rim=1.0),
     # corpo de anatomia: músculos separados, neutros, e o trabalhado em cor forte
-    "anatomico": dict(skin="muscle", body="#D9D3CB", tendon="#F4F0E8", relief=1.35, pri="#E4322B", sec="#F2A08F", glow=0.12, fiber=1.0,
-                      short=None, hair=None, shoes=None, world=("#F2F4F7", 0.55), key=1.0, rim=0.9),
+    "anatomico": dict(skin="muscle", line=0.55, body="#D9D3CB", tendon="#F4F0E8", relief=1.35, pri="#E4322B", sec="#F2A08F", glow=0.12, fiber=1.0,
+                      short="#2B3036", hair=None, shoes=None, world=("#F2F4F7", 0.55), key=1.0, rim=0.9),
     # boneco liso de brinquedo premium
-    "vinil": dict(skin="clay", body="#EEF1EF", relief=0.45, pri="#12C957", sec="#B9EDC9", glow=0.10, fiber=0.0, short="#1B2420", hair="#1B2420",
-                  shoes="#C6F135", world=("#F3FBF6", 0.7), key=0.9, rim=0.8),
+    "vinil": dict(skin="clay", body="#E9EDEB", relief=0.55, line=0.05, pri="#12C957", sec="#B9EDC9", glow=0.10, fiber=0.0, short="#1B2420", hair="#1B2420",
+                  shoes="#FFFFFF", world=("#F3FBF6", 0.7), key=0.9, rim=0.8),
     # corpo escuro com o músculo aceso
-    "neon": dict(skin="clay", body="#2A3036", relief=1.15, pri="#5CFF5A", sec="#1E8F4E", glow=2.6, fiber=0.8, short="#14181B", hair="#101316",
-                 shoes="#1D2226", world=("#7FA8C9", 0.16), key=0.55, rim=2.6, dark=True),
+    "neon": dict(skin="clay", body="#4A545D", relief=1.1, line=0.30, pri="#5CFF5A", sec="#1E8F4E", glow=2.6, fiber=0.8, short="#20262B", hair="#20262B",
+                 shoes="#59636C", world=("#7FA8C9", 0.16), key=0.55, rim=2.6, dark=True),
     # corpo transparente, músculo por dentro
-    "raiox": dict(skin="glass", body="#BFE9FF", relief=1.0, pri="#B8F500", sec="#2FB9A0", glow=3.0, fiber=1.0, short=None, hair=None,
+    "raiox": dict(skin="glass", line=0.2, body="#BFE9FF", relief=1.0, pri="#B8F500", sec="#2FB9A0", glow=3.0, fiber=1.0, short=None, hair=None,
                   shoes=None, world=("#6FB6E8", 0.25), key=0.5, rim=1.6, dark=True),
     # conferência: cada músculo de uma cor
-    "mapa": dict(skin="map", relief=1.2, pri="#000000", sec="#000000", glow=0, fiber=0.0, short="#404040", hair=None, shoes=None,
+    "mapa": dict(skin="map", line=0.3, relief=1.2, pri="#000000", sec="#000000", glow=0, fiber=0.0, short="#404040", hair=None, shoes=None,
                  world=("#FFFFFF", 0.6), key=1.0, rim=0.5),
 }
 
@@ -291,27 +291,27 @@ def body_material(st):
     groove = n.range(still.outputs[1], 0.25, 1.0)  # sulco entre os músculos
     if st["skin"] == "photo":
         skin = n.tex(bpy.data.images.load(str(next((SYS / "skins/young_caucasian_male2").glob("*.png")))), True).outputs[0]
-        skin = n.mix(1.0, skin, rgba("#F3D9C4"), "MULTIPLY")
-        base = n.mix(n.math("MULTIPLY", groove, 0.35), skin, rgba("#7A3F2A"))
+        skin = n.mix(0.42, skin, rgba("#DDAF90"))  # tom mais parelho entre tronco e pernas
+        base = n.mix(n.math("MULTIPLY", groove, st["line"]), skin, rgba("#8A4E38"))
         b.inputs["Subsurface Weight"].default_value = 0.18
         b.inputs["Subsurface Radius"].default_value = (0.012, 0.005, 0.003)
         rough = 0.46
     elif st["skin"] == "muscle":
         streak = n.mix(n.math("MULTIPLY", n.range(fiber, 0.3, 0.8), 0.55), rgba(st["body"]), rgba("#A89E95"))
         base = n.mix(muscle, rgba(st["tendon"]), streak)
-        base = n.mix(n.math("MULTIPLY", groove, 0.55), base, rgba("#6E625A"))
+        base = n.mix(n.math("MULTIPLY", groove, st["line"]), base, rgba("#6E625A"))
         rough = 0.5
     elif st["skin"] == "map":
         base = n.tex(bpy.data.images["cores"]).outputs[0]
         rough = 0.6
     else:
-        base = n.mix(n.math("MULTIPLY", groove, 0.25), rgba(st["body"]), (0.02, 0.03, 0.03, 1))
+        base = n.mix(n.math("MULTIPLY", groove, st["line"]), rgba(st["body"]), (0.02, 0.03, 0.03, 1))
         rough = 0.42 if st["skin"] == "clay" else 0.2
     if st["short"]:
         base = n.mix(n.range(short, 0.45, 0.55), base, rgba(st["short"]))
     col = base
     dark = n.math("MULTIPLY", n.range(fiber, 0.62, 0.28), st["fiber"] * 0.6)
-    deep = n.math("MAXIMUM", dark, n.math("MULTIPLY", groove, 0.7))
+    deep = n.math("MAXIMUM", dark, n.math("MULTIPLY", groove, 0.55))
     for k, c in ((sec, st["sec"]), (pri, st["pri"])):
         shade = tuple(v * 0.30 for v in rgba(c)[:3]) + (1,)
         paint = n.mix(deep, rgba(c), shade)
@@ -342,7 +342,9 @@ def body_material(st):
         lw.inputs[0].default_value = 0.35
         edge = n.math("POWER", lw.outputs[1], 1.6)
         on = n.math("MAXIMUM", n.range(pri, 0.42, 0.58), n.math("MULTIPLY", n.range(sec, 0.42, 0.58), 0.8))
-        n.put(b.inputs["Alpha"], n.math("MAXIMUM", n.math("MULTIPLY", edge, 0.75), n.math("MAXIMUM", on, 0.10)))
+        geo = n.new("NewGeometry")
+        seen = n.math("SUBTRACT", 1.0, geo.outputs["Backfacing"])  # só a face da frente, para não aparecer a boca por dentro
+        n.put(b.inputs["Alpha"], n.math("MAXIMUM", on, n.math("MULTIPLY", seen, n.math("MAXIMUM", n.math("MULTIPLY", edge, 0.85), 0.14))))
     return n.mat
 
 
@@ -382,16 +384,23 @@ class Figure:
                                      textured("sobrancelha", SYS / "eyebrows/eyebrow001/eyebrow001.png", None, 0.7, True), 1))
         else:
             em = plain("olho", st.get("body", "#D0D0D0") if st["skin"] != "map" else "#C0C0C0", 0.35)
-        self.pieces.append(Piece("olho", ey["rest"], ey["w"], ey["faces"], ey["uv"], ey["fuv"], em, 1))
+        if st["skin"] != "glass":
+            self.pieces.append(Piece("olho", ey["rest"], ey["w"], ey["faces"], ey["uv"], ey["fuv"], em, 1))
         if st["hair"]:
-            ha = fitted("hair/short02")
-            hm = textured("cabelo", SYS / "hair/short02/short02_diffuse.png", st["hair"], 0.5, True, 2.4)
+            ha = fitted("hair/short04")
+            hm = textured("cabelo", SYS / "hair/short04/short04_diffuse.png", st["hair"], 0.62, True, 3.2)
             self.pieces.append(Piece("cabelo", ha["rest"], ha["w"], ha["faces"], ha["uv"], ha["fuv"], hm, 1))
 
     def paint(self, pri, sec):
+        """Pinta os músculos do exercício. A imagem nasce de novo, senão o desenho repete a anterior."""
         p, s = mask(pri), mask([g for g in sec if g not in pri])
-        im = spread(np.stack([p, s, FIBER], -1), OK)
-        image("vivo", im)
+        old = bpy.data.images["vivo"]
+        old.name = "velho"
+        new = image("vivo", spread(np.stack([p, s, FIBER], -1), OK))
+        for n in self.body.me.materials[0].node_tree.nodes:
+            if n.type == "TEX_IMAGE" and n.image == old:
+                n.image = new
+        bpy.data.images.remove(old)
 
     def move(self, R, Q, belly=0.0):
         for p in self.pieces:
