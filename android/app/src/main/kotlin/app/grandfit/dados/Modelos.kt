@@ -442,11 +442,9 @@ data class Exercicio(
         get() = mediaUrl?.let { if (MOVIMENTO.containsMatchIn(it)) it.replace(".webp", "-mini.webp") else it }
 
     val porTempo: Boolean get() = trackingMode == "duration"
-
-    private companion object {
-        val MOVIMENTO = Regex("-motion-[0-9a-f]{8}\\.webp$")
-    }
 }
+
+private val MOVIMENTO = Regex("-motion-[0-9a-f]{8}\\.webp$")
 
 @Serializable
 data class PaginaExercicios(val items: List<Exercicio> = emptyList(), val total: Int = 0)

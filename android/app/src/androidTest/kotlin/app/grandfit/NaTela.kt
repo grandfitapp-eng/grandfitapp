@@ -22,6 +22,7 @@ import androidx.compose.ui.test.performSemanticsAction
 import androidx.compose.ui.test.performTextReplacement
 import androidx.compose.ui.text.TextLayoutResult
 import androidx.test.platform.app.InstrumentationRegistry
+import org.junit.Before
 import org.junit.Rule
 import org.junit.rules.TestWatcher
 import org.junit.runner.Description
@@ -39,6 +40,10 @@ abstract class NaTela {
 
     @get:Rule(order = 1)
     val tela = createAndroidComposeRule<MainActivity>()
+
+    /** Um teste que falhou não atrapalha o seguinte. */
+    @Before
+    fun comecarSemJanelas() = fecharTudo()
 
     protected val loja get() = (tela.activity.application as GrandFitApp).loja
 
