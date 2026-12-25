@@ -38,6 +38,7 @@ class LeitorTest : NaTela() {
         escrever("Código de barras", DESCONHECIDO)
         tocar("Buscar")
         ver("Produto ainda não cadastrado", 40_000)
+        semTeclado()
         conferir("leitor-sem-cadastro")
         tocar("Cadastrar produto")
         ver("Salvar e adicionar")
@@ -53,9 +54,11 @@ class LeitorTest : NaTela() {
         escrever("Código de barras", DESCONHECIDO)
         tocar("Buscar")
         ver("Produto da feira", 40_000)
+        semTeclado()
         conferir("leitor-produto")
         tocar("Adicionar em Jantar")
         esperar("dois registros") { loja.diario.hoje.meals.sumOf { it.entries.size } == 2 && loja.nav.tela == null }
+        semTeclado()
         semTextoCortado()
     }
 

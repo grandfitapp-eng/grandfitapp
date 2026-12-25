@@ -56,6 +56,7 @@ import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalFocusManager
+import androidx.compose.ui.platform.LocalSoftwareKeyboardController
 import androidx.compose.ui.semantics.LiveRegionMode
 import androidx.compose.ui.semantics.liveRegion
 import androidx.compose.ui.semantics.semantics
@@ -112,6 +113,7 @@ fun Leitor(rascunho: RascunhoAlimento?) {
     val dono = LocalLifecycleOwner.current
     val escopo = rememberCoroutineScope()
     val foco = LocalFocusManager.current
+    val teclado = LocalSoftwareKeyboardController.current
     var estado by remember { mutableStateOf(EstadoDaCamera.Abrindo) }
     var permitida by remember { mutableStateOf<Boolean?>(null) }
     var imagem by remember { mutableStateOf<SurfaceRequest?>(null) }
@@ -135,7 +137,9 @@ fun Leitor(rascunho: RascunhoAlimento?) {
                 } else {
                     desconhecido = codigo
                 }
-                foco.clearFocus() // o teclado dá lugar ao resultado
+                // O teclado dá lugar ao resultado.
+                foco.clearFocus()
+                teclado?.hide()
             } finally {
                 buscando = false
             }

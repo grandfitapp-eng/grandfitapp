@@ -24,6 +24,8 @@ import androidx.compose.ui.test.performSemanticsAction
 import androidx.compose.ui.test.performTextInput
 import androidx.compose.ui.test.performTextReplacement
 import androidx.compose.ui.text.TextLayoutResult
+import androidx.core.view.ViewCompat
+import androidx.core.view.WindowInsetsCompat
 import androidx.test.platform.app.InstrumentationRegistry
 import org.junit.Before
 import org.junit.Rule
@@ -147,6 +149,11 @@ abstract class NaTela {
         fazer("criar conta") { loja.criarConta(nome, "teste-${System.nanoTime()}@exemplo.com", SENHA) }
         tela.runOnUiThread { loja.terminarConfiguracao(true) }
         esperar("conta sincronizada") { loja.temConta && !loja.sincronizando && loja.fila.pendentes == 0 }
+    }
+
+    /** O teclado não pode ficar por cima de uma tela que não tem campo. */
+    fun semTeclado() = esperar("fechar o teclado") {
+        ViewCompat.getRootWindowInsets(tela.activity.window.decorView)?.isVisible(WindowInsetsCompat.Type.ime()) != true
     }
 
     fun tudoEnviado() = esperar("enviar tudo para a conta", 60_000) { loja.fila.pendentes == 0 && !loja.fila.enviando }

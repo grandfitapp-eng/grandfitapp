@@ -1,5 +1,6 @@
 package app.grandfit.ui
 
+import android.os.SystemClock
 import androidx.compose.animation.AnimatedContent
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.animateColorAsState
@@ -45,6 +46,7 @@ import androidx.compose.foundation.text.KeyboardActions
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.SideEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -63,6 +65,7 @@ import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.TransformOrigin
 import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.platform.LocalSoftwareKeyboardController
 import androidx.compose.ui.semantics.LiveRegionMode
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
@@ -433,6 +436,10 @@ fun Campo(
     var escrito by remember { mutableStateOf(TextFieldValue(valor, TextRange(valor.length))) }
     val noCampo = if (escrito.text == valor) escrito else TextFieldValue(valor, TextRange(cursorDepois(escrito, valor)))
     SideEffect { if (noCampo != escrito) escrito = noCampo }
+    // Em alguns aparelhos o teclado fica aberto quando o campo em uso sai da tela.
+    val teclado = LocalSoftwareKeyboardController.current
+    val largouEm = remember { longArrayOf(0) }
+    DisposableEffect(teclado) { onDispose { if (focado || SystemClock.uptimeMillis() - largouEm[0] < 100) teclado?.hide() } }
     BasicTextField(
         noCampo,
         { novo ->
@@ -440,7 +447,10 @@ fun Campo(
             val texto = if (limite > 0) novo.text.take(limite) else novo.text
             if (texto != valor) aoMudar(texto)
         },
-        modifier.fillMaxWidth().onFocusChanged { focado = it.isFocused }.semantics { contentDescription = rotulo },
+        modifier.fillMaxWidth().onFocusChanged {
+            if (focado && !it.isFocused) largouEm[0] = SystemClock.uptimeMillis() // ao sair da tela, o campo perde o foco logo antes
+            focado = it.isFocused
+        }.semantics { contentDescription = rotulo },
         enabled = ligado,
         textStyle = estilo(tamanho, c.inkPrimary, peso, alinhar = alinhar),
         keyboardOptions = KeyboardOptions(maiusculas, tipo != KeyboardType.Password && tipo != KeyboardType.Email, tipo, acao),
