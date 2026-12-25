@@ -10,7 +10,11 @@ class RepeticaoTest {
         .associate { it.name to it.readText().replace(Regex("""/\*[\s\S]*?\*/"""), "") }
 
     /** O mesmo erro do mesmo campo, em formulários diferentes, precisa ter as mesmas palavras. */
-    private val permitidas = setOf("Informe a altura em centímetros, como 176.", "Informe o peso em quilos, como 78,4.")
+    private val permitidas = setOf(
+        "Informe a altura em centímetros, como 176.",
+        "Informe o peso em quilos, como 78,4.",
+        "Digite os 6 dígitos enviados para o seu e-mail.",
+    )
 
     @Test
     fun conviteParaCriarContaEmUmLugarSo() {

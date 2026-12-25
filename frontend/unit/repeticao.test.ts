@@ -8,7 +8,12 @@ const screens = readdirSync(src, { recursive: true, encoding: 'utf8' })
   .map((file) => ({ file, code: readFileSync(new URL(file, src), 'utf8').replace(/<!--[\s\S]*?-->|\/\*[\s\S]*?\*\//g, '') }));
 
 /** O mesmo erro do mesmo campo, em formulários diferentes, precisa ter as mesmas palavras. */
-const ALLOWED = ['Informe a altura em centímetros, como 176.', 'Informe o peso em quilos, como 78,4.'];
+const ALLOWED = [
+  'Informe a altura em centímetros, como 176.',
+  'Informe o peso em quilos, como 78,4.',
+  'Digite os 6 dígitos enviados para o seu e-mail.',
+  'A nova senha deve ter pelo menos 8 caracteres.'
+];
 
 test('o convite para criar conta existe em um lugar só', () => {
   const inviting = screens.filter(({ code }) => /<AccountInvite\b/.test(code)).map(({ file }) => file);

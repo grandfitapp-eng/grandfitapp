@@ -96,7 +96,7 @@ private fun Convite() {
     // Quem já entrou neste aparelho conhece o app: só precisa voltar para a conta.
     val volta = loja.jaUsouConta
     fun abrir(v: Entrar) = loja.nav.abrir(Janela.Conta(v))
-    Column(Modifier.fillMaxWidth().grupo().padding(16.dp)) {
+    Column(Modifier.fillMaxWidth().grupo().padding(start = 16.dp, end = 16.dp, top = 16.dp, bottom = 6.dp)) {
         Titulo(if (volta) "Entre na sua conta" else "Com uma conta, você ganha", 19f, peso = 700, altura = MEDIA, espaco = -0.02f)
         if (!volta) Column(Modifier.padding(top = 12.dp), Arrangement.spacedBy(12.dp)) {
             for ((icone, nome, detalhe) in COM_CONTA) {

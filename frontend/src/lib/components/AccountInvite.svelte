@@ -14,7 +14,7 @@
 </script>
 
 <!-- O único convite do app para criar conta. Fica só no Perfil (unit/repeticao.test.ts). -->
-<div class="ios-group p-4">
+<div class="ios-group px-4 pt-4 pb-1.5">
   <h2 class="text-[19px] font-bold tracking-[-0.02em] leading-snug text-balance">
     {returning ? 'Entre na sua conta' : 'Com uma conta, você ganha'}
   </h2>
