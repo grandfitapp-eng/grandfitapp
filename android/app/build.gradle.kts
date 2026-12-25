@@ -10,7 +10,7 @@ val chave = providers.environmentVariable("GRANDFIT_ANDROID_KEYSTORE")
 
 android {
     namespace = "app.grandfit"
-    compileSdk = 37
+    compileSdk { version = release(37) { minorApiLevel = 1 } }
 
     defaultConfig {
         applicationId = "app.grandfit"
