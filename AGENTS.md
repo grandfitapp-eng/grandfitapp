@@ -114,11 +114,12 @@ Quando o usuário disser **"iniciar esteira"** (ou equivalente explícito):
 Pedido do usuário em 2026-12-25. Compilação, testes, checagens, imagem do servidor e ensaio de atualização rodam na **Esteira** do GitHub ([.github/workflows/esteira.yml](./.github/workflows/esteira.yml)).
 
 1. **Proibido** rodar no computador do usuário `cargo build/clippy/test`, `pnpm build/check/test`, Playwright, Docker de teste ou servidores locais. Ler, buscar e editar arquivos pode.
-2. **Fluxo:** escrever → commit e envio → acompanhar com `gh run` → se falhar, ler `gh run view --log-failed`, corrigir e enviar de novo. As capturas das telas vêm em `gh run download` (`telas-iphone-14`, `telas-android-compact`).
+2. **Fluxo:** escrever → commit e envio → acompanhar com `grandfit-gh run` → se falhar, ler `grandfit-gh run view --log-failed`, corrigir e enviar de novo. As capturas das telas vêm em `grandfit-gh run download` (`telas-iphone-14`, `telas-android-compact`).
 3. Nenhuma tarefa é marcada `[x]` sem a Esteira verde no commit entregue.
 4. **Versão:** enviar a etiqueta `shared-AAAAMMDD-N`. A Esteira testa, ensaia a atualização a partir da versão anterior e guarda o pacote. A publicação segue `deploy/README.md`.
 5. **Este repositório é público.** `CHECKLIST.md`, `design/`, `docs/KOTLIN-PLAN.md` e a pasta `deploy/` (menos a montagem da imagem) existem só no computador e na cópia privada, e estão no `.gitignore`. **Proibido** enviar para cá endereço do servidor, regras de hospedagem, segredos, backups ou dados pessoais, inclusive em mensagens de commit e nomes de exemplo.
 6. Animações novas: criar outro lançamento `midias-AAAAMMDD` e trocar `MEDIA_TAG` na Esteira.
+7. **Uma conta só, a do GrandFit: `grandfitapp-eng`.** Tudo do projeto no GitHub usa somente essa conta, sempre por `grandfit-gh` (nunca o `gh` puro, que abre outra conta), e fica em dois repositórios: `grandfitapp` (público: código e Esteira) e `grandfit-privado` (privado: checklist, design, publicação e instaladores do Android). **Proibido** criar outros repositórios ou guardar algo do GrandFit em outra conta sem pedido do usuário.
 
 ---
 
