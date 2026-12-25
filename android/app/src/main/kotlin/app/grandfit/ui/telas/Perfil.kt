@@ -13,7 +13,6 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import app.grandfit.dados.arredondar
 import app.grandfit.dados.decimal
@@ -24,6 +23,7 @@ import app.grandfit.ui.Divisa
 import app.grandfit.ui.Icone
 import app.grandfit.ui.Icones
 import app.grandfit.ui.JUSTA
+import app.grandfit.ui.LadoALado
 import app.grandfit.ui.LocalLoja
 import app.grandfit.ui.Pagina
 import app.grandfit.ui.Pilula
@@ -89,11 +89,13 @@ private fun QuemSou() {
         Arrangement.spacedBy(14.dp), Alignment.CenterVertically,
     ) {
         Box(Modifier.size(48.dp).fundo(c.accentSoft, CircleShape), Alignment.Center) { Texto(iniciais(p.displayName), 16f, peso = 700, cor = c.accent) }
-        Column(Modifier.weight(1f)) {
-            Texto(p.displayName, 16.5f, peso = 700)
-            Texto("${decimal(p.currentWeightKg)} kg, ${arredondar(p.heightCm)} cm", 13f, Modifier.padding(top = 2.dp), cor = c.inkSecondary)
+        LadoALado(Modifier.weight(1f), 14.dp, 8.dp) {
+            Column {
+                Texto(p.displayName, 16.5f, peso = 700)
+                Texto("${decimal(p.currentWeightKg)} kg, ${arredondar(p.heightCm)} cm", 13f, Modifier.padding(top = 2.dp), cor = c.inkSecondary)
+            }
+            Texto("Meus dados", 13.5f, peso = 600, cor = c.accent)
         }
-        Texto("Meus dados", 13.5f, peso = 600, cor = c.accent)
         Simbolo(Icones.caretRightBold, 13, c.inkTertiary)
     }
 }
@@ -135,8 +137,10 @@ private fun Ajuste(icone: Icone, cor: Color, suave: Color, nome: String, valor: 
         Arrangement.spacedBy(12.dp), Alignment.CenterVertically,
     ) {
         Quadro(icone, suave, cor, 32, 10, 17)
-        Texto(nome, 15f, Modifier.weight(1f), peso = 500)
-        if (valor.isNotEmpty()) Texto(valor, 13.5f, peso = if (atencao) 600 else 400, cor = if (atencao) c.mealBreakfast else c.inkSecondary, alinhar = TextAlign.End)
+        LadoALado(Modifier.weight(1f), entreLinhas = 0.dp) {
+            Texto(nome, 15f, peso = 500)
+            Texto(valor, 13.5f, peso = if (atencao) 600 else 400, cor = if (atencao) c.mealBreakfast else c.inkSecondary)
+        }
         Simbolo(Icones.caretRightBold, 13, c.inkTertiary)
     }
 }
@@ -147,8 +151,10 @@ private fun Aparencia() {
     val c = cores
     Row(Modifier.fillMaxWidth().heightIn(min = 60.dp).padding(start = 16.dp, end = 12.dp, top = 6.dp, bottom = 6.dp), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
         Quadro(Icones.moonStarsDuotone, c.mealDinnerSoft, c.mealDinner, 32, 10, 17)
-        Texto("Tema", 15f, Modifier.weight(1f), peso = 500)
-        Segmentos(listOf("light" to "Claro", "dark" to "Escuro", "system" to "Auto"), loja.tema, "Escolher tema de aparência", Modifier.weight(2.2f), loja::mudarTema)
+        LadoALado(Modifier.weight(1f), fatia = 2.2f / 3.2f) {
+            Texto("Tema", 15f, peso = 500)
+            Segmentos(listOf("light" to "Claro", "dark" to "Escuro", "system" to "Auto"), loja.tema, "Escolher tema de aparência", aoMudar = loja::mudarTema)
+        }
     }
 }
 

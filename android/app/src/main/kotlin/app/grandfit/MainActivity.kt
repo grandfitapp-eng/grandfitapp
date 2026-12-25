@@ -1,5 +1,6 @@
 package app.grandfit
 
+import android.content.res.Configuration
 import android.graphics.Color
 import android.os.Bundle
 import androidx.activity.ComponentActivity
@@ -22,16 +23,21 @@ class MainActivity : ComponentActivity() {
         val abertura = installSplashScreen()
         super.onCreate(savedInstanceState)
         loja.abrir()
+        // Antes do primeiro quadro: relógio e bateria já nascem legíveis e a tela não pula de lugar.
+        val noite = resources.configuration.uiMode and Configuration.UI_MODE_NIGHT_MASK == Configuration.UI_MODE_NIGHT_YES
+        pintarBarras(if (loja.tema == "system") noite else loja.tema == "dark")
         abertura.setKeepOnScreenCondition { !loja.pronta }
         setContent {
             val escuro = temaEscuro(loja)
-            LaunchedEffect(escuro) {
-                val barra = if (escuro) SystemBarStyle.dark(Color.TRANSPARENT) else SystemBarStyle.light(Color.TRANSPARENT, Color.TRANSPARENT)
-                enableEdgeToEdge(barra, barra)
-                window.isNavigationBarContrastEnforced = false
-            }
+            LaunchedEffect(escuro) { pintarBarras(escuro) }
             Tema(loja, escuro) { if (loja.pronta) Raiz() }
         }
+    }
+
+    private fun pintarBarras(escuro: Boolean) {
+        val barra = if (escuro) SystemBarStyle.dark(Color.TRANSPARENT) else SystemBarStyle.light(Color.TRANSPARENT, Color.TRANSPARENT)
+        enableEdgeToEdge(barra, barra)
+        window.isNavigationBarContrastEnforced = false
     }
 
     override fun onStart() {

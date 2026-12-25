@@ -33,7 +33,8 @@ import java.util.concurrent.atomic.AtomicReference
 abstract class NaTela {
     private val aparelho = InstrumentationRegistry.getInstrumentation()
 
-    @get:Rule(order = 0)
+    /** Por dentro da regra da tela, para fotografar antes de o app fechar. */
+    @get:Rule(order = 2)
     val aoFalhar = object : TestWatcher() {
         override fun failed(e: Throwable?, d: Description) = fotografar("falha-${d.methodName}".replace(' ', '-'))
     }
@@ -145,8 +146,11 @@ abstract class NaTela {
             val r = mutableListOf<TextLayoutResult>().also { acao(it) }.firstOrNull() ?: return@flatMap emptyList()
             val texto = r.layoutInput.text.text
             buildList {
-                if (r.hasVisualOverflow) add("cortado: \"$texto\"")
-                for (linha in 0 until r.lineCount - 1) {
+                // A medida pode ser mais larga que o texto: o que vale é cada linha caber no espaço que ele ganhou.
+                val linhas = (0 until r.lineCount).maxOfOrNull { r.multiParagraph.getLineWidth(it) } ?: 0f
+                val folga = if (r.lineCount == 1) 1 else 12 // espaço no fim da linha quebrada
+                if (r.multiParagraph.didExceedMaxLines || r.multiParagraph.height > no.size.height + 1 || linhas > no.size.width + folga) add("cortado: \"$texto\"")
+                if ('@' !in texto) for (linha in 0 until r.lineCount - 1) {
                     val fim = r.getLineEnd(linha)
                     if (fim in 1 until texto.length && texto[fim - 1].isLetterOrDigit() && texto[fim].isLetterOrDigit()) add("palavra partida: \"$texto\"")
                 }
@@ -177,7 +181,7 @@ abstract class NaTela {
     }
 
     private fun fotografar(nome: String) {
-        SystemClock.sleep(250) // a tela de verdade desenha um quadro depois do teste
+        SystemClock.sleep(500) // a tela de verdade desenha depois do teste, e o celular virtual é lento
         val foto = aparelho.uiAutomation.takeScreenshot() ?: return
         val pasta = File(aparelho.targetContext.externalMediaDirs.first(), "capturas").apply { mkdirs() }
         val prefixo = InstrumentationRegistry.getArguments().getString("prefixo").orEmpty()

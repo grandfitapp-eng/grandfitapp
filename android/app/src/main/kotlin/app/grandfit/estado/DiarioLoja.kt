@@ -17,7 +17,7 @@ import app.grandfit.dados.arredondar
 import app.grandfit.dados.comOrdem
 import app.grandfit.dados.comPorcao
 import app.grandfit.dados.corpo
-import app.grandfit.dados.json
+import app.grandfit.dados.jsonCompleto
 import app.grandfit.dados.novoId
 import app.grandfit.dados.porcao
 import app.grandfit.dados.quantos
@@ -253,7 +253,7 @@ class DiarioLoja(private val loja: Loja) {
     /* Alimentos ---------------------------------------------------------------------------------- */
 
     private suspend fun registrarItem(item: ItemRefeicao) {
-        val dados = json.encodeToJsonElement(item).jsonObject
+        val dados = jsonCompleto.encodeToJsonElement(item).jsonObject
         loja.registrar(
             "diary_entry.create",
             JsonObject(dados + corpo("logDate" to dia.toString(), *referencia(item.mealSlotId), "foodId" to item.foodId)),

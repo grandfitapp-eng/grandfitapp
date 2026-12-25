@@ -32,6 +32,7 @@ import app.grandfit.ui.Fase
 import app.grandfit.ui.Folha
 import app.grandfit.ui.Icone
 import app.grandfit.ui.Icones
+import app.grandfit.ui.LadoALado
 import app.grandfit.ui.LocalLoja
 import app.grandfit.ui.MEDIA
 import app.grandfit.ui.Pilula
@@ -215,14 +216,13 @@ private fun EmailAtual(conta: Conta, codigo: String, aoMudar: (String) -> Unit, 
         if (!conta.emailVerified) {
             Divisa()
             CampoCodigo(codigo, aoMudar, "Confirmar este e-mail (6 dígitos)", !p.trabalhando, confirmar)
-            Row(verticalAlignment = Alignment.CenterVertically) {
+            LadoALado(noFim = true) {
                 Reenviar(p, "Enviar novo código") {
                     p.fazer {
                         p.esperar(loja.pedirCodigo("resend-verification", conta.email))
                         p.recado = "Enviamos um novo código de 6 dígitos para o seu e-mail."
                     }
                 }
-                androidx.compose.foundation.layout.Spacer(Modifier.weight(1f))
                 Pilula("Confirmar", fundo = c.accent, cor = c.onAccent, tamanho = 14f, lados = 16.dp, ligado = codigo.length == 6 && !p.trabalhando, aoTocar = confirmar)
             }
         }

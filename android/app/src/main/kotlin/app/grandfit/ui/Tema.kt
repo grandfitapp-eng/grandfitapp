@@ -33,6 +33,7 @@ import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.graphics.drawscope.scale
 import androidx.compose.ui.node.DelegatableNode
 import androidx.compose.ui.node.DrawModifierNode
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.heading
@@ -176,6 +177,12 @@ fun Texto(
 @Composable
 fun Titulo(texto: String, tamanho: Float, modifier: Modifier = Modifier, peso: Int = 600, altura: Float = 1.4f, espaco: Float = 0f, alinhar: TextAlign = TextAlign.Unspecified) =
     Texto(texto, tamanho, modifier.semantics { heading() }, peso, altura = altura, espaco = espaco, alinhar = alinhar)
+
+/** Letra de peças com largura fixa: acompanha o ajuste do celular só até onde a palavra cabe inteira. */
+@Composable
+fun letraLimitada(tamanho: Float, ate: Float = 1.15f): Float = with(LocalDensity.current) {
+    minOf(tamanho.sp.toPx(), (tamanho * ate).dp.toPx()).toSp().value
+}
 
 fun trecho(cor: Color = Color.Unspecified, peso: Int? = null, tamanho: Float? = null) =
     SpanStyle(cor, tamanho?.sp ?: androidx.compose.ui.unit.TextUnit.Unspecified, peso?.let(::FontWeight))

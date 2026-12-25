@@ -61,6 +61,7 @@ import app.grandfit.ui.Erro
 import app.grandfit.ui.Fase
 import app.grandfit.ui.Folha
 import app.grandfit.ui.JUSTA
+import app.grandfit.ui.LadoALado
 import app.grandfit.ui.LocalLoja
 import app.grandfit.ui.MEDIA
 import app.grandfit.ui.NomeDoCampo
@@ -425,12 +426,12 @@ fun Metas() {
         },
     ) {
         Column(verticalArrangement = Arrangement.spacedBy(16.dp)) {
-            Row(horizontalArrangement = Arrangement.spacedBy(10.dp), verticalAlignment = Alignment.Bottom) {
+            LadoALado(espaco = 10.dp, entreLinhas = 10.dp, fatia = 0.355f, alinhar = Alignment.Bottom) {
                 CampoComNome(
-                    if (variar) "Calorias base (seg–sex)" else "Meta de calorias (kcal)", kcal, ::mudarMeta, Modifier.weight(1f),
+                    if (variar) "Calorias base (seg–sex)" else "Meta de calorias (kcal)", kcal, ::mudarMeta, Modifier.fillMaxWidth(),
                     tipo = KeyboardType.Number, limite = 4, tamanho = 20f, peso = 700, altura = 50.dp,
                 )
-                BotaoCalmo("Recalcular", Modifier.weight(0.55f), fundo = c.accentSoft, cor = c.accent, altura = 50.dp, tamanho = 13f, raio = 14, ligado = salvar.fase == Fase.Parado) {
+                BotaoCalmo("Recalcular", fundo = c.accentSoft, cor = c.accent, altura = 50.dp, tamanho = 13f, raio = 14, ligado = salvar.fase == Fase.Parado) {
                     loja.fazer {
                         if (loja.mudarPerfil(loja.perfil, corpo(), recalcular = true)) {
                             val novo = loja.perfil

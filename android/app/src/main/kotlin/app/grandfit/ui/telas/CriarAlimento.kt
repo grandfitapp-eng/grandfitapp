@@ -39,6 +39,7 @@ import app.grandfit.ui.Desdobrar
 import app.grandfit.ui.Divisa
 import app.grandfit.ui.Entrando
 import app.grandfit.ui.Icones
+import app.grandfit.ui.LadoALado
 import app.grandfit.ui.LocalLoja
 import app.grandfit.ui.NomeDoCampo
 import app.grandfit.ui.Pagina
@@ -65,9 +66,11 @@ fun CriarAlimento(r: RascunhoAlimento) {
     LaunchedEffect(erro) { if (erro != null) rolagem.animateScrollTo(0) }
     LaunchedEffect(r.receita) { erro = null }
     Pagina(embaixo = 20.dp, rolagem = rolagem) {
-        Row(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalAlignment = Alignment.CenterVertically) {
-            Pilula("Cancelar", cor = c.inkSecondary, tamanho = 15f, lados = 8.dp) { loja.nav.voltar() }
-            Titulo("Cadastrar", 17f, Modifier.weight(1f), peso = 700, alinhar = TextAlign.Center)
+        LadoALado(espaco = 8.dp, noFim = true) {
+            Row(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalAlignment = Alignment.CenterVertically) {
+                Pilula("Cancelar", cor = c.inkSecondary, tamanho = 15f, lados = 8.dp) { loja.nav.voltar() }
+                Titulo("Cadastrar", 17f, Modifier.weight(1f), peso = 700, alinhar = TextAlign.Center)
+            }
             SeletorDeRefeicao()
         }
         Segmentos(listOf(false to "Alimento", true to "Receita / Combo"), r.receita, "Tipo de cadastro") { r.receita = it }

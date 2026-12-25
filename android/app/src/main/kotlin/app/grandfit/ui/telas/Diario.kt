@@ -56,6 +56,7 @@ import app.grandfit.ui.Icone
 import app.grandfit.ui.IconeQueTroca
 import app.grandfit.ui.Icones
 import app.grandfit.ui.JUSTA
+import app.grandfit.ui.LadoALado
 import app.grandfit.ui.ListaOrdenavel
 import app.grandfit.ui.LocalLoja
 import app.grandfit.ui.MEDIA
@@ -245,14 +246,14 @@ private fun Resumo(d: Diario) {
 @Composable
 private fun LinhaDeCalorias(nome: String, valor: Double, cor: Color) {
     val c = cores
-    Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-        Texto(nome, 13f, Modifier.weight(1f).alignByBaseline(), cor = c.inkSecondary)
+    LadoALado(espaco = 8.dp, entreLinhas = 0.dp, pelaBase = true) {
+        Texto(nome, 13f, cor = c.inkSecondary)
         Texto(
             buildAnnotatedString {
                 append(inteiro(valor))
                 withStyle(trecho(c.inkTertiary, 400, 11f)) { append(" kcal") }
             },
-            14.5f, Modifier.alignByBaseline(), peso = 600, cor = cor,
+            14.5f, peso = 600, cor = cor,
         )
     }
 }

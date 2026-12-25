@@ -50,6 +50,7 @@ import app.grandfit.ui.Entrando
 import app.grandfit.ui.Fase
 import app.grandfit.ui.Folha
 import app.grandfit.ui.Icones
+import app.grandfit.ui.LadoALado
 import app.grandfit.ui.LocalLoja
 import app.grandfit.ui.MEDIA
 import app.grandfit.ui.NomeDoCampo
@@ -280,7 +281,7 @@ fun Conta(vista: Entrar) {
 
 @Composable
 private fun ReenviarE(p: Pedido, reenviar: () -> Unit, outra: String, aoTocarOutra: () -> Unit) =
-    Row(Modifier.fillMaxWidth(), Arrangement.SpaceBetween, Alignment.CenterVertically) {
+    LadoALado(noFim = true) {
         Reenviar(p, "Reenviar código", reenviar)
         Pilula(outra, cor = cores.inkSecondary, lados = 0.dp, aoTocar = aoTocarOutra)
     }

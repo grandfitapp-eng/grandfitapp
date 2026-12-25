@@ -231,6 +231,7 @@ fun <T> Segmentos(opcoes: List<Pair<T, String>>, valor: T, rotulo: String, modif
     val c = cores
     val ativa = opcoes.indexOfFirst { it.first == valor }
     val onde by animateFloatAsState(ativa.coerceAtLeast(0).toFloat(), tween(280, easing = Suave), label = "marca")
+    val letra = letraLimitada(13.5f)
     Row(
         modifier.fillMaxWidth().fundo(c.bgWell, 14).height(IntrinsicSize.Min).semantics { contentDescription = rotulo }
             .padding(4.dp)
@@ -247,10 +248,10 @@ fun <T> Segmentos(opcoes: List<Pair<T, String>>, valor: T, rotulo: String, modif
             Box(
                 Modifier.weight(1f).fillMaxHeight().heightIn(min = 38.dp)
                     .selectable(marcada, null, null, role = Role.RadioButton) { aoMudar(v) }
-                    .padding(horizontal = 4.dp, vertical = 6.dp),
+                    .padding(horizontal = 2.dp, vertical = 6.dp),
                 Alignment.Center,
             ) {
-                Texto(nome, 13.5f, peso = 600, cor = if (marcada) c.inkPrimary else c.inkSecondary, alinhar = TextAlign.Center, altura = CURTA)
+                Texto(nome, letra, peso = 600, cor = if (marcada) c.inkPrimary else c.inkSecondary, alinhar = TextAlign.Center, altura = CURTA)
             }
         }
     }

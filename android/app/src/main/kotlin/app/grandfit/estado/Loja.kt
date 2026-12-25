@@ -27,6 +27,7 @@ import app.grandfit.dados.Sessao
 import app.grandfit.dados.corpo
 import app.grandfit.dados.elemento
 import app.grandfit.dados.json
+import app.grandfit.dados.jsonCompleto
 import app.grandfit.dados.recalculado
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
@@ -375,11 +376,11 @@ class Loja(app: Application, val api: Api, val arquivos: Arquivos, private val s
     private fun jsonLocal(): String = json.encodeToString(
         corpo(
             "exportedAt" to Instant.now().toString(),
-            "profile" to json.encodeToJsonElement(perfil),
-            "diaryDays" to json.encodeToJsonElement(diario.dias.values.sortedBy { it.date }),
-            "weights" to json.encodeToJsonElement(progresso.pesagens),
-            "workoutRoutines" to json.encodeToJsonElement(treino.fichas),
-            "workoutSessions" to json.encodeToJsonElement(treino.treinos),
+            "profile" to jsonCompleto.encodeToJsonElement(perfil),
+            "diaryDays" to jsonCompleto.encodeToJsonElement(diario.dias.values.sortedBy { it.date }),
+            "weights" to jsonCompleto.encodeToJsonElement(progresso.pesagens),
+            "workoutRoutines" to jsonCompleto.encodeToJsonElement(treino.fichas),
+            "workoutSessions" to jsonCompleto.encodeToJsonElement(treino.treinos),
         ),
     )
 

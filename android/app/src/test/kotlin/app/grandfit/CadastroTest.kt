@@ -3,9 +3,13 @@ package app.grandfit
 import app.grandfit.dados.Alimento
 import app.grandfit.dados.Medida
 import app.grandfit.dados.haQuanto
+import app.grandfit.dados.jsonCompleto
+import app.grandfit.dados.porcao
 import app.grandfit.estado.Ingrediente
 import app.grandfit.estado.RascunhoAlimento
 import app.grandfit.ui.telas.caminhoDoPeso
+import kotlinx.serialization.json.encodeToJsonElement
+import kotlinx.serialization.json.jsonObject
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNull
 import org.junit.Test
@@ -31,6 +35,15 @@ class CadastroTest {
         r.gramas = "62,5"
         r.kcal = "1.2.3"
         assertEquals("Confira os números: use só algarismos e vírgula.", r.problema())
+    }
+
+    @Test
+    fun `o que vai ao servidor leva também os valores iguais ao padrão`() {
+        val item = aveia.copy(id = "local-taco-07").porcao("i", "slot-lunch", 50.0, "3 colheres", 1.0)
+        val dados = jsonCompleto.encodeToJsonElement(item).jsonObject
+        assertEquals("1.0", dados.getValue("quantity").toString())
+        assertEquals("0.0", dados.getValue("sodiumMg").toString())
+        assertEquals("200.0", dados.getValue("kcal").toString())
     }
 
     @Test

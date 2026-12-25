@@ -17,9 +17,10 @@ class NomesTest : NaTela() {
         fazer("preparar o dia") {
             loja.diario.dia // garante o dia aberto
             loja.alimentos.criarAlimento(comprido, "Cozinha da Vovó Aparecida", "7891000100103", "g", "1 unidade grande", 180.0, 1450.0, 32.5, 120.0, 60.0, false, loja.diario.hoje.refeicoes.first().id)
+            loja.diario.renomearRefeicao(loja.diario.hoje.refeicoes.first().id, "Lanche da tarde depois da caminhada")
             loja.diario.beber(1250)
             loja.diario.registrarExercicio("Musculação intensa com circuito e corrida intervalada na esteira", null, null, 1250)
-            loja.comunidade.publicar(PublicacaoNova("meal", "Experimentando $comprido", "Café da manhã", 1450, 132.5, null, "public"))
+            loja.comunidade.publicar(PublicacaoNova("meal", "Experimentando $comprido", "Lanche da tarde depois da caminhada", 1450, 132.5, null, "public"))
             loja.treino.adicionarModelo(loja.treino.modelos.first())
         }
         for (tema in listOf("light", "dark")) {
@@ -52,7 +53,10 @@ class NomesTest : NaTela() {
             "biblioteca" to Tela.Biblioteca(), "historico" to Tela.Historico, "editar-ficha" to Tela.EditarFicha(app.grandfit.estado.RascunhoFicha(loja.treino.fichas.first())),
         )
         for ((nome, t) in telas) {
-            tela.runOnUiThread { loja.nav.abrir(t) }
+            tela.runOnUiThread {
+                loja.diario.mirar(refeicao.id)
+                loja.nav.abrir(t)
+            }
             conferir("tela-$nome")
             fecharTudo()
         }

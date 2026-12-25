@@ -39,6 +39,7 @@ import app.grandfit.ui.Entrando
 import app.grandfit.ui.Filtro
 import app.grandfit.ui.Folha
 import app.grandfit.ui.Icones
+import app.grandfit.ui.LadoALado
 import app.grandfit.ui.LocalLoja
 import app.grandfit.ui.MEDIA
 import app.grandfit.ui.Quadro
@@ -94,9 +95,9 @@ fun Lembretes() {
             }
             Column(Modifier.fillMaxWidth().grupo().padding(14.dp), Arrangement.spacedBy(12.dp)) {
                 Texto("Novo lembrete", 13.5f, peso = 600)
-                Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                    Campo(nome, { nome = it }, "Nome do lembrete", Modifier.weight(1f), "Ex.: Café da manhã, Água", limite = 40, tamanho = 15f, altura = 44.dp, raio = 12, fundo = c.bgCanvas)
-                    CampoHora("Horário do lembrete", hora, Modifier.weight(0.42f)) { hora = it }
+                LadoALado(espaco = 8.dp, entreLinhas = 8.dp, fatia = 0.296f) {
+                    Campo(nome, { nome = it }, "Nome do lembrete", Modifier.fillMaxWidth(), "Ex.: Café da manhã, Água", limite = 40, tamanho = 15f, altura = 44.dp, raio = 12, fundo = c.bgCanvas)
+                    CampoHora("Horário do lembrete", hora, Modifier.fillMaxWidth()) { hora = it }
                 }
                 Segmentos(DIAS_DO_LEMBRETE, dias, "Frequência de dias do lembrete") { dias = it }
                 BotaoCalmo("Adicionar lembrete", fundo = c.accent, cor = c.onAccent, altura = 44.dp, raio = 12, ligado = nome.isNotBlank()) {

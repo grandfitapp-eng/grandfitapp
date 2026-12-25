@@ -29,6 +29,9 @@ val json = Json {
     coerceInputValues = true
 }
 
+/** Para o que sai do aparelho: o servidor precisa receber também os valores iguais ao padrão. */
+val jsonCompleto = Json(json) { encodeDefaults = true }
+
 /** Monta o corpo de um pedido. Um valor nulo vai como nulo: significa apagar o campo. */
 fun corpo(vararg campos: Pair<String, Any?>): JsonObject = JsonObject(campos.associate { (nome, v) -> nome to elemento(v) })
 

@@ -52,6 +52,7 @@ class TreinoTest : NaTela() {
         esperar("catálogo dos exercícios", 40_000) { loja.treino.catalogo != null }
         tocar("Peito")
         tocar("Tríceps")
+        tocar("Halteres")
         conferir("gerador-escolhas")
         tocar("Gerar treino")
         if (loja.treino.preferencias.trainingLevel == null) {
