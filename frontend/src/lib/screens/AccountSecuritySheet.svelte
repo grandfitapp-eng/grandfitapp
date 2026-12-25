@@ -463,7 +463,7 @@
         onclick={() => app.revokeOtherDeviceSessions()}
         class="pressable w-full h-[50px] rounded-[14px] text-[15.5px] font-semibold disabled:opacity-50"
         style:background={otherSessionsCount > 0 ? 'var(--signal-over)' : 'var(--bg-well)'}
-        style:color={otherSessionsCount > 0 ? '#FFFFFF' : 'var(--ink-secondary)'}
+        style:color={otherSessionsCount > 0 ? 'var(--bg-surface)' : 'var(--ink-secondary)'}
       >
         {otherSessionsCount > 0
           ? `Encerrar outras sessões (${otherSessionsCount})`

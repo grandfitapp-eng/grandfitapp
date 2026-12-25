@@ -363,7 +363,7 @@ private fun Fim(aoIncluir: () -> Unit) {
             Row(Modifier.fillMaxWidth().grupo().padding(14.dp), Arrangement.spacedBy(8.dp), Alignment.CenterVertically) {
                 Texto("Descartar este treino?", 13.5f, Modifier.weight(1f), peso = 500)
                 Pilula("Manter", fundo = c.bgWell, tamanho = 13f, altura = 40.dp) { descartando = false }
-                Pilula("Descartar", fundo = c.signalOver, cor = Color.White, tamanho = 13f, altura = 40.dp, lados = 14.dp) { loja.fazer { loja.treino.descartar() } }
+                Pilula("Descartar", fundo = c.signalOver, cor = c.bgSurface, tamanho = 13f, altura = 40.dp, lados = 14.dp) { loja.fazer { loja.treino.descartar() } }
             }
         } else {
             BotaoCalmo("Descartar treino", fundo = Color.Transparent, cor = c.signalOver, altura = 44.dp, tamanho = 13.5f) { descartando = true }

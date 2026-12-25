@@ -85,7 +85,7 @@ import androidx.compose.ui.window.PopupProperties
 
 enum class Fase { Parado, Trabalhando, Feito }
 
-/** O botão principal da tela. Um por visão. */
+/** O botão principal da tela. Um por visão. [grave]: ação que não tem volta. */
 @Composable
 fun Botao(
     texto: String,
@@ -95,12 +95,14 @@ fun Botao(
     trabalhando: String = "Salvando...",
     feito: String = "Salvo",
     icone: Icone? = null,
+    grave: Boolean = false,
     aoTocar: () -> Unit,
 ) {
     val c = cores
+    val letra = if (grave) c.bgSurface else c.onAccent
     Box(
         modifier.fillMaxWidth().toque(ligado = ligado && fase == Fase.Parado, aoTocar = aoTocar)
-            .fundo(c.accentFill, 14).heightIn(min = 50.dp).padding(horizontal = 16.dp, vertical = 8.dp),
+            .fundo(if (grave) c.signalOver else c.accentFill, 14).heightIn(min = 50.dp).padding(horizontal = 16.dp, vertical = 8.dp),
         Alignment.Center,
     ) {
         AnimatedContent(
@@ -116,9 +118,9 @@ fun Botao(
                 Alignment.CenterVertically,
             ) {
                 when (f) {
-                    Fase.Trabalhando -> Girando(16, c.onAccent)
-                    Fase.Feito -> Simbolo(Icones.checkBold, 16, c.onAccent)
-                    Fase.Parado -> if (icone != null) Simbolo(icone, 16, c.onAccent)
+                    Fase.Trabalhando -> Girando(16, letra)
+                    Fase.Feito -> Simbolo(Icones.checkBold, 16, letra)
+                    Fase.Parado -> if (icone != null) Simbolo(icone, 16, letra)
                 }
                 Texto(
                     when (f) {
@@ -126,7 +128,7 @@ fun Botao(
                         Fase.Trabalhando -> trabalhando
                         Fase.Feito -> feito
                     },
-                    15.5f, peso = 600, cor = c.onAccent, alinhar = TextAlign.Center,
+                    15.5f, peso = 600, cor = letra, alinhar = TextAlign.Center,
                 )
             }
         }

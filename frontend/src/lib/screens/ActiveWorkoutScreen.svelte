@@ -580,7 +580,7 @@
               }}
               class="pressable min-h-[38px] px-3.5 rounded-full text-[13px] font-semibold"
               style:background="var(--signal-over)"
-              style:color="#FFFFFF"
+              style:color="var(--bg-surface)"
             >
               Descartar
             </button>

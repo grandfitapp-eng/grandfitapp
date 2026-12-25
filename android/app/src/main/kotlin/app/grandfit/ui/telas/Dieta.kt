@@ -67,6 +67,7 @@ import app.grandfit.ui.Titulo
 import app.grandfit.ui.TituloDaTela
 import app.grandfit.ui.contorno
 import app.grandfit.ui.cores
+import app.grandfit.ui.degrade
 import app.grandfit.ui.fundo
 import app.grandfit.ui.grupo
 import app.grandfit.ui.toque

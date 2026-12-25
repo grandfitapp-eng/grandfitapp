@@ -134,7 +134,7 @@ fun Seguranca() {
                 Parte.Senha -> Botao("Atualizar senha", fase = fase, aoTocar = ::trocarSenha)
                 Parte.Sessoes ->
                     if (outras > 0) {
-                        Botao("Encerrar outras sessões ($outras)", fase = fase, trabalhando = "Encerrando...", cor = c.signalOver) {
+                        Botao("Encerrar outras sessões ($outras)", fase = fase, trabalhando = "Encerrando...", grave = true) {
                             p.fazer {
                                 val n = loja.api.enviar<Encerradas>("POST", "/auth/sessions/revoke-others").revokedCount
                                 buscarSessoes()
@@ -312,7 +312,7 @@ fun Privacidade() {
                 } else {
                     Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                         BotaoCalmo("Cancelar", Modifier.weight(1f)) { confirmar = false }
-                        BotaoCalmo("Confirmar exclusão", Modifier.weight(1f), fundo = c.signalOver, cor = Color.White, ligado = !ocupado) {
+                        BotaoCalmo("Confirmar exclusão", Modifier.weight(1f), fundo = c.signalOver, cor = c.bgSurface, ligado = !ocupado) {
                             ocupado = true
                             loja.fazer {
                                 loja.excluirConta()
