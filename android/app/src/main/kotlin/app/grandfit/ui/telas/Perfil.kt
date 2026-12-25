@@ -18,16 +18,20 @@ import app.grandfit.dados.arredondar
 import app.grandfit.dados.decimal
 import app.grandfit.dados.inteiro
 import app.grandfit.dados.quantos
+import app.grandfit.estado.Entrar
 import app.grandfit.estado.Janela
+import app.grandfit.ui.Botao
 import app.grandfit.ui.Divisa
 import app.grandfit.ui.Icone
 import app.grandfit.ui.Icones
 import app.grandfit.ui.JUSTA
 import app.grandfit.ui.LadoALado
 import app.grandfit.ui.LocalLoja
+import app.grandfit.ui.MEDIA
 import app.grandfit.ui.Pagina
 import app.grandfit.ui.Pilula
 import app.grandfit.ui.Quadro
+import app.grandfit.ui.SOLTA
 import app.grandfit.ui.Segmentos
 import app.grandfit.ui.Simbolo
 import app.grandfit.ui.Texto
@@ -39,18 +43,17 @@ import app.grandfit.ui.grupo
 import app.grandfit.ui.janelas.Nutrientes
 import app.grandfit.ui.toque
 
-/** Quem eu sou, minha meta e as configurações. */
+/** Quem eu sou, minha meta e as configurações. Sem conta, é a tela inicial. */
 @Composable
 fun Perfil() = Pagina {
     val loja = LocalLoja.current
     val c = cores
     TituloDaTela("Perfil")
     if (!loja.temConta) {
-        Convite(
-            Icones.userDuotone, "Crie sua conta para montar seu plano",
-            "Sua meta e tudo o que você registrar ficam salvos, mesmo se trocar de celular.",
-        )
+        Convite()
         Column(Modifier.fillMaxWidth().grupo()) {
+            Ajuste(Icones.calculatorDuotone, c.accent, c.accentSoft, "Simular IMC e calorias", "") { loja.nav.abrir(Janela.Simulacao) }
+            Divisa()
             Aparencia()
             Divisa()
             Dados()
@@ -77,6 +80,43 @@ fun Perfil() = Pagina {
         }
     }
     Rodape()
+}
+
+private val COM_CONTA = listOf(
+    Triple(Icones.calendarBlankDuotone, "Diário", "Refeições, água e calorias"),
+    Triple(Icones.chartLineUpDuotone, "Progresso", "Gráficos de peso e força"),
+    Triple(Icones.usersThreeDuotone, "Comunidade", "Fotos, jornal e outras pessoas"),
+)
+
+/** O único convite do app para criar conta (RepeticaoTest). */
+@Composable
+private fun Convite() {
+    val loja = LocalLoja.current
+    val c = cores
+    // Quem já entrou neste aparelho conhece o app: só precisa voltar para a conta.
+    val volta = loja.jaUsouConta
+    fun abrir(v: Entrar) = loja.nav.abrir(Janela.Conta(v))
+    Column(Modifier.fillMaxWidth().grupo().padding(16.dp)) {
+        Titulo(if (volta) "Entre na sua conta" else "Com uma conta, você ganha", 19f, peso = 700, altura = MEDIA, espaco = -0.02f)
+        if (!volta) Column(Modifier.padding(top = 12.dp), Arrangement.spacedBy(12.dp)) {
+            for ((icone, nome, detalhe) in COM_CONTA) {
+                Row(horizontalArrangement = Arrangement.spacedBy(12.dp), verticalAlignment = Alignment.CenterVertically) {
+                    Quadro(icone, c.accentSoft, c.accent)
+                    Column(Modifier.weight(1f)) {
+                        Texto(nome, 15f, peso = 600)
+                        Texto(detalhe, 13f, Modifier.padding(top = 2.dp), cor = c.inkSecondary)
+                    }
+                }
+            }
+        }
+        if (loja.fila.pendentes > 0) {
+            Texto("O que você já registrou neste aparelho vai para a sua conta quando você entrar.", 14.5f, Modifier.padding(top = 12.dp), altura = SOLTA)
+        }
+        Botao(if (volta) "Entrar" else "Criar conta", Modifier.padding(top = 16.dp)) { abrir(if (volta) Entrar.Senha else Entrar.CriarConta) }
+        Pilula(if (volta) "Criar outra conta" else "Já tenho conta", Modifier.padding(top = 6.dp).fillMaxWidth(), cor = c.accent, tamanho = 14.5f) {
+            abrir(if (volta) Entrar.CriarConta else Entrar.Senha)
+        }
+    }
 }
 
 @Composable

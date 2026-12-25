@@ -34,29 +34,24 @@
         {@const Setup = mod.default}
         <Setup />
       {/await}
-    {:else if !app.hasAccount && (app.activeTab === 'diary' || app.activeTab === 'progress')}
-      {#await import('./lib/screens/LockedTab.svelte') then mod}
-        {@const Locked = mod.default}
-        <Locked tab={app.activeTab === 'diary' ? 'diary' : 'progress'} />
-      {/await}
     {:else if app.showSearchScreen}
       {#await import('./lib/screens/SearchScreen.svelte') then mod}
         {@const Search = mod.default}
         <Search />
       {/await}
-    {:else if app.activeTab === 'diary'}
+    {:else if app.visibleTab === 'diary'}
       <DiaryScreen />
-    {:else if app.activeTab === 'workout'}
+    {:else if app.visibleTab === 'workout'}
       {#await import('./lib/screens/WorkoutHubScreen.svelte') then mod}
         {@const WorkoutHub = mod.default}
         <WorkoutHub />
       {/await}
-    {:else if app.activeTab === 'progress'}
+    {:else if app.visibleTab === 'progress'}
       {#await import('./lib/screens/ProgressScreen.svelte') then mod}
         {@const Progress = mod.default}
         <Progress />
       {/await}
-    {:else if app.activeTab === 'community'}
+    {:else if app.visibleTab === 'community'}
       {#await import('./lib/screens/CommunityScreen.svelte') then mod}
         {@const Community = mod.default}
         <Community />
@@ -92,9 +87,9 @@
   </div>
 {/if}
 
-<!-- Barra de 5 abas: Diário, Treino, Progresso, Comunidade e Perfil -->
+<!-- Com conta: Diário, Treino, Progresso, Comunidade e Perfil. Sem conta: Treino e Perfil. -->
 {#if !hideTabBar}
-  <FloatingTabBar activeTab={app.activeTab} onSelect={(tab) => app.openTab(tab)} />
+  <FloatingTabBar activeTab={app.visibleTab} hasAccount={app.hasAccount} onSelect={(tab) => app.openTab(tab)} />
 {/if}
 
 <!-- Floating Undo / Status Toast -->

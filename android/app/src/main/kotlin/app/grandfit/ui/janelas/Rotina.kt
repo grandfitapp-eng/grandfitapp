@@ -27,8 +27,6 @@ import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
 import app.grandfit.dados.Lembrete
 import app.grandfit.dados.arredondar
-import app.grandfit.estado.Entrar
-import app.grandfit.estado.Janela
 import app.grandfit.sistema.Avisos
 import app.grandfit.ui.Barra
 import app.grandfit.ui.BotaoIcone
@@ -46,7 +44,6 @@ import app.grandfit.ui.Quadro
 import app.grandfit.ui.Segmentos
 import app.grandfit.ui.Texto
 import app.grandfit.ui.cores
-import app.grandfit.ui.fecharEsta
 import app.grandfit.ui.grupo
 
 private val DIAS_DO_LEMBRETE = listOf("all" to "Todos", "weekdays" to "Seg–Sex", "weekends" to "Sáb–Dom")
@@ -64,7 +61,6 @@ fun Lembretes() {
     val lembretes = loja.lembretes
     val c = cores
     val context = LocalContext.current
-    val fechar = fecharEsta()
     var nome by remember { mutableStateOf("") }
     var hora by remember { mutableStateOf("12:30") }
     var dias by remember { mutableStateOf("all") }
@@ -107,12 +103,7 @@ fun Lembretes() {
                 }
             }
             Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                if (!loja.temConta) {
-                    BotaoCalmo("Entrar para receber alertas", icone = Icones.bellDuotone, altura = 44.dp, tamanho = 13.5f) {
-                        fechar()
-                        loja.nav.abrir(Janela.Conta(Entrar.Senha))
-                    }
-                } else if (lembretes.ligados) {
+                if (lembretes.ligados) {
                     BotaoCalmo("Desativar notificações neste aparelho", icone = Icones.bellDuotone, altura = 44.dp, tamanho = 13.5f) {
                         lembretes.desligar()
                         loja.avisar("Notificações desativadas neste aparelho", 2800)
@@ -122,7 +113,6 @@ fun Lembretes() {
                 }
                 Texto(
                     when {
-                        !loja.temConta -> "Os lembretes ficam salvos na sua conta. Entre para receber neste aparelho."
                         lembretes.ligados -> "Você recebe os lembretes ligados acima mesmo com o app fechado."
                         negado -> "As notificações do GrandFit estão bloqueadas. Libere nos ajustes do celular."
                         else -> "Ative para receber os lembretes mesmo com o app fechado."

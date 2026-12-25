@@ -21,14 +21,10 @@ test.describe('GrandFit PWA — Mobile E2E, Locked Flows, Offline Sync & WCAG 2.
 
     await page.goto('/');
 
-    // 0. Sem conta, Perfil e Comunidade convidam a criar uma e não mostram dados de exemplo
+    // 0. Sem conta, o Perfil convida a criar uma e não mostra dados de exemplo
     const nav = page.getByRole('navigation', { name: 'Navegação principal' });
-    await nav.getByRole('button', { name: 'Comunidade' }).click();
-    await expect(page.getByRole('heading', { name: 'Crie sua conta para participar' })).toBeVisible();
-    await capture('09-comunidade-sem-conta');
-    await nav.getByRole('button', { name: 'Perfil' }).click();
     await expect(page.getByRole('heading', { name: 'Perfil', exact: true })).toBeVisible();
-    await expect(page.getByRole('heading', { name: 'Crie sua conta para montar seu plano' })).toBeVisible();
+    await expect(page.getByRole('heading', { name: 'Com uma conta, você ganha' })).toBeVisible();
     await expect(page.getByRole('heading', { name: 'Meta diária' })).toBeHidden();
     await capture('06-perfil-sem-conta');
 

@@ -46,12 +46,13 @@ async function expectWholeOptions(page: Page) {
   await page.setViewportSize(size);
 }
 
-test('sem conta: Diário e Progresso explicam o motivo, a simulação e o Treino funcionam', async ({ page }) => {
+test('sem conta: um convite só, no Perfil, com a simulação e o Treino funcionando', async ({ page }) => {
   await page.goto('/');
-  await expect(page.getByRole('heading', { name: 'Crie sua conta para usar o diário' })).toBeVisible();
-  await audit(page, '1-diario-sem-conta');
-  await tab(page, 'Progresso').click();
-  await expect(page.getByRole('heading', { name: 'Crie sua conta para ver seu progresso' })).toBeVisible();
+  await expect(title(page, 'Perfil')).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Com uma conta, você ganha' })).toBeVisible();
+  // Nenhuma aba leva a uma tela bloqueada.
+  await expect(page.getByRole('navigation', { name: 'Navegação principal' }).getByRole('button')).toHaveText(['Treino', 'Perfil']);
+  await audit(page, '1-perfil-sem-conta');
 
   await page.getByRole('button', { name: /^Simular IMC e calorias/ }).click();
   const sheet = page.getByRole('dialog', { name: 'Simular IMC e calorias' });
@@ -76,10 +77,10 @@ test('sem conta: Diário e Progresso explicam o motivo, a simulação e o Treino
   await expect(sheet.getByText(/Mostramos as calorias para manter o peso/)).toBeVisible();
   await page.keyboard.press('Escape');
 
-  await page.getByRole('button', { name: /^Treinar/ }).click();
+  await tab(page, 'Treino').click();
   await expect(title(page, 'Treino')).toBeVisible();
   await page.reload();
-  await tab(page, 'Diário').click();
+  await expect(title(page, 'Perfil')).toBeVisible();
   await page.getByRole('button', { name: /^Simular IMC e calorias/ }).click();
   await expect(page.getByLabel('Peso (kg)')).toHaveValue('');
 });

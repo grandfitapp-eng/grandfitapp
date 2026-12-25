@@ -107,7 +107,8 @@
 {/snippet}
 
 <!--
-  06 · Perfil: quem eu sou, minha meta e as configurações. Só com conta.
+  06 · Perfil: quem eu sou, minha meta e as configurações.
+  Sem conta, é a tela inicial: o único convite para entrar, a simulação e os ajustes do aparelho.
   Comunidade e álbum ficam na aba Comunidade; marcos, em Progresso; equipamentos, em Treino.
 -->
 <section aria-label="Perfil" class="space-y-4">
@@ -116,12 +117,9 @@
   </header>
 
   {#if !app.hasAccount}
-    <AccountInvite
-      icon="user-duotone"
-      title="Crie sua conta para montar seu plano"
-      text="Sua meta e tudo o que você registrar ficam salvos, mesmo se trocar de celular."
-    />
+    <AccountInvite />
     <div class="ios-group overflow-hidden divide-y">
+      {@render row('calculator-duotone', 'accent', 'Simular IMC e calorias', '', () => (app.showSimulationSheet = true))}
       {@render appearance()}
       {@render install()}
       {@render privacy()}

@@ -80,7 +80,7 @@ test('o que foi registrado sem conta vai para a conta criada depois', async ({ p
   await page.unroute('**/api/v1/auth/refresh');
   await page.evaluate(() => localStorage.removeItem('grandfit_signed_in'));
   await page.reload();
-  await expect(page.getByRole('heading', { name: 'Crie sua conta para usar o diário' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Com uma conta, você ganha' })).toBeVisible();
   const email = newEmail();
   await tab(page, 'Perfil').click();
   await page.getByRole('button', { name: 'Criar conta', exact: true }).click();
@@ -200,7 +200,7 @@ test('excluir a conta só confirma quando os dados saem do servidor', async ({ p
   await expect(page.getByRole('button', { name: /^(Já tenho conta|Entrar)$/ })).toBeVisible({
     timeout: 10_000
   });
-  await tab(page, 'Diário').click();
+  await expect(tab(page, 'Diário')).toBeHidden();
   await expect(page.getByText('Pão da despedida')).toBeHidden();
 
   const res = await page.request.post('/api/v1/auth/login', { data: { email, password: PASSWORD } });

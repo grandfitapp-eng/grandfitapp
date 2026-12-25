@@ -350,6 +350,9 @@ class GrandFitStore {
   /** Libera o que é da conta. Continua valendo ao abrir o app sem internet. */
   hasAccount = $derived(this.user !== null || this.signedIn);
 
+  /** Sem conta, só existem Treino e Perfil. O convite para entrar fica no Perfil e em nenhum outro lugar. */
+  visibleTab = $derived<TabId>(this.hasAccount || this.activeTab === 'workout' ? this.activeTab : 'profile');
+
   /** A primeira configuração espera a pessoa terminar o que estiver fazendo. */
   setupOpen = $derived(
     this.setupDue &&
@@ -2160,6 +2163,8 @@ class GrandFitStore {
     }
     this.user = user;
     this.rememberSignedIn(true);
+    // Quem entra pelo Perfil começa pelo Diário, que acabou de aparecer.
+    if (origin && this.activeTab !== 'workout') this.activeTab = 'diary';
   }
 
   /** Apaga os dados deste aparelho. Mantém só o que outra conta ainda não conseguiu enviar. */

@@ -105,10 +105,30 @@ abstract class NaTela {
 
     /** Toque de dedo, no lugar onde a aba está. */
     fun aba(nome: String) {
-        val m = hasText(nome) and SemanticsMatcher.expectValue(SemanticsProperties.Role, Role.Tab) and hasClickAction()
+        val m = nomeDeAba(nome) and hasClickAction()
         esperarNo("aba \"$nome\"", m)
         tela.onAllNodes(m).onLast().performClick()
         tela.waitForIdle()
+    }
+
+    private fun nomeDeAba(nome: String) = hasText(nome) and SemanticsMatcher.expectValue(SemanticsProperties.Role, Role.Tab)
+
+    fun semAba(vararg nomes: String) {
+        for (nome in nomes) if (existe(nomeDeAba(nome))) throw AssertionError("A aba \"$nome\" não funciona sem conta e não deveria aparecer")
+    }
+
+    /** Passa pelas abas, como a pessoa faz: um título, uma frase ou um botão não pode aparecer em duas. */
+    fun semRepeticao(vararg abas: String) {
+        val vistos = mutableMapOf<String, String>()
+        val repetidos = mutableListOf<String>()
+        for (nome in abas) {
+            aba(nome)
+            for (t in textos().map { it.trim() }.filter { ' ' in it && it.none(Char::isDigit) }.distinct()) {
+                val antes = vistos.putIfAbsent(t, nome)
+                if (antes != null) repetidos += "\"$t\" em $antes e $nome"
+            }
+        }
+        if (repetidos.isNotEmpty()) throw AssertionError("Repetido entre as abas:\n" + repetidos.joinToString("\n"))
     }
 
     fun escrever(campo: String, valor: String) {

@@ -5,14 +5,16 @@
 
   interface Props {
     activeTab: TabId;
+    hasAccount: boolean;
     onSelect: (tab: TabId) => void;
   }
 
-  let { activeTab, onSelect }: Props = $props();
+  let { activeTab, hasAccount, onSelect }: Props = $props();
 
   // Barra pura de 5 abas, com Comunidade (aprovada pelo usuário em 2026-12-25).
+  // Sem conta, só as abas que funcionam: nenhuma leva a uma tela bloqueada.
   // Zero fixed Search tab or floating scanner/FAB in Tab Bar.
-  const tabs: Array<{
+  const all: Array<{
     id: TabId;
     label: string;
     icon: IconName;
@@ -50,6 +52,7 @@
     }
   ];
 
+  const tabs = $derived(hasAccount ? all : all.filter((t) => t.id === 'workout' || t.id === 'profile'));
   const activeIndex = $derived(Math.max(0, tabs.findIndex((t) => t.id === activeTab)));
 </script>
 
@@ -59,13 +62,15 @@
   style:padding-bottom="max(12px, var(--sab))"
 >
   <div
-    class="glass-surface pointer-events-auto relative grid grid-cols-5 items-center w-full max-w-[400px] h-[58px] rounded-full px-1.5"
+    class="glass-surface pointer-events-auto relative grid items-center w-full h-[58px] rounded-full px-1.5"
+    style:grid-template-columns="repeat({tabs.length}, minmax(0, 1fr))"
+    style:max-width="{hasAccount ? 400 : 220}px"
   >
     <!-- Watermelon UI `fluid-tabs` sliding active capsule (GPU transform only) -->
     <div aria-hidden="true" class="pointer-events-none absolute inset-1.5">
       <div
         class="tab-fluid-pill h-full rounded-full"
-        style:width="20%"
+        style:width="{100 / tabs.length}%"
         style:transform="translate3d(calc({activeIndex} * 100%), 0, 0)"
       ></div>
     </div>

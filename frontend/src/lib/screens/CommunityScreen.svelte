@@ -1,7 +1,6 @@
 <script lang="ts">
   import { untrack } from 'svelte';
   import { api } from '../api/client';
-  import AccountInvite from '../components/AccountInvite.svelte';
   import GlassModalSheet from '../components/GlassModalSheet.svelte';
   import Icon from '../components/Icon.svelte';
   import SegmentedControl from '../components/SegmentedControl.svelte';
@@ -202,7 +201,6 @@
 <section aria-label="Comunidade, jornal e álbum de refeições" class="space-y-4 pb-8">
   <header class="flex items-center justify-between gap-2 pt-1">
     <h1 class="text-[28px] font-bold tracking-[-0.03em] leading-tight">Comunidade</h1>
-    {#if app.hasAccount}
     <div class="flex items-center gap-2 shrink-0">
       <button
         type="button"
@@ -229,16 +227,8 @@
         <Icon name="camera-duotone" size={19} />
       </button>
     </div>
-    {/if}
   </header>
 
-  {#if !app.hasAccount}
-    <AccountInvite
-      icon="users-three-duotone"
-      title="Crie sua conta para participar"
-      text="Guarde fotos das refeições, escreva seu jornal e acompanhe outras pessoas. Nada é publicado sem você escolher."
-    />
-  {:else}
   <SegmentedControl
     options={tabOptions}
     value={activeTab}
@@ -541,7 +531,6 @@
   {/if}
     </div>
   {/key}
-  {/if}
 </section>
 
 <!-- Composer Sheet -->

@@ -95,7 +95,6 @@ import app.grandfit.ui.telas.Historico
 import app.grandfit.ui.telas.Leitor
 import app.grandfit.ui.telas.Perfil
 import app.grandfit.ui.telas.Progresso
-import app.grandfit.ui.telas.SemConta
 
 /** A janela em que este conteúdo está. */
 val LocalJanela = staticCompositionLocalOf<Janela?> { null }
@@ -110,8 +109,10 @@ fun Raiz() {
     val tela = nav.tela
     val barraVisivel = tela == null
 
-    BackHandler(comJanela || tela != null || nav.aba != Aba.Diario) {
-        if (comJanela || tela != null) nav.voltar() else nav.irPara(Aba.Diario)
+    val inicio = if (loja.temConta) Aba.Diario else Aba.Perfil
+
+    BackHandler(comJanela || tela != null || loja.aba != inicio) {
+        if (comJanela || tela != null) nav.voltar() else nav.irPara(inicio)
     }
     LaunchedEffect(loja.configurar) { if (loja.configurar) nav.abrir(Tela.Configuracao) }
 
@@ -127,13 +128,13 @@ fun Raiz() {
         ) {
             Box(Modifier.fillMaxSize().then(if (barraVisivel) Modifier.guardarPara(atras) else Modifier)) {
                 if (tela !is Tela.Leitor) FundoComHalos(parado = comJanela)
-                if (tela == null) key(nav.aba, loja.temConta) { TelaDaAba(nav.aba) } else key(tela) { TelaInteira(tela) }
+                if (tela == null) key(loja.aba, loja.temConta) { TelaDaAba(loja.aba) } else key(tela) { TelaInteira(tela) }
             }
             if (tela !is Tela.Leitor) VeuDasBarras()
             if (barraVisivel) {
                 CompositionLocalProvider(LocalAtras provides atras) {
                     TreinoEmAndamento(Modifier.align(Alignment.BottomCenter))
-                    BarraDeAbas(nav.aba, Modifier.align(Alignment.BottomCenter)) { nav.irPara(it) }
+                    BarraDeAbas(loja.aba, loja.abas, Modifier.align(Alignment.BottomCenter)) { nav.irPara(it) }
                 }
             }
         }
@@ -164,15 +165,12 @@ private fun BoxScope.VeuDasBarras() {
 }
 
 @Composable
-private fun TelaDaAba(aba: Aba) {
-    val temConta = LocalLoja.current.temConta
-    when (aba) {
-        Aba.Diario -> if (temConta) Diario() else SemConta(Aba.Diario)
-        Aba.Treino -> AbaTreino()
-        Aba.Progresso -> if (temConta) Progresso() else SemConta(Aba.Progresso)
-        Aba.Comunidade -> Comunidade()
-        Aba.Perfil -> Perfil()
-    }
+private fun TelaDaAba(aba: Aba) = when (aba) {
+    Aba.Diario -> Diario()
+    Aba.Treino -> AbaTreino()
+    Aba.Progresso -> Progresso()
+    Aba.Comunidade -> Comunidade()
+    Aba.Perfil -> Perfil()
 }
 
 @Composable

@@ -169,5 +169,5 @@ Cada tela tem **1 objetivo principal óbvio** (Heurística #8 de Nielsen + Lei #
 | **3. Scanner EAN** | Ler código de barras e lançar produto | Câmera edge-to-edge → Mira limpa → Controles glass (Lanterna / Digitar) → Sheet do produto ou cadastro rápido |
 | **4. Progresso** | Enxergar tendência real sem ruído | Seletor `7d / 30d` (segmented control iOS) → Gráfico SVG de peso + média móvel → Gráfico SVG de aderência calórica → Ação `"Registrar peso"` |
 | **Primeira configuração** | Montar o plano da pessoa | Passo X de Y → uma pergunta por tela (sobre você, corpo com IMC, objetivo, peso desejado, rotina, treinos, experiência, equipamentos) → `Seu plano está pronto` com meta diária e IMC → 1 CTA `Continuar`, no fim `Salvar e começar` |
-| **Sem conta** | Mostrar o valor antes do cadastro | Convite da aba → `Sem conta, você já pode`: `Simular IMC e calorias` e `Treinar` |
+| **Sem conta** | Mostrar o valor antes do cadastro | Barra só com `Treino` e `Perfil`. `Perfil`: um convite único com o que a conta libera → `Simular IMC e calorias`, `Tema`, `Privacidade e dados` |
 | **5. Perfil & Metas** | Calibrar TMB/TDEE, preferências e tema | Resumo de meta ativa → Calculadora TMB/TDEE (Mifflin-St Jeor) → Toggle exercício na meta + Tema Claro/Escuro/Auto → Conta & Sync Offline |

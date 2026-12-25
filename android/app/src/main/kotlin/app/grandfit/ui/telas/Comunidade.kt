@@ -53,7 +53,6 @@ import app.grandfit.ui.IconeQueTroca
 import app.grandfit.ui.Icones
 import app.grandfit.ui.LocalLoja
 import app.grandfit.ui.NomeDoCampo
-import app.grandfit.ui.Pagina
 import app.grandfit.ui.PaginaLista
 import app.grandfit.ui.Pilula
 import app.grandfit.ui.Segmentos
@@ -76,16 +75,6 @@ val VISIBILIDADES = listOf("private", "followers", "public").map { it to nomeDaV
 fun Comunidade() {
     val loja = LocalLoja.current
     val c = cores
-    if (!loja.temConta) {
-        Pagina {
-            TituloDaTela("Comunidade")
-            Convite(
-                Icones.usersThreeDuotone, "Crie sua conta para participar",
-                "Guarde fotos das refeições, escreva seu jornal e acompanhe outras pessoas. Nada é publicado sem você escolher.",
-            )
-        }
-        return
-    }
     val com = loja.comunidade
     var parte by remember { mutableStateOf(Parte.Feed) }
     var alcance by remember { mutableStateOf("all") }

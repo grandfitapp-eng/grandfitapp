@@ -86,6 +86,10 @@ class Loja(app: Application, val api: Api, val arquivos: Arquivos, private val s
     private var configuracaoAdiada by mutableStateOf(false)
 
     val temConta: Boolean get() = conta != null
+
+    /** Sem conta, só as abas que funcionam. O convite para entrar fica no Perfil e em nenhum outro lugar. */
+    val abas: List<Aba> get() = if (temConta) Aba.entries else listOf(Aba.Treino, Aba.Perfil)
+    val aba: Aba get() = nav.aba.takeIf { it in abas } ?: Aba.Perfil
     val jaUsouConta: Boolean get() = aparelho.contains(ULTIMA_CONTA)
 
     /** A primeira configuração espera a pessoa terminar o que estiver fazendo. */
@@ -416,6 +420,7 @@ class Loja(app: Application, val api: Api, val arquivos: Arquivos, private val s
         fila.dono = entrada.user.id
         configuracaoAdiada = false
         trocarConta(entrada.user)
+        nav.aoEntrarNaConta()
     }
 
     suspend fun trocarConta(nova: Conta) {

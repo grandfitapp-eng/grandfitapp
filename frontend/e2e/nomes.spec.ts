@@ -73,7 +73,7 @@ for (const who of ['sem conta', 'com conta']) test(`as abas não cortam nem espr
   for (const width of [320, 360, 412]) {
     await page.setViewportSize({ width, height: 780 });
     await page.goto('/');
-    for (const name of ['Diário', 'Treino', 'Progresso', 'Comunidade', 'Perfil']) {
+    for (const name of who === 'com conta' ? ['Diário', 'Treino', 'Progresso', 'Comunidade', 'Perfil'] : ['Treino', 'Perfil']) {
       await page.getByRole('navigation', { name: 'Navegação principal' }).getByRole('button', { name }).click();
       await expect(page.getByRole('main').getByRole('heading', { level: 1 })).toBeVisible();
       await expectWhole(page, `aba-${name}-${who.replace(' ', '-')}`);

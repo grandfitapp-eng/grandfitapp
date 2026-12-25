@@ -86,6 +86,11 @@ class Navegacao {
         aba = nova
     }
 
+    /** Quem entra pelo Perfil começa pelo Diário, que acabou de aparecer. A janela da conta continua aberta. */
+    fun aoEntrarNaConta() {
+        if (aba != Aba.Treino) aba = Aba.Diario
+    }
+
     fun abrir(tela: Tela) {
         janelas.clear()
         telas += tela

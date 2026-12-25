@@ -17,6 +17,7 @@ import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.key
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.drawBehind
@@ -44,22 +45,24 @@ private val ITENS = listOf(
     Item(Aba.Perfil, "Perfil", Icones.userDuotone, Icones.userFill),
 )
 
+/** Com conta, as cinco abas. Sem conta, só as que funcionam: nenhuma leva a uma tela bloqueada. */
 @Composable
-fun BarraDeAbas(ativa: Aba, modifier: Modifier = Modifier, aoEscolher: (Aba) -> Unit) {
+fun BarraDeAbas(ativa: Aba, abas: List<Aba>, modifier: Modifier = Modifier, aoEscolher: (Aba) -> Unit) {
     val c = cores
-    val onde by animateFloatAsState(ativa.ordinal.toFloat(), tween(300, easing = Suave), label = "aba")
-    // As cinco abas têm lugar fixo: o nome acompanha a largura do celular e não o tamanho da letra do sistema.
+    val itens = ITENS.filter { it.aba in abas }
+    val onde by key(itens.size) { animateFloatAsState(abas.indexOf(ativa).toFloat(), tween(300, easing = Suave), label = "aba") }
+    // As abas têm lugar fixo: o nome acompanha a largura do celular e não o tamanho da letra do sistema.
     val letra = (LocalConfiguration.current.screenWidthDp * 0.028f).coerceIn(9f, 11f) / LocalDensity.current.fontScale
     Row(
         modifier.padding(horizontal = 8.dp).padding(bottom = max(12.dp, WindowInsets.navigationBars.asPaddingValues().calculateBottomPadding()))
-            .widthIn(max = 400.dp).fillMaxWidth().height(58.dp).vidro(CircleShape).padding(6.dp)
+            .widthIn(max = if (itens.size == ITENS.size) 400.dp else 220.dp).fillMaxWidth().height(58.dp).vidro(CircleShape).padding(6.dp)
             .drawBehind {
-                val largura = size.width / ITENS.size
+                val largura = size.width / itens.size
                 drawRoundRect(c.accentSoft, Offset(largura * onde, 0f), Size(largura, size.height), CornerRadius(size.height / 2))
             },
         verticalAlignment = Alignment.CenterVertically,
     ) {
-        for (item in ITENS) {
+        for (item in itens) {
             val aqui = item.aba == ativa
             val cor = if (aqui) c.accent else c.inkSecondary
             val escala by animateFloatAsState(if (aqui) 1.06f else 1f, tween(240, easing = Mola), label = "ícone")

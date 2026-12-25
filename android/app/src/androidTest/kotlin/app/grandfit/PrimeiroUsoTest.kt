@@ -15,8 +15,10 @@ import org.junit.runners.MethodSorters
 class PrimeiroUsoTest : NaTela() {
     @Test
     fun a_semConta() {
-        ver("Crie sua conta para usar o diário")
-        conferir("sem-conta-diario")
+        ver("Com uma conta, você ganha")
+        semAba("Diário", "Progresso", "Comunidade")
+        semRepeticao("Treino", "Perfil")
+        conferir("sem-conta-perfil")
         tocar("Simular IMC e calorias", true)
         tocar("Feminino")
         escrever("Idade", "29")
@@ -25,15 +27,6 @@ class PrimeiroUsoTest : NaTela() {
         ver("IMC")
         conferir("sem-conta-simulacao")
         tocar("Fechar")
-        aba("Progresso")
-        ver("Crie sua conta para ver seu progresso")
-        conferir("sem-conta-progresso")
-        aba("Comunidade")
-        ver("Crie sua conta para participar")
-        conferir("sem-conta-comunidade")
-        aba("Perfil")
-        ver("Crie sua conta para montar seu plano")
-        conferir("sem-conta-perfil")
         aba("Treino")
         ver("Comece sua rotina de treino")
         conferir("sem-conta-treino")
@@ -51,7 +44,7 @@ class PrimeiroUsoTest : NaTela() {
 
     @Test
     fun b_criarContaEPlano() {
-        aba("Diário")
+        aba("Perfil")
         tocar("Criar conta")
         escrever("Seu nome", "Marina")
         escrever("E-mail", "marina-${System.nanoTime()}@exemplo.com")
@@ -107,6 +100,8 @@ class PrimeiroUsoTest : NaTela() {
     fun c_primeiroDia() {
         aba("Diário")
         conferir("diario-vazio")
+        semRepeticao("Diário", "Treino", "Progresso", "Comunidade", "Perfil")
+        aba("Diário")
         tocar("Adicionar alimento em Almoço")
         escrever("Buscar alimento ou marca", "arroz")
         ver("Resultados para \"arroz\"")
@@ -218,12 +213,14 @@ class PrimeiroUsoTest : NaTela() {
         conferir("perfil")
         tocar("Sair da conta")
         esperar("sair") { !loja.temConta }
-        aba("Diário")
+        ver("Entre na sua conta")
+        conferir("perfil-ao-sair")
         tocar("Entrar")
         escrever("E-mail", email)
         escrever("Senha", SENHA)
         tocar("Entrar")
         esperar("entrar", 40_000) { loja.temConta && !loja.sincronizando }
+        ver("Refeições") // quem entra pelo Perfil começa pelo Diário
         assertEquals("os registros voltam do servidor", antes, loja.diario.hoje.consumedKcal, 0.5)
         semTextoCortado()
     }
