@@ -400,7 +400,7 @@
             <h2 class="text-[15.5px] font-semibold">Jornada de peso</h2>
             <p class="text-[12.5px]" style:color="var(--ink-secondary)">
               {summary.weightSeries.length > 0
-                ? `${summary.weightSeries.length} pesagem(ns) no período`
+                ? `${summary.weightSeries.length} ${summary.weightSeries.length === 1 ? 'pesagem' : 'pesagens'} no período`
                 : 'Registre seu peso para acompanhar a tendência'}
             </p>
           </div>

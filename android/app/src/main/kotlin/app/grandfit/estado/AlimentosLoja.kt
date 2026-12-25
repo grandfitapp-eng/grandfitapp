@@ -127,6 +127,12 @@ class AlimentosLoja(private val loja: Loja) {
         return achados.sortedByDescending { semAcento(it.name) in usados }
     }
 
+    /** Sugestões para montar uma receita, do que já está neste aparelho. */
+    fun ingredientes(texto: String): List<Alimento> {
+        val alvo = semAcento(texto.trim())
+        return conhecidos.values.asSequence().filter { alvo.isEmpty() || alvo in semAcento(it.name) }.take(6).toList()
+    }
+
     private suspend fun buscar() {
         val pedido = texto
         val escopoAtual = filtro

@@ -52,20 +52,25 @@ import app.grandfit.ui.janelas.Agua
 import app.grandfit.ui.janelas.Anilhas
 import app.grandfit.ui.janelas.Atividade
 import app.grandfit.ui.janelas.AvisarErro
+import app.grandfit.ui.janelas.Comentarios
 import app.grandfit.ui.janelas.Conquistas
 import app.grandfit.ui.janelas.Conta
 import app.grandfit.ui.janelas.CriarExercicio
 import app.grandfit.ui.janelas.DetalheDoExercicio
 import app.grandfit.ui.janelas.DetalheDoTreino
+import app.grandfit.ui.janelas.Foto
 import app.grandfit.ui.janelas.Lembretes
 import app.grandfit.ui.janelas.Metas
 import app.grandfit.ui.janelas.MeusDados
 import app.grandfit.ui.janelas.NomeDaRefeicao
 import app.grandfit.ui.janelas.OrganizarRefeicoes
+import app.grandfit.ui.janelas.OpcoesDaPublicacao
 import app.grandfit.ui.janelas.Peso
+import app.grandfit.ui.janelas.Pessoas
 import app.grandfit.ui.janelas.Porcao
 import app.grandfit.ui.janelas.PreferenciasDeTreino
 import app.grandfit.ui.janelas.Privacidade
+import app.grandfit.ui.janelas.Publicar
 import app.grandfit.ui.janelas.RefeicaoAberta
 import app.grandfit.ui.janelas.ResumoDoTreino
 import app.grandfit.ui.janelas.SalvarGerado
@@ -76,12 +81,16 @@ import app.grandfit.ui.telas.AbaTreino
 import app.grandfit.ui.telas.AoVivo
 import app.grandfit.ui.telas.Biblioteca
 import app.grandfit.ui.telas.Busca
+import app.grandfit.ui.telas.Comunidade
 import app.grandfit.ui.telas.Configuracao
+import app.grandfit.ui.telas.CriarAlimento
 import app.grandfit.ui.telas.Diario
 import app.grandfit.ui.telas.EditarFicha
 import app.grandfit.ui.telas.GerarTreino
 import app.grandfit.ui.telas.Historico
+import app.grandfit.ui.telas.Leitor
 import app.grandfit.ui.telas.Perfil
+import app.grandfit.ui.telas.Progresso
 import app.grandfit.ui.telas.SemConta
 
 /** A janela em que este conteúdo está. */
@@ -138,8 +147,8 @@ private fun TelaDaAba(aba: Aba) {
     when (aba) {
         Aba.Diario -> if (temConta) Diario() else SemConta(Aba.Diario)
         Aba.Treino -> AbaTreino()
-        Aba.Progresso -> if (temConta) EmBreve("Progresso") else SemConta(Aba.Progresso)
-        Aba.Comunidade -> EmBreve("Comunidade")
+        Aba.Progresso -> if (temConta) Progresso() else SemConta(Aba.Progresso)
+        Aba.Comunidade -> Comunidade()
         Aba.Perfil -> Perfil()
     }
 }
@@ -153,7 +162,8 @@ private fun TelaInteira(tela: Tela) = when (tela) {
     Tela.AoVivo -> AoVivo()
     Tela.Historico -> Historico()
     is Tela.Gerador -> GerarTreino(tela.estado)
-    else -> EmBreve("")
+    is Tela.Criar -> CriarAlimento(tela.rascunho)
+    is Tela.Leitor -> Leitor(tela.rascunho)
 }
 
 @Composable
@@ -184,7 +194,11 @@ private fun JanelaAberta(j: Janela) = when (j) {
     Janela.ResumoTreino -> ResumoDoTreino()
     is Janela.TrocarGerado -> TrocarGerado(j.estado, j.slug)
     is Janela.SalvarGerado -> SalvarGerado(j.estado, j.nome)
-    else -> Unit
+    is Janela.Publicar -> Publicar(j.quemVe)
+    is Janela.Comentarios -> Comentarios(j.publicacao)
+    is Janela.OpcoesDaPublicacao -> OpcoesDaPublicacao(j.publicacao)
+    is Janela.Foto -> Foto(j.foto)
+    Janela.Pessoas -> Pessoas()
 }
 
 /** Treino minimizado: um toque volta para ele. */
@@ -244,5 +258,3 @@ fun PaginaLista(embaixo: Dp = 108.dp, estado: LazyListState = rememberLazyListSt
 fun TituloDaTela(texto: String, modifier: Modifier = Modifier) =
     Titulo(texto, 28f, modifier.padding(top = 4.dp), peso = 700, altura = CURTA, espaco = -0.03f)
 
-@Composable
-private fun EmBreve(nome: String) = Pagina { TituloDaTela(nome) }

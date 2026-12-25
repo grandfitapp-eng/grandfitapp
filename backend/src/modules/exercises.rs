@@ -71,7 +71,7 @@ pub async fn log_exercise_core(
     input: &LogExerciseInput,
 ) -> AppResult<ExerciseLogDto> {
     let name = input.activity_name.trim().to_string();
-    if name.is_empty() || name.len() > 80 {
+    if name.is_empty() || name.chars().count() > 80 {
         return Err(AppError::validation(
             "Informe o nome do exercício (até 80 caracteres).",
             Some("activityName"),

@@ -818,6 +818,20 @@ async fn full_grandfit_api_lifecycle() {
     .await;
     assert_eq!(st, StatusCode::UNPROCESSABLE_ENTITY);
 
+    // O limite conta letras, não bytes: 500 letras com acento cabem.
+    for (letters, expected) in [(500, StatusCode::CREATED), (501, StatusCode::UNPROCESSABLE_ENTITY)] {
+        let (st, _, body) = json_req(
+            &app,
+            Method::POST,
+            "/api/v1/community/posts",
+            Some(&token_b),
+            &[],
+            Some(json!({ "kind": "note", "caption": "ã".repeat(letters), "visibility": "private" })),
+        )
+        .await;
+        assert_eq!(st, expected, "caption with {letters} letters: {body}");
+    }
+
     // Create valid meal post with tiny JPEG data URI
     let (st, _, post) = json_req(
         &app,

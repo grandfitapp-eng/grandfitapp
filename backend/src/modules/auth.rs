@@ -1014,7 +1014,7 @@ pub async fn register(
     let display_name = input.display_name.trim().to_string();
     validate_password_policy(&input.password, "password")?;
 
-    if display_name.is_empty() || display_name.len() > 80 {
+    if display_name.is_empty() || display_name.chars().count() > 80 {
         return Err(AppError::validation(
             "Informe seu nome (até 80 caracteres).",
             Some("displayName"),

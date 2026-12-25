@@ -6,6 +6,7 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import app.grandfit.dados.Alimento
 import app.grandfit.dados.Exercicio
+import app.grandfit.dados.FotoAlbum
 import app.grandfit.dados.ItemRefeicao
 import app.grandfit.dados.Publicacao
 import app.grandfit.dados.Treino
@@ -26,8 +27,10 @@ sealed interface Escolher {
 sealed interface Tela {
     data object Configuracao : Tela
     data class Busca(val refeicaoId: String) : Tela
-    data class Criar(val codigo: String = "", val receita: Boolean = false) : Tela
-    data object Leitor : Tela
+    class Criar(val rascunho: RascunhoAlimento = RascunhoAlimento()) : Tela
+
+    /** [rascunho]: o cadastro que pediu a leitura, para voltar a ele sem perder o que foi escrito. */
+    class Leitor(val rascunho: RascunhoAlimento? = null) : Tela
     data class Biblioteca(val modo: Escolher = Escolher.SoVer) : Tela
     class EditarFicha(val rascunho: RascunhoFicha) : Tela
     data object AoVivo : Tela
@@ -64,7 +67,10 @@ sealed interface Janela {
     data class DetalheTreino(val treino: Treino) : Janela
     data object ResumoTreino : Janela
     data class Comentarios(val publicacao: Publicacao) : Janela
-    data object Publicar : Janela
+    data class Publicar(val quemVe: String = "followers") : Janela
+    data class OpcoesDaPublicacao(val publicacao: Publicacao) : Janela
+    data class Foto(val foto: FotoAlbum) : Janela
+    data object Pessoas : Janela
 }
 
 class Navegacao {

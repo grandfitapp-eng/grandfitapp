@@ -123,7 +123,7 @@
         kind: postKind,
         caption: caption.trim(),
         mealLabel: postKind === 'meal' ? mealLabel : null,
-        kcal: kcal !== null && Number.isFinite(kcal) ? Math.round(kcal) : null,
+        kcal: kcal !== null && Number.isFinite(kcal) ? Math.min(10000, Math.max(0, Math.round(kcal))) : null,
         proteinG: prot !== null && Number.isFinite(prot) ? Math.round(prot * 10) / 10 : null,
         photoData,
         visibility
@@ -706,7 +706,7 @@
               <div class="min-w-0">
                 <span class="block text-[14.5px] font-semibold wrap-break-word">{person.displayName}</span>
                 <span class="block text-[12px] wrap-break-word" style:color="var(--ink-secondary)">
-                  {person.bio ?? `${person.postsCount} publicação(ões)`}
+                  {person.bio ?? `${person.postsCount} ${person.postsCount === 1 ? 'publicação' : 'publicações'}`}
                 </span>
               </div>
             </div>

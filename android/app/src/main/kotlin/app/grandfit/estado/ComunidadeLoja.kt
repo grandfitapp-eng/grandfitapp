@@ -28,6 +28,12 @@ data class PublicacaoNova(
     val quemVe: String = "private",
 )
 
+fun nomeDaVisibilidade(v: String): String = when (v) {
+    "public" -> "Público"
+    "followers" -> "Seguidores"
+    else -> "Privado"
+}
+
 /** Feed, jornal, álbum e pessoas. */
 class ComunidadeLoja(private val loja: Loja) {
     var feed by mutableStateOf(emptyList<Publicacao>())
@@ -163,6 +169,16 @@ class ComunidadeLoja(private val loja: Loja) {
         pessoas = pessoas.filterNot { it.id == autorId }
         loja.registrar("community_user.block", corpo("id" to autorId))
         loja.avisar("Usuário bloqueado")
+    }
+
+    suspend fun mudarPrivacidade(nova: String) {
+        val antes = jornal
+        jornal = antes.copy(socialPrivacy = nova)
+        if (loja.mudarPerfil(loja.perfil.copy(socialPrivacy = nova), corpo("socialPrivacy" to nova))) {
+            loja.avisar("Privacidade definida para ${nomeDaVisibilidade(nova)}", 2400)
+        } else {
+            jornal = antes
+        }
     }
 
     suspend fun procurar(texto: String) {

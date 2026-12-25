@@ -6,7 +6,10 @@ import java.text.Normalizer
 import java.text.NumberFormat
 import java.time.DateTimeException
 import java.time.DayOfWeek
+import java.time.Duration
+import java.time.Instant
 import java.time.LocalDate
+import java.time.ZoneId
 import java.util.Locale
 import java.util.UUID
 import kotlin.math.roundToLong
@@ -49,6 +52,23 @@ fun tituloDoDia(dia: LocalDate, hoje: LocalDate = LocalDate.now()): TituloDoDia 
 fun dataCurta(dia: LocalDate): String = "${dia.dayOfMonth} ${MESES[dia.monthValue - 1]}"
 
 fun dataCurta(iso: String): String = dataCurta(LocalDate.parse(iso.take(10)))
+
+/** `agora`, `há 5 min`, `há 3 h` ou a data. */
+fun haQuanto(iso: String, agora: Instant = Instant.now()): String {
+    val quando = try {
+        Instant.parse(iso)
+    } catch (_: DateTimeException) {
+        return ""
+    }
+    val minutos = (Duration.between(quando, agora).seconds.coerceAtLeast(0) / 60.0).roundToLong()
+    val horas = (minutos / 60.0).roundToLong()
+    return when {
+        minutos < 1 -> "agora"
+        minutos < 60 -> "há $minutos min"
+        horas < 24 -> "há $horas h"
+        else -> dataCurta(quando.atZone(ZoneId.systemDefault()).toLocalDate())
+    }
+}
 
 /** Dias do mês, com vazios antes do dia 1 para alinhar com a semana. */
 fun casasDoMes(ano: Int, mes: Int): List<LocalDate?> {

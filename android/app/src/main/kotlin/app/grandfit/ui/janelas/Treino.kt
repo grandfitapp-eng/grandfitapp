@@ -230,11 +230,11 @@ fun PreferenciasDeTreino() {
             }
             ParaGerar(p) { novas, campos -> mudar(novas, *campos) }
             Column(Modifier.fillMaxWidth().fundo(c.bgSurface, 18)) {
-                LinhaComChave("Lançar calorias no Diário", "Registra automaticamente o gasto ao concluir o treino", p.syncToDiary) { mudar(p.copy(syncToDiary = it), "syncToDiary" to it) }
+                LinhaComChave("Lançar calorias no Diário", "Registra automaticamente o gasto ao concluir o treino", p.syncToDiary, Modifier.padding(horizontal = 16.dp, vertical = 12.dp)) { mudar(p.copy(syncToDiary = it), "syncToDiary" to it) }
                 Divisa()
-                LinhaComChave("Alerta sonoro no descanso", "Sinal discreto e vibração quando o descanso termina", p.soundEnabled) { mudar(p.copy(soundEnabled = it), "soundEnabled" to it) }
+                LinhaComChave("Alerta sonoro no descanso", "Sinal discreto e vibração quando o descanso termina", p.soundEnabled, Modifier.padding(horizontal = 16.dp, vertical = 12.dp)) { mudar(p.copy(soundEnabled = it), "soundEnabled" to it) }
                 Divisa()
-                LinhaComChave("Exibir coluna RPE (esforço)", "Escala opcional de 6 a 10 para controle avançado", p.showRpe) { mudar(p.copy(showRpe = it), "showRpe" to it) }
+                LinhaComChave("Exibir coluna RPE (esforço)", "Escala opcional de 6 a 10 para controle avançado", p.showRpe, Modifier.padding(horizontal = 16.dp, vertical = 12.dp)) { mudar(p.copy(showRpe = it), "showRpe" to it) }
             }
         }
     }

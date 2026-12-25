@@ -41,7 +41,8 @@ android {
         release {
             isMinifyEnabled = true
             isShrinkResources = true
-            proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"))
+            proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "regras.pro")
+            ndk { abiFilters += setOf("arm64-v8a", "armeabi-v7a") }
             signingConfig = signingConfigs.findByName("entrega")
         }
     }
@@ -76,6 +77,11 @@ dependencies {
     implementation(libs.coil.compose)
     implementation(libs.coil.okhttp)
     implementation(libs.coil.gif)
+    implementation(libs.camera.core)
+    implementation(libs.camera.camera2)
+    implementation(libs.camera.lifecycle)
+    implementation(libs.camera.compose)
+    implementation(libs.zxing)
     implementation(libs.serialization.json)
     implementation(libs.coroutines.android)
     debugImplementation(libs.compose.test.manifest)

@@ -176,7 +176,7 @@ pub async fn create_recipe(
     Json(input): Json<CreateRecipeInput>,
 ) -> AppResult<(StatusCode, Json<RecipeDto>)> {
     let name = input.name.trim().to_string();
-    if name.is_empty() || name.len() > 120 {
+    if name.is_empty() || name.chars().count() > 120 {
         return Err(AppError::validation(
             "Informe o nome da receita ou combo (até 120 caracteres).",
             Some("name"),

@@ -95,6 +95,14 @@
           errorMsg = 'Informe o peso da porção maior que zero.';
           return;
         }
+        if (servingGrams > 5000) {
+          errorMsg = `O peso da porção vai até 5.000 ${baseUnit}.`;
+          return;
+        }
+        if (barcode.trim() && !/^\d{8,14}$/.test(barcode.trim())) {
+          errorMsg = 'O código de barras tem de 8 a 14 números.';
+          return;
+        }
         await app.createCustomFoodAndAdd({
           name,
           brand,
@@ -123,6 +131,14 @@
         }
         if (ingredients.length === 0) {
           errorMsg = 'Adicione pelo menos um ingrediente.';
+          return;
+        }
+        if (ingredients.length > 40) {
+          errorMsg = 'Uma receita pode ter até 40 ingredientes.';
+          return;
+        }
+        if (ingredients.some((i) => !(i.gramsTotal > 0 && i.gramsTotal <= 10000))) {
+          errorMsg = 'Informe o peso de cada ingrediente, até 10.000 g.';
           return;
         }
         await app.createRecipeAndOptionallyLog({
@@ -216,6 +232,7 @@
                 id="cf-name"
                 type="text"
                 bind:value={name}
+                maxlength="160"
                 placeholder="Ex.: Iogurte natural integral"
                 class="w-full h-[48px] px-3.5 rounded-[14px] border text-[16px]"
                 style:background="var(--bg-canvas)"
@@ -420,6 +437,7 @@
                 id="rec-name"
                 type="text"
                 bind:value={recipeName}
+                maxlength="120"
                 placeholder={recipeKind === 'combo' ? 'Ex.: Café reforçado padrão' : 'Ex.: Panqueca de aveia e banana'}
                 class="w-full h-[48px] px-3.5 rounded-[14px] border text-[16px]"
                 style:background="var(--bg-canvas)"

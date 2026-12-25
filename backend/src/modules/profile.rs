@@ -248,7 +248,7 @@ pub async fn update_profile(
         .map(|s| s.trim().to_string())
         .filter(|s| !s.is_empty())
         .unwrap_or(current.display_name);
-    if display_name.len() > 80 {
+    if display_name.chars().count() > 80 {
         return Err(AppError::validation("Nome muito longo.", Some("displayName")));
     }
 
@@ -380,7 +380,7 @@ pub async fn update_profile(
     let bio = match input.bio {
         Some(b) => {
             let trimmed = b.trim().to_string();
-            if trimmed.len() > 240 {
+            if trimmed.chars().count() > 240 {
                 return Err(AppError::validation("Bio deve ter até 240 caracteres.", Some("bio")));
             }
             if trimmed.is_empty() { None } else { Some(trimmed) }
@@ -511,7 +511,7 @@ pub async fn create_reminder(
     Json(input): Json<CreateReminderInput>,
 ) -> AppResult<(StatusCode, Json<ReminderDto>)> {
     let meal_name = input.meal_name.trim().to_string();
-    if meal_name.is_empty() || meal_name.len() > 40 {
+    if meal_name.is_empty() || meal_name.chars().count() > 40 {
         return Err(AppError::validation("Informe o nome do lembrete.", Some("mealName")));
     }
     let time_hhmm = input.time_hhmm.trim().to_string();

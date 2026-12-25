@@ -43,6 +43,7 @@ import app.grandfit.dados.medidaEmPortugues
 import app.grandfit.dados.quantos
 import app.grandfit.estado.Filtro
 import app.grandfit.estado.Janela
+import app.grandfit.estado.RascunhoAlimento
 import app.grandfit.estado.Tela
 import app.grandfit.ui.BotaoIcone
 import app.grandfit.ui.CURTA
@@ -235,7 +236,7 @@ private fun BarraDeBusca() {
             }
         }
         if (a.texto.isNotEmpty()) BotaoIcone(Icones.xBold, "Limpar busca", lado = 40, tamanho = 13, cor = c.inkTertiary) { a.escrever("") }
-        Pilula("Escanear", icone = Icones.barcodeDuotone, tamanhoIcone = 18, fundo = c.accentSoft, cor = c.accent, lados = 14.dp, rotulo = "Escanear código de barras") { loja.nav.abrir(Tela.Leitor) }
+        Pilula("Escanear", icone = Icones.barcodeDuotone, tamanhoIcone = 18, fundo = c.accentSoft, cor = c.accent, lados = 14.dp, rotulo = "Escanear código de barras") { loja.nav.abrir(Tela.Leitor()) }
     }
 }
 
@@ -323,7 +324,7 @@ private fun SemReceitas() {
     val loja = LocalLoja.current
     Quadro("Nenhuma receita ou combo salvo", "Monte suas refeições recorrentes para lançar em 1 toque.") {
         Pilula("Criar receita ou combo", icone = Icones.plusBold, tamanhoIcone = 13, fundo = cores.accentSoft, cor = cores.accent, lados = 16.dp) {
-            loja.nav.abrir(Tela.Criar(receita = true))
+            loja.nav.abrir(Tela.Criar(RascunhoAlimento(receita = true)))
         }
     }
 }

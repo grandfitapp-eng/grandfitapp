@@ -379,7 +379,7 @@ pub async fn create_post(
     Json(input): Json<CreatePostInput>,
 ) -> AppResult<(StatusCode, Json<CommunityPostDto>)> {
     let caption = input.caption.trim().to_string();
-    if caption.is_empty() || caption.len() > 500 {
+    if caption.is_empty() || caption.chars().count() > 500 {
         return Err(AppError::validation(
             "Escreva uma legenda de até 500 caracteres.",
             Some("caption"),
@@ -585,7 +585,7 @@ pub async fn add_comment(
     Json(input): Json<CreateCommentInput>,
 ) -> AppResult<(StatusCode, Json<CommunityCommentDto>)> {
     let body = input.body.trim().to_string();
-    if body.is_empty() || body.len() > 300 {
+    if body.is_empty() || body.chars().count() > 300 {
         return Err(AppError::validation(
             "Comentário deve ter entre 1 e 300 caracteres.",
             Some("body"),
@@ -628,7 +628,7 @@ pub async fn report_post(
     Json(input): Json<ReportPostInput>,
 ) -> AppResult<StatusCode> {
     let reason = input.reason.trim();
-    if reason.is_empty() || reason.len() > 300 {
+    if reason.is_empty() || reason.chars().count() > 300 {
         return Err(AppError::validation(
             "Descreva brevemente o motivo da denúncia.",
             Some("reason"),

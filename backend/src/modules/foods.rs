@@ -668,7 +668,7 @@ pub async fn create_food(
     Json(input): Json<CreateFoodInput>,
 ) -> AppResult<(StatusCode, Json<FoodDto>)> {
     let name = input.name.trim().to_string();
-    if name.is_empty() || name.len() > 160 {
+    if name.is_empty() || name.chars().count() > 160 {
         return Err(AppError::validation(
             "Informe o nome do alimento (até 160 caracteres).",
             Some("name"),
@@ -926,7 +926,7 @@ pub async fn report_food(
     Json(input): Json<ReportFoodInput>,
 ) -> AppResult<StatusCode> {
     let reason = input.reason.trim();
-    if reason.is_empty() || reason.len() > 500 {
+    if reason.is_empty() || reason.chars().count() > 500 {
         return Err(AppError::validation(
             "Descreva brevemente o erro nutricional encontrado (até 500 caracteres).",
             Some("reason"),
