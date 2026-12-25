@@ -7,7 +7,10 @@
   import { addDaysIso, fmtInt, ptDateHeader, todayIso } from '../utils/format';
 
   let mode = $state<'met' | 'manual'>('met');
-  let selectedSlug = $state('caminhada-rapida');
+  // O servidor escreve `caminhada_rapida`; a lista do aparelho, `caminhada-rapida`.
+  let selectedSlug = $state(
+    (app.exerciseCatalog.find((e) => /^caminhada.rapida/.test(e.slug)) ?? app.exerciseCatalog[0])?.slug ?? ''
+  );
   let durationMin = $state<number>(45);
   let manualName = $state('Treino / Smartwatch');
   let manualKcal = $state<number>(300);

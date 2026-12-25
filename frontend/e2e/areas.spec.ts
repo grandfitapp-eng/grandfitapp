@@ -41,6 +41,8 @@ test('a atividade registrada no Treino soma no dia certo da Dieta', async ({ pag
   await expect(dialog.getByText('Hoje', { exact: false }).first()).toBeVisible();
   await expect(dialog.getByRole('button', { name: 'Próximo dia' })).toBeDisabled();
 
+  await expect(dialog.getByLabel('Atividade', { exact: true })).toHaveValue(/^caminhada/);
+
   // Uma caminhada de ontem, lembrada hoje.
   await dialog.getByRole('button', { name: 'Dia anterior' }).click();
   await expect(dialog.getByText(/^Ontem/)).toBeVisible();

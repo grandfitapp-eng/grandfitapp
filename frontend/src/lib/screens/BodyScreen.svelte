@@ -235,26 +235,26 @@
       </button>
     </article>
 
-    <dl class="ios-group overflow-hidden divide-y">
+    <div class="ios-group overflow-hidden divide-y">
       <div class="flex items-center justify-between gap-3 px-4 py-3 min-h-[60px]">
-        <dt class="min-w-0">
+        <div class="min-w-0">
           <span class="block text-[15px] font-medium">IMC</span>
           <span class="block text-[12.5px]" style:color="var(--ink-secondary)">{summary.bmiLabel}</span>
-        </dt>
-        <dd class="tnum text-[17px] font-bold shrink-0">{fmtDec(summary.bmi, 1)}</dd>
+        </div>
+        <p class="tnum text-[17px] font-bold shrink-0">{fmtDec(summary.bmi, 1)}</p>
       </div>
       <div class="flex items-center justify-between gap-3 px-4 py-3 min-h-[60px]">
-        <dt class="min-w-0">
+        <div class="min-w-0">
           <span class="block text-[15px] font-medium">Meta</span>
           <span class="tnum block text-[12.5px]" style:color="var(--ink-secondary)">
             {goalLabel}, começando em {fmtDec(summary.initialWeightKg ?? summary.currentWeightKg, 1)} kg
           </span>
-        </dt>
-        <dd class="tnum text-[17px] font-bold shrink-0">
-          {summary.targetWeightKg ? `${fmtDec(summary.targetWeightKg, 1)} kg` : 'Sem peso definido'}
-        </dd>
+        </div>
+        {#if summary.targetWeightKg}
+          <p class="tnum text-[17px] font-bold shrink-0">{fmtDec(summary.targetWeightKg, 1)} kg</p>
+        {/if}
       </div>
-    </dl>
+    </div>
 
     {#if recentWeightsDesc.length > 0}
       <article class="ios-group p-4 space-y-2.5">

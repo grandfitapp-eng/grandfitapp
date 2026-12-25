@@ -133,11 +133,11 @@ private fun ImcEMeta(r: Resumo) = Column(Modifier.fillMaxWidth().grupo()) {
     }
     Medida("IMC", r.bmiLabel, decimal(r.bmi))
     Divisa()
-    Medida("Meta", "$objetivo, começando em ${decimal(r.initialWeightKg ?: r.currentWeightKg)} kg", r.targetWeightKg?.let { "${decimal(it)} kg" } ?: "Sem peso definido")
+    Medida("Meta", "$objetivo, começando em ${decimal(r.initialWeightKg ?: r.currentWeightKg)} kg", r.targetWeightKg?.let { "${decimal(it)} kg" })
 }
 
 @Composable
-private fun Medida(nome: String, detalhe: String, valor: String) = Row(
+private fun Medida(nome: String, detalhe: String, valor: String?) = Row(
     Modifier.fillMaxWidth().semantics(true) { }.heightIn(min = 60.dp).padding(horizontal = 16.dp, vertical = 10.dp),
     Arrangement.spacedBy(12.dp), Alignment.CenterVertically,
 ) {
@@ -145,7 +145,7 @@ private fun Medida(nome: String, detalhe: String, valor: String) = Row(
         Texto(nome, 15f, peso = 500)
         Texto(detalhe, 12.5f, cor = cores.inkSecondary)
     }
-    Texto(valor, 17f, peso = 700, alinhar = TextAlign.End)
+    if (valor != null) Texto(valor, 17f, peso = 700, alinhar = TextAlign.End)
 }
 
 @Composable
