@@ -7,7 +7,7 @@
   import { addDaysIso, fmtInt, ptDateHeader, todayIso } from '../utils/format';
 
   let mode = $state<'met' | 'manual'>('met');
-  let selectedSlug = $state('musculacao-moderada');
+  let selectedSlug = $state('caminhada-rapida');
   let durationMin = $state<number>(45);
   let manualName = $state('Treino / Smartwatch');
   let manualKcal = $state<number>(300);

@@ -96,7 +96,7 @@ fun Atividade() {
     var atividades by remember { mutableStateOf(emptyList<Atividade>()) }
     LaunchedEffect(Unit) { atividades = loja.treino.semente("atividades.json") }
     var manual by remember { mutableStateOf(false) }
-    var qual by remember { mutableStateOf("musculacao-moderada") }
+    var qual by remember { mutableStateOf("caminhada-rapida") }
     var minutos by remember { mutableStateOf("45") }
     var nome by remember { mutableStateOf("Treino / Smartwatch") }
     var kcal by remember { mutableStateOf("300") }

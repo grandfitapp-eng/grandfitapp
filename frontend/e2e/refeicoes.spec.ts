@@ -43,7 +43,8 @@ test('segurar e arrastar muda a ordem, vale para outro dia e continua depois de 
   await createAccount(page, 'Pessoa Arrasta');
   await page.goto('/');
   await expect.poll(() => mealNames(page)).toEqual(['Café da manhã', 'Almoço', 'Lanches', 'Jantar']);
-  await rows(page).first().scrollIntoViewIfNeeded();
+  // A lista troca quando a conta termina de carregar: o dedo só entra depois.
+  await page.waitForLoadState('networkidle');
   await page.evaluate(() => scrollTo(0, 260));
   await page.waitForTimeout(300);
 

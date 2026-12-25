@@ -50,6 +50,7 @@ import app.grandfit.ui.Titulo
 import app.grandfit.ui.cores
 import app.grandfit.ui.fundo
 import app.grandfit.ui.grupo
+import app.grandfit.ui.letraLimitada
 import kotlin.math.max
 
 private val PERIODOS = listOf("7d" to "7 dias", "30d" to "30 dias", "90d" to "90 dias")
@@ -225,10 +226,11 @@ private fun Nutrientes(r: Resumo, periodo: String) {
 @Composable
 private fun LinhaDaTabela(nome: String, media: String, meta: String, atingido: String, tamanho: Float, peso: Int, cor: Color, corMeta: Color, corFim: Color) =
     Row(horizontalArrangement = Arrangement.spacedBy(4.dp), verticalAlignment = Alignment.CenterVertically) {
-        Texto(nome, tamanho, Modifier.weight(1.35f), peso = 600, cor = cor)
-        Texto(media, tamanho, Modifier.weight(0.85f), peso, cor, alinhar = TextAlign.End)
-        Texto(meta, tamanho, Modifier.weight(0.9f), peso, corMeta, alinhar = TextAlign.End)
-        Texto(atingido, tamanho, Modifier.weight(0.72f), 600, corFim, alinhar = TextAlign.End)
+        val letra = letraLimitada(tamanho) // colunas de largura fixa: nenhuma palavra se parte com a letra grande
+        Texto(nome, letra, Modifier.weight(1.35f), peso = 600, cor = cor)
+        Texto(media, letra, Modifier.weight(0.85f), peso, cor, alinhar = TextAlign.End)
+        Texto(meta, letra, Modifier.weight(0.9f), peso, corMeta, alinhar = TextAlign.End)
+        Texto(atingido, letra, Modifier.weight(0.72f), 600, corFim, alinhar = TextAlign.End)
     }
 
 /* Força ------------------------------------------------------------------------------------------ */
