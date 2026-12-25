@@ -4,10 +4,10 @@ name: Esteira
 on:
   push:
     branches: [main]
-    paths-ignore: ['**.md', 'grandfit.pen']
+    paths-ignore: ['**.md', 'grandfit.pen', 'android/**']
     tags: ['shared-*']
   pull_request:
-    paths-ignore: ['**.md', 'grandfit.pen']
+    paths-ignore: ['**.md', 'grandfit.pen', 'android/**']
   workflow_dispatch:
 
 permissions:
@@ -127,6 +127,14 @@ jobs:
           tar -xf midias.tar -C frontend/dist
           cp .env.example .env && docker compose up -d --wait
           npm install -g "pnpm@$PNPM_VERSION" && pnpm --dir frontend install --frozen-lockfile
+      # Sem isto a máquina usa a DejaVu, bem mais larga que a letra de qualquer celular.
+      # A Noto Sans é um pouco mais larga que a Roboto: se couber nela, cabe no aparelho.
+      - name: Letra parecida com a do celular
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -yqq --no-install-recommends fonts-noto-core
+          mkdir -p ~/.config/fontconfig
+          printf '%s' '<?xml version="1.0"?><!DOCTYPE fontconfig SYSTEM "fonts.dtd"><fontconfig><match target="pattern"><test name="family"><string>sans-serif</string></test><edit name="family" mode="prepend" binding="strong"><string>Noto Sans</string></edit></match><match target="pattern"><test name="family"><string>system-ui</string></test><edit name="family" mode="prepend" binding="strong"><string>Noto Sans</string></edit></match></fontconfig>' > ~/.config/fontconfig/fonts.conf
+          fc-cache -f && fc-match sans-serif && fc-match sans-serif | grep -q NotoSans-Regular
       - name: Ligar o app
         run: |
           chmod +x backend/grandfit-api
