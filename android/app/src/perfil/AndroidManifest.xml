@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Só para medir a velocidade no celular virtual, contra o servidor de teste. Nunca é entregue. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application android:usesCleartextTraffic="true">
+        <profileable android:shell="true" />
+    </application>
+</manifest>

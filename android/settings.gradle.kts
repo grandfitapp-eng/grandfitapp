@@ -14,3 +14,4 @@ dependencyResolutionManagement {
 }
 rootProject.name = "GrandFit"
 include(":app")
+include(":velocidade")

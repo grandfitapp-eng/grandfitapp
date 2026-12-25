@@ -45,6 +45,21 @@ android {
             ndk { abiFilters += setOf("arm64-v8a", "armeabi-v7a") }
             signingConfig = signingConfigs.findByName("entrega")
         }
+        // Iguais ao que é entregue, mas falam com o servidor de teste: um gera o perfil de abertura, o outro mede.
+        create("perfil") {
+            initWith(getByName("release"))
+            applicationIdSuffix = ".medida"
+            isMinifyEnabled = false
+            isShrinkResources = false
+            signingConfig = signingConfigs.getByName("debug")
+            ndk { abiFilters += "x86_64" }
+        }
+        create("medida") {
+            initWith(getByName("release"))
+            applicationIdSuffix = ".medida"
+            signingConfig = signingConfigs.getByName("debug")
+            ndk { abiFilters += "x86_64" }
+        }
     }
 
     buildFeatures {

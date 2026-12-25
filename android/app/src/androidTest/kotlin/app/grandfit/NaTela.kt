@@ -137,7 +137,7 @@ abstract class NaTela {
         nos().flatMap { no ->
             val acao = no.config.getOrNull(SemanticsActions.GetTextLayoutResult)?.action
             if (acao == null || SemanticsActions.SetText in no.config || !no.layoutInfo.isPlaced) return@flatMap emptyList()
-            val r = mutableListOf<TextLayoutResult>().also(acao).firstOrNull() ?: return@flatMap emptyList()
+            val r = mutableListOf<TextLayoutResult>().also { acao(it) }.firstOrNull() ?: return@flatMap emptyList()
             val texto = r.layoutInput.text.text
             buildList {
                 if (r.hasVisualOverflow) add("cortado: \"$texto\"")

@@ -4,10 +4,10 @@ name: Esteira
 on:
   push:
     branches: [main]
-    paths-ignore: ['**.md', 'grandfit.pen', 'android/**']
+    paths-ignore: ['**.md', 'grandfit.pen', 'android/**', '.github/workflows/*-android.yml', '.github/scripts/*android*', '.github/scripts/Caddyfile.teste']
     tags: ['shared-*']
   pull_request:
-    paths-ignore: ['**.md', 'grandfit.pen', 'android/**']
+    paths-ignore: ['**.md', 'grandfit.pen', 'android/**', '.github/workflows/*-android.yml', '.github/scripts/*android*', '.github/scripts/Caddyfile.teste']
   workflow_dispatch:
 
 permissions:

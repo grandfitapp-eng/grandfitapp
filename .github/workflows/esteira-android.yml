@@ -189,3 +189,42 @@ jobs:
             capturas
             api.log
           retention-days: 3
+
+  # Versão enxuta e assinada, já com o endereço do servidor. Este repositório é público e qualquer
+  # pessoa pode baixar o que sai daqui: por isso o instalador só sai trancado com senha.
+  instalador:
+    name: Instalador
+    needs: [compilar, celular]
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+        with:
+          distribution: temurin
+          java-version: 21
+      - uses: gradle/actions/setup-gradle@e8fca55a592a1b6a1217db26eec54c8faaf5aceb # v6.5.0
+        with:
+          gradle-version: ${{ env.GRADLE_VERSION }}
+          cache-disabled: true
+      - name: Montar, assinar e trancar
+        env:
+          GRANDFIT_API_URL: ${{ secrets.GRANDFIT_API_URL }}
+          GRANDFIT_ANDROID_SENHA: ${{ secrets.GRANDFIT_ANDROID_SENHA }}
+          GRANDFIT_ANDROID_KEYSTORE: ${{ runner.temp }}/entrega.p12
+          CHAVE: ${{ secrets.GRANDFIT_ANDROID_KEYSTORE_B64 }}
+          PACOTE: ${{ secrets.GRANDFIT_ANDROID_PACOTE }}
+        run: |
+          base64 -d <<< "$CHAVE" > "$GRANDFIT_ANDROID_KEYSTORE"
+          gradle -p android --console=plain --no-build-cache :app:assembleRelease
+          rm "$GRANDFIT_ANDROID_KEYSTORE"
+          apk=android/app/build/outputs/apk/release/app-release.apk
+          "$ANDROID_HOME"/build-tools/"$(ls "$ANDROID_HOME"/build-tools | sort -V | tail -1)"/apksigner verify "$apk"
+          echo "Tamanho: $(du -h "$apk" | cut -f1)"
+          openssl enc -aes-256-cbc -pbkdf2 -iter 600000 -salt -pass env:PACOTE -in "$apk" -out grandfit.apk.trancado
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: instalador
+          path: grandfit.apk.trancado
+          retention-days: 14
