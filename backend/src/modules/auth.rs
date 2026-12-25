@@ -463,7 +463,9 @@ fn format_device_label(user_agent: Option<&str>) -> String {
         "Dispositivo"
     };
 
-    let browser = if lower.contains("edg/") {
+    let browser = if lower.contains("grandfit/") {
+        "Aplicativo"
+    } else if lower.contains("edg/") {
         "Edge"
     } else if lower.contains("firefox/") {
         "Firefox"

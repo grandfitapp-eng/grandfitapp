@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="tela">#F5F7FA</color>
+    <color name="cobalto">#1954EE</color>
+    <style name="Tema.GrandFit" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/tela</item>
+    </style>
+    <style name="Tema.Abertura" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/tela</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_marca</item>
+        <item name="windowSplashScreenIconBackgroundColor">@color/cobalto</item>
+        <item name="postSplashScreenTheme">@style/Tema.GrandFit</item>
+    </style>
+</resources>

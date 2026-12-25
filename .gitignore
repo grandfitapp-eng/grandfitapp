@@ -41,3 +41,9 @@ __pycache__/
 /deploy/*
 !/deploy/build-image.sh
 !/deploy/Dockerfile.runtime
+
+# Android
+android/.gradle/
+android/.kotlin/
+android/**/build/
+android/local.properties
