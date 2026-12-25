@@ -106,7 +106,10 @@ class Section:
         h = (self.t1 - self.t0) / self.N
         out = []
         for c in ts:
-            k = np.abs(t - c) < h
+            k, r = np.abs(t - c) < h, h
+            while k.sum() < 14 and r < 1:  # a malha do nosso corpo tem poucos anéis em alguns trechos
+                r *= 1.3
+                k = np.abs(t - c) < r
             out.append([*np.percentile(u[k], (1, 99)), *np.percentile(v[k], (1, 99))])
         out = np.array(out)
         for _ in range(2):
