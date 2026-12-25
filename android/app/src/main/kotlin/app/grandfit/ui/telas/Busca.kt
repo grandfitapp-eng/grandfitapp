@@ -60,6 +60,7 @@ import app.grandfit.ui.Pilula
 import app.grandfit.ui.Simbolo
 import app.grandfit.ui.Texto
 import app.grandfit.ui.Titulo
+import app.grandfit.ui.comTeclado
 import app.grandfit.ui.contorno
 import app.grandfit.ui.cores
 import app.grandfit.ui.estilo
@@ -226,7 +227,7 @@ private fun BarraDeBusca() {
     ) {
         Simbolo(Icones.magnifyingGlassDuotone, 20, c.inkSecondary)
         BasicTextField(
-            a.texto, a::escrever, Modifier.weight(1f).semantics { contentDescription = "Buscar alimento ou marca" },
+            a.texto, a::escrever, Modifier.weight(1f).comTeclado().semantics { contentDescription = "Buscar alimento ou marca" },
             textStyle = estilo(16f, c.inkPrimary), singleLine = true, cursorBrush = SolidColor(c.accent),
             keyboardOptions = KeyboardOptions(imeAction = ImeAction.Search),
         ) { interno ->

@@ -52,6 +52,7 @@ import app.grandfit.ui.Simbolo
 import app.grandfit.ui.Texto
 import app.grandfit.ui.Titulo
 import app.grandfit.ui.Voltar
+import app.grandfit.ui.comTeclado
 import app.grandfit.ui.cores
 import app.grandfit.ui.estilo
 import app.grandfit.ui.fundo
@@ -155,7 +156,7 @@ private fun BuscaDeExercicios(f: FiltroExercicios) {
         Simbolo(Icones.magnifyingGlassDuotone, 18, c.inkTertiary)
         BasicTextField(
             f.texto, { t.filtrar(f.copy(texto = it)) },
-            Modifier.weight(1f).semantics { contentDescription = "Buscar exercícios" },
+            Modifier.weight(1f).comTeclado().semantics { contentDescription = "Buscar exercícios" },
             textStyle = estilo(15.5f, c.inkPrimary), singleLine = true,
             keyboardOptions = KeyboardOptions(imeAction = ImeAction.Search), cursorBrush = SolidColor(c.accent),
         ) { campo ->

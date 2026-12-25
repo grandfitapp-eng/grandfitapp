@@ -27,7 +27,6 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.autofill.ContentType
 import androidx.compose.ui.draw.alpha
-import androidx.compose.ui.focus.onFocusChanged
 import androidx.compose.ui.platform.LocalClipboard
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.contentType
@@ -58,6 +57,7 @@ import app.grandfit.ui.Pilula
 import app.grandfit.ui.Quadro
 import app.grandfit.ui.Segmentos
 import app.grandfit.ui.Texto
+import app.grandfit.ui.comTeclado
 import app.grandfit.ui.contorno
 import app.grandfit.ui.cores
 import app.grandfit.ui.estilo
@@ -333,7 +333,7 @@ fun CampoCodigo(valor: String, aoMudar: (String) -> Unit, rotulo: String = "Cód
         }
         BasicTextField(
             TextFieldValue(valor, TextRange(valor.length)), { aoMudar(limpo(it.text)) },
-            Modifier.fillMaxWidth().onFocusChanged { focado = it.isFocused }.semantics { contentDescription = rotulo; contentType = ContentType.SmsOtpCode },
+            Modifier.fillMaxWidth().comTeclado { focado = it }.semantics { contentDescription = rotulo; contentType = ContentType.SmsOtpCode },
             enabled = ligado, singleLine = true, textStyle = estilo(16f, c.inkPrimary),
             keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.NumberPassword, imeAction = ImeAction.Done),
             keyboardActions = KeyboardActions { if (aoConcluir != null) aoConcluir() else defaultKeyboardAction(ImeAction.Done) },
