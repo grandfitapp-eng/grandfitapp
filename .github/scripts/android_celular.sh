@@ -19,7 +19,7 @@ curl -sf http://127.0.0.1:8081/health/ready > /dev/null
 
 rodar() { # classe [prefixo das fotos]
   echo "::group::$1 ${2:-}"
-  adb shell am instrument -w -r -e class "app.grandfit.$1" -e prefixo "${2:-}" "$app.test/androidx.test.runner.AndroidJUnitRunner" | tee -a "capturas/$parte.txt" | grep -vE '^INSTRUMENTATION_STATUS: (class|current|id|numtests|stream)=|^$' || true
+  adb shell am instrument -w -r -e class "app.grandfit.$1" ${2:+-e prefixo "$2"} "$app.test/androidx.test.runner.AndroidJUnitRunner" | tee -a "capturas/$parte.txt" | grep -vE '^INSTRUMENTATION_STATUS: (class|current|id|numtests|stream)=|^$' || true
   echo "::endgroup::"
   if ! tail -n 40 "capturas/$parte.txt" | grep -q '^OK ('; then falhou=1; fi
 }

@@ -61,13 +61,6 @@ class Loja(app: Application, val api: Api, val arquivos: Arquivos, private val s
     val fila = Fila(arquivos, api, escopo)
     val nav = Navegacao()
 
-    val diario = DiarioLoja(this)
-    val alimentos = AlimentosLoja(this)
-    val progresso = ProgressoLoja(this)
-    val treino = TreinoLoja(this, app)
-    val comunidade = ComunidadeLoja(this)
-    val lembretes = LembretesLoja(this, app)
-
     /** O que estava guardado já foi lido. A tela de abertura espera por isto. */
     var pronta by mutableStateOf(false)
         private set
@@ -104,6 +97,14 @@ class Loja(app: Application, val api: Api, val arquivos: Arquivos, private val s
     private var tentativas = 0
     private var buscarDepois = false
     private var aberta = false
+
+    // Ficam por último: ao nascer, já leem o que está declarado acima.
+    val diario = DiarioLoja(this)
+    val alimentos = AlimentosLoja(this)
+    val progresso = ProgressoLoja(this)
+    val treino = TreinoLoja(this, app)
+    val comunidade = ComunidadeLoja(this)
+    val lembretes = LembretesLoja(this, app)
 
     /** Pode ser chamada de novo quando a tela do app é recriada. */
     fun abrir() {
