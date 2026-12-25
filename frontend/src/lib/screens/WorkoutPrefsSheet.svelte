@@ -31,7 +31,7 @@
 <GlassModalSheet
   open={app.showWorkoutPrefsSheet}
   title="Equipamentos e treino"
-  subtitle="Personalize descanso, equipamentos e integração com o Diário"
+  subtitle="Personalize descanso, equipamentos e integração com a Dieta"
   onClose={() => (app.showWorkoutPrefsSheet = false)}
 >
   <div class="space-y-4">
@@ -138,7 +138,7 @@
     <div class="rounded-[18px] overflow-hidden divide-y" style:background="var(--bg-surface)">
       <div class="flex items-center justify-between gap-3 px-4 py-3">
         <div class="min-w-0">
-          <span class="block text-[14.5px] font-medium">Lançar calorias no Diário</span>
+          <span class="block text-[14.5px] font-medium">Lançar calorias na Dieta</span>
           <span class="block text-[12px]" style:color="var(--ink-secondary)">
             Registra automaticamente o gasto ao concluir o treino
           </span>
@@ -147,7 +147,7 @@
           type="button"
           role="switch"
           aria-checked={workout.prefs.syncToDiary}
-          aria-label="Lançar calorias do treino no Diário"
+          aria-label="Lançar calorias do treino na Dieta"
           onclick={() => workout.updatePrefs({ syncToDiary: !workout.prefs.syncToDiary })}
           class="relative inline-flex items-center w-[50px] h-[30px] rounded-full shrink-0 p-0.5 transition-colors"
           style:background={workout.prefs.syncToDiary ? 'var(--accent)' : 'var(--bg-well)'}

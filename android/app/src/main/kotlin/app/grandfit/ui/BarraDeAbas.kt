@@ -38,9 +38,9 @@ import app.grandfit.estado.Aba
 private class Item(val aba: Aba, val nome: String, val icone: Icone, val cheio: Icone)
 
 private val ITENS = listOf(
-    Item(Aba.Diario, "Diário", Icones.calendarBlankDuotone, Icones.calendarBlankFill),
+    Item(Aba.Dieta, "Dieta", Icones.forkKnifeDuotone, Icones.forkKnifeFill),
     Item(Aba.Treino, "Treino", Icones.barbellDuotone, Icones.barbellFill),
-    Item(Aba.Progresso, "Progresso", Icones.chartLineUpDuotone, Icones.chartLineUpFill),
+    Item(Aba.Corpo, "Corpo", Icones.personArmsSpreadDuotone, Icones.personArmsSpreadFill),
     Item(Aba.Comunidade, "Comunidade", Icones.usersThreeDuotone, Icones.usersThreeFill),
     Item(Aba.Perfil, "Perfil", Icones.userDuotone, Icones.userFill),
 )

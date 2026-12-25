@@ -239,7 +239,7 @@ class DiarioLoja(private val loja: Loja) {
 
     suspend fun trazerDeVolta(id: String) {
         arquivar(id, false)
-        loja.avisar("${nomeDe(id)} voltou para o diário", 2400)
+        loja.avisar("${nomeDe(id)} voltou para a Dieta", 2400)
     }
 
     suspend fun ordenarRefeicoes(ids: List<String>) {

@@ -10,6 +10,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
@@ -41,6 +42,7 @@ import app.grandfit.ui.MEDIA
 import app.grandfit.ui.Pagina
 import app.grandfit.ui.Pilula
 import app.grandfit.ui.Quadro
+import app.grandfit.ui.Segmentos
 import app.grandfit.ui.Simbolo
 import app.grandfit.ui.Texto
 import app.grandfit.ui.Titulo
@@ -83,6 +85,7 @@ fun AbaTreino() {
     val loja = LocalLoja.current
     val treino = loja.treino
     val c = cores
+    var evolucao by remember { mutableStateOf(false) }
     Pagina {
         Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
             Row(Modifier.padding(top = 4.dp), Arrangement.spacedBy(8.dp), Alignment.CenterVertically) {
@@ -101,16 +104,22 @@ fun AbaTreino() {
                 Texto("$feitos de $meta ${if (meta == 1) "dia" else "dias"} de treino nesta semana", 13.5f, peso = 500, cor = c.inkSecondary)
             }
         }
-        val aoVivo = treino.aoVivo
-        val hoje = treino.fichaDeHoje
-        when {
-            aoVivo != null -> EmAndamento(aoVivo)
-            hoje != null -> TreinoDeHoje(hoje)
-            else -> PrimeiraVez()
+        Segmentos(listOf(false to "Hoje", true to "Evolução"), evolucao, "O que ver no Treino") { evolucao = it }
+        if (evolucao) {
+            EvolucaoDoTreino()
+        } else {
+            val aoVivo = treino.aoVivo
+            val hoje = treino.fichaDeHoje
+            when {
+                aoVivo != null -> EmAndamento(aoVivo)
+                hoje != null -> TreinoDeHoje(hoje)
+                else -> PrimeiraVez()
+            }
+            if (treino.fichas.isNotEmpty()) MinhasFichas(treino.fichas)
+            if (loja.temConta) OutraAtividade() // soma no dia da Dieta, que só existe com conta
+            FichasProntas()
+            if (treino.treinos.isNotEmpty()) Recentes(treino.treinos.take(6))
         }
-        if (treino.fichas.isNotEmpty()) MinhasFichas(treino.fichas)
-        FichasProntas()
-        if (treino.treinos.isNotEmpty()) Recentes(treino.treinos.take(6))
     }
 }
 
@@ -209,6 +218,28 @@ private fun MinhasFichas(fichas: List<Ficha>) {
                 ) { loja.fazer { loja.treino.comecarFicha(f) } }
             }
         }
+    }
+}
+
+/** Caminhada, corrida e o que não é ficha. */
+@Composable
+private fun OutraAtividade() {
+    val loja = LocalLoja.current
+    val c = cores
+    val gastas = if (loja.diario.dia == LocalDate.now()) loja.diario.hoje.exerciseKcal else 0
+    Row(
+        Modifier.fillMaxWidth().toque {
+            if (loja.diario.dia != LocalDate.now()) loja.fazer { loja.diario.escolher(LocalDate.now()) }
+            loja.nav.abrir(Janela.Atividade)
+        }.grupo().heightIn(min = 64.dp).padding(horizontal = 16.dp, vertical = 10.dp),
+        Arrangement.spacedBy(12.dp), Alignment.CenterVertically,
+    ) {
+        Quadro(Icones.personSimpleRunDuotone, c.signalExerciseSoft, c.signalExercise, 40, 13, 20)
+        Column(Modifier.weight(1f)) {
+            Texto("Outra atividade", 15f, peso = 600, altura = MEDIA)
+            Texto(if (gastas > 0) "${inteiro(gastas)} kcal gastas hoje" else "Caminhada, corrida, bike", 12.5f, Modifier.padding(top = 2.dp), cor = c.inkSecondary)
+        }
+        Simbolo(Icones.plusBold, 15, c.signalExercise)
     }
 }
 

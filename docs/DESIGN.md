@@ -124,16 +124,17 @@ Seguindo `ios-hig-design` e `web-typography`:
 
 ### 4.3 Componentes-Chave
 1. **Floating Liquid Glass Tab Bar (Navegação Inferior Pura — 5 abas aprovadas em 2026-12-25):**
-   - Pílula flutuante única centralizada em **vidro translúcido** (`height: 58px`, `border-radius: 9999px`) contendo 5 abas com ícone + rótulo curto: **Diário**, **Treino**, **Progresso**, **Comunidade**, **Perfil** — sem aba fixa `Buscar` nem botão solto de scanner na barra inferior.
-   - O botão discreto **`Buscar`** (`ph:magnifying-glass-duotone`) e o **`Calendário mensal`** (`ph:calendar-dots-duotone`) ficam no canto superior direito do `Diário`; o **Scanner de código de barras** segue integrado na borda direita da barra de busca da tela de **Buscar & Adicionar**.
-   - A aba **`Treino`** (`ph:barbell-duotone` / `ph:barbell-fill`) concentra fichas, biblioteca animada WebP, execução ao vivo e sincroniza automaticamente o gasto calórico no card `Exercício` do `Diário` e a evolução de 1RM/volume na 4ª sub-aba **`Força`** de `Progresso`.
+   - Pílula flutuante única centralizada em **vidro translúcido** (`height: 58px`, `border-radius: 9999px`) contendo 5 abas com ícone + rótulo curto: **Dieta**, **Treino**, **Corpo**, **Comunidade**, **Perfil** — sem aba fixa `Buscar` nem botão solto de scanner na barra inferior.
+   - O botão discreto **`Buscar`** (`ph:magnifying-glass-duotone`) e o **`Calendário mensal`** (`ph:calendar-dots-duotone`) ficam no canto superior direito da `Dieta`; o **Scanner de código de barras** segue integrado na borda direita da barra de busca da tela de **Buscar & Adicionar**.
+   - A aba **`Treino`** (`ph:barbell-duotone` / `ph:barbell-fill`) concentra fichas, biblioteca animada WebP, execução ao vivo e sincroniza automaticamente o gasto calórico na `Dieta`. A força (1RM) e o volume ficam na **`Evolução`** da própria aba.
+   - **Chave `Hoje | Evolução`** (`Dieta` e `Treino`): Segmented Control sobre `--bg-well`. O período `7 | 30 | 90 dias` usa a versão discreta (`--bg-surface` + `--accent-soft`), para as duas fileiras não parecerem a mesma coisa.
 2. **Faixa Semanal + Hero Calórico com Anel Óptico & Telemetria:**
    - Faixa de dias da semana (`Seg`–`Dom`) com indicador de aderência por dia.
    - Anel óptico fino de calorias (`restantes` no centro) ladeado por `Consumido`, `Meta` e `Exercício`, acompanhado dos 3 medidores de macro (`Proteína`, `Carbo`, `Gordura`) com % e gramas.
 3. **Refeições Limpas (`02 · Minimalismo Apple Health`) + Pop-up / Modal Apple Glass da Refeição:**
-   - Na tela do Diário, quando a refeição está **vazia**, exibe uma única linha limpa com ícone `#07 Comida Real` + título + botão `+` (zero texto repetitivo `"Toque para registrar"` e zero `0 kcal` morto). Assim que há alimentos lançados, expande para 2 linhas com resumo curto + calorias reais + botão `+` — **nunca** lista corrida inline de alimentos truncada.
+   - Na `Dieta`, quando a refeição está **vazia**, exibe uma única linha limpa com ícone `#07 Comida Real` + título + botão `+` (zero texto repetitivo `"Toque para registrar"` e zero `0 kcal` morto). Assim que há alimentos lançados, expande para 2 linhas com resumo curto + calorias reais + botão `+` — **nunca** lista corrida inline de alimentos truncada.
    - Tocar na refeição abre um **Pop-up / Modal Apple Glass** organizado com os itens adicionados (porção, kcal, edição) e **uma única ação primária clara (`+ Adicionar alimento`)**, que abre o fluxo unificado de busca + scanner.
-   - **Ordem livre:** segurar uma refeição (`320 ms`) e arrastar muda a ordem no próprio Diário. A janela `Organizar refeições` (`ph:list-bullets-duotone` no título da seção) repete o gesto e oferece setas para quem não arrasta, apagar com `Desfazer`, `Trazer de volta` e `Nova refeição`.
+   - **Ordem livre:** segurar uma refeição (`320 ms`) e arrastar muda a ordem na própria `Dieta`. A janela `Organizar refeições` (`ph:list-bullets-duotone` no título da seção) repete o gesto e oferece setas para quem não arrasta, apagar com `Desfazer`, `Trazer de volta` e `Nova refeição`.
    - **Refeição apagada:** some de todos os dias, menos dos que têm alimentos nela, para o total do dia não mudar. Sempre resta ao menos uma refeição.
 4. **Gráficos Profissionais (Data Visualization Real — Zero Gráfico Genérico de IA):**
    - Curva de tendência de peso (SVG suave + área degradê + linha tracejada da meta + eixo Y + ponto anotado).
@@ -164,10 +165,10 @@ Cada tela tem **1 objetivo principal óbvio** (Heurística #8 de Nielsen + Lei #
 
 | Tela | Objetivo Principal | Blocos Máximos Visíveis |
 | :--- | :--- | :--- |
-| **1. Diário (Home)** | Saber quanto resta comer hoje e lançar em 2 toques | Seletor de data (glass) → Resumo kcal + 3 macros → Lista de refeições → Faixa compacta Água & Exercício |
+| **1. Dieta (Home)** | Saber quanto resta comer hoje e lançar em 2 toques | `Hoje`: seletor de data → Resumo kcal + 3 macros → Lista de refeições → Água. `Evolução`: período → calorias → nutrientes |
 | **2. Buscar Alimentos** | Achar ou criar alimento em < 3s | Campo de busca glass (com atalho scanner) → Pílulas de filtro (Todos, TACO, Favoritos, Recentes, Meus) → Lista limpa com `+` rápido → Botão criar alimento |
 | **3. Scanner EAN** | Ler código de barras e lançar produto | Câmera edge-to-edge → Mira limpa → Controles glass (Lanterna / Digitar) → Sheet do produto ou cadastro rápido |
-| **4. Progresso** | Enxergar tendência real sem ruído | Seletor `7d / 30d` (segmented control iOS) → Gráfico SVG de peso + média móvel → Gráfico SVG de aderência calórica → Ação `"Registrar peso"` |
+| **4. Corpo** | Ver o resultado da Dieta e do Treino | Período → Peso atual com curva e `Registrar peso` → IMC e Meta → Histórico de pesagens → Marcos |
 | **Primeira configuração** | Montar o plano da pessoa | Passo X de Y → uma pergunta por tela (sobre você, corpo com IMC, objetivo, peso desejado, rotina, treinos, experiência, equipamentos) → `Seu plano está pronto` com meta diária e IMC → 1 CTA `Continuar`, no fim `Salvar e começar` |
 | **Sem conta** | Mostrar o valor antes do cadastro | Barra só com `Treino` e `Perfil`. `Perfil`: um convite único com o que a conta libera → `Simular IMC e calorias`, `Tema`, `Privacidade e dados` |
 | **5. Perfil & Metas** | Calibrar TMB/TDEE, preferências e tema | Resumo de meta ativa → Calculadora TMB/TDEE (Mifflin-St Jeor) → Toggle exercício na meta + Tema Claro/Escuro/Auto → Conta & Sync Offline |

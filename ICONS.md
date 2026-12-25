@@ -1,7 +1,7 @@
 # GrandFit — Especificação de Iconografia (`ICONS.md`)
 
 > **Família Aprovada:**
-> - **Refeições (Diário, Seletor e Modal):** **#07 Comida Real (Flat-Craft)** via `MealIcon.svelte` (`viewBox="0 0 32 32"`, formas geométricas planas autorais sem emojis nem IDs duplicados) — escolhido pelo usuário em 2026-12-16 para trazer calor humano e conexão imediata com alimentação real.
+> - **Refeições (Dieta, Seletor e Modal):** **#07 Comida Real (Flat-Craft)** via `MealIcon.svelte` (`viewBox="0 0 32 32"`, formas geométricas planas autorais sem emojis nem IDs duplicados) — escolhido pelo usuário em 2026-12-16 para trazer calor humano e conexão imediata com alimentação real.
 > - **Navegação, Utilidades & Ações:** **Phosphor Duotone (`ph:*-duotone`) + Phosphor Fill (`ph:*-fill`)** (Direção #05 — Editorial Orgânico), harmonizando com **Cobalto & Giz · Apple Liquid Glass iOS**.
 
 ---
@@ -29,13 +29,13 @@
 
 | Função na UI | Ícone Phosphor (Padrão) | Ícone Ativo / Alternativo | Tamanho |
 | :--- | :--- | :--- | :---: |
-| **Aba Diário** | `ph:calendar-blank-duotone` | `ph:calendar-blank-fill` | `20px` |
+| **Aba Dieta** | `ph:fork-knife-duotone` | `ph:fork-knife-fill` | `20px` |
 | **Aba Treino** | `ph:barbell-duotone` | `ph:barbell-fill` | `20px` |
-| **Aba Progresso** | `ph:chart-line-up-duotone` | `ph:chart-line-up-fill` | `20px` |
+| **Aba Corpo** | `ph:person-arms-spread-duotone` | `ph:person-arms-spread-fill` | `20px` |
 | **Aba Perfil** | `ph:user-duotone` | `ph:user-fill` | `20px` |
 | **Treino / Execução** | `ph:timer-duotone`, `ph:play-fill`, `ph:pause-fill` | `ph:lightning-duotone`, `ph:arrows-clockwise-duotone` | `16–20px` |
 | **Fichas / Ferramentas** | `ph:list-bullets-duotone`, `ph:arrows-left-right-duotone`, `ph:calculator-duotone` | `ph:note-pencil-duotone`, `ph:link-simple-duotone`, `ph:caret-up-bold` | `16–18px` |
-| **Busca (Topo Diário)** | `ph:magnifying-glass-duotone` | `ph:magnifying-glass-fill` | `19px` |
+| **Busca (Topo Dieta)** | `ph:magnifying-glass-duotone` | `ph:magnifying-glass-fill` | `19px` |
 | **Calendário Mensal** | `ph:calendar-dots-duotone` | — | `19px` |
 | **Multi-seleção** | `ph:square-duotone` | `ph:check-square-duotone` | `20px` |
 | **Histórico de busca** | `ph:clock-counter-clockwise-duotone` | — | `15px` |

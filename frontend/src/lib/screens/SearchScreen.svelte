@@ -111,7 +111,7 @@
       <button
         type="button"
         onclick={() => app.closeSearch()}
-        aria-label="Voltar ao diário"
+        aria-label="Voltar"
         class="pressable flex items-center justify-center w-[44px] h-[44px] rounded-full border shrink-0"
         style:background="var(--bg-surface)"
         style:color="var(--ink-primary)"

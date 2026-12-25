@@ -83,8 +83,8 @@ fun Perfil() = Pagina {
 }
 
 private val COM_CONTA = listOf(
-    Triple(Icones.calendarBlankDuotone, "Diário", "Refeições, água e calorias"),
-    Triple(Icones.chartLineUpDuotone, "Progresso", "Gráficos de peso e força"),
+    Triple(Icones.forkKnifeDuotone, "Dieta", "Refeições, água e calorias"),
+    Triple(Icones.personArmsSpreadDuotone, "Corpo", "Peso, IMC e marcos"),
     Triple(Icones.usersThreeDuotone, "Comunidade", "Fotos, jornal e outras pessoas"),
 )
 

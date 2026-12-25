@@ -166,7 +166,7 @@ test('primeira configuração completa: erros claros, volta de onde parou e fica
   const shown = Number((await page.getByText(/^\d\.\d{3}$/).first().innerText()).replace('.', ''));
   await audit(page, '11-resultado');
   await page.getByRole('button', { name: 'Salvar e começar' }).click();
-  await expect(page.getByRole('heading', { name: 'Hoje' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Dieta' })).toBeVisible();
   await expect(page.getByText('Plano salvo na sua conta')).toBeVisible();
 
   const get = async (path: string) => (await page.request.get(path, { headers })).json();
@@ -195,11 +195,10 @@ test('primeira configuração completa: erros claros, volta de onde parou e fica
   await expectWholeOptions(page);
   await audit(page, '14-meus-dados');
   await page.keyboard.press('Escape');
-  await tab(page, 'Progresso').click();
-  await page.getByRole('tab', { name: 'Peso' }).click();
+  await tab(page, 'Corpo').click();
   await expect(page.getByText('92,5 kg', { exact: true }).first()).toBeVisible();
   await page.reload();
-  await expect(page.getByRole('heading', { name: 'Hoje' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Dieta' })).toBeVisible();
   await page.request.delete('/api/v1/account', { headers });
 });
 
@@ -211,7 +210,7 @@ test('deixar para depois abre o app e a configuração volta na próxima vez', a
   await page.getByRole('radio', { name: 'Feminino' }).click();
   await audit(page, '12-tela-pequena');
   await page.getByRole('button', { name: 'Continuar depois' }).click();
-  await expect(page.getByRole('heading', { name: 'Hoje' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Dieta' })).toBeVisible();
   await tab(page, 'Perfil').click();
   await expect(page.getByText('Em dia')).toBeVisible({ timeout: 10_000 });
 

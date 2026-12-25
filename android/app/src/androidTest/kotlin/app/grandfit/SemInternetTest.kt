@@ -20,7 +20,7 @@ class SemInternetTest : NaTela() {
     fun parte1_registrarSemInternet() {
         contaNova()
         internet(false)
-        aba("Diário")
+        aba("Dieta")
         tocar("Adicionar alimento em Almoço")
         esperar("alimentos guardados no aparelho") { loja.alimentos.resultados.isNotEmpty() }
         val alimento = loja.alimentos.resultados.first()

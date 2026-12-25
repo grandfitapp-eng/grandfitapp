@@ -175,7 +175,7 @@ fun OrganizarRefeicoes() {
         mover(de, para)
     }
     Folha(
-        "Organizar refeições", "Vale para todos os dias do diário",
+        "Organizar refeições", "Vale para todos os dias",
         rodape = { Botao("Nova refeição", icone = Icones.plusBold) { loja.nav.abrir(Janela.NovaRefeicao) } },
     ) {
         Texto(
@@ -198,7 +198,7 @@ fun OrganizarRefeicoes() {
             }
         }
         Texto(
-            if (ativas.size == 1) "O diário precisa de pelo menos uma refeição." else "Ao apagar uma refeição, os alimentos já registrados continuam nos dias deles.",
+            if (ativas.size == 1) "A Dieta precisa de pelo menos uma refeição." else "Ao apagar uma refeição, os alimentos já registrados continuam nos dias deles.",
             12.5f, Modifier.padding(start = 4.dp, end = 4.dp, top = 10.dp), cor = c.inkSecondary, altura = MEDIA,
         )
         if (apagadas.isNotEmpty()) {

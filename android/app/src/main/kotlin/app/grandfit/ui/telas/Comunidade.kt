@@ -110,7 +110,7 @@ private fun LazyListScope.feed(com: ComunidadeLoja, alcance: String, nav: Navega
             Arrangement.spacedBy(10.dp), Alignment.CenterVertically,
         ) {
             Simbolo(Icones.shieldCheckDuotone, 17, cores.accent)
-            Texto("Seu diário é privado por padrão. Você escolhe o que publicar.", 12.5f, peso = 500, cor = cores.accent)
+            Texto("Seus registros são privados por padrão. Você escolhe o que publicar.", 12.5f, peso = 500, cor = cores.accent)
         }
     }
     if (com.feed.isEmpty()) item("vazio") {

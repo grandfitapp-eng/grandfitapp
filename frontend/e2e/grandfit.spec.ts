@@ -85,11 +85,11 @@ test.describe('GrandFit PWA — Mobile E2E, Locked Flows, Offline Sync & WCAG 2.
     await expect(page.getByRole('heading', { name: 'Sobre você' })).toBeVisible({ timeout: 10_000 });
     await page.getByRole('button', { name: 'Continuar depois' }).click();
 
-    // 1. 01 · Diário renders cleanly with barra de 5 abas (Diário, Treino, Progresso, Comunidade, Perfil) + [Calendar] & [Search] top-right
-    await expect(page.getByRole('heading', { name: 'Hoje' })).toBeVisible();
+    // 1. 01 · Dieta renders cleanly with barra de 5 abas (Dieta, Treino, Corpo, Comunidade, Perfil) + [Calendar] & [Search] top-right
+    await expect(page.getByRole('heading', { name: 'Dieta' })).toBeVisible();
     const navButtons = page.getByRole('navigation', { name: 'Navegação principal' }).getByRole('button');
     await expect(navButtons).toHaveCount(5);
-    await expect(page.getByRole('navigation', { name: 'Navegação principal' }).getByRole('button', { name: 'Diário' })).toHaveAttribute('aria-current', 'page');
+    await expect(page.getByRole('navigation', { name: 'Navegação principal' }).getByRole('button', { name: 'Dieta' })).toHaveAttribute('aria-current', 'page');
 
     // Monthly calendar expand & collapse (Bloco A)
     await page.getByRole('button', { name: /Abrir calendário mensal/i }).click();
@@ -98,7 +98,7 @@ test.describe('GrandFit PWA — Mobile E2E, Locked Flows, Offline Sync & WCAG 2.
 
     // Quick water add (+250 ml) + SplitAccordion (Fibras & Sódio inside Hero Card)
     await page.getByRole('button', { name: '250 ml' }).click();
-    await expect(page.getByText('250 /')).toBeVisible();
+    await expect(page.getByText('250 de')).toBeVisible();
 
     const microToggle = page.getByRole('button', { name: /Fibras.*Sódio/i });
     await microToggle.click();
@@ -171,8 +171,8 @@ test.describe('GrandFit PWA — Mobile E2E, Locked Flows, Offline Sync & WCAG 2.
     await scannerDialog.getByRole('button', { name: /Adicionar em Almoço/i }).click();
 
     // Back on Diary -> screenshot populated Diary + Meal Modal!
-    await expect(page.getByRole('heading', { name: 'Hoje' })).toBeVisible();
-    await capture('01-diario-light');
+    await expect(page.getByRole('heading', { name: 'Dieta' })).toBeVisible();
+    await capture('01-dieta-light');
 
     await page.getByRole('button', { name: /Abrir Almoço/i }).click();
     await expect(mealDialog.getByText(/Açaí/i)).toBeVisible();
@@ -196,22 +196,21 @@ test.describe('GrandFit PWA — Mobile E2E, Locked Flows, Offline Sync & WCAG 2.
     await createDialog.getByLabel(/Calorias/i).fill('240');
     await createDialog.getByLabel(/Proteína/i).fill('18');
     await createDialog.getByRole('button', { name: 'Salvar e adicionar' }).click();
-    await expect(page.getByRole('heading', { name: 'Hoje' })).toBeVisible();
+    await expect(page.getByRole('heading', { name: 'Dieta' })).toBeVisible();
 
-    // 7. Log quick exercise (+ Treino card inside Diary main)
+    // 7. Outra atividade fica no Treino, com a janela já no dia de hoje
     const toastDismiss = page.getByRole('status').getByRole('button', { name: 'Fechar', exact: true });
     if (await toastDismiss.isVisible().catch(() => false)) {
       await toastDismiss.click();
     }
-    const treinoBtn = page.getByRole('main').getByRole('button', { name: 'Treino', exact: true });
-    await treinoBtn.scrollIntoViewIfNeeded();
-    await treinoBtn.click();
-    const exDialog = page.getByRole('dialog', { name: 'Exercício' });
-    await expect(exDialog).toBeVisible();
-    await exDialog.getByRole('button', { name: 'Registrar exercício' }).click();
-
-    // 7.5. 10–14 · Módulo Treino Fitness (Biblioteca Animada + Ficha BR + Execução ao Vivo + Timer + Diário + Força)
     await nav.getByRole('button', { name: 'Treino' }).click();
+    await page.getByRole('button', { name: /^Outra atividade/ }).click();
+    const exDialog = page.getByRole('dialog', { name: 'Outra atividade' });
+    await expect(exDialog).toBeVisible();
+    await exDialog.getByRole('button', { name: 'Registrar atividade' }).click();
+    await expect(page.getByRole('button', { name: /^Outra atividade.*kcal gastas hoje/ })).toBeVisible();
+
+    // 7.5. 10–14 · Módulo Treino Fitness (Biblioteca Animada + Ficha BR + Execução ao Vivo + Timer + Dieta + Força)
     await expect(page.getByRole('heading', { name: 'Treino', exact: true })).toBeVisible();
     await expect(page.getByText('Fichas prontas')).toBeVisible();
     await capture('10-treino-hub-light');
@@ -262,7 +261,7 @@ test.describe('GrandFit PWA — Mobile E2E, Locked Flows, Offline Sync & WCAG 2.
     await page.getByRole('button', { name: 'Finalizar' }).click();
     const summaryDialog = page.getByRole('dialog', { name: 'Treino concluído' });
     await expect(summaryDialog).toBeVisible();
-    await expect(summaryDialog.getByText(/registradas no card Exercício do Diário/i)).toBeVisible();
+    await expect(summaryDialog.getByText(/registradas na Dieta/i)).toBeVisible();
     await summaryDialog.getByRole('button', { name: 'Concluir' }).click();
     await expect(summaryDialog).toBeHidden();
 
@@ -276,22 +275,33 @@ test.describe('GrandFit PWA — Mobile E2E, Locked Flows, Offline Sync & WCAG 2.
       `Light mode Workout WCAG violations: ${JSON.stringify(axeLightWorkout.violations, null, 2)}`
     ).toEqual([]);
 
-    // 8. 05 · Progresso Nível Pro (Calorias + Ranking | Peso | Nutrientes + Log weight)
-    await page.getByRole('button', { name: 'Progresso' }).click();
-    await expect(page.getByRole('heading', { name: 'Progresso' })).toBeVisible();
+    // 8. 05 · Evolução de cada área: força no Treino, calorias e nutrientes na Dieta, peso no Corpo
+    await page.getByRole('radio', { name: 'Evolução' }).click();
+    await expect(page.getByText('Volume semanal por músculo')).toBeVisible();
+    await capture('05-treino-evolucao-light');
+    await nav.getByRole('button', { name: 'Dieta' }).click();
+    await page.getByRole('radio', { name: 'Evolução' }).click();
     await expect(page.getByText('Alimentos que mais pesaram')).toBeVisible();
+    await expect(page.getByText('Realizado vs. Meta')).toBeVisible();
+    await capture('05-dieta-evolucao-light');
+    await settled(page);
+    const axeTrends = await new AxeBuilder({ page })
+      .withTags(['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa'])
+      .analyze();
+    expect(axeTrends.violations).toEqual([]);
+    await nav.getByRole('button', { name: 'Corpo' }).click();
+    await expect(page.getByRole('heading', { name: 'Corpo' })).toBeVisible();
     await page.getByRole('button', { name: /Registrar peso/i }).click();
     const wtDialog = page.getByRole('dialog', { name: 'Registrar peso' });
     await wtDialog.getByLabel(/Peso \(kg\)/i).fill('77.6');
     await wtDialog.getByRole('button', { name: 'Salvar registro' }).click();
-    await page.getByRole('tab', { name: 'Peso' }).click();
     await expect(page.getByText('77,6 kg', { exact: true }).first()).toBeVisible();
-    await page.getByRole('tab', { name: 'Força' }).click();
-    await expect(page.getByText('Volume semanal por músculo')).toBeVisible();
-    await capture('05-progresso-forca-light');
-    await page.getByRole('tab', { name: 'Nutrientes' }).click();
-    await expect(page.getByText('Realizado vs. Meta')).toBeVisible();
-    await capture('05-progresso-light');
+    await capture('05-corpo-light');
+    await settled(page);
+    const axeBody = await new AxeBuilder({ page })
+      .withTags(['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa'])
+      .analyze();
+    expect(axeBody.violations).toEqual([]);
 
     // 9. Perfil com a conta
     await nav.getByRole('button', { name: 'Perfil' }).click();
@@ -314,8 +324,8 @@ test.describe('GrandFit PWA — Mobile E2E, Locked Flows, Offline Sync & WCAG 2.
     await expect(goalsDialog.getByRole('switch', { name: 'Somar exercícios à meta diária' })).toBeChecked();
     await goalsDialog.getByRole('button', { name: 'Fechar', exact: true }).click();
 
-    // Marcos ficam em Progresso; jornal e álbum, em Comunidade
-    await nav.getByRole('button', { name: 'Progresso' }).click();
+    // Marcos ficam em Corpo; jornal e álbum, em Comunidade
+    await nav.getByRole('button', { name: 'Corpo' }).click();
     await page.getByRole('button', { name: /^Marcos de consistência/ }).click();
     await page.getByRole('dialog', { name: 'Marcos de consistência' }).getByRole('button', { name: 'Fechar', exact: true }).click();
     await nav.getByRole('button', { name: 'Comunidade' }).click();
@@ -377,8 +387,8 @@ test.describe('GrandFit PWA — Mobile E2E, Locked Flows, Offline Sync & WCAG 2.
     ).toEqual([]);
 
     // Offline -> add water -> Online -> syncs cleanly to "Em dia" without duplicates!
-    await page.getByRole('navigation', { name: 'Navegação principal' }).getByRole('button', { name: 'Diário' }).click();
-    await capture('01-diario-dark');
+    await page.getByRole('navigation', { name: 'Navegação principal' }).getByRole('button', { name: 'Dieta' }).click();
+    await capture('01-dieta-dark');
 
     await settled(page);
 
@@ -392,7 +402,7 @@ test.describe('GrandFit PWA — Mobile E2E, Locked Flows, Offline Sync & WCAG 2.
 
     await context.setOffline(true);
     await page.getByRole('button', { name: '250 ml' }).click();
-    await expect(page.getByText('500 /')).toBeVisible();
+    await expect(page.getByText('500 de')).toBeVisible();
     await context.setOffline(false);
 
     // Confirm offline outbox flushed cleanly back to "Em dia"

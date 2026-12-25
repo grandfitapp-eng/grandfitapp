@@ -42,11 +42,11 @@ test('sem conta, nenhuma aba repete o que outra já disse', async ({ page }) => 
 test('com conta, nenhuma aba repete o que outra já disse', async ({ page }) => {
   const { headers } = await createAccount(page, 'Marina');
   await page.goto('/');
-  await expectNoRepetition(page, ['Diário', 'Treino', 'Progresso', 'Comunidade', 'Perfil']);
+  await expectNoRepetition(page, ['Dieta', 'Treino', 'Corpo', 'Comunidade', 'Perfil']);
   await page.request.delete('/api/v1/account', { headers });
 });
 
-test('ao entrar, as cinco abas aparecem e o app abre no Diário', async ({ page }) => {
+test('ao entrar, as cinco abas aparecem e o app abre na Dieta', async ({ page }) => {
   const { email, headers } = await createAccount(page, 'Marina');
   await page.context().clearCookies();
   await page.goto('/');
@@ -58,6 +58,6 @@ test('ao entrar, as cinco abas aparecem e o app abre no Diário', async ({ page 
   await expect(dialog).toBeHidden();
   const nav = page.getByRole('navigation', { name: 'Navegação principal' }).getByRole('button');
   await expect(nav).toHaveCount(5);
-  await expect(nav.filter({ hasText: 'Diário' })).toHaveAttribute('aria-current', 'page');
+  await expect(nav.filter({ hasText: 'Dieta' })).toHaveAttribute('aria-current', 'page');
   await page.request.delete('/api/v1/account', { headers });
 });

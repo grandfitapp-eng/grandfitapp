@@ -4,7 +4,7 @@
   import FloatingTabBar from './lib/components/FloatingTabBar.svelte';
   import Icon from './lib/components/Icon.svelte';
   import UndoToast from './lib/components/UndoToast.svelte';
-  import DiaryScreen from './lib/screens/DiaryScreen.svelte';
+  import DietScreen from './lib/screens/DietScreen.svelte';
   import { app } from './lib/state/appState.svelte';
 
   onMount(() => {
@@ -39,17 +39,17 @@
         {@const Search = mod.default}
         <Search />
       {/await}
-    {:else if app.visibleTab === 'diary'}
-      <DiaryScreen />
+    {:else if app.visibleTab === 'diet'}
+      <DietScreen />
     {:else if app.visibleTab === 'workout'}
       {#await import('./lib/screens/WorkoutHubScreen.svelte') then mod}
         {@const WorkoutHub = mod.default}
         <WorkoutHub />
       {/await}
-    {:else if app.visibleTab === 'progress'}
-      {#await import('./lib/screens/ProgressScreen.svelte') then mod}
-        {@const Progress = mod.default}
-        <Progress />
+    {:else if app.visibleTab === 'body'}
+      {#await import('./lib/screens/BodyScreen.svelte') then mod}
+        {@const Body = mod.default}
+        <Body />
       {/await}
     {:else if app.visibleTab === 'community'}
       {#await import('./lib/screens/CommunityScreen.svelte') then mod}
@@ -87,7 +87,7 @@
   </div>
 {/if}
 
-<!-- Com conta: Diário, Treino, Progresso, Comunidade e Perfil. Sem conta: Treino e Perfil. -->
+<!-- Com conta: Dieta, Treino, Corpo, Comunidade e Perfil. Sem conta: Treino e Perfil. -->
 {#if !hideTabBar}
   <FloatingTabBar activeTab={app.visibleTab} hasAccount={app.hasAccount} onSelect={(tab) => app.openTab(tab)} />
 {/if}

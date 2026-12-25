@@ -383,7 +383,7 @@ private fun Produto(a: Alimento, aoDescartar: () -> Unit) {
                 adicionado = true
                 loja.fazer {
                     loja.diario.adicionar(a, gramas = gramas, medida = rotulo)
-                    loja.nav.irPara(Aba.Diario)
+                    loja.nav.irPara(Aba.Dieta)
                 }
             }
         }

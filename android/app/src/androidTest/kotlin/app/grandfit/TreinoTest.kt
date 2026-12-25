@@ -36,10 +36,9 @@ class TreinoTest : NaTela() {
         tocar("Ver histórico")
         conferir("treino-historico")
         fecharTudo()
-        aba("Progresso")
-        tocar("Força")
+        tocar("Evolução")
         ver("Evolução de força (1RM)")
-        conferir("progresso-forca-com-treino")
+        conferir("treino-evolucao")
         semTextoCortado()
     }
 

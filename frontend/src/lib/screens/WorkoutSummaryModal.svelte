@@ -64,7 +64,7 @@
         >
           <Icon name="check-circle-duotone" size={18} />
           <span class="tnum font-semibold">
-            +{fmtInt(res.kcalBurned)} kcal registradas no card Exercício do Diário
+            +{fmtInt(res.kcalBurned)} kcal registradas na Dieta
           </span>
         </div>
       {/if}

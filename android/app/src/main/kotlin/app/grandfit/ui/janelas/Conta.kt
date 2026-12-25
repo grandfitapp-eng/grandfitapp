@@ -201,7 +201,7 @@ fun Conta(vista: Entrar) {
             Entrar.ConfirmarEmail -> "Confirmar e-mail"
         },
         when (agora) {
-            Entrar.CriarConta, Entrar.Senha -> "Sincronize seu diário na nuvem"
+            Entrar.CriarConta, Entrar.Senha -> "Sincronize seus registros na nuvem"
             Entrar.Codigo -> if (enviado) "Digite os 6 dígitos enviados ao seu e-mail" else "Acesse sem senha com código de uso único"
             Entrar.Esqueci -> if (enviado) "Digite o código e escolha sua nova senha" else "Enviaremos um código de 6 dígitos no e-mail"
             Entrar.ConfirmarEmail -> "Proteja sua conta e a recuperação de acesso"

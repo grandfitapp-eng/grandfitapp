@@ -16,7 +16,7 @@ class PrimeiroUsoTest : NaTela() {
     @Test
     fun a_semConta() {
         ver("Com uma conta, você ganha")
-        semAba("Diário", "Progresso", "Comunidade")
+        semAba("Dieta", "Corpo", "Comunidade")
         semRepeticao("Treino", "Perfil")
         conferir("sem-conta-perfil")
         tocar("Simular IMC e calorias", true)
@@ -29,7 +29,11 @@ class PrimeiroUsoTest : NaTela() {
         tocar("Fechar")
         aba("Treino")
         ver("Comece sua rotina de treino")
+        naoVer("Outra atividade") // só soma no dia da Dieta, que precisa de conta
         conferir("sem-conta-treino")
+        tocar("Evolução")
+        ver("Nenhum treino de força")
+        tocar("Hoje")
         tocar("Iniciar treino livre")
         ver("Treino livre pronto para começar")
         tocar("Adicionar exercício")
@@ -98,10 +102,11 @@ class PrimeiroUsoTest : NaTela() {
 
     @Test
     fun c_primeiroDia() {
-        aba("Diário")
-        conferir("diario-vazio")
-        semRepeticao("Diário", "Treino", "Progresso", "Comunidade", "Perfil")
-        aba("Diário")
+        aba("Dieta")
+        conferir("dieta-vazia")
+        naoVer("Outra atividade")
+        semRepeticao("Dieta", "Treino", "Corpo", "Comunidade", "Perfil")
+        aba("Dieta")
         tocar("Adicionar alimento em Almoço")
         escrever("Buscar alimento ou marca", "arroz")
         ver("Resultados para \"arroz\"")
@@ -123,13 +128,30 @@ class PrimeiroUsoTest : NaTela() {
         tocar("+500 ml")
         conferir("agua")
         fecharTudo()
-        tocar("Abrir registros de exercício")
-        tocar("Registrar exercício")
-        esperar("exercício no diário") { loja.diario.hoje.exercises.isNotEmpty() }
-        fecharTudo()
-        conferir("diario-cheio")
+        conferir("dieta-cheia")
+        tocar("Evolução")
+        ver("Aderência calórica")
+        conferir("dieta-evolucao")
+        tocar("7 dias")
+        ver("Distribuição de macros")
 
-        aba("Progresso")
+        aba("Treino")
+        tocar("Outra atividade", true)
+        val hoje = loja.diario.dia
+        tocar("Dia anterior")
+        esperar("dia anterior") { loja.diario.dia == hoje.minusDays(1) }
+        ver("kcal gastas neste dia")
+        tocar("Próximo dia")
+        esperar("voltar para hoje") { loja.diario.dia == hoje }
+        desligado("Próximo dia")
+        conferir("outra-atividade")
+        tocar("Registrar atividade")
+        esperar("atividade no dia") { loja.diario.hoje.exercises.isNotEmpty() }
+        fecharTudo()
+        ver("kcal gastas hoje")
+        conferir("treino-com-atividade")
+
+        aba("Corpo")
         tocar("Registrar peso")
         escrever("Peso (kg)", "68,1")
         conferir("registrar-peso")
@@ -143,10 +165,8 @@ class PrimeiroUsoTest : NaTela() {
         val resumo = fazer { loja.api.ler<Resumo>("/analytics/summary?range=30d") }
         assertEquals(68.1, resumo.currentWeightKg, 0.01)
 
-        for (visao in listOf("Calorias", "Peso", "Força", "Nutrientes")) {
-            tocar(visao)
-            conferir("progresso-${visao.lowercase()}")
-        }
+        ver("Histórico de pesagens")
+        conferir("corpo")
         tocar("Marcos de consistência", true)
         conferir("conquistas")
         fecharTudo()
@@ -155,7 +175,7 @@ class PrimeiroUsoTest : NaTela() {
 
     @Test
     fun d_cadastrarEPublicar() {
-        aba("Diário")
+        aba("Dieta")
         tocar("Adicionar alimento em Lanches")
         tocar("Criar alimento")
         tocar("Salvar e adicionar")
@@ -220,7 +240,7 @@ class PrimeiroUsoTest : NaTela() {
         escrever("Senha", SENHA)
         tocar("Entrar")
         esperar("entrar", 40_000) { loja.temConta && !loja.sincronizando }
-        ver("Refeições") // quem entra pelo Perfil começa pelo Diário
+        ver("Refeições") // quem entra pelo Perfil começa pela Dieta
         assertEquals("os registros voltam do servidor", antes, loja.diario.hoje.consumedKcal, 0.5)
         semTextoCortado()
     }

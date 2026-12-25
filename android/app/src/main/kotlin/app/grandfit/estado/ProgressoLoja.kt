@@ -221,12 +221,12 @@ fun conquistasLocais(dias: Collection<Diario>, sequencia: Int, pesagens: Int): L
     fun c(id: String, titulo: String, texto: String, tipo: String, tem: Int, alvo: Int) =
         Conquista(id, titulo, texto, tipo, tem >= alvo, min(tem, alvo), alvo)
     return listOf(
-        c("first_log", "Primeiro registro", "Registre seu primeiro alimento no diário", "diario", registros, 1),
-        c("ten_logs", "Ritmo em movimento", "Acumule 10 registros no diário alimentar", "diario", registros, 10),
-        c("streak_3", "Constância 3 dias", "3 dias seguidos registrando o diário", "sequencia", sequencia, 3),
+        c("first_log", "Primeiro registro", "Registre seu primeiro alimento", "diario", registros, 1),
+        c("ten_logs", "Ritmo em movimento", "Registre 10 alimentos", "diario", registros, 10),
+        c("streak_3", "Constância 3 dias", "3 dias seguidos com registros", "sequencia", sequencia, 3),
         c("streak_7", "Semana completa", "7 dias seguidos de constância", "sequencia", sequencia, 7),
         c("streak_14", "Rotina sólida", "14 dias seguidos sem quebrar o hábito", "sequencia", sequencia, 14),
-        c("streak_30", "Mês consistente", "30 dias seguidos de diário ativo", "sequencia", sequencia, 30),
+        c("streak_30", "Mês consistente", "30 dias seguidos com registros", "sequencia", sequencia, 30),
         c("first_weight", "Ponto de partida", "Registre sua primeira pesagem", "peso", pesagens, 1),
         c("five_weights", "Evolução acompanhada", "Registre 5 pesagens ao longo do tempo", "peso", pesagens, 5),
         c("water_5", "Hidratação em dia", "Registre água em 5 dias diferentes", "rotina", comAgua, 5),

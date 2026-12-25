@@ -255,7 +255,7 @@ function recomputeDiaryTotals(day: DiaryDay, profile: ProfileData): DiaryDay {
 
 class GrandFitStore {
   // Navigation & Overlays
-  activeTab = $state<TabId>('diary');
+  activeTab = $state<TabId>('diet');
   selectedDate = $state<string>(todayIso());
   targetMealSlotId = $state<string>('slot-lunch');
 
@@ -371,7 +371,7 @@ class GrandFitStore {
   closeSetup(done: boolean) {
     if (done) this.setupDue = false;
     this.setupPostponed = true; // volta na próxima abertura, enquanto não terminar
-    this.activeTab = 'diary';
+    this.activeTab = 'diet';
   }
 
   private rememberSignedIn(value: boolean) {
@@ -682,12 +682,13 @@ class GrandFitStore {
   openTab(tab: TabId) {
     this.showSearchScreen = false;
     this.activeTab = tab;
-    if (tab === 'progress') {
-      void this.loadAnalytics(this.analyticsRange);
-      void this.loadMilestones();
-    } else if (tab === 'profile') {
-      void this.loadReminders();
-    }
+    if (tab === 'profile') void this.loadReminders();
+  }
+
+  /** `Outra atividade`, no Treino: abre sempre no dia de hoje. A janela deixa voltar para outro dia. */
+  openActivitySheet() {
+    if (this.selectedDate !== todayIso()) void this.selectDate(todayIso());
+    this.showExerciseSheet = true;
   }
 
   resumeMinimizedWorkout() {
@@ -1382,7 +1383,7 @@ class GrandFitStore {
     }
     this.showCreateScreen = false;
     this.showSearchScreen = false;
-    this.activeTab = 'diary';
+    this.activeTab = 'diet';
     return created;
   }
 
@@ -1503,7 +1504,7 @@ class GrandFitStore {
     }
     this.showCreateScreen = false;
     this.showSearchScreen = false;
-    this.activeTab = 'diary';
+    this.activeTab = 'diet';
   }
 
   async logRecipeToMeal(recipe: Recipe, mealSlotId?: string, servings = 1) {
@@ -1517,7 +1518,7 @@ class GrandFitStore {
           servings
         });
         await this.selectDate(this.selectedDate);
-        this.showToast(`${recipe.name} lançado no diário`, { durationMs: 2600 });
+        this.showToast(`${recipe.name} lançado na Dieta`, { durationMs: 2600 });
         return;
       } catch {
         // fallback local
@@ -1574,7 +1575,7 @@ class GrandFitStore {
         ...this.mealRef(slotId)
       });
     }
-    this.showToast(`${recipe.name} lançado no diário`, { durationMs: 2600 });
+    this.showToast(`${recipe.name} lançado na Dieta`, { durationMs: 2600 });
   }
 
   async deleteRecipe(id: string) {
@@ -1894,12 +1895,12 @@ class GrandFitStore {
     const weightsCount = this.weights.length;
 
     this.milestones = [
-      { id: 'first_log', title: 'Primeiro registro', subtitle: 'Registre seu primeiro alimento no diário', category: 'diario', achieved: entries >= 1, progress: Math.min(entries, 1), target: 1 },
-      { id: 'ten_logs', title: 'Ritmo em movimento', subtitle: 'Acumule 10 registros no diário alimentar', category: 'diario', achieved: entries >= 10, progress: Math.min(entries, 10), target: 10 },
-      { id: 'streak_3', title: 'Constância 3 dias', subtitle: '3 dias seguidos registrando o diário', category: 'sequencia', achieved: streak >= 3, progress: Math.min(streak, 3), target: 3 },
+      { id: 'first_log', title: 'Primeiro registro', subtitle: 'Registre seu primeiro alimento', category: 'diario', achieved: entries >= 1, progress: Math.min(entries, 1), target: 1 },
+      { id: 'ten_logs', title: 'Ritmo em movimento', subtitle: 'Registre 10 alimentos', category: 'diario', achieved: entries >= 10, progress: Math.min(entries, 10), target: 10 },
+      { id: 'streak_3', title: 'Constância 3 dias', subtitle: '3 dias seguidos com registros', category: 'sequencia', achieved: streak >= 3, progress: Math.min(streak, 3), target: 3 },
       { id: 'streak_7', title: 'Semana completa', subtitle: '7 dias seguidos de constância', category: 'sequencia', achieved: streak >= 7, progress: Math.min(streak, 7), target: 7 },
       { id: 'streak_14', title: 'Rotina sólida', subtitle: '14 dias seguidos sem quebrar o hábito', category: 'sequencia', achieved: streak >= 14, progress: Math.min(streak, 14), target: 14 },
-      { id: 'streak_30', title: 'Mês consistente', subtitle: '30 dias seguidos de diário ativo', category: 'sequencia', achieved: streak >= 30, progress: Math.min(streak, 30), target: 30 },
+      { id: 'streak_30', title: 'Mês consistente', subtitle: '30 dias seguidos com registros', category: 'sequencia', achieved: streak >= 30, progress: Math.min(streak, 30), target: 30 },
       { id: 'first_weight', title: 'Ponto de partida', subtitle: 'Registre sua primeira pesagem', category: 'peso', achieved: weightsCount >= 1, progress: Math.min(weightsCount, 1), target: 1 },
       { id: 'five_weights', title: 'Evolução acompanhada', subtitle: 'Registre 5 pesagens ao longo do tempo', category: 'peso', achieved: weightsCount >= 5, progress: Math.min(weightsCount, 5), target: 5 },
       { id: 'water_5', title: 'Hidratação em dia', subtitle: 'Registre água em 5 dias diferentes', category: 'rotina', achieved: waterDays >= 5, progress: Math.min(waterDays, 5), target: 5 },
@@ -2163,8 +2164,8 @@ class GrandFitStore {
     }
     this.user = user;
     this.rememberSignedIn(true);
-    // Quem entra pelo Perfil começa pelo Diário, que acabou de aparecer.
-    if (origin && this.activeTab !== 'workout') this.activeTab = 'diary';
+    // Quem entra pelo Perfil começa pela Dieta, que acabou de aparecer.
+    if (origin && this.activeTab !== 'workout') this.activeTab = 'diet';
   }
 
   /** Apaga os dados deste aparelho. Mantém só o que outra conta ainda não conseguiu enviar. */

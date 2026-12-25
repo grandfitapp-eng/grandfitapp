@@ -1,17 +1,14 @@
 <script lang="ts">
-  import SelectField from '../components/SelectField.svelte';
   import { onMount } from 'svelte';
   import Icon from '../components/Icon.svelte';
+  import PeriodPicker from '../components/PeriodPicker.svelte';
+  import SelectField from '../components/SelectField.svelte';
   import { MUSCLE_LABELS } from '../db/workoutSeedFallback';
   import { app } from '../state/appState.svelte';
   import { workout } from '../state/workoutState.svelte';
   import { fmtDec, fmtInt } from '../utils/format';
 
-  interface Props {
-    range: '7d' | '30d' | '90d';
-  }
-
-  let { range }: Props = $props();
+  const range = $derived(app.analyticsRange);
 
   onMount(() => {
     void workout.loadStrengthAnalytics(range);
@@ -83,22 +80,14 @@
   );
 </script>
 
+<PeriodPicker />
+
 {#if !data || data.totalSessions === 0}
   <div class="ios-group p-6 text-center space-y-3">
     <p class="text-[15.5px] font-semibold">Nenhum treino de força registrado neste período</p>
     <p class="text-[13px]" style:color="var(--ink-secondary)">
-      Conclua um treino na aba Treino para acompanhar evolução de carga (1RM), volume semanal por músculo e recordes pessoais.
+      Conclua um treino para acompanhar evolução de carga (1RM), volume semanal por músculo e recordes pessoais.
     </p>
-    <button
-      type="button"
-      onclick={() => app.openTab('workout')}
-      class="pressable inline-flex items-center gap-1.5 min-h-[44px] px-5 rounded-full text-[14px] font-semibold"
-      style:background="var(--accent)"
-      style:color="var(--on-accent)"
-    >
-      <Icon name="barbell-duotone" size={17} />
-      <span>Ir para Treino</span>
-    </button>
   </div>
 {:else}
   <div class="space-y-4">

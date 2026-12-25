@@ -228,7 +228,7 @@ class Loja(app: Application, val api: Api, val arquivos: Arquivos, private val s
     fun terminarConfiguracao(concluida: Boolean) {
         if (concluida) configuracaoPendente = false
         configuracaoAdiada = true // volta na próxima abertura, enquanto não terminar
-        nav.irPara(Aba.Diario)
+        nav.irPara(Aba.Dieta)
     }
 
     /* Sincronização ------------------------------------------------------------------------------ */

@@ -69,7 +69,7 @@
     switch (view) {
       case 'register':
       case 'login':
-        return 'Sincronize seu diário na nuvem';
+        return 'Sincronize seus registros na nuvem';
       case 'login_otp':
         return otpStepSent
           ? 'Digite os 6 dígitos enviados ao seu e-mail'

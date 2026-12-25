@@ -109,7 +109,7 @@
 <!--
   06 · Perfil: quem eu sou, minha meta e as configurações.
   Sem conta, é a tela inicial: o único convite para entrar, a simulação e os ajustes do aparelho.
-  Comunidade e álbum ficam na aba Comunidade; marcos, em Progresso; equipamentos, em Treino.
+  Comunidade e álbum ficam na aba Comunidade; peso e marcos, em Corpo; equipamentos, em Treino.
 -->
 <section aria-label="Perfil" class="space-y-4">
   <header class="pt-1">

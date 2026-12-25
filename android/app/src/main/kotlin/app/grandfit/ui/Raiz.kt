@@ -87,14 +87,14 @@ import app.grandfit.ui.telas.Biblioteca
 import app.grandfit.ui.telas.Busca
 import app.grandfit.ui.telas.Comunidade
 import app.grandfit.ui.telas.Configuracao
+import app.grandfit.ui.telas.Corpo
 import app.grandfit.ui.telas.CriarAlimento
-import app.grandfit.ui.telas.Diario
+import app.grandfit.ui.telas.Dieta
 import app.grandfit.ui.telas.EditarFicha
 import app.grandfit.ui.telas.GerarTreino
 import app.grandfit.ui.telas.Historico
 import app.grandfit.ui.telas.Leitor
 import app.grandfit.ui.telas.Perfil
-import app.grandfit.ui.telas.Progresso
 
 /** A janela em que este conteúdo está. */
 val LocalJanela = staticCompositionLocalOf<Janela?> { null }
@@ -109,7 +109,7 @@ fun Raiz() {
     val tela = nav.tela
     val barraVisivel = tela == null
 
-    val inicio = if (loja.temConta) Aba.Diario else Aba.Perfil
+    val inicio = if (loja.temConta) Aba.Dieta else Aba.Perfil
 
     BackHandler(comJanela || tela != null || loja.aba != inicio) {
         if (comJanela || tela != null) nav.voltar() else nav.irPara(inicio)
@@ -166,9 +166,9 @@ private fun BoxScope.VeuDasBarras() {
 
 @Composable
 private fun TelaDaAba(aba: Aba) = when (aba) {
-    Aba.Diario -> Diario()
+    Aba.Dieta -> Dieta()
     Aba.Treino -> AbaTreino()
-    Aba.Progresso -> Progresso()
+    Aba.Corpo -> Corpo()
     Aba.Comunidade -> Comunidade()
     Aba.Perfil -> Perfil()
 }

@@ -19,6 +19,7 @@ import androidx.compose.ui.semantics.liveRegion
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.input.KeyboardType
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.unit.dp
 import app.grandfit.dados.Atividade
@@ -29,6 +30,7 @@ import app.grandfit.dados.inteiro
 import app.grandfit.dados.lerNumero
 import app.grandfit.dados.paraCampo
 import app.grandfit.dados.porcento
+import app.grandfit.dados.tituloDoDia
 import app.grandfit.dados.umaCasa
 import app.grandfit.ui.Barra
 import app.grandfit.ui.Botao
@@ -98,14 +100,15 @@ fun Atividade() {
     var minutos by remember { mutableStateOf("45") }
     var nome by remember { mutableStateOf("Treino / Smartwatch") }
     var kcal by remember { mutableStateOf("300") }
+    val ehHoje = loja.diario.dia >= LocalDate.now()
     val escolhida = atividades.firstOrNull { it.slug == qual } ?: atividades.firstOrNull()
     val tempo = max(1, arredondar(lerNumero(minutos) ?: 0.0)).coerceAtMost(600)
     val estimadas = escolhida?.let { max(1, arredondar(it.metValue * loja.perfil.currentWeightKg * tempo / 60.0)) } ?: 0
 
     Folha(
-        "Exercício", "${inteiro(d.exerciseKcal)} kcal gastas hoje",
+        "Outra atividade", "${inteiro(d.exerciseKcal)} kcal gastas ${if (ehHoje) "hoje" else "neste dia"}",
         rodape = {
-            Botao("Registrar exercício", fase = salvar.fase, trabalhando = "Registrando...", feito = "Registrado") {
+            Botao("Registrar atividade", fase = salvar.fase, trabalhando = "Registrando...", feito = "Registrado") {
                 salvar.agora(fechar) {
                     val gastas = arredondar(lerNumero(kcal) ?: 0.0)
                     if (!manual && escolhida != null) loja.diario.registrarExercicio(escolhida.name, escolhida.metValue, tempo, null)
@@ -117,6 +120,13 @@ fun Atividade() {
         },
     ) {
         Column(verticalArrangement = Arrangement.spacedBy(16.dp)) {
+            Row(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalAlignment = Alignment.CenterVertically) {
+                val t = tituloDoDia(loja.diario.dia)
+                fun mudar(dias: Long) = loja.fazer { loja.diario.escolher(loja.diario.dia.plusDays(dias)) }
+                BotaoIcone(Icones.arrowLeftBold, "Dia anterior", tamanho = 14, cor = c.inkPrimary, fundo = c.bgWell) { mudar(-1) }
+                Texto("${t.titulo} · ${t.detalhe}", 14.5f, Modifier.weight(1f).semantics { liveRegion = LiveRegionMode.Polite }, peso = 600, alinhar = TextAlign.Center)
+                BotaoIcone(Icones.caretRightBold, "Próximo dia", tamanho = 14, cor = if (ehHoje) c.inkTertiary else c.inkPrimary, fundo = c.bgWell, ligado = !ehHoje) { mudar(1) }
+            }
             if (d.exercises.isNotEmpty()) {
                 Column(Modifier.fillMaxWidth().fundo(c.bgSurface, 16).contorno(c.lineHairline, 16)) {
                     d.exercises.forEachIndexed { i, e ->

@@ -31,7 +31,7 @@
 <GlassModalSheet
   open={app.showOrganizeMeals}
   title="Organizar refeições"
-  subtitle="Vale para todos os dias do diário"
+  subtitle="Vale para todos os dias"
   receded={app.showNewMealSlotSheet}
   onClose={() => (app.showOrganizeMeals = false)}
 >
@@ -42,7 +42,7 @@
   <ul
     class="divide-y rounded-[18px] overflow-hidden border"
     style:background="var(--bg-surface)"
-    aria-label="Refeições do diário"
+    aria-label="Refeições"
     {@attach (list: HTMLElement) => reorderable(list, order)}
   >
     {#each active as meal, idx (meal.id)}
@@ -90,7 +90,7 @@
 
   <p class="text-[12.5px] leading-snug mt-2.5 px-1" style:color="var(--ink-secondary)">
     {active.length === 1
-      ? 'O diário precisa de pelo menos uma refeição.'
+      ? 'A Dieta precisa de pelo menos uma refeição.'
       : 'Ao apagar uma refeição, os alimentos já registrados continuam nos dias deles.'}
   </p>
 

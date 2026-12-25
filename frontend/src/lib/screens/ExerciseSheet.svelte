@@ -4,13 +4,15 @@
   import MorphButton, { type MorphButtonState } from '../components/MorphButton.svelte';
   import SegmentedControl from '../components/SegmentedControl.svelte';
   import { app } from '../state/appState.svelte';
-  import { fmtInt } from '../utils/format';
+  import { addDaysIso, fmtInt, ptDateHeader, todayIso } from '../utils/format';
 
   let mode = $state<'met' | 'manual'>('met');
   let selectedSlug = $state('musculacao-moderada');
   let durationMin = $state<number>(45);
   let manualName = $state('Treino / Smartwatch');
   let manualKcal = $state<number>(300);
+  const day = $derived(ptDateHeader(app.selectedDate));
+  const isToday = $derived(app.selectedDate >= todayIso());
   let submitState = $state<MorphButtonState>('idle');
 
   $effect(() => {
@@ -60,11 +62,38 @@
 <!-- F21 & F22: Exercício por MET ou lançamento manual -->
 <GlassModalSheet
   open={app.showExerciseSheet}
-  title="Exercício"
-  subtitle="{fmtInt(app.diary.exerciseKcal)} kcal gastas hoje"
+  title="Outra atividade"
+  subtitle="{fmtInt(app.diary.exerciseKcal)} kcal gastas {isToday ? 'hoje' : 'neste dia'}"
   onClose={() => (app.showExerciseSheet = false)}
 >
   <div class="space-y-4">
+    <div class="flex items-center justify-between gap-2">
+      <button
+        type="button"
+        onclick={() => app.selectDate(addDaysIso(app.selectedDate, -1))}
+        aria-label="Dia anterior"
+        class="pressable flex items-center justify-center w-[44px] h-[44px] rounded-full shrink-0"
+        style:background="var(--bg-well)"
+        style:color="var(--ink-primary)"
+      >
+        <Icon name="arrow-left-bold" size={14} />
+      </button>
+      <p class="tnum text-[14.5px] font-semibold text-center" aria-live="polite">
+        {day.title} <span class="font-medium" style:color="var(--ink-secondary)">· {day.subtitle}</span>
+      </p>
+      <button
+        type="button"
+        onclick={() => app.selectDate(addDaysIso(app.selectedDate, 1))}
+        disabled={isToday}
+        aria-label="Próximo dia"
+        class="pressable flex items-center justify-center w-[44px] h-[44px] rounded-full shrink-0 disabled:opacity-40"
+        style:background="var(--bg-well)"
+        style:color="var(--ink-primary)"
+      >
+        <Icon name="caret-right-bold" size={14} />
+      </button>
+    </div>
+
     {#if app.diary.exercises.length > 0}
       <ul class="divide-y rounded-[16px] border overflow-hidden" style:background="var(--bg-surface)">
         {#each app.diary.exercises as ex, idx (ex.id)}
@@ -201,7 +230,7 @@
     <MorphButton
       state={submitState}
       onclick={save}
-      label="Registrar exercício"
+      label="Registrar atividade"
       loadingLabel="Registrando..."
       successLabel="Registrado"
     />

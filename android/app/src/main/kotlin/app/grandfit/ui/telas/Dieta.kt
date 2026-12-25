@@ -4,11 +4,9 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.IntrinsicSize
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.RowScope
 import androidx.compose.foundation.layout.Spacer
-import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.heightIn
@@ -47,12 +45,10 @@ import app.grandfit.estado.Janela
 import app.grandfit.ui.Anel
 import app.grandfit.ui.Barra
 import app.grandfit.ui.BotaoIcone
-import app.grandfit.ui.CURTA
 import app.grandfit.ui.DesenhoRefeicao
 import app.grandfit.ui.Detalhes
 import app.grandfit.ui.Divisa
 import app.grandfit.ui.Entrando
-import app.grandfit.ui.Icone
 import app.grandfit.ui.IconeQueTroca
 import app.grandfit.ui.Icones
 import app.grandfit.ui.JUSTA
@@ -63,9 +59,11 @@ import app.grandfit.ui.MEDIA
 import app.grandfit.ui.Pagina
 import app.grandfit.ui.Pilula
 import app.grandfit.ui.Quadro
+import app.grandfit.ui.Segmentos
 import app.grandfit.ui.Simbolo
 import app.grandfit.ui.Texto
 import app.grandfit.ui.Titulo
+import app.grandfit.ui.TituloDaTela
 import app.grandfit.ui.contorno
 import app.grandfit.ui.cores
 import app.grandfit.ui.fundo
@@ -79,29 +77,35 @@ import kotlin.math.abs
 import kotlin.math.min
 
 @Composable
-fun Diario() {
+fun Dieta() {
     val loja = LocalLoja.current
     val d = loja.diario.hoje
+    var evolucao by remember { mutableStateOf(false) }
     var calendario by remember { mutableStateOf(false) }
     Pagina(espaco = 14.dp) {
-        Cabecalho(loja.diario.dia, d.streakDays, calendario) { calendario = !calendario }
-        if (calendario) Entrando { Mes(loja.diario.dia) { calendario = false; loja.fazer { loja.diario.escolher(it) } } } else Entrando { Semana(d) }
-        Resumo(d)
-        Refeicoes(d.refeicoes)
-        AguaEExercicio(d)
+        Cabecalho(loja.diario.dia, d.streakDays, calendario, evolucao) { calendario = !calendario }
+        // Num outro dia, a primeira opção mostra qual é ele: "Ontem", "16 dez".
+        Segmentos(listOf(false to tituloDoDia(loja.diario.dia).titulo, true to "Evolução"), evolucao, "O que ver na Dieta") { evolucao = it }
+        if (evolucao) {
+            EvolucaoDaDieta()
+        } else {
+            if (calendario) Entrando { Mes(loja.diario.dia) { calendario = false; loja.fazer { loja.diario.escolher(it) } } } else Entrando { Semana(d) }
+            Resumo(d)
+            Refeicoes(d.refeicoes)
+            Agua(d)
+        }
     }
 }
 
 @Composable
-private fun Cabecalho(dia: LocalDate, sequencia: Int, calendario: Boolean, aoAbrirCalendario: () -> Unit) {
+private fun Cabecalho(dia: LocalDate, sequencia: Int, calendario: Boolean, evolucao: Boolean, aoAbrirCalendario: () -> Unit) {
     val loja = LocalLoja.current
     val c = cores
-    val t = tituloDoDia(dia)
     Row(Modifier.padding(top = 4.dp), Arrangement.spacedBy(8.dp)) {
         Column(Modifier.weight(1f)) {
-            Titulo(t.titulo, 28f, peso = 700, altura = CURTA, espaco = -0.03f)
+            TituloDaTela("Dieta")
             Row(Modifier.padding(top = 2.dp), Arrangement.spacedBy(8.dp), Alignment.CenterVertically) {
-                Texto(t.detalhe, 13f, peso = 500, cor = c.inkSecondary)
+                if (!evolucao) Texto(tituloDoDia(dia).detalhe, 13f, peso = 500, cor = c.inkSecondary)
                 Row(
                     Modifier.semantics(true) { contentDescription = "Sequência de ${quantos(sequencia, "dia", "dias")}" },
                     Arrangement.spacedBy(4.dp), Alignment.CenterVertically,
@@ -111,13 +115,15 @@ private fun Cabecalho(dia: LocalDate, sequencia: Int, calendario: Boolean, aoAbr
                 }
             }
         }
-        BotaoIcone(
-            Icones.calendarDotsDuotone, if (calendario) "Recolher calendário mensal" else "Abrir calendário mensal",
-            tamanho = 20, cor = if (calendario) c.accent else c.inkPrimary, fundo = if (calendario) c.accentSoft else c.bgSurface,
-            borda = if (calendario) Color.Transparent else c.lineHairline, aoTocar = aoAbrirCalendario,
-        )
-        BotaoIcone(Icones.magnifyingGlassDuotone, "Buscar alimentos", tamanho = 20, cor = c.inkPrimary, fundo = c.bgSurface, borda = c.lineHairline) {
-            loja.diario.abrirBuscaDaHora()
+        if (!evolucao) {
+            BotaoIcone(
+                Icones.calendarDotsDuotone, if (calendario) "Recolher calendário mensal" else "Abrir calendário mensal",
+                tamanho = 20, cor = if (calendario) c.accent else c.inkPrimary, fundo = if (calendario) c.accentSoft else c.bgSurface,
+                borda = if (calendario) Color.Transparent else c.lineHairline, aoTocar = aoAbrirCalendario,
+            )
+            BotaoIcone(Icones.magnifyingGlassDuotone, "Buscar alimentos", tamanho = 20, cor = c.inkPrimary, fundo = c.bgSurface, borda = c.lineHairline) {
+                loja.diario.abrirBuscaDaHora()
+            }
         }
     }
 }
@@ -340,7 +346,7 @@ private fun LinhaDaRefeicao(r: Refeicao) {
 }
 
 @Composable
-private fun AguaEExercicio(d: Diario) {
+private fun Agua(d: Diario) {
     val loja = LocalLoja.current
     val c = cores
     var bebeu by remember { mutableStateOf(0) }
@@ -350,50 +356,26 @@ private fun AguaEExercicio(d: Diario) {
             bebeu = 0
         }
     }
-    Row(Modifier.fillMaxWidth().height(IntrinsicSize.Min), Arrangement.spacedBy(12.dp)) {
-        Rapido(
-            Icones.dropDuotone, c.signalWater, c.signalWaterSoft, "Água", "${inteiro(d.waterMl)} / ${inteiro(d.waterTargetMl)} ml",
-            "Abrir detalhes de hidratação", { loja.nav.abrir(Janela.Agua) },
-            "250 ml", if (bebeu > 0) Icones.checkBold else Icones.plusBold, bebeu > 0,
+    Row(Modifier.fillMaxWidth().grupo().padding(start = 16.dp, end = 12.dp, top = 10.dp, bottom = 10.dp), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
+        Row(
+            Modifier.weight(1f).toque("Abrir detalhes de hidratação") { loja.nav.abrir(Janela.Agua) }.heightIn(min = 44.dp),
+            Arrangement.spacedBy(12.dp), Alignment.CenterVertically,
         ) {
-            bebeu += 1
-            loja.fazer { loja.diario.beber(250) }
-        }
-        Rapido(
-            Icones.personSimpleRunDuotone, c.signalExercise, c.signalExerciseSoft, "Exercício",
-            when (d.exercises.size) {
-                0 -> "Nenhum hoje"
-                1 -> "${d.exercises[0].activityName} · ${inteiro(d.exerciseKcal)} kcal"
-                else -> "${inteiro(d.exerciseKcal)} kcal (${d.exercises.size})"
-            },
-            "Abrir registros de exercício", { loja.nav.abrir(Janela.Atividade) },
-            "Treino", Icones.plusBold, false,
-        ) { loja.nav.abrir(Janela.Atividade) }
-    }
-}
-
-@Composable
-private fun RowScope.Rapido(
-    icone: Icone, cor: Color, suave: Color, nome: String, valor: String, rotulo: String, aoAbrir: () -> Unit,
-    botao: String, iconeBotao: Icone, realce: Boolean, aoTocar: () -> Unit,
-) {
-    val c = cores
-    Column(Modifier.weight(1f).fillMaxHeight().grupo().padding(12.dp), Arrangement.spacedBy(12.dp)) {
-        Row(Modifier.fillMaxWidth().toque(rotulo, aoTocar = aoAbrir), Arrangement.spacedBy(8.dp), Alignment.CenterVertically) {
-            Quadro(icone, suave, cor)
+            Quadro(Icones.dropDuotone, c.signalWaterSoft, c.signalWater, 40, 13, 20)
             Column(Modifier.weight(1f)) {
-                Texto(nome, 14.5f, peso = 600, altura = CURTA)
-                Texto(valor, 12f, Modifier.padding(top = 2.dp), cor = c.inkSecondary)
+                Texto("Água", 15.5f, peso = 600, altura = MEDIA)
+                Texto("${inteiro(d.waterMl)} de ${inteiro(d.waterTargetMl)} ml", 13f, Modifier.padding(top = 2.dp), cor = c.inkSecondary)
             }
         }
-        Spacer(Modifier.weight(1f))
         Row(
-            Modifier.fillMaxWidth().toque("$botao em $nome", aoTocar = aoTocar).fundo(suave, 13)
-                .contorno(if (realce) cor else Color.Transparent, 13, 1.5.dp).heightIn(min = 44.dp),
-            Arrangement.spacedBy(6.dp, Alignment.CenterHorizontally), Alignment.CenterVertically,
+            Modifier.toque("250 ml em Água") {
+                bebeu += 1
+                loja.fazer { loja.diario.beber(250) }
+            }.fundo(c.signalWaterSoft, 22).contorno(if (bebeu > 0) c.signalWater else Color.Transparent, 22, 1.5.dp).heightIn(min = 44.dp).padding(horizontal = 16.dp),
+            Arrangement.spacedBy(6.dp), Alignment.CenterVertically,
         ) {
-            IconeQueTroca(iconeBotao, 13, cor)
-            Texto(botao, 13.5f, peso = 600, cor = cor)
+            IconeQueTroca(if (bebeu > 0) Icones.checkBold else Icones.plusBold, 13, c.signalWater)
+            Texto("250 ml", 13.5f, peso = 600, cor = c.signalWater)
         }
     }
 }

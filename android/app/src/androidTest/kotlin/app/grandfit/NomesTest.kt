@@ -25,14 +25,18 @@ class NomesTest : NaTela() {
         }
         for (tema in listOf("light", "dark")) {
             tela.runOnUiThread { loja.mudarTema(tema) }
-            for (nome in listOf("Diário", "Treino", "Progresso", "Comunidade", "Perfil")) {
+            for (nome in listOf("Dieta", "Treino", "Corpo", "Comunidade", "Perfil")) {
                 aba(nome)
                 conferir("$tema-${nome.lowercase()}")
+                if (nome == "Dieta" || nome == "Treino") {
+                    tocar("Evolução")
+                    conferir("$tema-${nome.lowercase()}-evolucao")
+                }
             }
         }
         val alimento = loja.alimentos.ingredientes(comprido).first()
         val refeicao = loja.diario.hoje.refeicoes.first()
-        aba("Diário")
+        aba("Dieta")
         val janelas = mapOf(
             "refeicao" to Janela.Refeicao(refeicao.id), "organizar" to Janela.OrganizarRefeicoes, "renomear" to Janela.RenomearRefeicao(refeicao.id),
             "porcao" to Janela.Porcao(alimento), "erro" to Janela.AvisarErro(alimento), "agua" to Janela.Agua, "atividade" to Janela.Atividade,

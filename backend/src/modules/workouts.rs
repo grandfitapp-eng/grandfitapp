@@ -2693,7 +2693,7 @@ pub async fn finish_session_by_id(
 }
 
 // ---------------------------------------------------------------------------
-// 5. Strength Analytics (`Progresso > Força` — W21)
+// 5. Strength Analytics (`Treino > Evolução` — W21)
 // ---------------------------------------------------------------------------
 
 pub async fn get_analytics(

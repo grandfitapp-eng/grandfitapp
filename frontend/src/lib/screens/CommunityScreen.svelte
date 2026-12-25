@@ -271,7 +271,7 @@
       style:color="var(--accent)"
     >
       <Icon name="shield-check-duotone" size={17} />
-      <span>Seu diário é privado por padrão. Você escolhe o que publicar.</span>
+      <span>Seus registros são privados por padrão. Você escolhe o que publicar.</span>
     </div>
 
     {#if app.communityFeed.length === 0}

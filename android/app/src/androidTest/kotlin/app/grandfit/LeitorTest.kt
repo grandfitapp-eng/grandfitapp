@@ -29,7 +29,7 @@ class LeitorTest : NaTela() {
     @Test
     fun produtoDesconhecidoViraCadastro() {
         contaNova()
-        aba("Diário")
+        aba("Dieta")
         tocar("Adicionar alimento em Jantar")
         tocar("Escanear código de barras")
         ver("Lanterna")

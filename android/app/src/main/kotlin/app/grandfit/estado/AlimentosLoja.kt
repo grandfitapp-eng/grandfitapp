@@ -243,7 +243,7 @@ class AlimentosLoja(private val loja: Loja) {
         )
         juntar(listOf(criado))
         if (refeicaoId != null) loja.diario.adicionar(criado, refeicaoId, gramas, rotulo)
-        loja.nav.irPara(Aba.Diario)
+        loja.nav.irPara(Aba.Dieta)
     }
 
     /** Os alimentos que vêm no app não existem na conta: a receita usa uma cópia própria. */
@@ -295,7 +295,7 @@ class AlimentosLoja(private val loja: Loja) {
         receitas = listOf(salva) + receitas
         loja.arquivos.guardarLogo(RECEITAS, receitas)
         if (refeicaoId != null) lancar(salva, refeicaoId)
-        loja.nav.irPara(Aba.Diario)
+        loja.nav.irPara(Aba.Dieta)
     }
 
     /** Um combo entra item por item; uma receita, como um prato só. */
@@ -319,7 +319,7 @@ class AlimentosLoja(private val loja: Loja) {
             )
         }
         loja.diario.incluir(itens)
-        loja.avisar("${receita.name} lançado no diário")
+        loja.avisar("${receita.name} lançado na Dieta")
     }
 
     suspend fun apagarReceita(receita: Receita) {

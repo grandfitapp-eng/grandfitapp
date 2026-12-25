@@ -11,7 +11,7 @@ import app.grandfit.dados.ItemRefeicao
 import app.grandfit.dados.Publicacao
 import app.grandfit.dados.Treino
 
-enum class Aba { Diario, Treino, Progresso, Comunidade, Perfil }
+enum class Aba { Dieta, Treino, Corpo, Comunidade, Perfil }
 
 enum class Entrar { CriarConta, Senha, Codigo, Esqueci, ConfirmarEmail }
 
@@ -74,7 +74,7 @@ sealed interface Janela {
 }
 
 class Navegacao {
-    var aba by mutableStateOf(Aba.Diario)
+    var aba by mutableStateOf(Aba.Dieta)
         private set
     val telas = mutableStateListOf<Tela>()
     val janelas = mutableStateListOf<Janela>()
@@ -86,9 +86,9 @@ class Navegacao {
         aba = nova
     }
 
-    /** Quem entra pelo Perfil começa pelo Diário, que acabou de aparecer. A janela da conta continua aberta. */
+    /** Quem entra pelo Perfil começa pela Dieta, que acabou de aparecer. A janela da conta continua aberta. */
     fun aoEntrarNaConta() {
-        if (aba != Aba.Treino) aba = Aba.Diario
+        if (aba != Aba.Treino) aba = Aba.Dieta
     }
 
     fun abrir(tela: Tela) {

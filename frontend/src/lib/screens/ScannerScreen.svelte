@@ -159,7 +159,7 @@
     });
     closeScanner();
     app.showSearchScreen = false;
-    app.activeTab = 'diary';
+    app.activeTab = 'diet';
   }
 
   function closeScanner() {

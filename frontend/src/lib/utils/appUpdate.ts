@@ -15,7 +15,7 @@ const IDLE_BEFORE_RELOAD_MS = 30 * 60 * 1000;
 export function watchAppUpdates() {
   const tab = sessionStorage.getItem(RESTORE_TAB_KEY);
   sessionStorage.removeItem(RESTORE_TAB_KEY);
-  if (tab === 'workout' || tab === 'progress' || tab === 'community' || tab === 'profile') app.activeTab = tab;
+  if (tab === 'workout' || tab === 'body' || tab === 'community' || tab === 'profile') app.activeTab = tab;
 
   if (!('serviceWorker' in navigator)) return;
   const worker = navigator.serviceWorker;

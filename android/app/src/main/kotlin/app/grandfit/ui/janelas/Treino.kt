@@ -211,7 +211,7 @@ fun PreferenciasDeTreino() {
     val p = loja.treino.preferencias
     val c = cores
     fun mudar(novas: PreferenciasTreino, vararg campos: Pair<String, Any?>) = loja.fazer { loja.treino.mudarPreferencias(novas, corpo(*campos)) }
-    Folha("Equipamentos e treino", "Personalize descanso, equipamentos e integração com o Diário") {
+    Folha("Equipamentos e treino", "Personalize descanso, equipamentos e integração com a Dieta") {
         Column(verticalArrangement = Arrangement.spacedBy(16.dp)) {
             Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
                 Titulo("Descanso padrão entre séries", 13.5f)
@@ -230,7 +230,7 @@ fun PreferenciasDeTreino() {
             }
             ParaGerar(p) { novas, campos -> mudar(novas, *campos) }
             Column(Modifier.fillMaxWidth().fundo(c.bgSurface, 18)) {
-                LinhaComChave("Lançar calorias no Diário", "Registra automaticamente o gasto ao concluir o treino", p.syncToDiary, Modifier.padding(horizontal = 16.dp, vertical = 12.dp)) { mudar(p.copy(syncToDiary = it), "syncToDiary" to it) }
+                LinhaComChave("Lançar calorias na Dieta", "Registra automaticamente o gasto ao concluir o treino", p.syncToDiary, Modifier.padding(horizontal = 16.dp, vertical = 12.dp)) { mudar(p.copy(syncToDiary = it), "syncToDiary" to it) }
                 Divisa()
                 LinhaComChave("Alerta sonoro no descanso", "Sinal discreto e vibração quando o descanso termina", p.soundEnabled, Modifier.padding(horizontal = 16.dp, vertical = 12.dp)) { mudar(p.copy(soundEnabled = it), "soundEnabled" to it) }
                 Divisa()
@@ -402,7 +402,7 @@ fun ResumoDoTreino() {
                 Arrangement.spacedBy(10.dp), Alignment.CenterVertically,
             ) {
                 Simbolo(Icones.checkCircleDuotone, 18, c.signalExercise)
-                Texto("+${inteiro(r.kcalBurned)} kcal registradas no card Exercício do Diário", 13f, peso = 600, cor = c.signalExercise)
+                Texto("+${inteiro(r.kcalBurned)} kcal registradas na Dieta", 13f, peso = 600, cor = c.signalExercise)
             }
             if (r.prs.isNotEmpty()) Recordes(r.prs)
             Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {

@@ -42,7 +42,7 @@
       {#each [
         { id: 'all', label: 'Todos' },
         { id: 'sequencia', label: 'Sequência' },
-        { id: 'diario', label: 'Diário' },
+        { id: 'diario', label: 'Dieta' },
         { id: 'peso', label: 'Peso' },
         { id: 'rotina', label: 'Rotina' }
       ] as c (c.id)}

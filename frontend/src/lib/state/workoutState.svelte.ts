@@ -146,7 +146,7 @@ class WorkoutStore {
   restRunning = $state(false);
   finishing = $state(false);
 
-  // Strength Analytics (`Progresso > Força`)
+  // Strength Analytics (`Treino > Evolução`)
   strengthAnalytics = $state<WorkoutAnalytics | null>(null);
   strengthLoading = $state(false);
   selectedStrengthExerciseId = $state<string | null>(null);
@@ -1465,7 +1465,7 @@ class WorkoutStore {
   }
 
   // -------------------------------------------------------------------------
-  // Strength Analytics (`Progresso > Força` — W21)
+  // Strength Analytics (`Treino > Evolução` — W21)
   // -------------------------------------------------------------------------
 
   async loadStrengthAnalytics(range: '7d' | '30d' | '90d' = '30d', exerciseId?: string | null) {

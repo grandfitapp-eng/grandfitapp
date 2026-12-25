@@ -76,7 +76,7 @@ test('organizar sem internet: setas, apagar, desfazer, criar e trazer de volta c
   await page.waitForFunction(async () => (await navigator.serviceWorker.ready).active?.state === 'activated');
   await tab(page, 'Perfil').click();
   await expect(page.getByText('Em dia')).toBeVisible({ timeout: 15_000 });
-  await tab(page, 'Diário').click();
+  await tab(page, 'Dieta').click();
 
   // Um alimento em Lanches: apagada, ela continua só neste dia.
   await page.getByRole('button', { name: 'Adicionar alimento em Lanches' }).click();
@@ -132,7 +132,7 @@ test('organizar sem internet: setas, apagar, desfazer, criar e trazer de volta c
   expect(day.meals.find((m) => m.name === 'Lanches')?.entries).toHaveLength(1);
 
   // Em outro dia, a apagada não aparece.
-  await tab(page, 'Diário').click();
+  await tab(page, 'Dieta').click();
   await page.getByRole('group', { name: 'Dias da semana' }).getByRole('button').first().click();
   await expect.poll(() => mealNames(page)).toEqual(shown.filter((n) => n !== 'Lanches'));
   await page.request.delete('/api/v1/account', { headers });

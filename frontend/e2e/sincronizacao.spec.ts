@@ -59,11 +59,11 @@ async function addCustomFood(page: Page, name: string) {
   await page.locator('#cf-srv-grams').fill('60');
   await page.locator('#cf-kcal').fill('180');
   await page.getByRole('button', { name: 'Salvar e adicionar' }).click();
-  await expect(page.getByRole('heading', { name: 'Hoje' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Dieta' })).toBeVisible();
 }
 
 test('o que foi registrado sem conta vai para a conta criada depois', async ({ page }) => {
-  // Hoje o Diário pede conta. Quem usava a versão anterior tem registros guardados sem dono no aparelho:
+  // Hoje a Dieta pede conta. Quem usava a versão anterior tem registros guardados sem dono no aparelho:
   // o app é aberto como numa sessão que ainda não pôde ser confirmada, e depois sem sessão nenhuma.
   await page.route('**/api/v1/auth/refresh', (route) => route.fulfill({ status: 503, body: '{}' }));
   await page.addInitScript(() => {
@@ -104,13 +104,13 @@ test('o que foi registrado sem conta vai para a conta criada depois', async ({ p
 test('exercício próprio e refeição criados sem internet chegam ao voltar', async ({ page, context }) => {
   const email = await register(page, 'Pessoa Offline');
   await page.goto('/');
-  await expect(page.getByRole('heading', { name: 'Hoje' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Dieta' })).toBeVisible();
   await page.waitForFunction(async () => (await navigator.serviceWorker.ready).active?.state === 'activated');
   await tab(page, 'Perfil').click();
   await expect(page.getByText('Em dia')).toBeVisible({ timeout: 10_000 });
 
   await context.setOffline(true);
-  await tab(page, 'Diário').click();
+  await tab(page, 'Dieta').click();
   await addCustomFood(page, 'Torta sem sinal');
   await tab(page, 'Treino').click();
   await page.getByRole('button', { name: 'Exercícios' }).click();
@@ -139,12 +139,12 @@ test('duas contas no mesmo aparelho não se misturam', async ({ page, context })
   await page.goto('/');
   await tab(page, 'Perfil').click();
   await expect(page.getByText('Em dia')).toBeVisible({ timeout: 10_000 });
-  await tab(page, 'Diário').click();
+  await tab(page, 'Dieta').click();
 
   // A primeira pessoa registra água sem internet e sai antes de sincronizar.
   await context.setOffline(true);
   await page.getByRole('button', { name: '250 ml' }).click();
-  await expect(page.getByText('250 /')).toBeVisible();
+  await expect(page.getByText('250 de')).toBeVisible();
   await tab(page, 'Perfil').click();
   await page.getByRole('button', { name: 'Sair da conta' }).click();
   await expect(page.getByRole('button', { name: /^(Já tenho conta|Entrar)$/ })).toBeVisible();
@@ -163,8 +163,8 @@ test('duas contas no mesmo aparelho não se misturam', async ({ page, context })
   await expect(page.getByText('Bem-vindo, Segunda Pessoa')).toBeVisible({ timeout: 10_000 });
   await tab(page, 'Perfil').click();
   await expect(page.getByText('Em dia')).toBeVisible({ timeout: 10_000 });
-  await tab(page, 'Diário').click();
-  await expect(page.getByText('250 /')).toBeHidden();
+  await tab(page, 'Dieta').click();
+  await expect(page.getByText('250 de')).toBeHidden();
   const secondAccount = await readAccount(page, second);
   expect(secondAccount.diary.waterMl).toBe(0);
 
@@ -173,7 +173,7 @@ test('duas contas no mesmo aparelho não se misturam', async ({ page, context })
   await page.getByRole('button', { name: 'Sair da conta' }).click();
   await signInOnScreen(page, first);
   await expect(page.getByText('Bem-vindo, Primeira Pessoa')).toBeVisible({ timeout: 10_000 });
-  await expect(page.getByText('250 /')).toBeVisible({ timeout: 10_000 });
+  await expect(page.getByText('250 de')).toBeVisible({ timeout: 10_000 });
   const firstAccount = await readAccount(page, first);
   expect(firstAccount.diary.waterMl).toBe(250);
 
@@ -200,7 +200,7 @@ test('excluir a conta só confirma quando os dados saem do servidor', async ({ p
   await expect(page.getByRole('button', { name: /^(Já tenho conta|Entrar)$/ })).toBeVisible({
     timeout: 10_000
   });
-  await expect(tab(page, 'Diário')).toBeHidden();
+  await expect(tab(page, 'Dieta')).toBeHidden();
   await expect(page.getByText('Pão da despedida')).toBeHidden();
 
   const res = await page.request.post('/api/v1/auth/login', { data: { email, password: PASSWORD } });
@@ -295,7 +295,7 @@ test('renomear uma refeição vale para todos os dias e chega à conta', async (
   await page.waitForFunction(async () => (await navigator.serviceWorker.ready).active?.state === 'activated');
   await tab(page, 'Perfil').click();
   await expect(page.getByText('Em dia')).toBeVisible({ timeout: 10_000 });
-  await tab(page, 'Diário').click();
+  await tab(page, 'Dieta').click();
 
   await context.setOffline(true);
   await page.getByRole('button', { name: /Abrir Jantar/ }).click();

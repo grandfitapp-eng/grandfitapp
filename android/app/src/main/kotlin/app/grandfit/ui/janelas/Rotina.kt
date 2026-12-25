@@ -144,7 +144,7 @@ private fun LinhaDoLembrete(l: Lembrete) {
     }
 }
 
-private val TIPOS = listOf("all" to "Todos", "sequencia" to "Sequência", "diario" to "Diário", "peso" to "Peso", "rotina" to "Rotina")
+private val TIPOS = listOf("all" to "Todos", "sequencia" to "Sequência", "diario" to "Dieta", "peso" to "Peso", "rotina" to "Rotina")
 
 @OptIn(ExperimentalLayoutApi::class)
 @Composable

@@ -20,7 +20,7 @@
     <div class="ios-group p-4 space-y-3">
       <h3 class="text-[15px] font-semibold">Exportar seus dados</h3>
       <p class="text-[13px]" style:color="var(--ink-secondary)">
-        Baixe todo o histórico do diário alimentar, pesos e medidas em formato aberto.
+        Baixe todo o histórico de refeições, treinos, pesos e medidas em formato aberto.
       </p>
       <div class="grid grid-cols-2 gap-2.5">
         <button

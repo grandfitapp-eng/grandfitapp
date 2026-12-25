@@ -40,7 +40,7 @@ fun MacrobenchmarkScope.prepararConta() {
     achar(By.text("Refeições"))
 }
 
-/** O caminho de todo dia: abrir, rolar o Diário, buscar um alimento e olhar os exercícios. */
+/** O caminho de todo dia: abrir, rolar a Dieta, buscar um alimento e olhar os exercícios. */
 fun MacrobenchmarkScope.usarOApp() {
     achar(By.text("Refeições"))
     rolar()
@@ -49,7 +49,7 @@ fun MacrobenchmarkScope.usarOApp() {
     achar(By.desc("Buscar exercícios"))
     rolar()
     device.pressBack()
-    for (nome in listOf("Progresso", "Comunidade", "Perfil", "Diário")) aba(nome)
+    for (nome in listOf("Corpo", "Comunidade", "Perfil", "Dieta")) aba(nome)
 }
 
 /** Outras partes da tela têm os mesmos nomes: vale o que está na altura da barra de abas. */

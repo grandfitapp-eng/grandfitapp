@@ -668,7 +668,7 @@ pub async fn get_milestones(
         MilestoneDto {
             id: "first_log",
             title: "Primeiro registro",
-            subtitle: "Registre seu primeiro alimento no diário",
+            subtitle: "Registre seu primeiro alimento",
             category: "diario",
             achieved: entries_count >= 1,
             progress: entries_count.min(1),
@@ -677,7 +677,7 @@ pub async fn get_milestones(
         MilestoneDto {
             id: "ten_logs",
             title: "Ritmo em movimento",
-            subtitle: "Acumule 10 registros no diário alimentar",
+            subtitle: "Registre 10 alimentos",
             category: "diario",
             achieved: entries_count >= 10,
             progress: entries_count.min(10),
@@ -686,7 +686,7 @@ pub async fn get_milestones(
         MilestoneDto {
             id: "streak_3",
             title: "Constância 3 dias",
-            subtitle: "3 dias seguidos registrando o diário",
+            subtitle: "3 dias seguidos com registros",
             category: "sequencia",
             achieved: streak >= 3,
             progress: streak.min(3),
@@ -713,7 +713,7 @@ pub async fn get_milestones(
         MilestoneDto {
             id: "streak_30",
             title: "Mês consistente",
-            subtitle: "30 dias seguidos de diário ativo",
+            subtitle: "30 dias seguidos com registros",
             category: "sequencia",
             achieved: streak >= 30,
             progress: streak.min(30),

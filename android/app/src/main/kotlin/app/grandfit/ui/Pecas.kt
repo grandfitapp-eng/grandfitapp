@@ -227,22 +227,23 @@ fun Filtro(texto: String, ativo: Boolean, modifier: Modifier = Modifier, aoTocar
 
 /* Escolhas --------------------------------------------------------------------------------------- */
 
-/** Opções lado a lado com a marca que desliza. */
+/** Opções lado a lado com a marca que desliza. [discreto]: filtro de dentro da tela, diferente da chave principal. */
 @Composable
-fun <T> Segmentos(opcoes: List<Pair<T, String>>, valor: T, rotulo: String, modifier: Modifier = Modifier, aoMudar: (T) -> Unit) {
+fun <T> Segmentos(opcoes: List<Pair<T, String>>, valor: T, rotulo: String, modifier: Modifier = Modifier, discreto: Boolean = false, aoMudar: (T) -> Unit) {
     val c = cores
     val ativa = opcoes.indexOfFirst { it.first == valor }
     val onde by animateFloatAsState(ativa.coerceAtLeast(0).toFloat(), tween(280, easing = Suave), label = "marca")
     val letra = letraLimitada(13.5f)
     Row(
-        modifier.fillMaxWidth().fundo(c.bgWell, 14).height(IntrinsicSize.Min).semantics { contentDescription = rotulo }
+        modifier.fillMaxWidth().fundo(if (discreto) c.bgSurface else c.bgWell, 14).contorno(if (discreto) c.lineHairline else Color.Transparent, 14)
+            .height(IntrinsicSize.Min).semantics { contentDescription = rotulo }
             .padding(4.dp)
             .drawBehind {
                 if (ativa < 0) return@drawBehind
                 val largura = size.width / opcoes.size
                 val raio = androidx.compose.ui.geometry.CornerRadius(10.dp.toPx())
-                drawRoundRect(Color(0x1F0F172A), Offset(largura * onde, 1.dp.toPx()), Size(largura, size.height), raio)
-                drawRoundRect(c.bgSurface, Offset(largura * onde, 0f), Size(largura, size.height), raio)
+                if (!discreto) drawRoundRect(Color(0x1F0F172A), Offset(largura * onde, 1.dp.toPx()), Size(largura, size.height), raio)
+                drawRoundRect(if (discreto) c.accentSoft else c.bgSurface, Offset(largura * onde, 0f), Size(largura, size.height), raio)
             },
     ) {
         for ((v, nome) in opcoes) {
@@ -253,7 +254,7 @@ fun <T> Segmentos(opcoes: List<Pair<T, String>>, valor: T, rotulo: String, modif
                     .padding(horizontal = 2.dp, vertical = 6.dp),
                 Alignment.Center,
             ) {
-                Texto(nome, letra, peso = 600, cor = if (marcada) c.inkPrimary else c.inkSecondary, alinhar = TextAlign.Center, altura = CURTA)
+                Texto(nome, letra, peso = 600, cor = if (!marcada) c.inkSecondary else if (discreto) c.accent else c.inkPrimary, alinhar = TextAlign.Center, altura = CURTA)
             }
         }
     }

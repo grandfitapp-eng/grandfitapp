@@ -1,4 +1,4 @@
-export type TabId = 'diary' | 'workout' | 'progress' | 'community' | 'profile';
+export type TabId = 'diet' | 'workout' | 'body' | 'community' | 'profile';
 export type ThemePreference = 'system' | 'light' | 'dark';
 export type MealSlug = 'breakfast' | 'lunch' | 'snacks' | 'dinner' | 'custom';
 export type SocialPrivacy = 'private' | 'followers' | 'public';

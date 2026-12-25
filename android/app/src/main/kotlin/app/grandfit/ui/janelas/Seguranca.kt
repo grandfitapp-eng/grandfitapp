@@ -298,7 +298,7 @@ fun Privacidade() {
         Column(verticalArrangement = Arrangement.spacedBy(16.dp)) {
             Column(Modifier.fillMaxWidth().grupo().padding(16.dp), Arrangement.spacedBy(12.dp)) {
                 Titulo("Exportar seus dados", 15f)
-                Texto("Baixe todo o histórico do diário alimentar, pesos e medidas em formato aberto.", 13f, cor = c.inkSecondary, altura = MEDIA)
+                Texto("Baixe todo o histórico de refeições, treinos, pesos e medidas em formato aberto.", 13f, cor = c.inkSecondary, altura = MEDIA)
                 Row(Modifier.height(IntrinsicSize.Min), Arrangement.spacedBy(10.dp)) {
                     BotaoCalmo("Baixar JSON", Modifier.weight(1f).fillMaxHeight(), Icones.downloadSimpleDuotone, c.accentSoft, c.accent, ligado = !ocupado) { emJson.launch("grandfit-dados.json") }
                     BotaoCalmo("Baixar CSV", Modifier.weight(1f).fillMaxHeight(), Icones.downloadSimpleDuotone, ligado = !ocupado) { emCsv.launch("grandfit-dados.csv") }

@@ -9,9 +9,11 @@
     value: T;
     onChange: (val: T) => void;
     ariaLabel: string;
+    /** Filtro de dentro da tela: fica diferente da chave principal quando os dois aparecem juntos. */
+    quiet?: boolean;
   }
 
-  let { options, value, onChange, ariaLabel }: Props = $props();
+  let { options, value, onChange, ariaLabel, quiet = false }: Props = $props();
 
   const activeIndex = $derived(options.findIndex((opt) => opt.value === value));
 </script>
@@ -21,8 +23,10 @@
   role="radiogroup"
   aria-label={ariaLabel}
   class="relative grid p-1 rounded-[14px] w-full"
+  class:border={quiet}
+  class:quiet
   style:grid-template-columns="repeat({options.length}, minmax(0, 1fr))"
-  style:background="var(--bg-well)"
+  style:background={quiet ? 'var(--bg-surface)' : 'var(--bg-well)'}
 >
   {#if activeIndex >= 0 && options.length > 0}
     <div aria-hidden="true" class="pointer-events-none absolute inset-1">
@@ -42,7 +46,7 @@
       aria-checked={active}
       onclick={() => onChange(opt.value)}
       class="pressable relative z-10 min-h-[38px] py-1.5 px-2.5 rounded-[10px] text-[13.5px] font-semibold transition-colors duration-200"
-      style:color={active ? 'var(--ink-primary)' : 'var(--ink-secondary)'}
+      style:color={active ? (quiet ? 'var(--accent)' : 'var(--ink-primary)') : 'var(--ink-secondary)'}
     >
       {opt.label}
     </button>
@@ -57,5 +61,10 @@
       inset 0 1px 0 oklch(1 0 0 / 0.35);
     transition: transform 280ms var(--ease-apple);
     will-change: transform;
+  }
+
+  .quiet .fluid-pill {
+    background: var(--accent-soft);
+    box-shadow: none;
   }
 </style>

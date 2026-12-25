@@ -88,7 +88,7 @@ fun Busca() {
         PaginaLista(96.dp, lista) {
             item("titulo") {
                 Row(Modifier.padding(top = 4.dp, bottom = 14.dp), Arrangement.spacedBy(8.dp), Alignment.CenterVertically) {
-                    BotaoIcone(Icones.arrowLeftBold, "Voltar ao diário", cor = c.inkPrimary, fundo = c.bgSurface, borda = c.lineHairline) { loja.nav.voltar() }
+                    BotaoIcone(Icones.arrowLeftBold, "Voltar", cor = c.inkPrimary, fundo = c.bgSurface, borda = c.lineHairline) { loja.nav.voltar() }
                     Titulo("Buscar", 26f, peso = 700, altura = CURTA, espaco = -0.03f)
                     Box(Modifier.weight(1f), Alignment.CenterEnd) {
                         SeletorDeRefeicao { if (a.filtro == Filtro.Recentes) a.filtrar(Filtro.Recentes) }

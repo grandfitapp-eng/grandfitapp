@@ -56,7 +56,7 @@ export async function archiveMeal(id: string) {
 export async function restoreMeal(id: string) {
   await setArchived(id, false);
   const name = app.diary.meals.find((m) => m.id === id)?.name;
-  app.showToast(`${name} voltou para o diário`, { durationMs: 2400 });
+  app.showToast(`${name} voltou para a Dieta`, { durationMs: 2400 });
 }
 
 /** `ids`: a nova ordem das refeições que estão na tela. */

@@ -7,8 +7,8 @@
   const returning = app.usedAccountHere();
 
   const unlocks: ReadonlyArray<{ icon: IconName; name: string; detail: string }> = [
-    { icon: 'calendar-blank-duotone', name: 'Diário', detail: 'Refeições, água e calorias' },
-    { icon: 'chart-line-up-duotone', name: 'Progresso', detail: 'Gráficos de peso e força' },
+    { icon: 'fork-knife-duotone', name: 'Dieta', detail: 'Refeições, água e calorias' },
+    { icon: 'person-arms-spread-duotone', name: 'Corpo', detail: 'Peso, IMC e marcos' },
     { icon: 'users-three-duotone', name: 'Comunidade', detail: 'Fotos, jornal e outras pessoas' }
   ];
 </script>

@@ -11,7 +11,8 @@
 
   let { activeTab, hasAccount, onSelect }: Props = $props();
 
-  // Barra pura de 5 abas, com Comunidade (aprovada pelo usuário em 2026-12-25).
+  // Cada área é completa (aprovado pelo usuário em 2026-12-25): Dieta só tem comida, Treino só tem exercício,
+  // e Corpo guarda o resultado dos dois.
   // Sem conta, só as abas que funcionam: nenhuma leva a uma tela bloqueada.
   // Zero fixed Search tab or floating scanner/FAB in Tab Bar.
   const all: Array<{
@@ -21,10 +22,10 @@
     activeIcon: IconName;
   }> = [
     {
-      id: 'diary',
-      label: 'Diário',
-      icon: 'calendar-blank-duotone',
-      activeIcon: 'calendar-blank-fill'
+      id: 'diet',
+      label: 'Dieta',
+      icon: 'fork-knife-duotone',
+      activeIcon: 'fork-knife-fill'
     },
     {
       id: 'workout',
@@ -33,10 +34,10 @@
       activeIcon: 'barbell-fill'
     },
     {
-      id: 'progress',
-      label: 'Progresso',
-      icon: 'chart-line-up-duotone',
-      activeIcon: 'chart-line-up-fill'
+      id: 'body',
+      label: 'Corpo',
+      icon: 'person-arms-spread-duotone',
+      activeIcon: 'person-arms-spread-fill'
     },
     {
       id: 'community',
