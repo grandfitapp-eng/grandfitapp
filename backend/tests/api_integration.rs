@@ -34,9 +34,13 @@ async fn setup_app_with_mailer(
         .await
         .expect("connect test postgres");
 
+    // Os testes rodam juntos no mesmo banco: só um por vez o prepara.
+    static PREPARING: tokio::sync::Mutex<()> = tokio::sync::Mutex::const_new(());
+    let preparing = PREPARING.lock().await;
     run_migrations_and_seed(&pool, !meili_url.is_empty())
         .await
         .expect("migrations and seed");
+    drop(preparing);
 
     let config = Config {
         api_host: "127.0.0.1".to_string(),
