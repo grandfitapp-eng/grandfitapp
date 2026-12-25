@@ -1,20 +1,34 @@
 [
  {
-  "nome": "Conferência dos músculos",
-  "args": [
-   "--style mapa --width 1200 --samples 24"
-  ]
- },
- {
   "nome": "Atleta",
   "args": [
-   "--style atleta --width 1200 --samples 32"
+   "--style atleta --width 1200 --samples 32",
+   "--style atleta --width 1500 --samples 32 --t 1 barbell-curl barbell-squat barbell-bench-press-medium-grip"
   ]
  },
  {
   "nome": "Anatômico",
   "args": [
-   "--style anatomico --width 1200 --samples 32"
+   "--style anatomico --width 1200 --samples 32",
+   "--style anatomico --width 1500 --samples 32 --t 1 barbell-curl barbell-squat barbell-bench-press-medium-grip"
+  ]
+ },
+ {
+  "nome": "Vinil",
+  "args": [
+   "--style vinil --width 1500 --samples 32 --t 1 barbell-curl barbell-squat barbell-bench-press-medium-grip"
+  ]
+ },
+ {
+  "nome": "Neon",
+  "args": [
+   "--style neon --width 1500 --samples 32 --t 1 barbell-curl barbell-squat barbell-bench-press-medium-grip"
+  ]
+ },
+ {
+  "nome": "Raiox",
+  "args": [
+   "--style raiox --width 1500 --samples 32 --t 1 barbell-curl barbell-squat barbell-bench-press-medium-grip"
   ]
  }
 ]

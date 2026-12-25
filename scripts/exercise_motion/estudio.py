@@ -88,7 +88,7 @@ def fitted(folder, stem=None):
         elif p[0] in ("verts", "delete_verts", "weights"):
             mode = p[0]
         elif not p[0].lstrip("-").isdigit():
-            mode = ""
+            continue
         elif mode == "verts":
             refs.append([float(a) for a in p] if len(p) >= 9 else [float(p[0])] * 3 + [1, 0, 0, 0, 0, 0])
         elif mode == "delete_verts":
@@ -122,6 +122,7 @@ def image(name, arr, color=False):
         im = bpy.data.images.new(name, w, h, alpha=True, float_buffer=True, is_data=not color)
     px = np.ones((h, w, 4), np.float32)
     px[..., : arr.shape[2]] = arr
+    im.alpha_mode = "CHANNEL_PACKED"
     im.pixels.foreach_set(px.ravel())
     im.update()
     return im
@@ -153,6 +154,7 @@ OK = MAP["ok"]
 LABEL = MAP["label"].astype(int) - 1
 RELIEF = MAP["relief"].astype(np.float32) / 1e5
 FIBER = MAP["fiber"].astype(np.float32) / 255
+EDGE = MAP["edge"].astype(np.float32) / 255  # contorno entre os músculos
 SHORT = SKINMAP["short"].astype(np.float32) / 255  # onde a pele é bermuda
 CLOTH = {"glutes", "abductors", "adductors", "quads", "hamstrings"}
 
@@ -165,7 +167,7 @@ def mask(groups):
 def static_map(strength, short_flat=0.35):
     """R: músculo sob a pele. G: relevo de 0 a 1 (0,5 = nada). B: bermuda."""
     rel = RELIEF * strength * (1 - SHORT * (1 - short_flat)) + SHORT * 0.0022
-    m = np.stack([box((LABEL >= 0).astype(np.float32), 1), np.clip(rel / 0.03 + 0.5, 0, 1), SHORT], -1)
+    m = np.stack([box((LABEL >= 0).astype(np.float32), 1), np.clip(rel / 0.03 + 0.5, 0, 1), SHORT, EDGE * (1 - SHORT)], -1)
     return spread(m, OK)
 
 
@@ -281,11 +283,12 @@ STYLES = {
 def body_material(st):
     n = Nodes("corpo")
     b = n.b
-    fixed = n.split(n.tex(bpy.data.images["fixo"]).outputs[0])
+    still = n.tex(bpy.data.images["fixo"])
+    fixed = n.split(still.outputs[0])
     live = n.split(n.tex(bpy.data.images["vivo"]).outputs[0])
     muscle, relief, short = fixed[0], fixed[1], fixed[2]
     pri, sec, fiber = live[0], live[1], live[2]
-    groove = n.range(relief, 0.5, 0.36)  # sulco entre os músculos
+    groove = n.range(still.outputs[1], 0.25, 1.0)  # sulco entre os músculos
     if st["skin"] == "photo":
         skin = n.tex(bpy.data.images.load(str(next((SYS / "skins/young_caucasian_male2").glob("*.png")))), True).outputs[0]
         skin = n.mix(1.0, skin, rgba("#F3D9C4"), "MULTIPLY")
@@ -441,7 +444,7 @@ def setup(width, samples, st):
     S.cycles.use_adaptive_sampling, S.cycles.adaptive_threshold = True, 0.03
     S.cycles.max_bounces, S.cycles.transparent_max_bounces = 5, 24
     bg = S.world.node_tree.nodes["Background"]
-    bg.inputs[0].default_value, bg.inputs[1].default_value = rgba(st["world"][0]), st["world"][1]
+    bg.inputs[0].default_value, bg.inputs[1].default_value = rgba(st["world"][0]), st["world"][1] * 0.6
 
 
 def view(az, el, pts, st, margin=1.06, clear=False):
@@ -470,10 +473,10 @@ def view(az, el, pts, st, margin=1.06, clear=False):
     cam.sensor_width, cam.lens = 36, 36 * dist / w
     flat = nrm([d[0], d[1], 0])
     for p, energy, size, color in (
-        (flat * 2.3 - right * 2.2 + V3(0, 0, 2.6), 210 * st["key"], 1.1, "#FFF6EC"),
-        (flat * 2.6 + right * 2.8 + V3(0, 0, 0.9), 55 * st["key"], 2.6, "#EAF3FF"),
-        (-flat * 2.2 + right * 2.0 + V3(0, 0, 2.2), 230 * st["rim"], 0.9, "#FFFFFF"),
-        (-flat * 2.2 - right * 2.2 + V3(0, 0, 1.6), 150 * st["rim"], 0.9, "#EAFBF0"),
+        (flat * 2.3 - right * 2.2 + V3(0, 0, 2.6), 78 * st["key"], 1.1, "#FFF6EC"),
+        (flat * 2.6 + right * 2.8 + V3(0, 0, 0.9), 20 * st["key"], 2.6, "#EAF3FF"),
+        (-flat * 2.2 + right * 2.0 + V3(0, 0, 2.2), 75 * st["rim"], 0.9, "#FFFFFF"),
+        (-flat * 2.2 - right * 2.2 + V3(0, 0, 1.6), 45 * st["rim"], 0.9, "#EAFBF0"),
     ):
         l = bpy.data.lights.new("l", "AREA")
         l.energy, l.size, l.color = energy, size, rgba(color)[:3]
@@ -542,7 +545,7 @@ def rest_view(a, fig):
     """Corpo em repouso, de frente e de costas, para conferir o desenho dos músculos."""
     d = Path(a.out)
     d.mkdir(parents=True, exist_ok=True)
-    for az in (0, 90, 180, 35):
+    for az in (0, 180, 35):
         pts = E.V[E.BODY_IDS]
         view(az, 5, pts, a.st)
         S.render.resolution_x, S.render.resolution_y = a.width * 2 // 3, a.width

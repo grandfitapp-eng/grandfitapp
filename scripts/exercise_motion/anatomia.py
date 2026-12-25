@@ -267,7 +267,7 @@ def main(size, out):
             fuv.append([int(a.split("/")[1]) - 1 for a in line.split()[1:]])
     uv = np.array(uv)
     lat, lum = E.lat, E.lumbar
-    attrs = np.column_stack([E.V, E.NB, lat, lum, below("head"), below("wrist.L", "wrist.R"), below("foot.L", "foot.R"), E.T_AT, E.AX])
+    attrs = np.column_stack([E.V, E.NB, lat, lum, below("head"), below("wrist.L", "wrist.R"), below("foot.L", "foot.R"), E.T_AT, E.AX, E.trunk])
     ok, tex = raster(size, E.V, E.BODY, [uv[t] for t in fuv], attrs)
     P, N = tex[ok][:, :3].astype(float), tex[ok][:, 3:6].astype(float)
     N /= np.linalg.norm(N, axis=1, keepdims=True) + 1e-9
@@ -320,31 +320,42 @@ def main(size, out):
     depth[front & (A < half) & (t > 0.02) & (t < top) & (cut | (A <= line))] = 0.014
     axis[abs_] = (0, 0, 1)
     free = ~np.isin(names, ("trapezius_upper", "trapezius_middle", "trapezius_lower", "deltoid_rear", "teres_major", "infraspinatus", "triceps_long", "gluteus_maximus", "gluteus_medius"))
-    s = (tex[ok][:, 6] > 0.5) & free
+    ny = N[:, 1]
+    inner = np.interp(t, (0.05, 0.2, 0.35, 0.5), (0.105, 0.078, 0.045, 0.008))  # borda da faixa branca da lombar
+    s = free & (tex[ok][:, 13] > 0.5) & (A > inner) & (t > 0.05) & (t < 0.84) & (ny > np.interp(t, (0.05, 0.35, 0.6), (0.45, 0.15, -0.25)))
     label[s], depth[s] = ix["latissimus_dorsi"], 0.004
-    d = np.stack([np.sign(P[s, 0]) * 0.75, np.zeros(s.sum()), np.full(s.sum(), 0.66)], 1)
-    axis[s] = d
-    s = (tex[ok][:, 7] > 0.5) & free
+    axis[s] = np.stack([np.sign(P[s, 0]) * 0.62, np.zeros(s.sum()), np.full(s.sum(), 0.78)], 1)
+    s = free & (ny > 0.4) & (A > 0.007) & (A < np.minimum(inner - 0.010, 0.052)) & (t > 0.0) & (t < 0.44)
     label[s], depth[s], axis[s] = ix["erector_spinae"], 0.004, (0, 0, 1)
 
     # limpa ilhas pequenas e arredonda os contornos
     img = np.full((size, size), -1, int)
     img[ok] = label
-    best, who = np.full((size, size), 0.0, np.float32), np.full((size, size), -1, int)
-    soft = size / 2048 * 3.0
+    best, who = np.zeros((size, size), np.float32), np.full((size, size), -1, int)
+    dome = np.zeros((size // 2, size // 2), np.float32)
+    ok2 = ok[::2, ::2]
+    near, far = blur(ok.astype(np.float32), size / 2048 * 3), blur(ok2.astype(np.float32), size / 2048 * 6)
     for i in range(-1, len(NAMES)):
         m = (img == i) & ok
-        if m.any():
-            q = blur(m.astype(np.float32), soft)
-            k = q > best
-            best[k], who[k] = q[k], i
+        if not m.any():
+            continue
+        q = blur(m.astype(np.float32), size / 2048 * 3) / np.maximum(near, 1e-3)
+        k = q > best
+        best[k], who[k] = q[k], i
+        if i >= 0:  # cada músculo é um volume próprio, mais alto no meio
+            dome = np.maximum(dome, blur(m[::2, ::2].astype(np.float32), size / 2048 * 6) / np.maximum(far, 1e-3))
     who[~ok] = -1
+    dome = np.clip((blur(np.repeat(np.repeat(dome, 2, 0), 2, 1), 1) - 0.45) / 0.55, 0, 1)
+    edge = np.clip((1 - best) * 2, 0, 1) * ok
 
     dep = np.zeros((size, size), np.float32)
     dep[ok] = np.clip(depth, -0.012, 0.022)
     dep = mblur(dep, ok, size / 2048 * 1.6)
     base = mblur(dep, ok, size / 2048 * 34)
-    relief = np.clip(base - dep, -0.010, 0.007)
+    relief = np.clip(base - dep, -0.007, 0.005) * 0.6 + (dome - 0.6) * 0.0042 - edge * 0.0018
+    plain = np.zeros((size, size), np.float32)
+    plain[ok] = 1 - sm(tex[ok][:, 8] + tex[ok][:, 9] + tex[ok][:, 10], 0.12, 0.6)  # some aos poucos na cabeça, mãos e pés
+    relief *= mblur(plain, ok, size / 2048 * 8)
     ax = np.zeros((size, size, 3), np.float32)
     ax[ok] = axis
     flip = np.sign((ax * [0.3, 0.2, 1]).sum(-1, keepdims=True))
@@ -355,10 +366,10 @@ def main(size, out):
     along /= np.linalg.norm(along, axis=-1, keepdims=True) + 1e-6
     across = np.cross(nn, along)
     a, c = (pp * along).sum(-1), (pp * across).sum(-1)
-    fiber = 0.6 * noise(c * 520, a * 14, 1) + 0.4 * noise(c * 1100, a * 30, 2)
+    fiber = 0.6 * noise(c * 230, a * 7, 1) + 0.4 * noise(c * 520, a * 16, 2)
     fiber[who < 0] = 0.5
     np.savez_compressed(Path(out) / "mapa.npz", label=(who + 1).astype(np.uint8), relief=(relief * 1e5).astype(np.int16),
-                        fiber=(fiber * 255).astype(np.uint8), ok=ok, names=np.array(NAMES), groups=np.array(GROUPS))
+                        fiber=(fiber * 255).astype(np.uint8), edge=(edge * 255).astype(np.uint8), ok=ok, names=np.array(NAMES), groups=np.array(GROUPS))
     q = tex[ok]
     leg = sm(-q[:, 11], -0.300, -0.294) * sm(-P[:, 2], -(hip + 0.088), -(hip + 0.083)) * (q[:, 12] < 0.32) * (q[:, 9] < 0.3)
     short = np.zeros((size, size), np.float32)

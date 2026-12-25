@@ -96,6 +96,14 @@ EYES = [f for f, a in zip(faces, groups) if a in ("helper-l-eye", "helper-r-eye"
 BODY_IDS = np.unique(np.concatenate([np.array(f) for f in BODY]))
 V[:, 2] -= V[BODY_IDS][:, 2].min()
 JOINTS = {k: V[i].mean(0) for k, i in SKEL["joints"].items()}
+# Corpo mais atlético. As juntas já foram lidas acima, então nenhuma postura muda.
+for f in sorted((HERE / "corpo").glob("*.target")):
+    k = next(v for n, v in (("pectoral", 0.6), ("dorsi", 0.8), ("vshape", 0.45), ("shoulder", 0.8), ("upperarm", 0.8),
+                            ("lowerarm", 0.6), ("upperleg", 0.75), ("lowerleg", 0.8), ("tone", 0.6)) if n in f.name)
+    for line in open(f):
+        if line[0] != "#" and line.strip():
+            i, x, y, z = line.split()
+            V[int(i)] += k * V3(float(x), -float(z), float(y)) / 10
 hd = lambda b: JOINTS[b + "____head"]
 tl = lambda b: JOINTS[b + "____tail"]
 BONES = list(SKEL["bones"])
