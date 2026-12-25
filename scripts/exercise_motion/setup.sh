@@ -19,8 +19,8 @@ fi
 # for Life Science, CC BY 4.0. O pacote é nosso, porque os sites de origem recusam downloads do GitHub.
 if [ ! -d "$cache/packs/sys/proxymeshes" ] || [ ! -d "$cache/bp3d/obj" ]; then
   cd "$cache"
-  curl -fsLO https://github.com/grandfitapp-eng/grandfitapp/releases/download/boneco-1/boneco-1.tar.xz
-  echo "423b11c95930d3eac4dbb784cc9347b81f00f7f18e007bb175f4f0c4d19b86d2  boneco-1.tar.xz" | sha256sum -c -
-  tar xf boneco-1.tar.xz && rm boneco-1.tar.xz
+  curl -fsLO https://github.com/grandfitapp-eng/grandfitapp/releases/download/boneco-1/boneco-2.tar.xz
+  echo "50fa2f41a373b8e91dd30e35026f83f31a03943dac7eed10f3adb86df036bd07  boneco-2.tar.xz" | sha256sum -c -
+  tar xf boneco-2.tar.xz && rm boneco-2.tar.xz
 fi
 echo "Pronto em $cache"
