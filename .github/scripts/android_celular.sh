@@ -36,7 +36,10 @@ falhou=0
 adb logcat -c || true
 case $parte in
   primeiro-uso) rodar PrimeiroUsoTest ;;
-  treino) rodar TreinoTest ;;
+  treino)
+    rodar TreinoTest
+    rodar LembreteTest
+    ;;
   leitor) rodar LeitorTest ;;
   sem-internet)
     rodar SemInternetTest#parte1_registrarSemInternet
