@@ -45,6 +45,7 @@ import androidx.compose.foundation.text.KeyboardActions
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.SideEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -68,9 +69,11 @@ import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.liveRegion
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.semantics.stateDescription
+import androidx.compose.ui.text.TextRange
 import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.text.input.KeyboardCapitalization
 import androidx.compose.ui.text.input.KeyboardType
+import androidx.compose.ui.text.input.TextFieldValue
 import androidx.compose.ui.text.input.VisualTransformation
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.Dp
@@ -387,6 +390,18 @@ fun NomeDoCampo(texto: String, modifier: Modifier = Modifier, cor: Color = cores
     Texto(texto, 13f, modifier, peso = 600, cor = cor)
 
 /** Campo de texto. [rotulo] é lido pelo leitor de tela; o nome visível fica por conta de quem usa. */
+/** Onde fica o cursor quando o texto digitado ganha ou perde sinais, como as barras da data. */
+fun cursorDepois(digitado: TextFieldValue, novo: String): Int {
+    val cursor = digitado.selection.end
+    if (cursor >= digitado.text.length) return novo.length
+    var faltam = digitado.text.take(cursor).count(Char::isLetterOrDigit)
+    for ((i, letra) in novo.withIndex()) {
+        if (faltam == 0) return i
+        if (letra.isLetterOrDigit()) faltam -= 1
+    }
+    return novo.length
+}
+
 @Composable
 fun Campo(
     valor: String,
@@ -415,9 +430,16 @@ fun Campo(
     val c = cores
     var focado by remember { mutableStateOf(false) }
     val borda = if (erro) c.signalOver else if (focado) c.accent else c.lineHairline
+    var escrito by remember { mutableStateOf(TextFieldValue(valor, TextRange(valor.length))) }
+    val noCampo = if (escrito.text == valor) escrito else TextFieldValue(valor, TextRange(cursorDepois(escrito, valor)))
+    SideEffect { if (noCampo != escrito) escrito = noCampo }
     BasicTextField(
-        valor,
-        { aoMudar(if (limite > 0) it.take(limite) else it) },
+        noCampo,
+        { novo ->
+            escrito = novo
+            val texto = if (limite > 0) novo.text.take(limite) else novo.text
+            if (texto != valor) aoMudar(texto)
+        },
         modifier.fillMaxWidth().onFocusChanged { focado = it.isFocused }.semantics { contentDescription = rotulo },
         enabled = ligado,
         textStyle = estilo(tamanho, c.inkPrimary, peso, alinhar = alinhar),

@@ -62,7 +62,8 @@ class PrimeiroUsoTest : NaTela() {
         conferir("confirmar-email")
         tocar("Confirmar depois")
         ver("Passo 1 de")
-        escrever("Data de nascimento", "15041997")
+        digitar("Data de nascimento", "22081994")
+        ver("22/08/1994")
         tocar("Feminino")
         conferir("plano-1-sobre")
         tocar("Continuar")
@@ -98,6 +99,7 @@ class PrimeiroUsoTest : NaTela() {
         assertTrue(salvo.onboardingCompleted)
         assertEquals(62.0, salvo.targetWeightKg!!, 0.01)
         assertEquals(3, salvo.trainingDaysPerWeek)
+        assertEquals("1994-08-22", salvo.birthDate)
         semTextoCortado()
     }
 

@@ -1,12 +1,16 @@
 package app.grandfit
 
+import androidx.compose.ui.text.TextRange
+import androidx.compose.ui.text.input.TextFieldValue
 import app.grandfit.dados.Alimento
 import app.grandfit.dados.Medida
 import app.grandfit.dados.haQuanto
 import app.grandfit.dados.jsonCompleto
+import app.grandfit.dados.mascaraData
 import app.grandfit.dados.porcao
 import app.grandfit.estado.Ingrediente
 import app.grandfit.estado.RascunhoAlimento
+import app.grandfit.ui.cursorDepois
 import app.grandfit.ui.telas.caminhoDoPeso
 import kotlinx.serialization.json.encodeToJsonElement
 import kotlinx.serialization.json.jsonObject
@@ -44,6 +48,15 @@ class CadastroTest {
         assertEquals("1.0", dados.getValue("quantity").toString())
         assertEquals("0.0", dados.getValue("sodiumMg").toString())
         assertEquals("200.0", dados.getValue("kcal").toString())
+    }
+
+    @Test
+    fun `o cursor acompanha as barras da data`() {
+        fun depois(texto: String, cursor: Int) = cursorDepois(TextFieldValue(texto, TextRange(cursor)), mascaraData(texto))
+        assertEquals(4, depois("150", 3))
+        assertEquals(7, depois("15/041", 6))
+        // Corrigindo no meio: fica logo depois do número digitado.
+        assertEquals(1, depois("25/04/1997", 1))
     }
 
     @Test

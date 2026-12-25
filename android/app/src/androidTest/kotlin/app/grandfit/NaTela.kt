@@ -21,6 +21,7 @@ import androidx.compose.ui.test.onLast
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollToNode
 import androidx.compose.ui.test.performSemanticsAction
+import androidx.compose.ui.test.performTextInput
 import androidx.compose.ui.test.performTextReplacement
 import androidx.compose.ui.text.TextLayoutResult
 import androidx.test.platform.app.InstrumentationRegistry
@@ -113,6 +114,16 @@ abstract class NaTela {
         esperarNo("campo \"$campo\"", m)
         tela.onAllNodes(m).onFirst().performTextReplacement(valor)
         tela.waitForIdle()
+    }
+
+    /** Uma tecla por vez, como no teclado: o cursor tem de acompanhar. */
+    fun digitar(campo: String, teclas: String) {
+        val m = hasContentDescription(campo) and hasSetTextAction()
+        esperarNo("campo \"$campo\"", m)
+        for (tecla in teclas) {
+            tela.onAllNodes(m).onFirst().performTextInput(tecla.toString())
+            tela.waitForIdle()
+        }
     }
 
     fun desligado(texto: String) = esperarNo("\"$texto\" desligado", com(texto) and isNotEnabled())
