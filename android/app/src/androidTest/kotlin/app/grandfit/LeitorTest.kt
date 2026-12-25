@@ -35,7 +35,7 @@ class LeitorTest : NaTela() {
         ver("Lanterna")
         conferir("leitor")
         tocar("Digitar código")
-        escrever("Código de barras", "2000000000015")
+        escrever("Código de barras", DESCONHECIDO)
         tocar("Buscar")
         ver("Produto ainda não cadastrado", 40_000)
         conferir("leitor-sem-cadastro")
@@ -50,13 +50,18 @@ class LeitorTest : NaTela() {
         tocar("Adicionar alimento em Jantar")
         tocar("Escanear código de barras")
         tocar("Digitar código")
-        escrever("Código de barras", "2000000000015")
+        escrever("Código de barras", DESCONHECIDO)
         tocar("Buscar")
         ver("Produto da feira", 40_000)
         conferir("leitor-produto")
         tocar("Adicionar em Jantar")
         esperar("dois registros") { loja.diario.hoje.meals.sumOf { it.entries.size } == 2 && loja.nav.tela == null }
         semTextoCortado()
+    }
+
+    private companion object {
+        /** O servidor consulta um catálogo mundial: precisa ser um número que ninguém usa. */
+        const val DESCONHECIDO = "29988776655443"
     }
 
     private fun desenhar(codigo: String): Bitmap {

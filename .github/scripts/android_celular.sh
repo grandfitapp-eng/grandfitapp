@@ -46,6 +46,6 @@ case $parte in
 esac
 if ! vivo; then echo "O celular virtual caiu."; exit 1; fi
 adb pull "/sdcard/Android/media/$app/capturas" capturas/ > /dev/null 2>&1 || true
-adb logcat -d -v brief '*:E' | grep -E "AndroidRuntime|TestRunner|$app" | tail -n 80 > capturas/erros.txt || true
+adb logcat -d -v brief '*:E' | grep -E "AndroidRuntime|TestRunner|GrandFit|CameraX|CameraValidator|$app" | tail -n 200 > capturas/erros.txt || true
 if [ "$falhou" = 1 ]; then grep -E "AndroidRuntime" capturas/erros.txt | head -n 30 || true; fi
 exit "$falhou"

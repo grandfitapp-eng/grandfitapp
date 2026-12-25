@@ -175,7 +175,7 @@ jobs:
           profile: pixel_6
           ram-size: 3072M
           disable-animations: false
-          emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim -camera-back ${{ matrix.android == 12 && 'emulated' || 'none' }} -timezone America/Sao_Paulo
+          emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim -camera-back ${{ matrix.android == 12 && 'emulated' || 'none' }} -camera-front none -timezone America/Sao_Paulo
           script: ./.github/scripts/android_celular.sh ${{ matrix.parte }}
       - name: Erros do servidor
         if: always()

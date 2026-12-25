@@ -41,13 +41,15 @@ class NomesTest : NaTela() {
             "criar-exercicio" to Janela.CriarExercicio, "anilhas" to Janela.Anilhas(142.5), "publicar" to Janela.Publicar(), "pessoas" to Janela.Pessoas,
             "comentarios" to Janela.Comentarios(loja.comunidade.feed.first()), "opcoes" to Janela.OpcoesDaPublicacao(loja.comunidade.feed.first()),
             "confirmar-email" to Janela.Conta(Entrar.ConfirmarEmail), "esqueci" to Janela.Conta(Entrar.Esqueci),
-            "exercicio" to Janela.DetalheExercicio(loja.treino.fichas.first().exercises.first().exercise.id),
         )
         for ((nome, janela) in janelas) {
             tela.runOnUiThread { loja.nav.abrir(janela) }
             conferir("janela-$nome")
             fecharTudo()
         }
+        tela.runOnUiThread { loja.treino.abrirDetalhe(loja.treino.fichas.first().exercises.first().exercise) }
+        conferir("janela-exercicio")
+        fecharTudo()
         val telas = mapOf(
             "busca" to Tela.Busca(refeicao.id), "criar" to Tela.Criar(), "criar-receita" to Tela.Criar(app.grandfit.estado.RascunhoAlimento(receita = true)),
             "biblioteca" to Tela.Biblioteca(), "historico" to Tela.Historico, "editar-ficha" to Tela.EditarFicha(app.grandfit.estado.RascunhoFicha(loja.treino.fichas.first())),

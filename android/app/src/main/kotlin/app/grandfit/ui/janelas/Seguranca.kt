@@ -5,8 +5,11 @@ import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts.CreateDocument
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.IntrinsicSize
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
@@ -296,9 +299,9 @@ fun Privacidade() {
             Column(Modifier.fillMaxWidth().grupo().padding(16.dp), Arrangement.spacedBy(12.dp)) {
                 Titulo("Exportar seus dados", 15f)
                 Texto("Baixe todo o histórico do diário alimentar, pesos e medidas em formato aberto.", 13f, cor = c.inkSecondary, altura = MEDIA)
-                Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                    BotaoCalmo("Baixar JSON", Modifier.weight(1f), Icones.downloadSimpleDuotone, c.accentSoft, c.accent, ligado = !ocupado) { emJson.launch("grandfit-dados.json") }
-                    BotaoCalmo("Baixar CSV", Modifier.weight(1f), Icones.downloadSimpleDuotone, ligado = !ocupado) { emCsv.launch("grandfit-dados.csv") }
+                Row(Modifier.height(IntrinsicSize.Min), Arrangement.spacedBy(10.dp)) {
+                    BotaoCalmo("Baixar JSON", Modifier.weight(1f).fillMaxHeight(), Icones.downloadSimpleDuotone, c.accentSoft, c.accent, ligado = !ocupado) { emJson.launch("grandfit-dados.json") }
+                    BotaoCalmo("Baixar CSV", Modifier.weight(1f).fillMaxHeight(), Icones.downloadSimpleDuotone, ligado = !ocupado) { emCsv.launch("grandfit-dados.csv") }
                 }
             }
             Column(Modifier.fillMaxWidth().grupo().padding(16.dp), Arrangement.spacedBy(12.dp)) {

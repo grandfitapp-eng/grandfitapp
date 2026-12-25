@@ -1,6 +1,7 @@
 package app.grandfit.ui.telas
 
 import android.Manifest
+import android.util.Log
 import androidx.activity.compose.LocalActivity
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts.RequestPermission
@@ -160,7 +161,8 @@ fun Leitor(rascunho: RascunhoAlimento?) {
                 )
             } catch (e: CancellationException) {
                 throw e
-            } catch (_: Exception) { // sem câmera, em uso por outro app ou bloqueada pelo aparelho
+            } catch (e: Exception) { // sem câmera, em uso por outro app ou bloqueada pelo aparelho
+                Log.e("GrandFit", "A câmera não abriu", e)
                 estado = EstadoDaCamera.Indisponivel
                 digitando = true
             }
