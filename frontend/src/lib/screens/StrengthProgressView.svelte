@@ -148,8 +148,13 @@
           >
             <defs>
               <linearGradient id="strengthAreaGrad" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0%" stop-color="var(--accent)" stop-opacity="0.24" />
-                <stop offset="100%" stop-color="var(--accent)" stop-opacity="0.01" />
+                <stop offset="0%" stop-color="var(--ring-2)" stop-opacity="0.24" />
+                <stop offset="100%" stop-color="var(--ring-2)" stop-opacity="0.01" />
+              </linearGradient>
+              <linearGradient id="strengthLineGrad" x1="38" y1="0" x2="306" y2="0" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="var(--ring-1)" />
+                <stop offset="55%" stop-color="var(--ring-2)" />
+                <stop offset="100%" stop-color="var(--ring-3)" />
               </linearGradient>
             </defs>
             <text x="30" y="18" text-anchor="end" font-size="9.5" fill="var(--ink-tertiary)">{chart.maxY}</text>
@@ -158,7 +163,7 @@
             <path
               d={chart.linePath}
               fill="none"
-              stroke="var(--accent)"
+              stroke="url(#strengthLineGrad)"
               stroke-width="2.5"
               stroke-linecap="round"
               stroke-linejoin="round"
@@ -189,7 +194,7 @@
             <div class="space-y-1">
               <div class="flex items-center justify-between text-[13px]">
                 <span class="font-medium">{MUSCLE_LABELS[m.muscleGroup] ?? m.muscleGroup}</span>
-                <span class="font-semibold" style:color={inSweetSpot ? 'var(--signal-exercise)' : 'var(--ink-primary)'}>
+                <span class="font-semibold" style:color={inSweetSpot ? 'var(--signal-success)' : 'var(--ink-primary)'}>
                   {fmtDec(m.weeklySets, 1)} séries/sem
                 </span>
               </div>
@@ -197,7 +202,7 @@
                 <div
                   class="motion-bar-x h-full w-full rounded-full"
                   style:transform="scaleX({ratio})"
-                  style:background={inSweetSpot ? 'var(--signal-exercise)' : 'var(--accent)'}
+                  style:background={inSweetSpot ? 'var(--signal-success)' : 'var(--ink-tertiary)'}
                 ></div>
               </div>
             </div>

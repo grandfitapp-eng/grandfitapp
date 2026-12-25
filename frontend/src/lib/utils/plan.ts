@@ -43,13 +43,13 @@ export function bmiBands(age: number): BmiBand[] | null {
   if (age >= 60) {
     return [
       { label: 'Abaixo do peso', below: 22.1, tone: 'var(--signal-water)' },
-      { label: 'Peso adequado', below: 27, tone: 'var(--signal-exercise)' },
+      { label: 'Peso adequado', below: 27, tone: 'var(--signal-success)' },
       { label: 'Acima do peso', below: Infinity, tone: 'var(--meal-amber)' }
     ];
   }
   return [
     { label: 'Abaixo do peso', below: 18.5, tone: 'var(--signal-water)' },
-    { label: 'Peso adequado', below: 25, tone: 'var(--signal-exercise)' },
+    { label: 'Peso adequado', below: 25, tone: 'var(--signal-success)' },
     { label: 'Sobrepeso', below: 30, tone: 'var(--meal-amber)' },
     { label: 'Obesidade', below: Infinity, tone: 'var(--signal-over)' }
   ];

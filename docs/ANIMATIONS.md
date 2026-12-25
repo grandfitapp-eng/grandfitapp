@@ -2,7 +2,7 @@
 
 > **Referência de Coreografia:** **Watermelon UI** (`https://ui.watermelon.sh` · MCP oficial `watermelon-ui` conectado em `https://mcp.watermelon.sh/mcp`)  
 > **Implementação no GrandFit:** **Porte nativo 100% em Svelte 5 (Runes) + Tailwind CSS v4 + CSS/WAAPI**  
-> **Contrato Visual Travado:** **Cobalto & Giz · Apple Liquid Glass iOS** ([DESIGN.md](./DESIGN.md)), iconografia **Phosphor Duotone/Fill** ([ICONS.md](../ICONS.md)), **Gestalt *One card, one subject*** e regras de [AGENTS.md](../AGENTS.md).
+> **Contrato Visual Travado:** **Verde Vivo & Limão · Apple Liquid Glass iOS** ([DESIGN.md](./DESIGN.md)), iconografia **Phosphor Duotone/Fill** ([ICONS.md](../ICONS.md)), **Gestalt *One card, one subject*** e regras de [AGENTS.md](../AGENTS.md).
 
 ---
 
@@ -73,7 +73,7 @@ Todos os 30 slugs abaixo foram verificados no catálogo oficial do Watermelon UI
 | 23 | `budget-card` | Barras `scaleX` inline e linhas escalonadas em `Realizado vs. Meta` (`ProgressScreen`). | Concluída (`T-1403`) |
 | 24 | `expand-details` | Revelação suave de rendimento, lista escalonada de ingredientes e `MorphButton` em `CreateFoodScreen` (+ `SplitAccordion` em `WeightSheet`). | Concluída (`T-1403`) |
 | 25 | `dialog-stack` | Profundidade em camadas (`receded`: `scale(0.955) translateY(-10px)`) em `GlassModalSheet` quando `PortionSheet` abre sobre `MealDetailModal`. | Concluída (`T-1404`) |
-| 26 | `quick-paste` | Pop por dígito escalonado ao colar, destaque ativo cobalto e botão `Colar código` em `OtpCodeInput`. | Concluída (`T-1404`) |
+| 26 | `quick-paste` | Pop por dígito escalonado ao colar, destaque ativo na cor da marca e botão `Colar código` em `OtpCodeInput`. | Concluída (`T-1404`) |
 | 27 | `switch-mode` | Transição coordenada de tema sem FOUC (`theme-switching`) + indicador tátil Claro/Escuro em `ProfileScreen`. | Concluída (`T-1405`) |
 | 28 | `event-reminders` | Switches spring, `SegmentedControl` deslizante e linhas escalonadas em `RemindersSheet`. | Concluída (`T-1405`) |
 | 29 | `onboarding-checklist` | Barra geral de evolução (`scaleX`), barras GPU por marco e troféu animado em `MilestonesSheet`. | Concluída (`T-1406`) |

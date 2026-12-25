@@ -7,6 +7,7 @@ on:
     paths:
       - 'android/**'
       - 'scripts/android_*'
+      - 'scripts/contraste.py'
       - 'frontend/src/styles/tokens.css'
       - 'frontend/src/lib/icons/paths.ts'
       - 'frontend/src/lib/db/**'
@@ -44,7 +45,7 @@ jobs:
         with:
           node-version: ${{ env.NODE_VERSION }}
       - name: Cores, ícones e dados iguais aos do app do navegador
-        run: python3 scripts/android_visual.py --check && node scripts/android_semente.mjs --check
+        run: python3 scripts/android_visual.py --check && python3 scripts/contraste.py && node scripts/android_semente.mjs --check
       - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
         with:
           distribution: temurin

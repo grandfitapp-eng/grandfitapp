@@ -137,7 +137,7 @@ private fun Dados(r: RascunhoFicha) {
                     Box(
                         Modifier.weight(1f).semantics { stateDescription = if (ativo) "Marcado" else "Não marcado" }
                             .toque(papel = Role.Checkbox) { r.dias = if (ativo) r.dias - i else r.dias + i }
-                            .fundo(if (ativo) c.accent else c.bgWell, 11).heightIn(min = 44.dp),
+                            .fundo(if (ativo) c.accentFill else c.bgWell, 11).heightIn(min = 44.dp),
                         Alignment.Center,
                     ) { Texto(nome, 12f, peso = 600, cor = if (ativo) c.onAccent else c.inkSecondary) }
                 }

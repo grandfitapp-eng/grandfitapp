@@ -46,7 +46,7 @@
     type="button"
     onclick={() => app.openAuthSheet(returning ? 'login' : 'register')}
     class="pressable mt-4 w-full min-h-[50px] rounded-[14px] text-[15.5px] font-semibold"
-    style:background="var(--accent)"
+    style:background="var(--accent-fill)"
     style:color="var(--on-accent)"
   >
     {returning ? 'Entrar' : 'Criar conta'}

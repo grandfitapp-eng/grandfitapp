@@ -186,7 +186,7 @@ private fun MedidaCaseira(nome: String, marcada: Boolean, aoTocar: () -> Unit) {
     val c = cores
     androidx.compose.foundation.layout.Box(
         Modifier.semantics { stateDescription = if (marcada) "Marcada" else "Não marcada" }.toque(aoTocar = aoTocar)
-            .fundo(if (marcada) c.accent else c.bgSurface, 20).contorno(if (marcada) Color.Transparent else c.lineHairline, 20)
+            .fundo(if (marcada) c.accentFill else c.bgSurface, 20).contorno(if (marcada) Color.Transparent else c.lineHairline, 20)
             .heightIn(min = 44.dp).padding(horizontal = 14.dp, vertical = 6.dp),
         Alignment.Center,
     ) { Texto(nome, 13f, peso = 600, cor = if (marcada) c.onAccent else c.inkPrimary, altura = CURTA) }

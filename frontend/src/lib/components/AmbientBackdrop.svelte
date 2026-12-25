@@ -12,9 +12,9 @@
   <div class="ambient-anchor">
     <div class="ambient-pulse">
       <div class="ambient-orbit">
-        <div class="ambient-halo halo-cobalt"></div>
-        <div class="ambient-halo halo-indigo"></div>
-        <div class="ambient-halo halo-sky"></div>
+        <div class="ambient-halo halo-green"></div>
+        <div class="ambient-halo halo-lime"></div>
+        <div class="ambient-halo halo-teal"></div>
       </div>
     </div>
   </div>
@@ -58,7 +58,7 @@
     border-radius: 9999px;
   }
 
-  .halo-cobalt {
+  .halo-green {
     width: 58%;
     height: 58%;
     top: 0;
@@ -71,7 +71,7 @@
     );
   }
 
-  .halo-indigo {
+  .halo-lime {
     width: 54%;
     height: 54%;
     bottom: 2%;
@@ -84,7 +84,7 @@
     );
   }
 
-  .halo-sky {
+  .halo-teal {
     width: 52%;
     height: 52%;
     bottom: 10%;

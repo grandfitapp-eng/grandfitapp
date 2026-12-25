@@ -468,7 +468,7 @@
         onclick={handleGenerate}
         disabled={!catalog}
         class="pressable w-full max-w-[448px] min-h-[52px] rounded-[14px] text-[15.5px] font-semibold disabled:opacity-55"
-        style:background="var(--accent)"
+        style:background="var(--accent-fill)"
         style:color="var(--on-accent)"
       >
         {loadState === 'loading' && !catalog ? 'Preparando os exercícios…' : 'Gerar treino'}

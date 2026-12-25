@@ -255,7 +255,7 @@
                   onclick={() => pickCalendarDate(cell.iso!)}
                   aria-current={selected ? 'date' : undefined}
                   class="pressable flex flex-col items-center justify-center h-[38px] rounded-[11px] text-[13px] tnum transition-colors"
-                  style:background={selected ? 'var(--accent)' : 'transparent'}
+                  style:background={selected ? 'var(--accent-fill)' : 'transparent'}
                   style:color={selected ? 'var(--on-accent)' : 'var(--ink-primary)'}
                   style:font-weight={selected ? '700' : '500'}
                 >
@@ -286,7 +286,7 @@
             aria-current={active ? 'date' : undefined}
             aria-label="Dia {day.dayNum}"
             class="pressable flex flex-col items-center justify-center gap-0.5 py-1.5 min-h-[48px] rounded-[14px] transition-colors"
-            style:background={active ? 'var(--accent)' : 'var(--bg-surface)'}
+            style:background={active ? 'var(--accent-fill)' : 'var(--bg-surface)'}
             style:color={active ? 'var(--on-accent)' : 'var(--ink-primary)'}
             style:border={active ? '1px solid transparent' : '1px solid var(--line-hairline)'}
           >
@@ -317,6 +317,13 @@
         <!-- Optical Calorie Ring (SVG) -->
         <div class="relative w-[112px] h-[112px] shrink-0 flex items-center justify-center">
           <svg viewBox="0 0 112 112" class="w-full h-full -rotate-90" aria-hidden="true">
+            <defs>
+              <linearGradient id="calorieRingGrad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="var(--ring-1)" />
+                <stop offset="55%" stop-color="var(--ring-2)" />
+                <stop offset="100%" stop-color="var(--ring-3)" />
+              </linearGradient>
+            </defs>
             <circle
               cx="56"
               cy="56"
@@ -330,7 +337,7 @@
               cy="56"
               r={RING_R}
               fill="none"
-              stroke={isOver ? 'var(--signal-over)' : 'var(--accent)'}
+              stroke={isOver ? 'var(--signal-over)' : 'url(#calorieRingGrad)'}
               stroke-width="9"
               stroke-linecap="round"
               stroke-dasharray={RING_CIRC}
@@ -437,7 +444,7 @@
                 <div
                   class="motion-bar-x h-full w-full rounded-full"
                   style:transform="scaleX({fiberPct / 100})"
-                  style:background="var(--signal-exercise)"
+                  style:background="var(--signal-success)"
                 ></div>
               </div>
               <p class="text-[11.5px]" style:color="var(--ink-secondary)">

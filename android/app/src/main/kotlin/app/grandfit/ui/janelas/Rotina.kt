@@ -96,7 +96,7 @@ fun Lembretes() {
                     CampoHora("Horário do lembrete", hora, Modifier.fillMaxWidth()) { hora = it }
                 }
                 Segmentos(DIAS_DO_LEMBRETE, dias, "Frequência de dias do lembrete") { dias = it }
-                BotaoCalmo("Adicionar lembrete", fundo = c.accent, cor = c.onAccent, altura = 44.dp, raio = 12, ligado = nome.isNotBlank()) {
+                BotaoCalmo("Adicionar lembrete", fundo = c.accentFill, cor = c.onAccent, altura = 44.dp, raio = 12, ligado = nome.isNotBlank()) {
                     val novo = nome
                     nome = ""
                     loja.fazer { lembretes.adicionar(novo, hora, dias) }
@@ -161,7 +161,7 @@ fun Conquistas() {
                     Texto("Evolução geral", 12.5f, Modifier.weight(1f), peso = 600)
                     Texto("${arredondar(parte * 100.0)}%", 12.5f, peso = 700, cor = c.accent)
                 }
-                Barra(parte, c.signalExercise, altura = 8.dp)
+                Barra(parte, c.signalSuccess, altura = 8.dp)
             }
             FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
                 for ((id, nome) in TIPOS) Filtro(nome, tipo == id) { tipo = id }
@@ -179,10 +179,10 @@ fun Conquistas() {
                                 Column(Modifier.weight(1f), Arrangement.spacedBy(6.dp)) {
                                     Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                                         Texto(m.title, 14.5f, Modifier.weight(1f), peso = 600)
-                                        Texto(if (m.achieved) "Conquistado" else "${m.progress}/${m.target}", 12f, peso = 600, cor = if (m.achieved) c.signalExercise else c.inkTertiary)
+                                        Texto(if (m.achieved) "Conquistado" else "${m.progress}/${m.target}", 12f, peso = 600, cor = if (m.achieved) c.signalSuccess else c.inkTertiary)
                                     }
                                     Texto(m.subtitle, 12.5f, cor = c.inkSecondary, altura = MEDIA)
-                                    Barra(if (m.target > 0) m.progress / m.target.toFloat() else 0f, if (m.achieved) c.signalExercise else c.accent)
+                                    Barra(if (m.target > 0) m.progress / m.target.toFloat() else 0f, if (m.achieved) c.signalSuccess else c.accent)
                                 }
                             }
                         }

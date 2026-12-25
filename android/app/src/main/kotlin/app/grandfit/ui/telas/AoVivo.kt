@@ -120,7 +120,7 @@ private fun Cabecalho(t: TreinoAoVivo, modifier: Modifier) {
             Texto("${relogio(tempoDeTreino(t))} · ${series(t.seriesFeitas)}", 12f, peso = 600, cor = c.accent, alinhar = TextAlign.Center)
         }
         Pilula(
-            if (loja.treino.finalizando) "Salvando..." else "Finalizar", fundo = c.accent, cor = c.onAccent, tamanho = 14f, lados = 16.dp,
+            if (loja.treino.finalizando) "Salvando..." else "Finalizar", fundo = c.accentFill, cor = c.onAccent, tamanho = 14f, lados = 16.dp,
             ligado = !loja.treino.finalizando,
         ) { loja.fazer { loja.treino.finalizar() } }
     }
@@ -303,7 +303,7 @@ private fun LinhaDaSerie(ex: ExercicioAoVivo, posicao: Int, i: Int, s: Serie, co
         else -> Triple("${s.setNumber}", c.bgWell, c.inkPrimary)
     }
     Row(
-        Modifier.fillMaxWidth().fundo(if (s.completed) c.signalExerciseSoft else Color.Transparent, 12).padding(4.dp),
+        Modifier.fillMaxWidth().fundo(if (s.completed) c.signalSuccessSoft else Color.Transparent, 12).padding(4.dp),
         Arrangement.spacedBy(6.dp), Alignment.CenterVertically,
     ) {
         Box(
@@ -318,9 +318,9 @@ private fun LinhaDaSerie(ex: ExercicioAoVivo, posicao: Int, i: Int, s: Serie, co
             Modifier.size(44.dp).semantics { stateDescription = if (s.completed) "Concluída" else "Não concluída" }
                 .toque(if (s.completed) "Desmarcar série ${s.setNumber}" else "Concluir série ${s.setNumber} de ${ex.exercise.namePt}", papel = Role.Checkbox) {
                     loja.fazer { treino.mudarSerie(posicao, i) { it.copy(completed = !it.completed) } }
-                }.fundo(if (s.completed) c.signalExercise else c.bgWell, 12),
+                }.fundo(if (s.completed) c.accentFill else c.bgWell, 12),
             Alignment.Center,
-        ) { Simbolo(Icones.checkBold, 16, if (s.completed) Color.White else c.inkSecondary) }
+        ) { Simbolo(Icones.checkBold, 16, if (s.completed) c.onAccent else c.inkSecondary) }
     }
 }
 

@@ -1,6 +1,6 @@
 # GrandFit — Design System (`DESIGN.md`)
 
-> **Direção Visual Aprovada:** **Cobalto & Giz · Apple Glass iOS**  
+> **Direção Visual Aprovada:** **Verde Vivo & Limão · Apple Glass iOS** (aprovada em 2026-12-25; antes, Cobalto & Giz)  
 > **Iconografia Aprovada:** **Phosphor Duotone (`ph:*-duotone`) + Fill (`ph:*-fill`)** — especificação completa em [ICONS.md](../ICONS.md)  
 > **Tema Padrão:** Automático do sistema (`prefers-color-scheme`) com alternância manual persistida (`[data-theme="light" | "dark"]`)  
 > **Referência Funcional:** [docs/funcionalidades.md](./funcionalidades.md) · **Arquitetura:** [docs/system-design.md](./system-design.md)
@@ -9,50 +9,63 @@
 
 ## 1. Atmosfera & Filosofia Visual
 
-O **GrandFit** combina a precisão editorial da paleta **Cobalto & Giz** com a fisicalidade óptica do **Apple Glass iOS (Liquid Glass / iOS HIG)**:
+O **GrandFit** combina a precisão editorial da paleta **Verde Vivo & Limão** com a fisicalidade óptica do **Apple Glass iOS (Liquid Glass / iOS HIG)**:
 
 - **Clareza, Deferência e Profundidade (Apple HIG):** o conteúdo nutricional (calorias, macros e refeições) vive em uma camada limpa, nítida e de altíssimo contraste; os controles de navegação, sheets, cabeçalho colapsável e HUD do scanner flutuam **acima** do conteúdo como lâminas de vidro translúcido com borda especular.
 - **Vidro inteligente (e rápido em celulares antigos):** o efeito *Liquid Glass* (`backdrop-filter: blur(18px) saturate(180%)`) é aplicado **exclusivamente em camadas flutuantes/chrome** (Tab Bar flutuante, Sticky Header, Bottom Sheets, pílulas de ação e controles da câmera) — **nunca** em dezenas de itens de lista rolando simultaneamente. O resultado entrega 100% do visual Apple iOS mantendo **60 fps** em celulares mais modestos.
-- **Zero estética de "vibe coding / template de IA":** sem fundos roxos neon atrás do vidro, sem cards idênticos empilhados, sem emojis na UI, sem badges pastel decorativos e sem barras "arco-íris". A hierarquia funciona primeiro em escala de cinza (tipografia tabular + espaço negativo) e recebe um único acento autoral em **Azul Cobalto**.
+- **Zero estética de "vibe coding / template de IA":** sem fundos roxos neon atrás do vidro, sem cards idênticos empilhados, sem emojis na UI, sem badges pastel decorativos e sem barras "arco-íris". A hierarquia funciona primeiro em escala de cinza (tipografia tabular + espaço negativo) e recebe um único acento autoral em **verde vivo**.
 
 ---
 
 ## 2. Sistema de Cores (OKLCH — Claro & Escuro)
 
-Regra de proporção **60–30–10** (60% superfície limpa, 30% vidro/estrutura hairline, 10% Cobalto + sinais de macro contidos). Todos os pares texto/fundo atendem **WCAG AA ≥ 4.5:1** e **APCA |Lc| ≥ 60**.
+Regra de proporção **60–30–10** (60% superfície limpa, 30% vidro/estrutura hairline, 10% verde vivo + sinais de macro contidos). Todos os pares texto/fundo atendem **WCAG AA ≥ 4.5:1** e **APCA |Lc| ≥ 60**.
 
 ### 2.1 Tokens Semânticos (Tailwind CSS v4 `@theme` + CSS Variables)
 
-| Token Semântico | Modo Claro (Cobalto & Giz) | Modo Escuro (Ardósia & Vidro) | Papel Funcional |
+| Token Semântico | Modo Claro (Verde Vivo & Limão) | Modo Escuro (Mata & Vidro) | Papel Funcional |
 | :--- | :--- | :--- | :--- |
-| `--bg-canvas` | `oklch(0.976 0.004 252)` | `oklch(0.138 0.010 262)` | Fundo base da tela atrás dos halos orbitais |
-| `--ambient-halo-1` | `oklch(0.555 0.205 262 / 0.21)` | `oklch(0.635 0.185 262 / 0.34)` | Halo orbital principal (Cobalto) para refração no Liquid Glass |
-| `--ambient-halo-2` | `oklch(0.565 0.155 276 / 0.16)` | `oklch(0.625 0.155 276 / 0.25)` | Halo orbital secundário (Índigo frio) |
-| `--ambient-halo-3` | `oklch(0.655 0.128 224 / 0.17)` | `oklch(0.735 0.125 224 / 0.24)` | Halo orbital terciário (Celeste / Hidratação) |
-| `--bg-surface` | `oklch(0.996 0.002 250)` | `oklch(0.192 0.012 260)` | Superfície elevada sólida (grupos iOS e blocos de dados) |
-| `--bg-well` | `oklch(0.938 0.006 252)` | `oklch(0.248 0.014 260)` | Trilhos de progresso, inputs e fundos rebaixados |
-| `--glass-bg` | `oklch(0.99 0.004 250 / 0.72)` | `oklch(0.22 0.014 260 / 0.68)` | Lâmina principal de vidro (Tab Bar, Header, Bottom Sheet) |
-| `--glass-bg-strong` | `oklch(0.99 0.004 250 / 0.86)` | `oklch(0.20 0.014 260 / 0.84)` | Vidro denso para sheets sobre texto denso |
-| `--glass-border` | `oklch(1 0 0 / 0.75)` | `oklch(1 0 0 / 0.14)` | Borda especular do vidro (reflexo óptico superior) |
-| `--glass-stroke` | `oklch(0.18 0.015 260 / 0.08)` | `oklch(0 0 0 / 0.35)` | Contorno externo sutil para recorte nítido |
-| `--ink-primary` | `oklch(0.175 0.014 258)` | `oklch(0.955 0.004 250)` | Texto principal e números grandes de calorias |
-| `--ink-secondary` | `oklch(0.465 0.014 256)` | `oklch(0.715 0.012 255)` | Subtítulos, descrições de alimentos e rótulos |
-| `--ink-tertiary` | `oklch(0.60 0.010 255)` | `oklch(0.55 0.012 256)` | Placeholders, unidades e divisores suaves |
-| `--line-hairline` | `oklch(0.895 0.007 252)` | `oklch(0.275 0.014 260)` | Separadores finos entre linhas de refeição (0.5px–1px) |
-| `--accent` | `oklch(0.505 0.215 262)` | `oklch(0.695 0.175 258)` | **Azul Cobalto** — CTA principal, barra calórica, aba ativa |
-| `--on-accent` | `oklch(0.99 0.004 262)` | `oklch(0.14 0.02 260)` | Texto/ícone sobre fundo Cobalto |
-| `--accent-soft` | `oklch(0.935 0.032 260)` | `oklch(0.28 0.055 260)` | Pílula ativa sutil e estado pressionado |
-| `--macro-protein` | `oklch(0.505 0.215 262)` | `oklch(0.695 0.175 258)` | Proteína (Cobalto da marca — principal alavanca nutricional) |
-| `--macro-carb` | `oklch(0.45 0.024 252)` | `oklch(0.77 0.018 250)` | Carboidrato (Aço grafite — neutro calmo sem poluir) |
-| `--macro-fat` | `oklch(0.635 0.12 72)` | `oklch(0.77 0.115 76)` | Gordura (Ocre mineral contido) |
-| `--signal-water` | `oklch(0.565 0.13 230)` | `oklch(0.745 0.12 228)` | Hidratação (Azul gelo) |
-| `--signal-water-soft` | `#E2F3FB` | `#152B38` | Fundo suave do ícone de água |
-| `--signal-exercise` | `oklch(0.54 0.135 168)` | `oklch(0.735 0.13 166)` | Exercício / energia gasta (Verde mineral contido) |
-| `--signal-fire` | `#D25B28` | `#F08758` | Chama de streak (âmbar-terracota contido) |
-| `--signal-over` | `oklch(0.57 0.175 24)` | `oklch(0.71 0.16 24)` | Meta excedida / ação destrutiva (Coral sério sem alarmismo) |
-| `--meal-amber` / `-soft` | `#C47A1C` / `#FDF1DF` | `#E5A94C` / `#2E2517` | Badge tonal do Café da manhã (`ph:coffee-duotone`) |
-| `--meal-green` / `-soft` | `#188B65` / `#E3F6EE` | `#44C598` / `#162E27` | Badge tonal de Lanches (`ph:cookie-duotone`) |
-| `--meal-indigo` / `-soft` | `#4B558A` / `#EBEEF8` | `#9AA5DC` / `#22263C` | Badge tonal do Jantar (`ph:moon-stars-duotone`) |
+| `--bg-canvas` | `oklch(0.976 0.005 160)` | `oklch(0.138 0.012 165)` | Fundo base da tela atrás dos halos orbitais |
+| `--ambient-halo-1` | `oklch(0.8 0.22 143 / 0.2)` | `oklch(0.7 0.2 146 / 0.3)` | Halo orbital principal (verde) |
+| `--ambient-halo-2` | `oklch(0.858 0.216 126 / 0.2)` | `oklch(0.8 0.2 126 / 0.18)` | Halo orbital secundário (limão) |
+| `--ambient-halo-3` | `oklch(0.76 0.138 180 / 0.15)` | `oklch(0.7 0.124 185 / 0.2)` | Halo orbital terciário (turquesa) |
+| `--bg-surface` | `oklch(0.996 0.002 160)` | `oklch(0.192 0.014 165)` | Superfície elevada sólida (grupos iOS e blocos de dados) |
+| `--bg-well` | `oklch(0.932 0.008 160)` | `oklch(0.25 0.016 165)` | Trilhos de progresso, campos e fundos rebaixados |
+| `--glass-bg` | `oklch(0.99 0.004 160 / 0.8)` | `oklch(0.22 0.014 165 / 0.78)` | Lâmina principal de vidro (Tab Bar, Header, Bottom Sheet) |
+| `--glass-bg-strong` | `oklch(0.992 0.003 160 / 0.94)` | `oklch(0.195 0.013 165 / 0.93)` | Vidro denso para sheets sobre texto denso |
+| `--glass-border` | `oklch(1 0 0 / 0.8)` | `oklch(1 0 0 / 0.14)` | Borda especular do vidro |
+| `--glass-stroke` | `oklch(0.18 0.015 165 / 0.09)` | `oklch(1 0 0 / 0.1)` | Contorno externo sutil |
+| `--ink-primary` | `oklch(0.175 0.016 165)` | `oklch(0.955 0.004 165)` | Texto principal e números grandes |
+| `--ink-secondary` | `oklch(0.45 0.018 160)` | `oklch(0.74 0.014 165)` | Subtítulos, descrições e rótulos |
+| `--ink-tertiary` | `oklch(0.482 0.014 160)` | `oklch(0.665 0.014 165)` | Placeholders, unidades e divisores suaves |
+| `--line-hairline` | `oklch(0.895 0.008 160)` | `oklch(0.287 0.016 165)` | Separadores finos entre linhas |
+| `--accent` | `oklch(0.475 0.132 150)` | `oklch(0.83 0.22 146)` | **Verde da marca em texto, ícone, linha e aba ativa.** Nunca é fundo de botão no modo claro |
+| `--accent-fill` | `oklch(0.81 0.215 147)` | `oklch(0.83 0.22 146)` | **Verde vivo: fundo de botão principal e de item escolhido**, sempre com `--on-accent` por cima |
+| `--on-accent` | `oklch(0.17 0.04 150)` | `oklch(0.17 0.04 150)` | Texto e ícone sobre `--accent-fill` (escuro nos dois modos; branco não dá leitura) |
+| `--accent-soft` | `oklch(0.94 0.06 148)` | `oklch(0.29 0.06 150)` | Cápsula da aba ativa e fundo suave de ícone |
+| `--toggle-on` | `oklch(0.6 0.166 150)` | `oklch(0.6 0.166 150)` | Trilho da chave ligada (botão branco por cima) |
+| `--ring-1` | `oklch(0.58 0.154 152)` | `oklch(0.76 0.2 152)` | Início do degradê da marca (anel de calorias e linhas de evolução) |
+| `--ring-2` | `oklch(0.67 0.2 145)` | `oklch(0.84 0.22 143)` | Meio do degradê |
+| `--ring-3` | `oklch(0.75 0.202 130)` | `oklch(0.88 0.22 126)` | Fim do degradê (limão) |
+| `--macro-protein` | `oklch(0.475 0.132 150)` | `oklch(0.83 0.22 146)` | Proteína |
+| `--macro-carb` | `oklch(0.51 0.132 246)` | `oklch(0.72 0.154 246)` | Carboidrato (azul) |
+| `--macro-fat` | `oklch(0.53 0.114 105)` | `oklch(0.88 0.19 108)` | Gordura (limão queimado) |
+| `--signal-water` | `oklch(0.49 0.086 210)` | `oklch(0.78 0.13 205)` | Hidratação (ciano) |
+| `--signal-water-soft` | `oklch(0.948 0.024 205)` | `oklch(0.25 0.045 210)` | Fundo suave da água |
+| `--signal-exercise` | `oklch(0.51 0.132 246)` | `oklch(0.72 0.154 246)` | Exercício e energia gasta (azul) |
+| `--signal-exercise-soft` | `oklch(0.945 0.03 238)` | `oklch(0.28 0.05 245)` | Fundo suave do exercício |
+| `--signal-success` | `oklch(0.475 0.132 150)` | `oklch(0.83 0.22 146)` | Concluído, na meta, conquistado e verificado (verde) |
+| `--signal-success-soft` | `oklch(0.94 0.06 148)` | `oklch(0.29 0.06 150)` | Fundo suave de concluído |
+| `--signal-fire` | `oklch(0.49 0.145 40)` | `oklch(0.74 0.135 45)` | Chama de dias seguidos |
+| `--signal-over` | `oklch(0.49 0.18 24)` | `oklch(0.71 0.16 24)` | Meta excedida e ação destrutiva |
+| `--meal-breakfast` | `oklch(0.538 0.13 68)` | `oklch(0.78 0.125 76)` | Café da manhã, favorito e atenção (âmbar) |
+| `--meal-lunch` | `oklch(0.475 0.132 150)` | `oklch(0.83 0.22 146)` | Almoço |
+| `--meal-snacks` | `oklch(0.5 0.086 195)` | `oklch(0.78 0.13 195)` | Lanches (verde-água) |
+| `--meal-dinner` | `oklch(0.47 0.095 274)` | `oklch(0.74 0.095 274)` | Jantar (índigo) |
+| `--muscle-primary` | `oklch(0.505 0.215 262)` | `oklch(0.695 0.175 258)` | Músculo principal no mapa: **o mesmo azul das animações dos exercícios** |
+| `--muscle-support` | `oklch(0.47 0.135 232)` | `oklch(0.745 0.12 228)` | Músculo de apoio no mapa |
+
+> **Fonte da verdade:** `frontend/src/styles/tokens.css`. Depois de mudar uma cor: `python3 scripts/android_visual.py` (leva para o Android) e `python3 scripts/contraste.py` (confere a leitura de todos os pares; a Esteira reprova se faltar contraste). Ícones instaláveis: `python3 scripts/icones_app.py`.
 
 ### 2.2 Receita CSS do Material *Apple Liquid Glass*
 ```css

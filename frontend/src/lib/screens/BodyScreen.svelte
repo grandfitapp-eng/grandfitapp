@@ -117,7 +117,7 @@
         {#if summary.weeklyPaceKg !== 0}
           <p
             class="tnum text-[12.5px] font-semibold text-right pb-1"
-            style:color={summary.weeklyPaceKg < 0 ? 'var(--signal-exercise)' : 'var(--accent)'}
+            style:color={summary.weeklyPaceKg < 0 ? 'var(--signal-success)' : 'var(--accent)'}
           >
             {summary.weeklyPaceKg > 0 ? '+' : ''}{fmtDec(summary.weeklyPaceKg, 2)} kg por semana
           </p>
@@ -133,8 +133,13 @@
         >
           <defs>
             <linearGradient id="weightAreaGrad" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stop-color="var(--accent)" stop-opacity="0.22" />
-              <stop offset="100%" stop-color="var(--accent)" stop-opacity="0.01" />
+              <stop offset="0%" stop-color="var(--ring-2)" stop-opacity="0.22" />
+              <stop offset="100%" stop-color="var(--ring-2)" stop-opacity="0.01" />
+            </linearGradient>
+            <linearGradient id="weightLineGrad" x1="38" y1="0" x2="306" y2="0" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="var(--ring-1)" />
+              <stop offset="55%" stop-color="var(--ring-2)" />
+              <stop offset="100%" stop-color="var(--ring-3)" />
             </linearGradient>
           </defs>
 
@@ -175,7 +180,7 @@
           <path
             d={weightChart.linePath}
             fill="none"
-            stroke="var(--accent)"
+            stroke="url(#weightLineGrad)"
             stroke-width="2.4"
             stroke-linecap="round"
             stroke-linejoin="round"
@@ -227,7 +232,7 @@
         type="button"
         onclick={() => (app.showWeightSheet = true)}
         class="pressable w-full min-h-[50px] rounded-[14px] text-[15.5px] font-semibold flex items-center justify-center gap-2"
-        style:background="var(--accent)"
+        style:background="var(--accent-fill)"
         style:color="var(--on-accent)"
       >
         <Icon name="plus-bold" size={14} />
@@ -275,7 +280,7 @@
                 {#if pt.diff !== 0}
                   <span
                     class="text-[12px] font-semibold"
-                    style:color={pt.diff < 0 ? 'var(--signal-exercise)' : 'var(--ink-tertiary)'}
+                    style:color={pt.diff < 0 ? 'var(--signal-success)' : 'var(--ink-tertiary)'}
                   >
                     {pt.diff < 0 ? '↓' : '↑'} {fmtDec(Math.abs(pt.diff), 1)}
                   </span>

@@ -21,9 +21,9 @@
           p >= 20 ? 58 : p >= 15 ? 52 : p >= 10 ? 46 : p >= 5 ? 38 : p >= 2.5 ? 32 : 26;
         const tone =
           p >= 20
-            ? 'var(--accent)'
+            ? 'var(--signal-exercise)'
             : p >= 10
-              ? 'var(--signal-exercise)'
+              ? 'var(--signal-success)'
               : p >= 5
                 ? 'var(--meal-amber)'
                 : 'var(--ink-secondary)';
@@ -95,7 +95,7 @@
             onclick={() => (barKg = b)}
             aria-pressed={active}
             class="pressable min-h-[42px] rounded-[12px] text-[13.5px] font-semibold"
-            style:background={active ? 'var(--accent)' : 'var(--bg-well)'}
+            style:background={active ? 'var(--accent-fill)' : 'var(--bg-well)'}
             style:color={active ? 'var(--on-accent)' : 'var(--ink-primary)'}
           >
             {b} kg
@@ -127,7 +127,7 @@
                 class="tnum flex items-center justify-center rounded-[5px] text-[10.5px] font-bold px-1.5 min-w-[26px]"
                 style:height="{pl.height}px"
                 style:background={pl.tone}
-                style:color="#FFFFFF"
+                style:color="var(--bg-surface)"
               >
                 {pl.kg}
               </div>

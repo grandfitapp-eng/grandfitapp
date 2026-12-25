@@ -268,7 +268,7 @@
         <span class="absolute bottom-0 right-0 w-7 h-7 border-b-[3px] border-r-[3px] border-white rounded-br-[18px]"></span>
 
         {#if cameraState === 'active' && !detectedFood}
-          <div class="scan-beam absolute inset-x-4 top-1/2 h-[2px] rounded-full bg-[#5C8FFF]"></div>
+          <div class="scan-beam absolute inset-x-4 top-1/2 h-[2px] rounded-full bg-[#41E466]"></div>
         {/if}
       </div>
 
@@ -305,8 +305,8 @@
               type="button"
               onclick={toggleTorch}
               class="pressable inline-flex items-center gap-2 min-h-[44px] px-4 rounded-full text-[13.5px] font-semibold"
-              style:background={torchOn ? 'rgba(92, 143, 255, 0.25)' : 'transparent'}
-              style:color={torchOn ? '#8FB4FF' : '#F5F7FA'}
+              style:background={torchOn ? 'rgba(65, 228, 102, 0.25)' : 'transparent'}
+              style:color={torchOn ? '#93F29A' : '#F5F7FA'}
             >
               <Icon name="flashlight-duotone" size={18} />
               <span>Lanterna</span>
@@ -316,8 +316,8 @@
               type="button"
               onclick={() => (manualOpen = cameraState === 'active' ? !manualOpen : true)}
               class="pressable inline-flex items-center gap-2 min-h-[44px] px-4 rounded-full text-[13.5px] font-semibold"
-              style:background={manualOpen ? 'rgba(92, 143, 255, 0.25)' : 'transparent'}
-              style:color={manualOpen ? '#8FB4FF' : '#F5F7FA'}
+              style:background={manualOpen ? 'rgba(65, 228, 102, 0.25)' : 'transparent'}
+              style:color={manualOpen ? '#93F29A' : '#F5F7FA'}
             >
               <Icon name="keyboard-duotone" size={18} />
               <span>Digitar código</span>
@@ -349,7 +349,7 @@
             type="submit"
             disabled={searching || manualCode.replace(/\D/g, '').length < 8}
             class="pressable h-[44px] px-4 rounded-[12px] text-[14px] font-semibold disabled:opacity-50"
-            style:background="var(--accent)"
+            style:background="var(--accent-fill)"
             style:color="var(--on-accent)"
           >
             Buscar
@@ -417,7 +417,7 @@
             type="button"
             onclick={addDetectedFood}
             class="pressable w-full h-[50px] rounded-[14px] text-[15.5px] font-semibold flex items-center justify-center gap-2"
-            style:background="var(--accent)"
+            style:background="var(--accent-fill)"
             style:color="var(--on-accent)"
           >
             <Icon name="plus-bold" size={15} />
@@ -457,7 +457,7 @@
               app.openCreateFood({ barcode: code, tab: 'food' });
             }}
             class="pressable w-full h-[50px] rounded-[14px] text-[15.5px] font-semibold flex items-center justify-center gap-2"
-            style:background="var(--accent)"
+            style:background="var(--accent-fill)"
             style:color="var(--on-accent)"
           >
             <Icon name="plus-bold" size={15} />

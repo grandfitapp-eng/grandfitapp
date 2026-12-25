@@ -221,7 +221,7 @@
         onclick={() => (showComposer = true)}
         aria-label="Nova publicação ou foto de refeição"
         class="pressable flex items-center justify-center w-[44px] h-[44px] rounded-full"
-        style:background="var(--accent)"
+        style:background="var(--accent-fill)"
         style:color="var(--on-accent)"
       >
         <Icon name="camera-duotone" size={19} />
@@ -284,7 +284,7 @@
           type="button"
           onclick={() => (showComposer = true)}
           class="pressable inline-flex items-center gap-1.5 min-h-[44px] px-4 rounded-full text-[13.5px] font-semibold"
-          style:background="var(--accent)"
+          style:background="var(--accent-fill)"
           style:color="var(--on-accent)"
         >
           <Icon name="camera-duotone" size={16} />
@@ -493,7 +493,7 @@
             showComposer = true;
           }}
           class="pressable inline-flex items-center gap-1.5 min-h-[44px] px-4 rounded-full text-[13.5px] font-semibold"
-          style:background="var(--accent)"
+          style:background="var(--accent-fill)"
           style:color="var(--on-accent)"
         >
           <Icon name="camera-duotone" size={16} />
@@ -646,7 +646,7 @@
       onclick={publishPost}
       disabled={!caption.trim() || savingPost}
       class="pressable w-full h-[50px] rounded-[14px] text-[15.5px] font-semibold disabled:opacity-45"
-      style:background="var(--accent)"
+      style:background="var(--accent-fill)"
       style:color="var(--on-accent)"
     >
       {savingPost ? 'Publicando...' : 'Publicar'}
@@ -703,7 +703,7 @@
               type="button"
               onclick={() => app.toggleFollow(person)}
               class="pressable min-h-[36px] px-3.5 rounded-full text-[13px] font-semibold shrink-0"
-              style:background={person.isFollowing ? 'var(--bg-well)' : 'var(--accent)'}
+              style:background={person.isFollowing ? 'var(--bg-well)' : 'var(--accent-fill)'}
               style:color={person.isFollowing ? 'var(--ink-primary)' : 'var(--on-accent)'}
             >
               {person.isFollowing ? 'Seguindo' : 'Seguir'}
@@ -756,7 +756,7 @@
         onclick={sendComment}
         disabled={!newComment.trim()}
         class="pressable h-[44px] px-4 rounded-[12px] text-[13.5px] font-semibold disabled:opacity-45"
-        style:background="var(--accent)"
+        style:background="var(--accent-fill)"
         style:color="var(--on-accent)"
       >
         Enviar

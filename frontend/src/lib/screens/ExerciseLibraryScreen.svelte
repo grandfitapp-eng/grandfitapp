@@ -148,7 +148,7 @@
         onclick={() => workout.toggleUseMyEquipment()}
         aria-pressed={workout.useMyEquipment}
         class="pressable shrink-0 min-h-[36px] px-3 rounded-full text-[12.5px] font-semibold border"
-        style:background={workout.useMyEquipment ? 'var(--accent)' : 'var(--bg-surface)'}
+        style:background={workout.useMyEquipment ? 'var(--accent-fill)' : 'var(--bg-surface)'}
         style:color={workout.useMyEquipment ? 'var(--on-accent)' : 'var(--ink-secondary)'}
       >
         Meus equip.
@@ -162,7 +162,7 @@
         onclick={() => workout.setEquipmentFilter(eq.id)}
         aria-pressed={active}
         class="pressable shrink-0 min-h-[36px] px-3 rounded-full text-[12.5px] font-semibold border"
-        style:background={active ? 'var(--accent)' : 'var(--bg-surface)'}
+        style:background={active ? 'var(--accent-fill)' : 'var(--bg-surface)'}
         style:color={active ? 'var(--on-accent)' : 'var(--ink-secondary)'}
       >
         {eq.label}
@@ -231,7 +231,7 @@
           type="button"
           onclick={() => (workout.showCreateExerciseModal = true)}
           class="pressable min-h-[44px] px-4 rounded-full text-[13.5px] font-semibold"
-          style:background="var(--accent)"
+          style:background="var(--accent-fill)"
           style:color="var(--on-accent)"
         >
           Criar exercício
@@ -379,7 +379,7 @@
     <button
       type="submit"
       class="pressable w-full min-h-[50px] rounded-[14px] text-[15.5px] font-semibold"
-      style:background="var(--accent)"
+      style:background="var(--accent-fill)"
       style:color="var(--on-accent)"
     >
       Salvar exercício

@@ -46,7 +46,7 @@
             onclick={() => workout.updatePrefs({ defaultRestSec: sec })}
             aria-pressed={active}
             class="pressable min-h-[44px] rounded-[12px] text-[14px] font-semibold"
-            style:background={active ? 'var(--accent)' : 'var(--bg-well)'}
+            style:background={active ? 'var(--accent-fill)' : 'var(--bg-well)'}
             style:color={active ? 'var(--on-accent)' : 'var(--ink-primary)'}
           >
             {sec}s
@@ -150,7 +150,7 @@
           aria-label="Lançar calorias do treino na Dieta"
           onclick={() => workout.updatePrefs({ syncToDiary: !workout.prefs.syncToDiary })}
           class="relative inline-flex items-center w-[50px] h-[30px] rounded-full shrink-0 p-0.5 transition-colors"
-          style:background={workout.prefs.syncToDiary ? 'var(--accent)' : 'var(--bg-well)'}
+          style:background={workout.prefs.syncToDiary ? 'var(--toggle-on)' : 'var(--bg-well)'}
         >
           <span
             class="block w-[26px] h-[26px] rounded-full shadow-sm transition-transform"
@@ -174,7 +174,7 @@
           aria-label="Alerta sonoro do timer de descanso"
           onclick={() => workout.updatePrefs({ soundEnabled: !workout.prefs.soundEnabled })}
           class="relative inline-flex items-center w-[50px] h-[30px] rounded-full shrink-0 p-0.5 transition-colors"
-          style:background={workout.prefs.soundEnabled ? 'var(--accent)' : 'var(--bg-well)'}
+          style:background={workout.prefs.soundEnabled ? 'var(--toggle-on)' : 'var(--bg-well)'}
         >
           <span
             class="block w-[26px] h-[26px] rounded-full shadow-sm transition-transform"
@@ -198,7 +198,7 @@
           aria-label="Exibir coluna de esforço RPE"
           onclick={() => workout.updatePrefs({ showRpe: !workout.prefs.showRpe })}
           class="relative inline-flex items-center w-[50px] h-[30px] rounded-full shrink-0 p-0.5 transition-colors"
-          style:background={workout.prefs.showRpe ? 'var(--accent)' : 'var(--bg-well)'}
+          style:background={workout.prefs.showRpe ? 'var(--toggle-on)' : 'var(--bg-well)'}
         >
           <span
             class="block w-[26px] h-[26px] rounded-full shadow-sm transition-transform"

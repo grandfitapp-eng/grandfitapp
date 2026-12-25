@@ -56,6 +56,7 @@ import androidx.compose.ui.draw.drawBehind
 import androidx.compose.ui.draw.shadow
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
+import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.SolidColor
 import androidx.compose.ui.graphics.StrokeCap
@@ -94,14 +95,12 @@ fun Botao(
     trabalhando: String = "Salvando...",
     feito: String = "Salvo",
     icone: Icone? = null,
-    cor: Color = cores.accent,
     aoTocar: () -> Unit,
 ) {
     val c = cores
-    val fundo by animateColorAsState(if (fase == Fase.Feito) c.signalExercise else cor, tween(220, easing = Suave), label = "fundo")
     Box(
         modifier.fillMaxWidth().toque(ligado = ligado && fase == Fase.Parado, aoTocar = aoTocar)
-            .fundo(fundo, 14).heightIn(min = 50.dp).padding(horizontal = 16.dp, vertical = 8.dp),
+            .fundo(c.accentFill, 14).heightIn(min = 50.dp).padding(horizontal = 16.dp, vertical = 8.dp),
         Alignment.Center,
     ) {
         AnimatedContent(
@@ -368,7 +367,7 @@ fun <T> MenuDeOpcoes(opcoes: List<Pair<T, String>>, valor: T, aoFechar: () -> Un
 fun Chave(ligada: Boolean, rotulo: String, modifier: Modifier = Modifier, disponivel: Boolean = true, aoMudar: (Boolean) -> Unit) {
     val c = cores
     val onde by animateFloatAsState(if (ligada) 1f else 0f, tween(220, easing = Suave), label = "chave")
-    val trilho by animateColorAsState(if (ligada) c.accent else c.bgWell, tween(220), label = "trilho")
+    val trilho by animateColorAsState(if (ligada) c.toggleOn else c.bgWell, tween(220), label = "trilho")
     Box(
         modifier.size(52.dp, 44.dp).semantics { contentDescription = rotulo }
             .toggleable(ligada, null, null, disponivel, Role.Switch, aoMudar),
@@ -483,9 +482,12 @@ fun Barra(parte: Float, cor: Color, modifier: Modifier = Modifier, fundo: Color 
     )
 }
 
+/** O degradê da marca, do verde ao limão. */
+fun Cores.degrade(de: Offset = Offset.Zero, ate: Offset = Offset.Infinite): Brush = Brush.linearGradient(listOf(ring1, ring2, ring3), de, ate)
+
 /** Anel de progresso com algo no meio. */
 @Composable
-fun Anel(parte: Float, cor: Color, tamanho: Dp, espessura: Dp, modifier: Modifier = Modifier, dentro: @Composable BoxScope.() -> Unit) {
+fun Anel(parte: Float, cor: Brush, tamanho: Dp, espessura: Dp, modifier: Modifier = Modifier, dentro: @Composable BoxScope.() -> Unit) {
     val c = cores
     val v by animateFloatAsState(parte.coerceIn(0f, 1f), tween(320, easing = Suave), label = "anel")
     Box(

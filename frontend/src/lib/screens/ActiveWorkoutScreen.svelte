@@ -127,7 +127,7 @@
         disabled={workout.finishing}
         onclick={() => workout.finishActiveWorkout()}
         class="pressable min-h-[44px] px-4 rounded-full text-[14px] font-semibold shrink-0"
-        style:background="var(--accent)"
+        style:background="var(--accent-fill)"
         style:color="var(--on-accent)"
       >
         {workout.finishing ? 'Salvando...' : 'Finalizar'}
@@ -387,7 +387,7 @@
                       : isDistance
                         ? '36px 1fr 72px 68px 44px'
                         : '36px 1fr 76px 64px 44px'}
-                  style:background={st.completed ? 'var(--signal-exercise-soft)' : 'transparent'}
+                  style:background={st.completed ? 'var(--signal-success-soft)' : 'transparent'}
                 >
                   <!-- Set number / Type cycler (Normal / Aquecimento A / Drop D / Falha F) -->
                   <button
@@ -509,8 +509,8 @@
                       : `Concluir série ${st.setNumber} de ${ex.exercise.namePt}`}
                     onclick={() => workout.updateActiveSet(exIdx, setIdx, { completed: !st.completed })}
                     class="pressable flex items-center justify-center w-11 h-11 rounded-[12px] transition-colors"
-                    style:background={st.completed ? 'var(--signal-exercise)' : 'var(--bg-well)'}
-                    style:color={st.completed ? '#FFFFFF' : 'var(--ink-secondary)'}
+                    style:background={st.completed ? 'var(--accent-fill)' : 'var(--bg-well)'}
+                    style:color={st.completed ? 'var(--on-accent)' : 'var(--ink-secondary)'}
                   >
                     <Icon name="check-bold" size={16} />
                   </button>

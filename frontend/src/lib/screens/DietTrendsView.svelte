@@ -324,7 +324,7 @@
                     ? 'var(--signal-over)'
                     : n.avgValue === 0
                       ? 'var(--ink-tertiary)'
-                      : 'var(--signal-exercise)'}
+                      : 'var(--signal-success)'}
                 >
                   {n.pct}%
                 </span>

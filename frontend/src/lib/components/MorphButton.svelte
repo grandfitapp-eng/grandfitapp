@@ -40,7 +40,7 @@
   disabled={disabled || isBusy}
   aria-busy={isBusy}
   class="morph-btn pressable relative w-full min-h-[50px] py-2 rounded-[14px] text-[15.5px] font-semibold overflow-hidden disabled:opacity-60 flex items-center justify-center"
-  style:background={isSuccess ? 'var(--signal-exercise)' : 'var(--accent)'}
+  style:background="var(--accent-fill)"
   style:color="var(--on-accent)"
 >
   {#key state}

@@ -1,7 +1,7 @@
 # GrandFit — Plano Completo do Módulo de Treino Fitness (`docs/FITNESS-PLAN.md`)
 
 > **Status:** Proposta para aprovação do usuário (zero alteração em `frontend/` ou `backend/` até aprovação explícita)  
-> **Identidade Visual Preservada:** **Cobalto & Giz · Apple Liquid Glass iOS** ([DESIGN.md](./DESIGN.md)), fundo orbital `06 · Halos Orbitais`, modais Pop-up Variante 1 (`26px`, `blur(12px)`), ícones **#07 Comida Real** nas refeições e **Phosphor Duotone/Fill** na UI ([ICONS.md](../ICONS.md)).  
+> **Identidade Visual Preservada:** **Verde Vivo & Limão · Apple Liquid Glass iOS** ([DESIGN.md](./DESIGN.md)), fundo orbital `06 · Halos Orbitais`, modais Pop-up Variante 1 (`26px`, `blur(12px)`), ícones **#07 Comida Real** nas refeições e **Phosphor Duotone/Fill** na UI ([ICONS.md](../ICONS.md)).  
 > **Skills Aplicadas no Desenho:** `information-architecture`, `navigation-patterns`, `gestalt-ui-organisation`, `laws-of-ux`, `progressive-disclosure`, `user-flow-diagram`, `apple-design`, `ios-hig-design`, `liquid-glass-design`, `better-writing`, `better-ui`, `better-interface`, `empty-state`, `ui-density`, `system-design`, `postgresql-table-design`, `supabase-postgres-best-practices`, `api-and-interface-design`, `web-perf`, `pwa-development`, `animation-performance`.
 
 ---

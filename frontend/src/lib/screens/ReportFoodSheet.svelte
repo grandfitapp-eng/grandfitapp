@@ -39,7 +39,7 @@
       disabled={!reason.trim()}
       onclick={submit}
       class="pressable w-full h-[50px] rounded-[14px] text-[15.5px] font-semibold disabled:opacity-50"
-      style:background="var(--accent)"
+      style:background="var(--accent-fill)"
       style:color="var(--on-accent)"
     >
       Enviar reporte

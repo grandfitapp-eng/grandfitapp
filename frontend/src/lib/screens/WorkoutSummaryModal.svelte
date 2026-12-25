@@ -59,8 +59,8 @@
       {#if res.kcalBurned > 0 && workout.prefs.syncToDiary}
         <div
           class="flex items-center gap-2.5 rounded-[15px] px-3.5 py-2.5 text-[13px]"
-          style:background="var(--signal-exercise-soft)"
-          style:color="var(--signal-exercise)"
+          style:background="var(--signal-success-soft)"
+          style:color="var(--signal-success)"
         >
           <Icon name="check-circle-duotone" size={18} />
           <span class="tnum font-semibold">
@@ -122,7 +122,7 @@
           type="button"
           onclick={() => (workout.summaryResult = null)}
           class="pressable w-full min-h-[50px] rounded-[14px] text-[15.5px] font-semibold"
-          style:background="var(--accent)"
+          style:background="var(--accent-fill)"
           style:color="var(--on-accent)"
         >
           Concluir

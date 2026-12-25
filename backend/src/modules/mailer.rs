@@ -503,13 +503,13 @@ impl Mailer {
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>{safe_subject}</title>
 </head>
-<body style="margin:0;padding:0;background-color:#F4F6FA;color:#0F172A;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;">
-  <div lang="pt-BR" dir="ltr" style="background-color:#F4F6FA;padding:28px 16px;">
+<body style="margin:0;padding:0;background-color:#F4F8F6;color:#0F172A;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;">
+  <div lang="pt-BR" dir="ltr" style="background-color:#F4F8F6;padding:28px 16px;">
     <div style="display:none;max-height:0;overflow:hidden;opacity:0;mso-hide:all;">{safe_preheader}</div>
     <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="max-width:520px;margin:0 auto;background-color:#FFFFFF;border:1px solid #E2E8F0;border-radius:18px;">
       <tr>
         <td style="padding:28px 28px 12px 28px;">
-          <p style="margin:0 0 12px 0;font-size:13px;font-weight:700;letter-spacing:0.04em;color:#1D4ED8;">GrandFit</p>
+          <p style="margin:0 0 12px 0;font-size:13px;font-weight:700;letter-spacing:0.04em;color:#007030;">GrandFit</p>
           <h1 style="margin:0 0 12px 0;font-size:22px;line-height:1.3;font-weight:700;color:#0F172A;">{safe_heading}</h1>
           <p style="margin:0 0 8px 0;font-size:16px;line-height:1.55;color:#334155;">Olá, {safe_name}.</p>
           <p style="margin:0 0 22px 0;font-size:16px;line-height:1.55;color:#334155;">{safe_lead}</p>
@@ -517,11 +517,11 @@ impl Mailer {
       </tr>
       <tr>
         <td style="padding:0 28px 22px 28px;">
-          <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="background-color:#EFF6FF;border:1px solid #BFDBFE;border-radius:14px;">
+          <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="background-color:#E7F9E8;border:1px solid #B1E3B7;border-radius:14px;">
             <tr>
               <td align="center" style="padding:20px 16px;">
-                <p style="margin:0 0 6px 0;font-size:12px;font-weight:600;color:#1E40AF;">Seu código de verificação</p>
-                <p style="margin:0;font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace;font-size:32px;line-height:1.2;font-weight:700;letter-spacing:8px;font-variant-numeric:tabular-nums;color:#1E3A8A;">{safe_code}</p>
+                <p style="margin:0 0 6px 0;font-size:12px;font-weight:600;color:#00642A;">Seu código de verificação</p>
+                <p style="margin:0;font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace;font-size:32px;line-height:1.2;font-weight:700;letter-spacing:8px;font-variant-numeric:tabular-nums;color:#005120;">{safe_code}</p>
                 <p style="margin:10px 0 0 0;font-size:13px;color:#334155;">Válido por <strong>{ttl_minutes} minutos</strong> · uso único</p>
               </td>
             </tr>
@@ -531,7 +531,7 @@ impl Mailer {
       <tr>
         <td style="padding:0 28px 26px 28px;">
           <p style="margin:0 0 14px 0;font-size:14px;line-height:1.55;color:#475569;"><strong>Não foi você?</strong> {safe_security}</p>
-          <p style="margin:0;font-size:13px;line-height:1.5;color:#64748B;">Dúvidas? Responda para <a href="mailto:{safe_support}" style="color:#1D4ED8;text-decoration:underline;">{safe_support}</a> · <a href="{safe_app_url}" style="color:#1D4ED8;text-decoration:underline;">Abrir o GrandFit</a></p>
+          <p style="margin:0;font-size:13px;line-height:1.5;color:#64748B;">Dúvidas? Responda para <a href="mailto:{safe_support}" style="color:#007030;text-decoration:underline;">{safe_support}</a> · <a href="{safe_app_url}" style="color:#007030;text-decoration:underline;">Abrir o GrandFit</a></p>
         </td>
       </tr>
     </table>
@@ -595,18 +595,18 @@ impl Mailer {
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>{safe_subject}</title>
 </head>
-<body style="margin:0;padding:0;background-color:#F4F6FA;color:#0F172A;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;">
-  <div lang="pt-BR" dir="ltr" style="background-color:#F4F6FA;padding:28px 16px;">
+<body style="margin:0;padding:0;background-color:#F4F8F6;color:#0F172A;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;">
+  <div lang="pt-BR" dir="ltr" style="background-color:#F4F8F6;padding:28px 16px;">
     <div style="display:none;max-height:0;overflow:hidden;opacity:0;mso-hide:all;">{safe_preheader}</div>
     <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="max-width:520px;margin:0 auto;background-color:#FFFFFF;border:1px solid #E2E8F0;border-radius:18px;">
       <tr>
         <td style="padding:28px;">
-          <p style="margin:0 0 12px 0;font-size:13px;font-weight:700;letter-spacing:0.04em;color:#1D4ED8;">GrandFit</p>
+          <p style="margin:0 0 12px 0;font-size:13px;font-weight:700;letter-spacing:0.04em;color:#007030;">GrandFit</p>
           <h1 style="margin:0 0 12px 0;font-size:22px;line-height:1.3;font-weight:700;color:#0F172A;">Sua senha foi alterada</h1>
           <p style="margin:0 0 10px 0;font-size:16px;line-height:1.55;color:#334155;">Olá, {safe_name}.</p>
           <p style="margin:0 0 18px 0;font-size:16px;line-height:1.55;color:#334155;">Confirmamos que a senha da sua conta GrandFit foi atualizada agora há pouco. Por segurança, encerramos as outras sessões ativas.</p>
           <p style="margin:0 0 16px 0;font-size:14px;line-height:1.55;color:#475569;"><strong>Não foi você?</strong> Acesse o aplicativo, clique em <em>Esqueci minha senha</em> imediatamente e fale conosco respondendo este e-mail.</p>
-          <p style="margin:0;font-size:13px;line-height:1.5;color:#64748B;">Suporte: <a href="mailto:{safe_support}" style="color:#1D4ED8;text-decoration:underline;">{safe_support}</a> · <a href="{safe_app_url}" style="color:#1D4ED8;text-decoration:underline;">Abrir o GrandFit</a></p>
+          <p style="margin:0;font-size:13px;line-height:1.5;color:#64748B;">Suporte: <a href="mailto:{safe_support}" style="color:#007030;text-decoration:underline;">{safe_support}</a> · <a href="{safe_app_url}" style="color:#007030;text-decoration:underline;">Abrir o GrandFit</a></p>
         </td>
       </tr>
     </table>

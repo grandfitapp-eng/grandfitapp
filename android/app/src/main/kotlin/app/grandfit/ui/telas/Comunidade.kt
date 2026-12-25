@@ -84,7 +84,7 @@ fun Comunidade() {
             Row(Modifier.padding(top = 4.dp, bottom = 16.dp), Arrangement.spacedBy(8.dp), Alignment.CenterVertically) {
                 TituloDaTela("Comunidade", Modifier.weight(1f))
                 BotaoIcone(Icones.magnifyingGlassDuotone, "Encontrar pessoas", tamanho = 19, cor = c.inkPrimary, fundo = c.bgSurface, borda = c.lineHairline) { loja.nav.abrir(Janela.Pessoas) }
-                BotaoIcone(Icones.cameraDuotone, "Nova publicação ou foto de refeição", tamanho = 19, cor = c.onAccent, fundo = c.accent) { loja.nav.abrir(Janela.Publicar()) }
+                BotaoIcone(Icones.cameraDuotone, "Nova publicação ou foto de refeição", tamanho = 19, cor = c.onAccent, fundo = c.accentFill) { loja.nav.abrir(Janela.Publicar()) }
             }
         }
         item("partes") { Segmentos(Parte.entries.map { it to it.nome }, parte, "Seções da comunidade", Modifier.padding(bottom = 16.dp)) { parte = it } }
@@ -126,7 +126,7 @@ private fun QuadroVazio(titulo: String, texto: String, icone: app.grandfit.ui.Ic
 ) {
     Texto(titulo, 15.5f, peso = 600, alinhar = TextAlign.Center)
     Texto(texto, 13.5f, cor = cores.inkSecondary, alinhar = TextAlign.Center)
-    Pilula(acao, icone = icone, fundo = cores.accent, cor = cores.onAccent, lados = 16.dp, aoTocar = aoTocar)
+    Pilula(acao, icone = icone, fundo = cores.accentFill, cor = cores.onAccent, lados = 16.dp, aoTocar = aoTocar)
 }
 
 /** As iniciais de uma pessoa, no lugar da foto. */

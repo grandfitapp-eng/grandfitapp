@@ -24,6 +24,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.selected
 import androidx.compose.ui.semantics.semantics
@@ -159,7 +160,7 @@ private fun RowScope.CasaDoMes(dia: LocalDate, escolhido: Boolean, comRegistro: 
     val c = cores
     Column(
         Modifier.weight(1f).semantics { selected = escolhido }.toque(aoTocar = aoTocar)
-            .fundo(if (escolhido) c.accent else Color.Transparent, 11).height(38.dp),
+            .fundo(if (escolhido) c.accentFill else Color.Transparent, 11).height(38.dp),
         Arrangement.Center, Alignment.CenterHorizontally,
     ) {
         Texto("${dia.dayOfMonth}", 13f, peso = if (escolhido) 700 else 500, cor = if (escolhido) c.onAccent else c.inkPrimary)
@@ -178,7 +179,7 @@ private fun Semana(d: Diario) {
             val cor = if (ativo) c.onAccent else c.inkPrimary
             Column(
                 Modifier.weight(1f).semantics { selected = ativo }.toque("Dia ${dia.dayNum}") { loja.fazer { loja.diario.escolher(LocalDate.parse(dia.date)) } }
-                    .fundo(if (ativo) c.accent else c.bgSurface, 14).contorno(if (ativo) Color.Transparent else c.lineHairline, 14)
+                    .fundo(if (ativo) c.accentFill else c.bgSurface, 14).contorno(if (ativo) Color.Transparent else c.lineHairline, 14)
                     .heightIn(min = 50.dp).padding(vertical = 6.dp),
                 Arrangement.spacedBy(2.dp, Alignment.CenterVertically), Alignment.CenterHorizontally,
             ) {
@@ -198,7 +199,7 @@ private fun Resumo(d: Diario) {
     Column(Modifier.fillMaxWidth().grupo().padding(16.dp), Arrangement.spacedBy(14.dp)) {
         Row(horizontalArrangement = Arrangement.spacedBy(16.dp), verticalAlignment = Alignment.CenterVertically) {
             val parte = if (d.effectiveKcalTarget > 0) (d.consumedKcal / d.effectiveKcalTarget).toFloat() else 0f
-            Anel(parte, if (acima) c.signalOver else c.accent, 112.dp, 9.dp) {
+            Anel(parte, if (acima) SolidColor(c.signalOver) else c.degrade(), 112.dp, 9.dp) {
                 Column(Modifier.padding(horizontal = 8.dp), horizontalAlignment = Alignment.CenterHorizontally) {
                     Texto(inteiro(abs(d.remainingKcal)), 27f, peso = 700, cor = if (acima) c.signalOver else c.inkPrimary, altura = JUSTA, espaco = -0.04f)
                     Texto(if (acima) "acima" else "restantes", 11f, Modifier.padding(top = 4.dp), peso = 500, cor = c.inkSecondary)
@@ -241,7 +242,7 @@ private fun Resumo(d: Diario) {
                 },
             ) {
                 Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-                    Medidor("Fibras", d.fiberG, 28.0, c.signalExercise, fundo = c.bgSurface)
+                    Medidor("Fibras", d.fiberG, 28.0, c.signalSuccess, fundo = c.bgSurface)
                     Medidor("Sódio", d.sodiumMg, 2300.0, if (d.sodiumMg > 2300) c.signalOver else c.accent, "mg", c.bgSurface)
                 }
             }

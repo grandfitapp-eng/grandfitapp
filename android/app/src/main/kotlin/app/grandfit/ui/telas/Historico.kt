@@ -123,7 +123,7 @@ private fun RowScope.Casa(d: LocalDate?, comTreino: Boolean, escolhida: Boolean,
     when {
         d == null -> Spacer(lugar)
         comTreino -> Box(
-            lugar.semantics { selected = escolhida }.toque("Dia ${d.dayOfMonth}, com treino", aoTocar = aoTocar).fundo(if (escolhida) c.accent else c.accentSoft, 12),
+            lugar.semantics { selected = escolhida }.toque("Dia ${d.dayOfMonth}, com treino", aoTocar = aoTocar).fundo(if (escolhida) c.accentFill else c.accentSoft, 12),
             Alignment.Center,
         ) { Texto("${d.dayOfMonth}", 13.5f, peso = 700, cor = if (escolhida) c.onAccent else c.accent) }
         else -> Box(lugar.fundo(Color.Transparent, 12), Alignment.Center) { Texto("${d.dayOfMonth}", 13.5f, cor = c.inkSecondary) }

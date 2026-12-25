@@ -106,7 +106,7 @@
             aria-pressed={selected}
             aria-label={`Dia ${Number(iso.slice(8))}, com treino`}
             class="pressable h-[44px] rounded-[12px] text-[13.5px] tnum font-bold"
-            style:background={selected ? 'var(--accent)' : 'var(--accent-soft)'}
+            style:background={selected ? 'var(--accent-fill)' : 'var(--accent-soft)'}
             style:color={selected ? 'var(--on-accent)' : 'var(--accent)'}
           >
             {Number(iso.slice(8))}

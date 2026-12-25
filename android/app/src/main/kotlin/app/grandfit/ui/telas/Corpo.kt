@@ -89,7 +89,7 @@ private fun PesoAtual(r: Resumo) {
             }
             if (r.weeklyPaceKg != 0.0) Texto(
                 "${if (r.weeklyPaceKg > 0) "+" else ""}${decimal(r.weeklyPaceKg, 2)} kg por semana", 12.5f, Modifier.padding(bottom = 6.dp), peso = 600,
-                cor = if (r.weeklyPaceKg < 0) c.signalExercise else c.accent, alinhar = TextAlign.End,
+                cor = if (r.weeklyPaceKg < 0) c.signalSuccess else c.accent, alinhar = TextAlign.End,
             )
         }
         val pontos = remember(r) {
@@ -161,7 +161,7 @@ private fun Historico(r: Resumo) = Cartao(10) {
             if (mudou != 0.0) Texto(
                 "${if (mudou < 0) "↓" else "↑"} ${decimal(abs(mudou))}", 12f,
                 Modifier.semantics { contentDescription = "${if (mudou < 0) "Menos" else "Mais"} ${decimal(abs(mudou))} kg" },
-                peso = 600, cor = if (mudou < 0) c.signalExercise else c.inkTertiary,
+                peso = 600, cor = if (mudou < 0) c.signalSuccess else c.inkTertiary,
             )
             Texto("${decimal(p.weightKg)} kg", 14f, peso = 700)
         }

@@ -653,7 +653,7 @@ class GrandFitStore {
     document.documentElement.dataset.theme = isDark ? 'dark' : 'light';
     document.documentElement.dataset.themePref = pref;
     const meta = document.getElementById('meta-theme-color');
-    if (meta) meta.setAttribute('content', isDark ? '#0B0E17' : '#F6F7FA');
+    if (meta) meta.setAttribute('content', isDark ? '#050A08' : '#F4F8F6');
   }
 
   // Toast helper

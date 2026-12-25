@@ -44,8 +44,8 @@ fun endereco(caminho: String): String = if (caminho.startsWith("/")) BuildConfig
 
 private class Pintura(val principais: Set<String>, val apoio: Set<String>, val c: Cores) {
     fun cor(parte: String): Color = when (parte) {
-        in principais -> c.accent.copy(alpha = 0.95f)
-        in apoio -> c.signalWater.copy(alpha = 0.72f)
+        in principais -> c.musclePrimary.copy(alpha = 0.95f)
+        in apoio -> c.muscleSupport.copy(alpha = 0.72f)
         else -> c.bgWell.copy(alpha = 0.85f)
     }
 }

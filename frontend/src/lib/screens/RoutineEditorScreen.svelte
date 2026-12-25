@@ -207,7 +207,7 @@
               onclick={() => toggleWeekday(dayIdx)}
               aria-pressed={active}
               class="pressable min-h-[40px] rounded-[11px] text-[12px] font-semibold transition-colors"
-              style:background={active ? 'var(--accent)' : 'var(--bg-well)'}
+              style:background={active ? 'var(--accent-fill)' : 'var(--bg-well)'}
               style:color={active ? 'var(--on-accent)' : 'var(--ink-secondary)'}
             >
               {label}
@@ -419,7 +419,7 @@
       type="submit"
       disabled={saving}
       class="pressable w-full min-h-[50px] rounded-[14px] text-[15.5px] font-semibold"
-      style:background="var(--accent)"
+      style:background="var(--accent-fill)"
       style:color="var(--on-accent)"
     >
       {saving ? 'Salvando...' : 'Salvar ficha'}

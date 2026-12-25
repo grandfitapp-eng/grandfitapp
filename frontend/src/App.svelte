@@ -21,7 +21,7 @@
 <a
   href="#main-content"
   class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 focus:px-4 focus:py-2 focus:rounded-full focus:font-semibold"
-  style:background="var(--accent)"
+  style:background="var(--accent-fill)"
   style:color="var(--on-accent)"
 >
   Pular para o conteúdo

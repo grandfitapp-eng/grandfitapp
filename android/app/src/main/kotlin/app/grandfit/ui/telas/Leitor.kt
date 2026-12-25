@@ -294,7 +294,7 @@ private fun Mira(varrendo: Boolean, modifier: Modifier) = Box(
         Spacer(
             Modifier.padding(horizontal = 16.dp).fillMaxSize().drawBehind {
                 val y = size.height * (0.5f + 0.3f * passo)
-                drawLine(Color(0xFF5C8FFF), Offset(0f, y), Offset(size.width, y), 2.dp.toPx(), StrokeCap.Round, alpha = 0.85f + 0.15f * passo)
+                drawLine(Color(0xFF41E466), Offset(0f, y), Offset(size.width, y), 2.dp.toPx(), StrokeCap.Round, alpha = 0.85f + 0.15f * passo)
             },
         )
     }
@@ -302,10 +302,10 @@ private fun Mira(varrendo: Boolean, modifier: Modifier) = Box(
 
 @Composable
 private fun Comando(texto: String, icone: Icone, ligado: Boolean, aoTocar: () -> Unit) {
-    val cor = if (ligado) Color(0xFF8FB4FF) else CLARO
+    val cor = if (ligado) Color(0xFF93F29A) else CLARO
     Row(
         Modifier.semantics { stateDescription = if (ligado) "Ligado" else "Desligado" }.toque(aoTocar = aoTocar)
-            .fundo(if (ligado) Color(0x405C8FFF) else Color.Transparent, CircleShape).heightIn(min = 44.dp).padding(horizontal = 16.dp),
+            .fundo(if (ligado) Color(0x4041E466) else Color.Transparent, CircleShape).heightIn(min = 44.dp).padding(horizontal = 16.dp),
         Arrangement.spacedBy(8.dp), Alignment.CenterVertically,
     ) {
         Simbolo(icone, 18, cor)
@@ -328,7 +328,7 @@ private fun Digitar(buscando: Boolean, aoBuscar: (String) -> Unit) {
             codigo, { codigo = it.filter(Char::isDigit) }, "Código de barras", Modifier.weight(1f), dica = "Digite o código", tipo = KeyboardType.Number,
             acao = ImeAction.Search, aoConcluir = ::buscar, limite = 14, altura = 46.dp, raio = 12, fundo = Color.White.copy(alpha = 0.1f),
         )
-        Pilula("Buscar", fundo = cores.accent, cor = cores.onAccent, tamanho = 14f, altura = 46.dp, lados = 16.dp, ligado = completo, aoTocar = ::buscar)
+        Pilula("Buscar", fundo = cores.accentFill, cor = cores.onAccent, tamanho = 14f, altura = 46.dp, lados = 16.dp, ligado = completo, aoTocar = ::buscar)
     }
 }
 

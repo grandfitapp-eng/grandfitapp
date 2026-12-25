@@ -104,7 +104,7 @@
               type="button"
               onclick={saveNote}
               class="pressable min-h-[38px] px-4 rounded-full text-[13px] font-semibold"
-              style:background="var(--accent)"
+              style:background="var(--accent-fill)"
               style:color="var(--on-accent)"
             >
               Salvar nota
@@ -122,19 +122,19 @@
         </div>
       {/if}
 
-      <!-- Muscle Map SVG (Cobalt primary + Sky secondary) -->
+      <!-- Muscle Map SVG (azul das animações) -->
       <div class="rounded-[18px] p-3.5 flex items-center justify-between gap-4" style:background="var(--bg-surface)">
         <div class="space-y-1.5 min-w-0">
           <h3 class="text-[14.5px] font-semibold">Músculos recrutados</h3>
           <div class="flex items-center gap-2 text-[12.5px]">
-            <span class="w-2.5 h-2.5 rounded-full shrink-0" style:background="var(--accent)"></span>
+            <span class="w-2.5 h-2.5 rounded-full shrink-0" style:background="var(--muscle-primary)"></span>
             <span style:color="var(--ink-secondary)">
               Principal: <strong style:color="var(--ink-primary)">{MUSCLE_LABELS[ex.muscleGroup] ?? ex.muscleGroup}</strong>
             </span>
           </div>
           {#if ex.secondaryMuscles.length > 0}
             <div class="flex items-center gap-2 text-[12.5px]">
-              <span class="w-2.5 h-2.5 rounded-full shrink-0" style:background="var(--signal-water)"></span>
+              <span class="w-2.5 h-2.5 rounded-full shrink-0" style:background="var(--muscle-support)"></span>
               <span style:color="var(--ink-secondary)">
                 Apoio: {ex.secondaryMuscles.map((m) => MUSCLE_LABELS[m] ?? m).join(', ')}
               </span>
@@ -249,7 +249,7 @@
               onAction(selected);
             }}
             class="pressable w-full min-h-[50px] rounded-[14px] text-[15.5px] font-semibold flex items-center justify-center gap-2"
-            style:background="var(--accent)"
+            style:background="var(--accent-fill)"
             style:color="var(--on-accent)"
           >
             <Icon name="plus-bold" size={14} />

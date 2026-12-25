@@ -19,8 +19,8 @@
   const secondarySet = $derived(new Set(secondaryMuscles));
 
   function fillFor(group: string): string {
-    if (primarySet.has(group)) return 'var(--accent)';
-    if (secondarySet.has(group)) return 'var(--signal-water)';
+    if (primarySet.has(group)) return 'var(--muscle-primary)';
+    if (secondarySet.has(group)) return 'var(--muscle-support)';
     return 'var(--bg-well)';
   }
 

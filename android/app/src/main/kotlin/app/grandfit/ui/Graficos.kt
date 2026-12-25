@@ -147,10 +147,10 @@ fun LinhaDoTempo(pontos: List<Ponto>, descricao: String, meta: Double? = null, f
             lineTo(X0, Y1)
             close()
         }
-        drawPath(area, Brush.verticalGradient(listOf(c.accent.copy(alpha = 0.22f * passo), c.accent.copy(alpha = 0.01f)), Y0, Y1))
+        drawPath(area, Brush.verticalGradient(listOf(c.ring2.copy(alpha = 0.22f * passo), c.ring2.copy(alpha = 0.01f)), Y0, Y1))
         val medida = PathMeasure().apply { setPath(linha, false) }
         val desenhada = Path().also { medida.getSegment(0f, medida.length * passo, it, true) }
-        drawPath(desenhada, c.accent, style = Stroke(2.4f, cap = StrokeCap.Round, join = StrokeJoin.Round))
+        drawPath(desenhada, c.degrade(Offset(X0, 0f), Offset(X1, 0f)), style = Stroke(2.4f, cap = StrokeCap.Round, join = StrokeJoin.Round))
         if (comPontos) {
             pontos.forEachIndexed { i, p -> drawCircle(c.accent, (if (i == pontos.lastIndex) 4.2f else 2.8f) * passo, Offset(x(i), y(p.valor))) }
         } else {

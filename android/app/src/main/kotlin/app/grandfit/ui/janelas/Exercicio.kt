@@ -122,7 +122,7 @@ private fun FavoritoENota(ex: Exercicio) {
             CampoComNome("Nota fixada (altura do banco, pegada, polia)", nota, { nota = it }, dica = "Ex.: Banco no furo 4 · polia altura 10", limite = 240, tamanho = 15f, aoConcluir = ::salvar)
             Row(Modifier.fillMaxWidth(), Arrangement.spacedBy(8.dp, Alignment.End)) {
                 Pilula("Cancelar", cor = c.inkSecondary, tamanho = 13f, altura = 40.dp) { editando = false }
-                Pilula("Salvar nota", fundo = c.accent, cor = c.onAccent, tamanho = 13f, altura = 40.dp, lados = 16.dp, aoTocar = ::salvar)
+                Pilula("Salvar nota", fundo = c.accentFill, cor = c.onAccent, tamanho = 13f, altura = 40.dp, lados = 16.dp, aoTocar = ::salvar)
             }
         }
     } else if (ex.pinnedNote != null) {
@@ -139,11 +139,11 @@ private fun Musculos(ex: Exercicio) {
     Row(Modifier.fillMaxWidth().fundo(c.bgSurface, 18).padding(14.dp), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
         Column(Modifier.weight(1f), Arrangement.spacedBy(6.dp)) {
             Titulo("Músculos recrutados", 14.5f)
-            Legenda(c.accent) {
+            Legenda(c.musclePrimary) {
                 append("Principal: ")
                 withStyle(trecho(c.inkPrimary, 600)) { append(musculo(ex.muscleGroup)) }
             }
-            if (ex.secondaryMuscles.isNotEmpty()) Legenda(c.signalWater) { append("Apoio: ${ex.secondaryMuscles.joinToString(", ") { musculo(it) }}") }
+            if (ex.secondaryMuscles.isNotEmpty()) Legenda(c.muscleSupport) { append("Apoio: ${ex.secondaryMuscles.joinToString(", ") { musculo(it) }}") }
         }
         MapaMuscular(ex.muscleGroup, ex.primaryMuscles, ex.secondaryMuscles, altura = 94.dp)
     }

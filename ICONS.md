@@ -2,7 +2,7 @@
 
 > **Família Aprovada:**
 > - **Refeições (Dieta, Seletor e Modal):** **#07 Comida Real (Flat-Craft)** via `MealIcon.svelte` (`viewBox="0 0 32 32"`, formas geométricas planas autorais sem emojis nem IDs duplicados) — escolhido pelo usuário em 2026-12-16 para trazer calor humano e conexão imediata com alimentação real.
-> - **Navegação, Utilidades & Ações:** **Phosphor Duotone (`ph:*-duotone`) + Phosphor Fill (`ph:*-fill`)** (Direção #05 — Editorial Orgânico), harmonizando com **Cobalto & Giz · Apple Liquid Glass iOS**.
+> - **Navegação, Utilidades & Ações:** **Phosphor Duotone (`ph:*-duotone`) + Phosphor Fill (`ph:*-fill`)** (Direção #05 — Editorial Orgânico), harmonizando com **Verde Vivo & Limão · Apple Liquid Glass iOS**.
 
 ---
 
@@ -12,7 +12,7 @@
   - Camada base translúcida (`opacity: 0.2`) trazendo volume e calor humano sem poluir.
   - Camada principal sólida (`fill="currentColor"`, `opacity: 1.0`) com terminais arredondados e peso óptico calmo.
 - **Estados na Tab Bar (Apple HIG):**
-  - **Aba ativa:** variante **Fill** (`ph:*-fill`) em `--accent` (`#1954EE` claro / `#5C8FFF` escuro) sobre cápsula `--accent-soft`.
+  - **Aba ativa:** variante **Fill** (`ph:*-fill`) em `--accent` sobre cápsula `--accent-soft`.
   - **Aba inativa:** variante **Duotone** (`ph:*-duotone`) em `--ink-secondary` (`#586278` claro / `#97A2B8` escuro).
 - **Tiles de Refeição (`#07 Comida Real · Flat-Craft` — `MealIcon.svelte`, `viewBox="0 0 32 32"`):**
   - Container neutro limpo (`w-10 h-10 rounded-[13px]`, `background: var(--bg-well)` + hairline sutil) destacando as cores naturais de comida tanto no Claro quanto no Escuro (substituindo os quadrados escuros monocromáticos anteriores).

@@ -105,7 +105,7 @@ private fun <T> Escolher(opcoes: List<T>, valor: T, nome: (T) -> String, aoMudar
         val sim = o == valor
         Box(
             Modifier.weight(1f).semantics { stateDescription = if (sim) "Marcado" else "Não marcado" }.toque(papel = Role.RadioButton) { aoMudar(o) }
-                .fundo(if (sim) c.accent else c.bgWell, 12).heightIn(min = 44.dp).padding(horizontal = 4.dp),
+                .fundo(if (sim) c.accentFill else c.bgWell, 12).heightIn(min = 44.dp).padding(horizontal = 4.dp),
             Alignment.Center,
         ) { Texto(nome(o), 14f, peso = 600, cor = if (sim) c.onAccent else c.inkPrimary, alinhar = TextAlign.Center) }
     }
@@ -188,8 +188,8 @@ private fun DesenhoDaBarra(anilhas: List<Double>, barra: Int) {
                         else -> 26
                     }
                     val (cor, letra) = when {
-                        a >= 20 -> c.accent to c.onAccent
-                        a >= 10 -> c.signalExercise to c.bgSurface
+                        a >= 20 -> c.signalExercise to c.bgSurface
+                        a >= 10 -> c.signalSuccess to c.bgSurface
                         a >= 5 -> c.mealBreakfast to c.bgSurface
                         else -> c.inkSecondary to c.bgSurface
                     }
@@ -398,11 +398,11 @@ fun ResumoDoTreino() {
                 Numero("Séries", "${r.session.totalSets}", 20f)
             }
             if (r.kcalBurned > 0 && loja.treino.preferencias.syncToDiary) Row(
-                Modifier.fillMaxWidth().fundo(c.signalExerciseSoft, 15).padding(horizontal = 14.dp, vertical = 10.dp),
+                Modifier.fillMaxWidth().fundo(c.signalSuccessSoft, 15).padding(horizontal = 14.dp, vertical = 10.dp),
                 Arrangement.spacedBy(10.dp), Alignment.CenterVertically,
             ) {
-                Simbolo(Icones.checkCircleDuotone, 18, c.signalExercise)
-                Texto("+${inteiro(r.kcalBurned)} kcal registradas na Dieta", 13f, peso = 600, cor = c.signalExercise)
+                Simbolo(Icones.checkCircleDuotone, 18, c.signalSuccess)
+                Texto("+${inteiro(r.kcalBurned)} kcal registradas na Dieta", 13f, peso = 600, cor = c.signalSuccess)
             }
             if (r.prs.isNotEmpty()) Recordes(r.prs)
             Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {

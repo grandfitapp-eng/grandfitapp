@@ -33,7 +33,7 @@
         <div
           class="motion-bar-x h-full w-full rounded-full"
           style:transform="scaleX({overallRatio})"
-          style:background="var(--signal-exercise)"
+          style:background="var(--signal-success)"
         ></div>
       </div>
     </div>
@@ -78,7 +78,7 @@
                 <span class="text-[14.5px] font-semibold">{m.title}</span>
                 <span
                   class="tnum text-[12px] font-semibold shrink-0"
-                  style:color={m.achieved ? 'var(--signal-exercise)' : 'var(--ink-tertiary)'}
+                  style:color={m.achieved ? 'var(--signal-success)' : 'var(--ink-tertiary)'}
                 >
                   {m.achieved ? 'Conquistado' : `${m.progress}/${m.target}`}
                 </span>
@@ -88,7 +88,7 @@
                 <div
                   class="motion-bar-x h-full w-full rounded-full"
                   style:transform="scaleX({ratio})"
-                  style:background={m.achieved ? 'var(--signal-exercise)' : 'var(--accent)'}
+                  style:background={m.achieved ? 'var(--signal-success)' : 'var(--accent)'}
                 ></div>
               </div>
             </div>

@@ -191,7 +191,7 @@
               customGrams = Math.round(srv.amountInBase * qty);
             }}
             class="pressable min-h-[40px] px-3.5 rounded-full text-[13px] font-semibold"
-            style:background={active ? 'var(--accent)' : 'var(--bg-surface)'}
+            style:background={active ? 'var(--accent-fill)' : 'var(--bg-surface)'}
             style:color={active ? 'var(--on-accent)' : 'var(--ink-primary)'}
             style:border={active ? '1px solid transparent' : '1px solid var(--line-hairline)'}
           >
@@ -202,7 +202,7 @@
           type="button"
           onclick={() => (useCustomGrams = true)}
           class="pressable min-h-[40px] px-3.5 rounded-full text-[13px] font-semibold"
-          style:background={useCustomGrams ? 'var(--accent)' : 'var(--bg-surface)'}
+          style:background={useCustomGrams ? 'var(--accent-fill)' : 'var(--bg-surface)'}
           style:color={useCustomGrams ? 'var(--on-accent)' : 'var(--ink-primary)'}
           style:border={useCustomGrams ? '1px solid transparent' : '1px solid var(--line-hairline)'}
         >

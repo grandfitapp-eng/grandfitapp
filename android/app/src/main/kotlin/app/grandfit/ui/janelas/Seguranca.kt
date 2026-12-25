@@ -213,7 +213,7 @@ private fun EmailAtual(conta: Conta, codigo: String, aoMudar: (String) -> Unit, 
                 Texto("E-mail atual", 12f, peso = 500, cor = c.inkSecondary)
                 Texto(conta.email, 15f, peso = 600)
             }
-            if (conta.emailVerified) Selo("Verificado", c.signalExerciseSoft, c.signalExercise, Icones.checkCircleDuotone)
+            if (conta.emailVerified) Selo("Verificado", c.signalSuccessSoft, c.signalSuccess, Icones.checkCircleDuotone)
             else Selo("Pendente", c.mealBreakfastSoft, c.mealBreakfast)
         }
         if (!conta.emailVerified) {
@@ -226,7 +226,7 @@ private fun EmailAtual(conta: Conta, codigo: String, aoMudar: (String) -> Unit, 
                         p.recado = "Enviamos um novo código de 6 dígitos para o seu e-mail."
                     }
                 }
-                Pilula("Confirmar", fundo = c.accent, cor = c.onAccent, tamanho = 14f, lados = 16.dp, ligado = codigo.length == 6 && !p.trabalhando, aoTocar = confirmar)
+                Pilula("Confirmar", fundo = c.accentFill, cor = c.onAccent, tamanho = 14f, lados = 16.dp, ligado = codigo.length == 6 && !p.trabalhando, aoTocar = confirmar)
             }
         }
     }

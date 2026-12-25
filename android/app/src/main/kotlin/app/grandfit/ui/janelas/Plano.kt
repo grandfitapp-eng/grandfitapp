@@ -110,7 +110,7 @@ fun MedidorImc(alturaCm: Double, pesoKg: Double, idade: Int) {
                     val fim = min(f.ate, 40.0)
                     val cor = when (f.tom) {
                         Tom.Agua -> c.signalWater
-                        Tom.Bom -> c.signalExercise
+                        Tom.Bom -> c.signalSuccess
                         Tom.Atencao -> c.mealBreakfast
                         Tom.Acima -> c.signalOver
                     }

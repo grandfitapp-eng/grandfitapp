@@ -225,7 +225,7 @@
             type="button"
             onclick={() => app.openCreateFood({ tab: 'recipe' })}
             class="pressable inline-flex items-center gap-1.5 mt-2 min-h-[44px] px-4 rounded-full text-[13.5px] font-semibold"
-            style:background="var(--accent)"
+            style:background="var(--accent-fill)"
             style:color="var(--on-accent)"
           >
             <Icon name="plus-bold" size={13} />
@@ -267,8 +267,8 @@
                   onclick={() => quickAddRecipe(rec)}
                   aria-label="Adicionar {rec.name} em {app.targetMealSlot.name}"
                   class="pressable flex items-center justify-center w-11 h-11 min-w-[44px] min-h-[44px] rounded-full transition-colors"
-                  style:background={recConfirmed ? 'var(--signal-exercise-soft)' : 'var(--accent-soft)'}
-                  style:color={recConfirmed ? 'var(--signal-exercise)' : 'var(--accent)'}
+                  style:background={recConfirmed ? 'var(--signal-success-soft)' : 'var(--accent-soft)'}
+                  style:color={recConfirmed ? 'var(--signal-success)' : 'var(--accent)'}
                 >
                   {#key recConfirmed}
                     <span class="inline-action-icon inline-flex">
@@ -423,8 +423,8 @@
                 onclick={() => quickAddFood(food)}
                 aria-label="Adicionar {food.name} em {app.targetMealSlot.name}"
                 class="pressable flex items-center justify-center w-11 h-11 min-w-[44px] min-h-[44px] rounded-full shrink-0 transition-colors"
-                style:background={isAdded ? 'var(--signal-exercise-soft)' : 'var(--accent-soft)'}
-                style:color={isAdded ? 'var(--signal-exercise)' : 'var(--accent)'}
+                style:background={isAdded ? 'var(--signal-success-soft)' : 'var(--accent-soft)'}
+                style:color={isAdded ? 'var(--signal-success)' : 'var(--accent)'}
               >
                 {#key isAdded}
                   <span class="inline-action-icon inline-flex">
@@ -451,7 +451,7 @@
       type="button"
       onclick={() => app.openCreateFood()}
       class="pressable inline-flex items-center gap-1.5 min-h-[44px] px-4 rounded-full text-[13.5px] font-semibold shrink-0"
-      style:background="var(--accent)"
+      style:background="var(--accent-fill)"
       style:color="var(--on-accent)"
     >
       <Icon name="plus-bold" size={13} />
@@ -480,7 +480,7 @@
         type="button"
         onclick={submitBatch}
         class="pressable flex-1 h-[52px] px-5 rounded-full text-[14.5px] font-bold flex items-center justify-center gap-2 tnum shadow-lg"
-        style:background="var(--accent)"
+        style:background="var(--accent-fill)"
         style:color="var(--on-accent)"
       >
         <Icon name="plus-bold" size={14} />

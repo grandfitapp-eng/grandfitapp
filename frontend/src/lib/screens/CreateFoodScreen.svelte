@@ -407,7 +407,7 @@
               aria-label="Compartilhar alimento com a comunidade"
               onclick={() => (shareCommunity = !shareCommunity)}
               class="relative inline-flex items-center w-[50px] h-[30px] rounded-full shrink-0 p-0.5 transition-colors"
-              style:background={shareCommunity ? 'var(--accent)' : 'var(--bg-well)'}
+              style:background={shareCommunity ? 'var(--toggle-on)' : 'var(--bg-well)'}
             >
               <span
                 class="block w-[26px] h-[26px] rounded-full shadow-sm transition-transform"

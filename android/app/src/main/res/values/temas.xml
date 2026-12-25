@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="tela">#F5F7FA</color>
-    <color name="cobalto">#1954EE</color>
+    <color name="tela">#F4F8F6</color>
+    <color name="marca">#00A651</color>
     <bool name="barra_clara">true</bool>
     <style name="Tema.GrandFit" parent="@android:style/Theme.Material.Light.NoActionBar">
         <item name="android:windowBackground">@color/tela</item>
@@ -11,7 +11,7 @@
     <style name="Tema.Abertura" parent="Theme.SplashScreen">
         <item name="windowSplashScreenBackground">@color/tela</item>
         <item name="windowSplashScreenAnimatedIcon">@drawable/ic_marca</item>
-        <item name="windowSplashScreenIconBackgroundColor">@color/cobalto</item>
+        <item name="windowSplashScreenIconBackgroundColor">@color/marca</item>
         <item name="postSplashScreenTheme">@style/Tema.GrandFit</item>
         <item name="android:windowLightStatusBar">@bool/barra_clara</item>
         <item name="android:windowLightNavigationBar">@bool/barra_clara</item>

@@ -155,7 +155,7 @@ fun Busca() {
                         Texto("Não encontrou?", 14.5f, peso = 600)
                         Texto("Cadastre um alimento ou monte uma receita.", 12.5f, cor = c.inkSecondary)
                     }
-                    Pilula("Criar alimento", icone = Icones.plusBold, tamanhoIcone = 13, fundo = c.accent, cor = c.onAccent, lados = 16.dp) { loja.nav.abrir(Tela.Criar()) }
+                    Pilula("Criar alimento", icone = Icones.plusBold, tamanhoIcone = 13, fundo = c.accentFill, cor = c.onAccent, lados = 16.dp) { loja.nav.abrir(Tela.Criar()) }
                 }
             }
         }
@@ -169,7 +169,7 @@ fun Busca() {
                                 val lote = escolhidos
                                 escolhidos = emptyList()
                                 loja.fazer { loja.diario.adicionarVarios(lote) }
-                            }.fundo(c.accent, 26).heightIn(min = 52.dp).padding(horizontal = 18.dp, vertical = 8.dp),
+                            }.fundo(c.accentFill, 26).heightIn(min = 52.dp).padding(horizontal = 18.dp, vertical = 8.dp),
                             Arrangement.spacedBy(8.dp, Alignment.CenterHorizontally), Alignment.CenterVertically,
                         ) {
                             Simbolo(Icones.plusBold, 14, c.onAccent)
@@ -253,14 +253,14 @@ private fun Adicionar(rotulo: String, acao: suspend () -> Unit) {
             feito = false
         }
     }
-    val cor = if (feito) c.signalExercise else c.accent
+    val cor = if (feito) c.signalSuccess else c.accent
     Box(
         Modifier.toque(rotulo) {
             if (!feito) {
                 feito = true
                 loja.fazer(acao)
             }
-        }.fundo(if (feito) c.signalExerciseSoft else c.accentSoft, CircleShape).padding(14.dp),
+        }.fundo(if (feito) c.signalSuccessSoft else c.accentSoft, CircleShape).padding(14.dp),
     ) { IconeQueTroca(if (feito) Icones.checkBold else Icones.plusBold, 16, cor) }
 }
 

@@ -73,7 +73,7 @@
     <Active />
   {/await}
 {:else}
-  <!-- 10 · Aba Treino (Hub Fitness — Apple Liquid Glass · Cobalto & Giz) -->
+  <!-- 10 · Aba Treino (Hub Fitness — Apple Liquid Glass · Verde Vivo & Limão) -->
   <section aria-label="Treino e fichas" class="space-y-4">
     <header class="flex items-center justify-between gap-2 pt-1">
       <h1 class="text-[28px] font-bold tracking-[-0.03em] leading-tight">Treino</h1>
@@ -151,7 +151,7 @@
             type="button"
             onclick={() => workout.openActiveWorkoutScreen()}
             class="pressable w-full min-h-[50px] rounded-[14px] text-[15.5px] font-semibold flex items-center justify-center gap-2"
-            style:background="var(--accent)"
+            style:background="var(--accent-fill)"
             style:color="var(--on-accent)"
           >
             <Icon name="play-fill" size={14} />
@@ -190,7 +190,7 @@
               type="button"
               onclick={() => workout.startRoutine(today)}
               class="pressable flex-1 min-h-[50px] rounded-[14px] text-[15.5px] font-semibold flex items-center justify-center gap-2"
-              style:background="var(--accent)"
+              style:background="var(--accent-fill)"
               style:color="var(--on-accent)"
             >
               <Icon name="play-fill" size={14} />
@@ -221,7 +221,7 @@
               type="button"
               onclick={() => workout.startFreeWorkout()}
               class="pressable flex-1 min-h-[50px] px-2 rounded-[14px] text-[14.5px] font-semibold flex items-center justify-center gap-1.5"
-              style:background="var(--accent)"
+              style:background="var(--accent-fill)"
               style:color="var(--on-accent)"
             >
               <Icon name="play-fill" size={14} />

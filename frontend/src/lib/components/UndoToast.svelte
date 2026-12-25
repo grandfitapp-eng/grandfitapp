@@ -31,7 +31,7 @@
               type="button"
               onclick={() => toast.onUndo?.()}
               class="pressable inline-flex items-center gap-1.5 min-h-[36px] px-3.5 rounded-full text-[13.5px] font-semibold"
-              style:background="var(--accent)"
+              style:background="var(--accent-fill)"
               style:color="var(--on-accent)"
             >
               <Icon name="clock-counter-clockwise-duotone" size={14} />

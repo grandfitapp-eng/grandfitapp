@@ -210,7 +210,7 @@
         class="pressable inline-flex items-center gap-1.5 min-h-[44px] text-[13.5px]"
         style:color="var(--ink-secondary)"
       >
-        <span style:color={app.isOnline ? 'var(--signal-exercise)' : 'var(--ink-tertiary)'}>
+        <span style:color={app.isOnline ? 'var(--signal-success)' : 'var(--ink-tertiary)'}>
           <Icon name={app.isOnline ? 'cloud-check-duotone' : 'cloud-slash-duotone'} size={17} />
         </span>
         <span>{sync}</span>

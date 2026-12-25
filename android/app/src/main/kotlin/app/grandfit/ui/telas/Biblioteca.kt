@@ -192,7 +192,7 @@ private fun Opcao(
 
 @Composable
 private fun DeEquipamento(nome: String, ativo: Boolean, aoTocar: () -> Unit) =
-    Opcao(nome, ativo, if (ativo) cores.accent else cores.bgSurface, if (ativo) cores.onAccent else cores.inkSecondary, aoTocar = aoTocar)
+    Opcao(nome, ativo, if (ativo) cores.accentFill else cores.bgSurface, if (ativo) cores.onAccent else cores.inkSecondary, aoTocar = aoTocar)
 
 @Composable
 private fun LinhaDoExercicio(ex: Exercicio, troca: Boolean, aoAbrir: () -> Unit, aoEscolher: (() -> Unit)?) {
@@ -231,7 +231,7 @@ private fun NadaAchado(f: FiltroExercicios) {
         Texto("Limpe os filtros ativos ou cadastre um movimento personalizado para usar nas suas fichas.", 13f, cor = c.inkSecondary, alinhar = TextAlign.Center)
         Row(Modifier.padding(top = 4.dp), Arrangement.spacedBy(8.dp), Alignment.CenterVertically) {
             Pilula("Ver catálogo completo", Modifier.weight(1f, false), fundo = c.bgWell, lados = 16.dp) { loja.treino.filtrar(FiltroExercicios()) }
-            Pilula("Criar exercício", Modifier.weight(1f, false), fundo = c.accent, cor = c.onAccent, lados = 16.dp) { loja.nav.abrir(Janela.CriarExercicio) }
+            Pilula("Criar exercício", Modifier.weight(1f, false), fundo = c.accentFill, cor = c.onAccent, lados = 16.dp) { loja.nav.abrir(Janela.CriarExercicio) }
         }
     }
 }

@@ -1,7 +1,7 @@
 # GrandFit — System Design
 
 > **Referência funcional:** [docs/funcionalidades.md](./funcionalidades.md) (`F01`–`F35`)  
-> **Identidade visual & UI:** [docs/DESIGN.md](./DESIGN.md) (Direção **Cobalto & Giz**)  
+> **Identidade visual & UI:** [docs/DESIGN.md](./DESIGN.md) (Direção **Verde Vivo & Limão**)  
 > **Stack:** Svelte 5 + Vite + Tailwind CSS v4 + PWA (`frontend/`) · Rust + Axum + Tokio + SQLx + PostgreSQL 17 + Meilisearch (`backend/`)
 
 ---
@@ -35,7 +35,7 @@ Cenário inicial planejado para **50.000 usuários ativos diários (DAU)** (esca
 ```mermaid
 flowchart TB
     subgraph Client["PWA Mobile — iOS & Android (Svelte 5 + Vite)"]
-        UI["Telas Mobile (Cobalto & Giz)"]
+        UI["Telas Mobile (Verde Vivo & Limão)"]
         IDB["IndexedDB (Cache + Outbox Sync)"]
         SW["Service Worker (Workbox)"]
         SCAN["Scanner Worker (BarcodeDetector / zxing-wasm lazy)"]

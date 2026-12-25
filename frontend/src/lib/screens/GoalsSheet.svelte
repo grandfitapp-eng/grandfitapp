@@ -346,7 +346,7 @@
           aria-label="Variar meta calórica no fim de semana"
           onclick={() => (varyWeekend = !varyWeekend)}
           class="relative inline-flex items-center w-[50px] h-[30px] rounded-full shrink-0 transition-colors p-0.5"
-          style:background={varyWeekend ? 'var(--accent)' : 'var(--bg-well)'}
+          style:background={varyWeekend ? 'var(--toggle-on)' : 'var(--bg-well)'}
         >
           <span
             class="block w-[26px] h-[26px] rounded-full shadow-sm transition-transform"
@@ -395,7 +395,7 @@
         aria-label="Somar exercícios à meta diária"
         onclick={() => (addExercise = !addExercise)}
         class="relative inline-flex items-center w-[50px] h-[30px] rounded-full shrink-0 transition-colors p-0.5"
-        style:background={addExercise ? 'var(--accent)' : 'var(--bg-well)'}
+        style:background={addExercise ? 'var(--toggle-on)' : 'var(--bg-well)'}
       >
         <span
           class="block w-[26px] h-[26px] rounded-full shadow-sm transition-transform"

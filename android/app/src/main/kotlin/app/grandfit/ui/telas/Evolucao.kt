@@ -215,7 +215,7 @@ private fun Nutrientes(r: Resumo, periodo: String) {
             Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
                 LinhaDaTabela(
                     n.label, "${inteiro(n.avgValue)} ${n.unit}", "${inteiro(n.targetValue)} ${n.unit}", "${arredondar(n.pct)}%", 13.5f, 400, c.inkPrimary, c.inkSecondary,
-                    if (alerta) c.signalOver else if (n.avgValue == 0.0) c.inkTertiary else c.signalExercise,
+                    if (alerta) c.signalOver else if (n.avgValue == 0.0) c.inkTertiary else c.signalSuccess,
                 )
                 Barra((n.pct / 100).toFloat(), if (alerta) c.signalOver else if (n.avgValue == 0.0) Color.Transparent else c.accent, altura = 4.dp)
             }
@@ -308,9 +308,9 @@ private fun Volume(f: ResumoForca) = Cartao {
             val ideal = m.weeklySets in 10.0..20.0
             Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 Texto(musculo(m.muscleGroup), 13f, Modifier.weight(1f), peso = 500)
-                Texto("${decimal(m.weeklySets)} séries por semana", 13f, peso = 600, cor = if (ideal) c.signalExercise else c.inkPrimary)
+                Texto("${decimal(m.weeklySets)} séries por semana", 13f, peso = 600, cor = if (ideal) c.signalSuccess else c.inkPrimary)
             }
-            Barra((m.weeklySets / maior).toFloat(), if (ideal) c.signalExercise else c.accent, altura = 8.dp)
+            Barra((m.weeklySets / maior).toFloat(), if (ideal) c.signalSuccess else c.inkTertiary, altura = 8.dp)
         }
     }
 }

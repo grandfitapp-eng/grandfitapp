@@ -222,7 +222,7 @@ private fun Rodape() {
             Modifier.toque("Sincronização: $situacao") { loja.fazer { loja.sincronizar() } }.heightIn(min = 44.dp),
             Arrangement.spacedBy(6.dp), Alignment.CenterVertically,
         ) {
-            Simbolo(if (ligada) Icones.cloudCheckDuotone else Icones.cloudSlashDuotone, 17, if (ligada) c.signalExercise else c.inkTertiary)
+            Simbolo(if (ligada) Icones.cloudCheckDuotone else Icones.cloudSlashDuotone, 17, if (ligada) c.signalSuccess else c.inkTertiary)
             Texto(situacao, 13.5f, cor = c.inkSecondary)
         }
         Pilula("Sair da conta", cor = c.signalOver, lados = 0.dp) { loja.fazer { loja.sair() } }

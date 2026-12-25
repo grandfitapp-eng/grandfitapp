@@ -123,7 +123,7 @@
               aria-label="Ativar lembrete {rem.mealName}"
               onclick={() => app.toggleReminder(rem)}
               class="relative inline-flex items-center w-[46px] h-[28px] rounded-full transition-colors duration-200 p-0.5"
-              style:background={rem.enabled ? 'var(--accent)' : 'var(--bg-well)'}
+              style:background={rem.enabled ? 'var(--toggle-on)' : 'var(--bg-well)'}
             >
               <span
                 class="block w-[24px] h-[24px] rounded-full shadow-sm"
@@ -180,7 +180,7 @@
         onclick={addNew}
         disabled={!mealName.trim()}
         class="pressable w-full min-h-[44px] rounded-[12px] text-[14px] font-semibold disabled:opacity-45"
-        style:background="var(--accent)"
+        style:background="var(--accent-fill)"
         style:color="var(--on-accent)"
       >
         Adicionar lembrete

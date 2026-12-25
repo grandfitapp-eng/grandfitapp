@@ -213,7 +213,7 @@ private fun LinhaDaPessoa(p: Pessoa) {
             Texto(p.bio ?: quantos(p.postsCount, "publicação", "publicações"), 12f, cor = c.inkSecondary)
         }
         Pilula(
-            if (p.isFollowing) "Seguindo" else "Seguir", fundo = if (p.isFollowing) c.bgWell else c.accent, cor = if (p.isFollowing) c.inkPrimary else c.onAccent,
+            if (p.isFollowing) "Seguindo" else "Seguir", fundo = if (p.isFollowing) c.bgWell else c.accentFill, cor = if (p.isFollowing) c.inkPrimary else c.onAccent,
             tamanho = 13f, altura = 40.dp, lados = 14.dp, rotulo = if (p.isFollowing) "Deixar de seguir ${p.displayName}" else "Seguir ${p.displayName}",
         ) { loja.fazer { loja.comunidade.seguir(p) } }
     }
@@ -274,7 +274,7 @@ fun Comentarios(p: Publicacao) {
             }
             Row(Modifier.padding(top = 6.dp), Arrangement.spacedBy(8.dp), Alignment.CenterVertically) {
                 Campo(novo, { novo = it }, "Novo comentário", Modifier.weight(1f), dica = "Escrever comentário...", limite = 300, tamanho = 15f, altura = 46.dp, acao = ImeAction.Send, aoConcluir = ::enviar)
-                Pilula(if (enviando) "Enviando..." else "Enviar", fundo = c.accent, cor = c.onAccent, altura = 46.dp, lados = 16.dp, ligado = novo.isNotBlank() && !enviando, aoTocar = ::enviar)
+                Pilula(if (enviando) "Enviando..." else "Enviar", fundo = c.accentFill, cor = c.onAccent, altura = 46.dp, lados = 16.dp, ligado = novo.isNotBlank() && !enviando, aoTocar = ::enviar)
             }
         }
     }

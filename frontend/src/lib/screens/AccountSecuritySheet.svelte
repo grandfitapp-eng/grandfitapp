@@ -218,8 +218,8 @@
           {#if user.emailVerified}
             <span
               class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-[12px] font-semibold shrink-0"
-              style:background="var(--signal-exercise-soft)"
-              style:color="var(--signal-exercise)"
+              style:background="var(--signal-success-soft)"
+              style:color="var(--signal-success)"
             >
               <Icon name="check-circle-duotone" size={14} />
               Verificado
@@ -258,7 +258,7 @@
                 type="submit"
                 disabled={loading || verifyCode.length !== 6}
                 class="pressable min-h-[44px] px-4 rounded-[12px] text-[14px] font-semibold disabled:opacity-50"
-                style:background="var(--accent)"
+                style:background="var(--accent-fill)"
                 style:color="var(--on-accent)"
               >
                 Confirmar
@@ -425,7 +425,7 @@
         form="change-email-form"
         disabled={loading}
         class="pressable w-full h-[50px] rounded-[14px] text-[15.5px] font-semibold disabled:opacity-60"
-        style:background="var(--accent)"
+        style:background="var(--accent-fill)"
         style:color="var(--on-accent)"
       >
         {loading
@@ -451,7 +451,7 @@
         form="change-password-form"
         disabled={loading}
         class="pressable w-full h-[50px] rounded-[14px] text-[15.5px] font-semibold disabled:opacity-60"
-        style:background="var(--accent)"
+        style:background="var(--accent-fill)"
         style:color="var(--on-accent)"
       >
         {loading ? 'Salvando...' : 'Atualizar senha'}
