@@ -2,6 +2,7 @@
 # Prepara a pasta de trabalho das animações: Blender portátil e corpo humano do MakeHuman (CC0).
 # Nada é instalado no sistema; tudo fica em $GRANDFIT_MOTION_CACHE (~1,5 GB).
 set -euo pipefail
+curl() { command curl --retry 6 --retry-all-errors --retry-delay 4 "$@"; }
 cache="${GRANDFIT_MOTION_CACHE:-$HOME/.cache/grandfit-anim}"
 blender=blender-4.5.18-linux-x64
 mh_commit=a8bc2d54ff0ac92e78ff71431b1023eda42bf482
@@ -26,7 +27,7 @@ done
 # corpo musculoso, pele, olhos, cabelo e tênis: pacote oficial do MakeHuman (CC0)
 if [ ! -d "$cache/packs/sys/proxymeshes" ]; then
   mkdir -p "$cache/packs/sys" && cd "$cache/packs"
-  curl -fsLO --retry 3 https://files.makehumancommunity.org/asset_packs/makehuman_system_assets/makehuman_system_assets_cc0.zip
+  curl -fsLO https://files.makehumancommunity.org/asset_packs/makehuman_system_assets/makehuman_system_assets_cc0.zip
   unzip -qo makehuman_system_assets_cc0.zip 'proxymeshes/male_*' 'hair/short0*' 'clothes/shoes0*' 'skins/young_*_male*' 'eyebrows/*' 'eyelashes/eyelashes01/*' 'eyes/*' 'packs/*' -d sys
   rm makehuman_system_assets_cc0.zip
 fi
@@ -39,7 +40,7 @@ if [ ! -d "$cache/bp3d/obj" ]; then
   part=$((size / 8 + 1))
   for i in 0 1 2 3 4 5 6 7; do
     end=$((i * part + part - 1)); [ $end -lt "$size" ] || end=$((size - 1))
-    curl -fsL --retry 3 -r $((i * part))-$end "$url" -o "part$i" &
+    curl -fsL -r $((i * part))-$end "$url" -o "part$i" &
   done
   wait
   cat part0 part1 part2 part3 part4 part5 part6 part7 > isa.zip
