@@ -1,16 +1,25 @@
 package app.grandfit.velocidade
 
 import androidx.benchmark.macro.MacrobenchmarkScope
+import androidx.test.platform.app.InstrumentationRegistry
 import androidx.test.uiautomator.By
 import androidx.test.uiautomator.BySelector
 import androidx.test.uiautomator.Direction
 import androidx.test.uiautomator.UiObject2
 import androidx.test.uiautomator.Until
+import java.io.File
 
 const val APP = "app.grandfit.medida"
 
 private fun MacrobenchmarkScope.achar(s: BySelector, ms: Long = 30_000): UiObject2 =
-    checkNotNull(device.wait(Until.findObject(s), ms)) { "Não apareceu: $s" }
+    device.wait(Until.findObject(s), ms) ?: run {
+        // Uma foto e a lista do que estava na tela dizem o motivo.
+        val pasta = InstrumentationRegistry.getInstrumentation().context.externalMediaDirs.first()
+        val nome = "falha-${System.currentTimeMillis()}"
+        device.takeScreenshot(File(pasta, "$nome.png"))
+        device.dumpWindowHierarchy(File(pasta, "$nome.xml"))
+        error("Não apareceu: $s")
+    }
 
 /** Cria uma conta pela tela, se ainda não houver, e deixa o Diário pronto. */
 fun MacrobenchmarkScope.prepararConta() {
