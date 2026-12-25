@@ -460,6 +460,8 @@ class WorkoutStore {
       this.detailLoading = true;
       try {
         const remote = await workoutsApi.getExerciseDetail(ex.id);
+        // A pessoa já fechou, ou abriu outro: a resposta atrasada não pode reabrir a janela.
+        if (this.detailExercise?.id !== ex.id) return;
         this.detailPayload = remote;
         this.detailExercise = remote.exercise;
       } catch {

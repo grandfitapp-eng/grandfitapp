@@ -82,3 +82,22 @@ test('exercício criado pelo GrandFit aparece na busca com texto e demonstraçã
   await expect(image).toHaveAttribute('src', MOTION);
   await expect(page.getByText('Desça devagar até encostar os calcanhares no chão.')).toBeVisible();
 });
+
+test('fechar o detalhe antes de ele terminar de carregar não abre a janela de novo', async ({ page }) => {
+  await createAccount(page, 'Pessoa Demonstração');
+  await page.goto('/');
+  await openLibrary(page);
+  let answered = 0;
+  await page.route(/\/api\/v1\/workouts\/exercises\/[0-9a-f-]{36}$/, async (route) => {
+    const response = await route.fetch();
+    await page.waitForTimeout(1200);
+    await route.fulfill({ response });
+    answered += 1;
+  });
+  const { dialog } = await openExercise(page, 'Leg press 45°');
+  await dialog.getByRole('button', { name: 'Fechar', exact: true }).click();
+  await expect(dialog).toBeHidden();
+  await expect.poll(() => answered).toBe(1);
+  await page.waitForTimeout(300);
+  await expect(dialog).toBeHidden();
+});
