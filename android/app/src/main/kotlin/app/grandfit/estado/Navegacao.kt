@@ -6,7 +6,6 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import app.grandfit.dados.Alimento
 import app.grandfit.dados.Exercicio
-import app.grandfit.dados.Ficha
 import app.grandfit.dados.ItemRefeicao
 import app.grandfit.dados.Publicacao
 import app.grandfit.dados.Treino
@@ -30,10 +29,10 @@ sealed interface Tela {
     data class Criar(val codigo: String = "", val receita: Boolean = false) : Tela
     data object Leitor : Tela
     data class Biblioteca(val modo: Escolher = Escolher.SoVer) : Tela
-    data class EditarFicha(val ficha: Ficha?) : Tela
+    class EditarFicha(val rascunho: RascunhoFicha) : Tela
     data object AoVivo : Tela
     data object Historico : Tela
-    data object Gerador : Tela
+    class Gerador(val estado: EstadoGerador) : Tela
 }
 
 /** Janelas que abrem por cima, uma sobre a outra. */
@@ -59,7 +58,9 @@ sealed interface Janela {
     data object PreferenciasTreino : Janela
     data class DetalheExercicio(val id: String, val rotulo: String? = null, val aoEscolher: ((Exercicio) -> Unit)? = null) : Janela
     data object CriarExercicio : Janela
-    data object Anilhas : Janela
+    data class Anilhas(val pesoKg: Double) : Janela
+    data class TrocarGerado(val estado: EstadoGerador, val slug: String) : Janela
+    data class SalvarGerado(val estado: EstadoGerador, val nome: String) : Janela
     data class DetalheTreino(val treino: Treino) : Janela
     data object ResumoTreino : Janela
     data class Comentarios(val publicacao: Publicacao) : Janela

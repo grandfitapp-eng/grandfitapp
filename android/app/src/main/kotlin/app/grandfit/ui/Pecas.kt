@@ -408,6 +408,7 @@ fun Campo(
     erro: Boolean = false,
     ligado: Boolean = true,
     transformar: VisualTransformation = VisualTransformation.None,
+    lados: Dp = 14.dp,
     depois: (@Composable RowScope.() -> Unit)? = null,
 ) {
     val c = cores
@@ -428,7 +429,7 @@ fun Campo(
     ) { interno ->
         Row(
             Modifier.fundo(fundo, raio).contorno(borda, raio, if (focado || erro) 1.5.dp else 1.dp)
-                .heightIn(min = altura).padding(horizontal = 14.dp, vertical = if (linhas > 1) 12.dp else 6.dp),
+                .heightIn(min = altura).padding(horizontal = lados, vertical = if (linhas > 1) 12.dp else 6.dp),
             verticalAlignment = if (linhas > 1) Alignment.Top else Alignment.CenterVertically,
         ) {
             Box(Modifier.weight(1f), if (alinhar == TextAlign.Center) Alignment.Center else Alignment.CenterStart) {
@@ -572,3 +573,38 @@ fun Vazio(icone: Icone, titulo: String, texto: String?, modifier: Modifier = Mod
 
 @Composable
 fun Preencher(modifier: Modifier = Modifier) = Box(modifier.fillMaxSize())
+
+/** Volta para a tela anterior, no alto à esquerda. */
+@Composable
+fun Voltar(texto: String = "Voltar", cor: Color = cores.accent, aoTocar: () -> Unit = LocalLoja.current.nav::voltar) = Row(
+    Modifier.toque(aoTocar = aoTocar).heightIn(min = 44.dp).padding(end = 10.dp),
+    Arrangement.spacedBy(6.dp), Alignment.CenterVertically,
+) {
+    Simbolo(Icones.arrowLeftBold, 16, cor)
+    Texto(texto, 15f, peso = 600, cor = cor)
+}
+
+/** Título de um grupo de linhas, com uma ação discreta à direita. */
+@Composable
+fun TituloDoGrupo(titulo: String, acao: String? = null, icone: Icone? = null, seta: Boolean = false, aoTocar: () -> Unit = {}) = Row(
+    Modifier.fillMaxWidth().heightIn(min = 44.dp).padding(horizontal = 4.dp), Arrangement.SpaceBetween, Alignment.CenterVertically,
+) {
+    Titulo(titulo, 16f, Modifier.weight(1f), espaco = -0.015f)
+    if (acao != null) Row(
+        Modifier.toque(aoTocar = aoTocar).heightIn(min = 44.dp).padding(start = 12.dp), Arrangement.spacedBy(5.dp), Alignment.CenterVertically,
+    ) {
+        if (icone != null) Simbolo(icone, 11, cores.accent)
+        Texto(acao, 13.5f, peso = 600, cor = cores.accent)
+        if (seta) Simbolo(Icones.caretRightBold, 11, cores.accent)
+    }
+}
+
+/** Um número com o nome em cima. */
+@Composable
+fun RowScope.Numero(nome: String, valor: String, tamanho: Float = 18f, cor: Color = cores.inkPrimary) = Column(
+    Modifier.weight(1f).fillMaxHeight().fundo(cores.bgSurface, 16).padding(horizontal = 8.dp, vertical = 12.dp),
+    Arrangement.spacedBy(2.dp), Alignment.CenterHorizontally,
+) {
+    Texto(nome, 11.5f, cor = cores.inkSecondary, alinhar = TextAlign.Center)
+    Texto(valor, tamanho, peso = 700, cor = cor, alinhar = TextAlign.Center, altura = CURTA)
+}

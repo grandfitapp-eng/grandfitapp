@@ -206,6 +206,8 @@ class TreinoLoja(private val loja: Loja, private val app: Application) {
 
     fun exercicio(id: String): Exercicio? = exercicios[id]
 
+    val favoritos: Set<String> get() = exercicios.values.filter { it.isFavorite }.mapTo(HashSet()) { it.id }
+
     fun doMusculo(musculo: String, menos: String): List<Exercicio> =
         exercicios.values.filter { it.muscleGroup == musculo && it.id != menos }.take(6)
 

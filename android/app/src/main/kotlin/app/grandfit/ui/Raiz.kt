@@ -49,10 +49,14 @@ import app.grandfit.estado.Aba
 import app.grandfit.estado.Janela
 import app.grandfit.estado.Tela
 import app.grandfit.ui.janelas.Agua
+import app.grandfit.ui.janelas.Anilhas
 import app.grandfit.ui.janelas.Atividade
 import app.grandfit.ui.janelas.AvisarErro
 import app.grandfit.ui.janelas.Conquistas
 import app.grandfit.ui.janelas.Conta
+import app.grandfit.ui.janelas.CriarExercicio
+import app.grandfit.ui.janelas.DetalheDoExercicio
+import app.grandfit.ui.janelas.DetalheDoTreino
 import app.grandfit.ui.janelas.Lembretes
 import app.grandfit.ui.janelas.Metas
 import app.grandfit.ui.janelas.MeusDados
@@ -60,13 +64,23 @@ import app.grandfit.ui.janelas.NomeDaRefeicao
 import app.grandfit.ui.janelas.OrganizarRefeicoes
 import app.grandfit.ui.janelas.Peso
 import app.grandfit.ui.janelas.Porcao
+import app.grandfit.ui.janelas.PreferenciasDeTreino
 import app.grandfit.ui.janelas.Privacidade
 import app.grandfit.ui.janelas.RefeicaoAberta
+import app.grandfit.ui.janelas.ResumoDoTreino
+import app.grandfit.ui.janelas.SalvarGerado
 import app.grandfit.ui.janelas.Seguranca
 import app.grandfit.ui.janelas.Simulacao
+import app.grandfit.ui.janelas.TrocarGerado
+import app.grandfit.ui.telas.AbaTreino
+import app.grandfit.ui.telas.AoVivo
+import app.grandfit.ui.telas.Biblioteca
 import app.grandfit.ui.telas.Busca
 import app.grandfit.ui.telas.Configuracao
 import app.grandfit.ui.telas.Diario
+import app.grandfit.ui.telas.EditarFicha
+import app.grandfit.ui.telas.GerarTreino
+import app.grandfit.ui.telas.Historico
 import app.grandfit.ui.telas.Perfil
 import app.grandfit.ui.telas.SemConta
 
@@ -123,7 +137,7 @@ private fun TelaDaAba(aba: Aba) {
     val temConta = LocalLoja.current.temConta
     when (aba) {
         Aba.Diario -> if (temConta) Diario() else SemConta(Aba.Diario)
-        Aba.Treino -> EmBreve("Treino")
+        Aba.Treino -> AbaTreino()
         Aba.Progresso -> if (temConta) EmBreve("Progresso") else SemConta(Aba.Progresso)
         Aba.Comunidade -> EmBreve("Comunidade")
         Aba.Perfil -> Perfil()
@@ -134,6 +148,11 @@ private fun TelaDaAba(aba: Aba) {
 private fun TelaInteira(tela: Tela) = when (tela) {
     Tela.Configuracao -> Configuracao()
     is Tela.Busca -> Busca()
+    is Tela.Biblioteca -> Biblioteca(tela.modo)
+    is Tela.EditarFicha -> EditarFicha(tela.rascunho)
+    Tela.AoVivo -> AoVivo()
+    Tela.Historico -> Historico()
+    is Tela.Gerador -> GerarTreino(tela.estado)
     else -> EmBreve("")
 }
 
@@ -157,6 +176,14 @@ private fun JanelaAberta(j: Janela) = when (j) {
     Janela.Seguranca -> Seguranca()
     Janela.Privacidade -> Privacidade()
     Janela.Simulacao -> Simulacao()
+    Janela.PreferenciasTreino -> PreferenciasDeTreino()
+    is Janela.DetalheExercicio -> DetalheDoExercicio(j.id, j.rotulo, j.aoEscolher)
+    Janela.CriarExercicio -> CriarExercicio()
+    is Janela.Anilhas -> Anilhas(j.pesoKg)
+    is Janela.DetalheTreino -> DetalheDoTreino(j.treino)
+    Janela.ResumoTreino -> ResumoDoTreino()
+    is Janela.TrocarGerado -> TrocarGerado(j.estado, j.slug)
+    is Janela.SalvarGerado -> SalvarGerado(j.estado, j.nome)
     else -> Unit
 }
 
