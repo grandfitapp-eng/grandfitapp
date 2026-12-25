@@ -1,0 +1,585 @@
+"""Estúdio das demonstrações: boneco novo, músculos com contorno de verdade, luz e estilos.
+
+As posturas continuam em `moves*.py` e a cinemática em `engine.py`; aqui fica só o que se vê.
+
+    blender -b --factory-startup -P estudio.py -- --out DIR --style atleta [--width 1920] [--t 0,1] slug ...
+"""
+import argparse
+import json
+import math
+import sys
+from pathlib import Path
+
+import bpy
+import numpy as np
+from mathutils import Vector
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import engine as E  # noqa: E402
+from engine import S, V3, nrm, rgba, smooth  # noqa: E402
+
+SYS = E.CACHE / "packs/sys"
+MAP = np.load(E.CACHE / "mapa.npz")
+SKINMAP = np.load(E.CACHE / "pele.npz")
+NAMES, GROUPS = [str(n) for n in MAP["names"]], [str(g) for g in MAP["groups"]]
+SIZE = MAP["label"].shape[0]
+
+
+# ---------------------------------------------------------------- peças vestidas sobre o corpo
+def read_obj(path):
+    v, vt, f, ft = [], [], [], []
+    for l in open(path):
+        if l.startswith("v "):
+            v.append([float(a) for a in l.split()[1:4]])
+        elif l.startswith("vt "):
+            vt.append([float(a) for a in l.split()[1:3]])
+        elif l.startswith("f "):
+            q = [a.split("/") for a in l.split()[1:]]
+            f.append([int(a[0]) - 1 for a in q])
+            ft.append([int(a[1]) - 1 for a in q])
+    return np.array(v), np.array(vt), f, ft
+
+
+class Piece:
+    """Malha com posição de repouso, pesos do esqueleto e planta própria."""
+
+    def __init__(self, name, rest, w, faces, uv, fuv, mat, subd=2):
+        used = np.unique(np.concatenate([np.array(f) for f in faces]))
+        mp = np.full(len(rest), -1)
+        mp[used] = np.arange(len(used))
+        self.rest, self.w = rest[used], w[used]
+        self.bones = np.flatnonzero(self.w.max(0) > 1e-4)
+        self.w = self.w[:, self.bones]
+        self.w /= np.maximum(self.w.sum(1, keepdims=True), 1e-9)
+        me = self.me = bpy.data.meshes.new(name)
+        me.from_pydata(self.rest.tolist(), [], [[int(mp[i]) for i in f] for f in faces])
+        me.polygons.foreach_set("use_smooth", [True] * len(faces))
+        me.materials.append(mat)
+        if uv is not None:
+            lay = me.uv_layers.new(name="uv")
+            lay.data.foreach_set("uv", np.concatenate([uv[t] for t in fuv]).ravel())
+        self.obj = bpy.data.objects.new(name, me)
+        S.collection.objects.link(self.obj)
+        if subd:
+            m = self.obj.modifiers.new("s", "SUBSURF")
+            m.levels = m.render_levels = subd
+            m.uv_smooth = "NONE"
+
+    def move(self, R, Q, belly=0.0):
+        T = np.stack([R[E.BONES[b]] for b in self.bones])
+        q = np.stack([Q[E.BONES[b]] - R[E.BONES[b]] @ E.hd(E.BONES[b]) for b in self.bones])
+        x = np.einsum("vb,bij,vj->vi", self.w, T, self.rest, optimize=True) + self.w @ q
+        self.me.vertices.foreach_set("co", x.ravel())
+        self.me.update()
+        return x
+
+
+def fitted(folder, stem=None):
+    """Lê uma peça do MakeHuman e a ajusta ao nosso corpo: posição, pesos e o que ela cobre."""
+    folder = SYS / folder
+    link = next(iter([*folder.glob("*.mhclo"), *folder.glob("*.proxy")]))
+    scale, refs, hide, mode = {}, [], np.zeros(len(E.V), bool), ""
+    for l in open(link):
+        p = l.split()
+        if not p or l.startswith("#"):
+            continue
+        if p[0] in ("x_scale", "y_scale", "z_scale"):
+            scale[p[0][0]] = (int(p[1]), int(p[2]), float(p[3]))
+        elif p[0] in ("verts", "delete_verts", "weights"):
+            mode = p[0]
+        elif not p[0].lstrip("-").isdigit():
+            mode = ""
+        elif mode == "verts":
+            refs.append([float(a) for a in p] if len(p) >= 9 else [float(p[0])] * 3 + [1, 0, 0, 0, 0, 0])
+        elif mode == "delete_verts":
+            i = 0
+            while i < len(p):
+                if i + 2 < len(p) and p[i + 1] == "-":
+                    hide[int(p[i]): int(p[i + 2]) + 1] = True
+                    i += 3
+                else:
+                    hide[int(p[i])] = True
+                    i += 1
+    r = np.array(refs)
+    idx, k, off = r[:, :3].astype(int), r[:, 3:6], r[:, 6:9]
+    ax = {"x": 0, "y": 2, "z": 1}
+    s = [abs(E.V[scale[a][0], ax[a]] - E.V[scale[a][1], ax[a]]) / scale[a][2] if a in scale else 0.1 for a in "xyz"]
+    off = off * s
+    rest = np.einsum("nk,nka->na", k, E.V[idx]) + np.stack([off[:, 0], -off[:, 2], off[:, 1]], 1)
+    kk = np.clip(k, 0, None)
+    kk /= np.maximum(kk.sum(1, keepdims=True), 1e-9)
+    w = np.einsum("nk,nkb->nb", kk, E.W[idx])
+    _, uv, f, ft = read_obj(next(folder.glob("*.obj")))
+    return dict(rest=rest, w=w, faces=f, uv=uv, fuv=ft, hide=hide, idx=idx)
+
+
+# ---------------------------------------------------------------- mapas
+def image(name, arr, color=False):
+    """Matriz (altura, largura, canais) -> imagem do Blender, sem passar por arquivo."""
+    h, w = arr.shape[:2]
+    im = bpy.data.images.get(name)
+    if im is None:
+        im = bpy.data.images.new(name, w, h, alpha=True, float_buffer=True, is_data=not color)
+    px = np.ones((h, w, 4), np.float32)
+    px[..., : arr.shape[2]] = arr
+    im.pixels.foreach_set(px.ravel())
+    im.update()
+    return im
+
+
+def box(x, r):
+    for axis in (0, 1):
+        for _ in range(2):
+            p = np.concatenate([np.repeat(np.take(x, [0], axis), r + 1, axis), x, np.repeat(np.take(x, [-1], axis), r, axis)], axis)
+            c = np.cumsum(p, axis, dtype=np.float64)
+            n = x.shape[axis]
+            x = ((np.take(c, np.arange(2 * r + 1, 2 * r + 1 + n), axis) - np.take(c, np.arange(n), axis)) / (2 * r + 1)).astype(np.float32)
+    return x
+
+
+def spread(x, ok, n=6):
+    """Estende o desenho para fora das ilhas da planta, para não aparecer emenda."""
+    x, ok = x.copy(), ok.copy()
+    for _ in range(n):
+        for ax, s in ((0, 1), (0, -1), (1, 1), (1, -1)):
+            y, k = np.roll(x, s, ax), np.roll(ok, s, ax)
+            m = k & ~ok
+            x[m] = y[m]
+            ok = ok | m
+    return x
+
+
+OK = MAP["ok"]
+LABEL = MAP["label"].astype(int) - 1
+RELIEF = MAP["relief"].astype(np.float32) / 1e5
+FIBER = MAP["fiber"].astype(np.float32) / 255
+SHORT = SKINMAP["short"].astype(np.float32) / 255  # onde a pele é bermuda
+CLOTH = {"glutes", "abductors", "adductors", "quads", "hamstrings"}
+
+
+def mask(groups):
+    ids = [i for i, g in enumerate(GROUPS) if g in groups]
+    return box(np.isin(LABEL, ids).astype(np.float32), 1)
+
+
+def static_map(strength, short_flat=0.35):
+    """R: músculo sob a pele. G: relevo de 0 a 1 (0,5 = nada). B: bermuda."""
+    rel = RELIEF * strength * (1 - SHORT * (1 - short_flat)) + SHORT * 0.0022
+    m = np.stack([box((LABEL >= 0).astype(np.float32), 1), np.clip(rel / 0.03 + 0.5, 0, 1), SHORT], -1)
+    return spread(m, OK)
+
+
+# ---------------------------------------------------------------- materiais
+class Nodes:
+    def __init__(self, name):
+        self.mat = bpy.data.materials.new(name)
+        self.mat.use_nodes = True
+        self.t = self.mat.node_tree
+        self.b = self.t.nodes["Principled BSDF"]
+
+    def new(self, kind, **kw):
+        n = self.t.nodes.new("ShaderNode" + kind)
+        for k, v in kw.items():
+            setattr(n, k, v)
+        return n
+
+    def link(self, a, b):
+        self.t.links.new(a, b)
+
+    def put(self, sock, v):
+        if hasattr(v, "node"):
+            self.link(v, sock)
+        else:
+            sock.default_value = v
+
+    def tex(self, im, color=False):
+        n = self.new("TexImage", image=im, interpolation="Cubic" if not color else "Linear")
+        return n
+
+    def split(self, sock):
+        n = self.new("SeparateColor")
+        self.link(sock, n.inputs[0])
+        return n.outputs
+
+    def mix(self, k, a, b, blend="MIX"):
+        n = self.new("Mix", data_type="RGBA", blend_type=blend)
+        self.put(n.inputs[0], k)
+        self.put(n.inputs[6], a)
+        self.put(n.inputs[7], b)
+        return n.outputs[2]
+
+    def math(self, op, a, b=0.0, c=0.0):
+        n = self.new("Math", operation=op)
+        for s, v in zip(n.inputs, (a, b, c)):
+            self.put(s, v)
+        return n.outputs[0]
+
+    def range(self, v, a, b, c=0.0, d=1.0):
+        n = self.new("MapRange", interpolation_type="SMOOTHSTEP")
+        for s, x in zip(n.inputs, (v, a, b, c, d)):
+            self.put(s, x)
+        return n.outputs[0]
+
+
+def plain(name, color, rough=0.5, metal=0.0, coat=0.0, bump=0.0):
+    n = Nodes(name)
+    n.b.inputs["Base Color"].default_value = rgba(color)
+    n.b.inputs["Roughness"].default_value = rough
+    n.b.inputs["Metallic"].default_value = metal
+    n.b.inputs["Coat Weight"].default_value = coat
+    if bump:
+        t = n.new("TexNoise")
+        t.inputs["Scale"].default_value = 420
+        b = n.new("Bump")
+        b.inputs["Strength"].default_value, b.inputs["Distance"].default_value = bump, 0.001
+        n.link(t.outputs[0], b.inputs["Height"])
+        n.link(b.outputs[0], n.b.inputs["Normal"])
+    return n.mat
+
+
+def textured(name, path, tint=None, rough=0.6, alpha=False, gain=1.0):
+    n = Nodes(name)
+    t = n.tex(bpy.data.images.load(str(path)), True)
+    c = t.outputs[0]
+    if tint:
+        bw = n.new("RGBToBW")
+        n.link(c, bw.inputs[0])
+        k = n.math("MULTIPLY", bw.outputs[0], gain)
+        g = n.new("CombineColor")
+        for i in range(3):
+            n.link(k, g.inputs[i])
+        c = n.mix(1.0, g.outputs[0], rgba(tint), "MULTIPLY")
+    n.put(n.b.inputs["Base Color"], c)
+    n.b.inputs["Roughness"].default_value = rough
+    if alpha:
+        n.link(t.outputs[1], n.b.inputs["Alpha"])
+    return n.mat
+
+
+STYLES = {
+    # pele de verdade, tênis e cabelo; o músculo acende sobre a pele
+    "atleta": dict(skin="photo", relief=0.75, pri="#19D45B", sec="#A6E3B4", glow=0.35, fiber=0.55, short="#15191D", hair="#2A1D16",
+                   shoes="#F2F5F3", world=("#EAF2FF", 0.55), key=1.0, rim=1.0),
+    # corpo de anatomia: músculos separados, neutros, e o trabalhado em cor forte
+    "anatomico": dict(skin="muscle", body="#D9D3CB", tendon="#F4F0E8", relief=1.35, pri="#E4322B", sec="#F2A08F", glow=0.12, fiber=1.0,
+                      short=None, hair=None, shoes=None, world=("#F2F4F7", 0.55), key=1.0, rim=0.9),
+    # boneco liso de brinquedo premium
+    "vinil": dict(skin="clay", body="#EEF1EF", relief=0.45, pri="#12C957", sec="#B9EDC9", glow=0.10, fiber=0.0, short="#1B2420", hair="#1B2420",
+                  shoes="#C6F135", world=("#F3FBF6", 0.7), key=0.9, rim=0.8),
+    # corpo escuro com o músculo aceso
+    "neon": dict(skin="clay", body="#2A3036", relief=1.15, pri="#5CFF5A", sec="#1E8F4E", glow=2.6, fiber=0.8, short="#14181B", hair="#101316",
+                 shoes="#1D2226", world=("#7FA8C9", 0.16), key=0.55, rim=2.6, dark=True),
+    # corpo transparente, músculo por dentro
+    "raiox": dict(skin="glass", body="#BFE9FF", relief=1.0, pri="#B8F500", sec="#2FB9A0", glow=3.0, fiber=1.0, short=None, hair=None,
+                  shoes=None, world=("#6FB6E8", 0.25), key=0.5, rim=1.6, dark=True),
+    # conferência: cada músculo de uma cor
+    "mapa": dict(skin="map", relief=1.2, pri="#000000", sec="#000000", glow=0, fiber=0.0, short="#404040", hair=None, shoes=None,
+                 world=("#FFFFFF", 0.6), key=1.0, rim=0.5),
+}
+
+
+def body_material(st):
+    n = Nodes("corpo")
+    b = n.b
+    fixed = n.split(n.tex(bpy.data.images["fixo"]).outputs[0])
+    live = n.split(n.tex(bpy.data.images["vivo"]).outputs[0])
+    muscle, relief, short = fixed[0], fixed[1], fixed[2]
+    pri, sec, fiber = live[0], live[1], live[2]
+    groove = n.range(relief, 0.5, 0.36)  # sulco entre os músculos
+    if st["skin"] == "photo":
+        skin = n.tex(bpy.data.images.load(str(next((SYS / "skins/young_caucasian_male2").glob("*.png")))), True).outputs[0]
+        skin = n.mix(1.0, skin, rgba("#F3D9C4"), "MULTIPLY")
+        base = n.mix(n.math("MULTIPLY", groove, 0.35), skin, rgba("#7A3F2A"))
+        b.inputs["Subsurface Weight"].default_value = 0.18
+        b.inputs["Subsurface Radius"].default_value = (0.012, 0.005, 0.003)
+        rough = 0.46
+    elif st["skin"] == "muscle":
+        streak = n.mix(n.math("MULTIPLY", n.range(fiber, 0.3, 0.8), 0.55), rgba(st["body"]), rgba("#A89E95"))
+        base = n.mix(muscle, rgba(st["tendon"]), streak)
+        base = n.mix(n.math("MULTIPLY", groove, 0.55), base, rgba("#6E625A"))
+        rough = 0.5
+    elif st["skin"] == "map":
+        base = n.tex(bpy.data.images["cores"]).outputs[0]
+        rough = 0.6
+    else:
+        base = n.mix(n.math("MULTIPLY", groove, 0.25), rgba(st["body"]), (0.02, 0.03, 0.03, 1))
+        rough = 0.42 if st["skin"] == "clay" else 0.2
+    if st["short"]:
+        base = n.mix(n.range(short, 0.45, 0.55), base, rgba(st["short"]))
+    col = base
+    dark = n.math("MULTIPLY", n.range(fiber, 0.62, 0.28), st["fiber"] * 0.6)
+    deep = n.math("MAXIMUM", dark, n.math("MULTIPLY", groove, 0.7))
+    for k, c in ((sec, st["sec"]), (pri, st["pri"])):
+        shade = tuple(v * 0.30 for v in rgba(c)[:3]) + (1,)
+        paint = n.mix(deep, rgba(c), shade)
+        col = n.mix(n.range(k, 0.42, 0.58), col, paint)
+    n.put(b.inputs["Base Color"], col)
+    b.inputs["Roughness"].default_value = rough
+    b.inputs["Specular IOR Level"].default_value = 0.4
+    if st["skin"] in ("clay",):
+        b.inputs["Coat Weight"].default_value, b.inputs["Coat Roughness"].default_value = 0.25, 0.25
+    if st["glow"]:
+        n.put(b.inputs["Emission Color"], col)
+        lit = n.math("MULTIPLY", n.range(pri, 0.42, 0.58), n.math("SUBTRACT", 1.0, deep))
+        lit2 = n.math("MULTIPLY", n.range(sec, 0.42, 0.58), 0.25)
+        n.put(b.inputs["Emission Strength"], n.math("MULTIPLY", n.math("MAXIMUM", lit, lit2), st["glow"]))
+    # fibras e trama do tecido em relevo fino
+    bump = n.new("Bump")
+    bump.inputs["Distance"].default_value = 0.0012
+    bump.inputs["Strength"].default_value = 0.75 * (st["fiber"] if st["skin"] in ("muscle", "glass") else 0.0) + 0.001
+    n.link(n.math("MULTIPLY", fiber, muscle), bump.inputs["Height"])
+    bump2 = n.new("Bump")
+    bump2.inputs["Distance"].default_value = 0.0012
+    bump2.inputs["Strength"].default_value = 0.6 * st["fiber"]
+    n.link(n.math("MULTIPLY", fiber, pri), bump2.inputs["Height"])
+    n.link(bump.outputs[0], bump2.inputs["Normal"])
+    n.link(bump2.outputs[0], b.inputs["Normal"])
+    if st["skin"] == "glass":
+        lw = n.new("LayerWeight")
+        lw.inputs[0].default_value = 0.35
+        edge = n.math("POWER", lw.outputs[1], 1.6)
+        on = n.math("MAXIMUM", n.range(pri, 0.42, 0.58), n.math("MULTIPLY", n.range(sec, 0.42, 0.58), 0.8))
+        n.put(b.inputs["Alpha"], n.math("MAXIMUM", n.math("MULTIPLY", edge, 0.75), n.math("MAXIMUM", on, 0.10)))
+    return n.mat
+
+
+# ---------------------------------------------------------------- figura
+class Figure:
+    def __init__(self, st):
+        self.st = st
+        image("fixo", static_map(st["relief"]))
+        image("vivo", np.zeros((SIZE, SIZE, 3), np.float32))
+        if st["skin"] == "map":
+            rng = np.random.default_rng(4)
+            pal = np.vstack([[0.75, 0.75, 0.75], rng.uniform(0.05, 0.95, (len(NAMES), 3))])
+            image("cores", spread(pal[LABEL + 1].astype(np.float32), OK), True)
+        body = fitted("proxymeshes/male_muscle_13290")
+        cover = np.zeros(len(E.V), bool)
+        self.pieces = []
+        if st["shoes"]:
+            sh = fitted("clothes/shoes05")
+            cover |= sh["hide"]
+            mat = textured("tenis", SYS / "clothes/shoes05/shoes05_diffuse.png", st["shoes"], 0.5, gain=1.25)
+            self.pieces.append(Piece("tenis", sh["rest"], sh["w"], sh["faces"], sh["uv"], sh["fuv"], mat, 1))
+        gone = cover[body["idx"]].all(1)
+        keep = [i for i, f in enumerate(body["faces"]) if not gone[f].all()]
+        mat = body_material(st)
+        p = self.body = Piece("corpo", body["rest"], body["w"], [body["faces"][i] for i in keep], body["uv"], [body["fuv"][i] for i in keep], mat, 3)
+        t = bpy.data.textures.new("relevo", "IMAGE")
+        t.image = bpy.data.images["relevo"] if "relevo" in bpy.data.images else image("relevo", np.repeat(static_map(st["relief"])[..., 1:2], 3, -1))
+        t.extension = "EXTEND"
+        d = p.obj.modifiers.new("d", "DISPLACE")
+        d.texture, d.texture_coords, d.uv_layer, d.mid_level, d.strength = t, "UV", "uv", 0.5, 0.03
+        self.pieces.append(p)
+        ey = fitted("eyes/high-poly")
+        if st["skin"] in ("photo",):
+            em = textured("olho", SYS / "eyes/materials/brown_eye.png", None, 0.12, True)
+            br = fitted("eyebrows/eyebrow001")
+            self.pieces.append(Piece("sobrancelha", br["rest"], br["w"], br["faces"], br["uv"], br["fuv"],
+                                     textured("sobrancelha", SYS / "eyebrows/eyebrow001/eyebrow001.png", None, 0.7, True), 1))
+        else:
+            em = plain("olho", st.get("body", "#D0D0D0") if st["skin"] != "map" else "#C0C0C0", 0.35)
+        self.pieces.append(Piece("olho", ey["rest"], ey["w"], ey["faces"], ey["uv"], ey["fuv"], em, 1))
+        if st["hair"]:
+            ha = fitted("hair/short02")
+            hm = textured("cabelo", SYS / "hair/short02/short02_diffuse.png", st["hair"], 0.5, True, 2.4)
+            self.pieces.append(Piece("cabelo", ha["rest"], ha["w"], ha["faces"], ha["uv"], ha["fuv"], hm, 1))
+
+    def paint(self, pri, sec):
+        p, s = mask(pri), mask([g for g in sec if g not in pri])
+        im = spread(np.stack([p, s, FIBER], -1), OK)
+        image("vivo", im)
+
+    def move(self, R, Q, belly=0.0):
+        for p in self.pieces:
+            x = p.move(R, Q, belly)
+            if p is self.body:
+                out = x
+        return out
+
+
+# ---------------------------------------------------------------- aparelhos mais bem-acabados
+class Gear(E.Gear):
+    def barbell(self, c, d=(1, 0, 0), length=1.75, plate=0.2, fit=True):
+        c, d = np.asarray(c, float), nrm(d)
+        self.rod(c - d * length / 2, c + d * length / 2, fit=fit)
+        for s in (-1, 1):
+            hub = c + d * s * (length / 2 - 0.12)
+            self.rod(c + d * s * (length / 2 - 0.19), c + d * s * (length / 2), 0.024, "steel", 0.002, fit)
+            self.disc(hub, d, plate, 0.05, "rubber", 0.012, fit)
+            for k in (-1, 1):
+                self.disc(hub + d * k * 0.0235, d, plate * 0.80, 0.006, "ring", 0.002, fit)
+                self.disc(hub + d * k * 0.0250, d, plate * 0.70, 0.006, "rubber", 0.002, fit)
+                self.disc(hub + d * k * 0.0270, d, plate * 0.26, 0.006, "steel", 0.002, fit)
+            self.disc(c + d * s * (length / 2 - 0.185), d, 0.034, 0.018, "steel", 0.003, fit)
+
+    def dumbbell(self, c, d):
+        c, d = np.asarray(c, float), nrm(d)
+        self.rod(c - d * 0.075, c + d * 0.075, 0.015)
+        for s in (-1, 1):
+            self.disc(c + d * s * 0.108, d, 0.060, 0.075, "rubber", 0.014)
+            self.disc(c + d * s * 0.146, d, 0.040, 0.006, "ring", 0.002)
+            self.disc(c + d * s * 0.148, d, 0.030, 0.006, "steel", 0.002)
+
+
+def gear_materials(st):
+    dark = st.get("dark")
+    E.MAT.update(
+        steel=plain("aco", "#C9CED3", 0.22, 1.0), iron=plain("ferro", "#30363C" if not dark else "#3A4148", 0.45, 0.4, bump=0.2),
+        rubber=plain("borracha", "#1C2023" if not dark else "#23292E", 0.55, bump=0.15), ring=plain("friso", "#7ED321" if not dark else "#5CFF5A", 0.35),
+        pad=plain("estofado", "#23282D", 0.48, bump=0.25), frame=plain("estrutura", "#EEF1F0" if not dark else "#4A525A", 0.35, 0.1, 0.4),
+        cable=plain("cabo", "#33393F", 0.4, 0.6), band=plain("faixa", "#2FCB62", 0.6), rope=plain("corda", "#C9B48F", 0.9), step=plain("degrau", "#39424A", 0.6))
+
+
+# ---------------------------------------------------------------- luz e câmera
+RIG = []
+
+
+def setup(width, samples, st):
+    E.setup_render(width, samples)
+    S.view_settings.view_transform, S.view_settings.look = "AgX" if st.get("dark") else "Khronos PBR Neutral", "None"
+    S.cycles.use_adaptive_sampling, S.cycles.adaptive_threshold = True, 0.03
+    S.cycles.max_bounces, S.cycles.transparent_max_bounces = 5, 24
+    bg = S.world.node_tree.nodes["Background"]
+    bg.inputs[0].default_value, bg.inputs[1].default_value = rgba(st["world"][0]), st["world"][1]
+
+
+def view(az, el, pts, st, margin=1.06, clear=False):
+    """Enquadra os pontos em 3:2 e monta a luz do estúdio em volta."""
+    for o in RIG:
+        bpy.data.objects.remove(o)
+    RIG.clear()
+    a, e = math.radians(az), math.radians(el)
+    d = V3(math.sin(a) * math.cos(e), -math.cos(a) * math.cos(e), math.sin(e))
+    right, dist = V3(math.cos(a), math.sin(a), 0), 5.2
+    up = np.cross(d, right)
+    center = right * np.ptp(pts @ right) / 2 + right * (pts @ right).min() + up * ((pts @ up).min() + (pts @ up).max()) / 2 + d * ((pts @ d).min() + (pts @ d).max()) / 2
+    for _ in range(6):
+        q = pts - center
+        k = dist / (dist - q @ d)
+        px, py = q @ right * k, q @ up * k
+        center = center + right * (px.min() + px.max()) / 2 + up * (py.min() + py.max()) / 2
+    w = max(np.ptp(px), np.ptp(py) * 1.5) * margin
+    cam = bpy.data.cameras.new("c")
+    o = bpy.data.objects.new("c", cam)
+    S.collection.objects.link(o)
+    S.camera = o
+    RIG.append(o)
+    o.location = Vector(center + d * dist)
+    o.rotation_euler = Vector(-d).to_track_quat("-Z", "Y").to_euler()
+    cam.sensor_width, cam.lens = 36, 36 * dist / w
+    flat = nrm([d[0], d[1], 0])
+    for p, energy, size, color in (
+        (flat * 2.3 - right * 2.2 + V3(0, 0, 2.6), 210 * st["key"], 1.1, "#FFF6EC"),
+        (flat * 2.6 + right * 2.8 + V3(0, 0, 0.9), 55 * st["key"], 2.6, "#EAF3FF"),
+        (-flat * 2.2 + right * 2.0 + V3(0, 0, 2.2), 230 * st["rim"], 0.9, "#FFFFFF"),
+        (-flat * 2.2 - right * 2.2 + V3(0, 0, 1.6), 150 * st["rim"], 0.9, "#EAFBF0"),
+    ):
+        l = bpy.data.lights.new("l", "AREA")
+        l.energy, l.size, l.color = energy, size, rgba(color)[:3]
+        lo = bpy.data.objects.new("l", l)
+        S.collection.objects.link(lo)
+        RIG.append(lo)
+        lo.location = Vector(center + p)
+        lo.rotation_euler = Vector(-p).to_track_quat("-Z", "Y").to_euler()
+
+
+def clip_near(gear, body, room=0.22):
+    """O aparelho entra no quadro só até perto do corpo, para o boneco ficar grande."""
+    return np.clip(gear, body.min(0) - room, body.max(0) + room)
+
+
+def run(slug, move, info, a, fig):
+    pose, cyc = move["pose"], move.get("cycle")
+    n = a.frames or cyc or move.get("frames", 10)
+    if a.t:
+        ts = [float(x) for x in a.t.split(",")]
+    elif cyc:
+        ts = [i / n for i in range(n)]
+    else:
+        ts = [(lambda t: t * t * (3 - 2 * t) * 0.6 + t * 0.4)(i / (n - 1)) for i in range(n)]
+    pri = move.get("pri") or info["primary_muscles"]
+    fig.paint(pri, info["secondary_muscles"])
+    gear, body, things, aim = Gear(), [], [], []
+    ends = sorted({0.0, 0.5, 1.0, *ts})
+    hot = np.zeros(len(E.V), bool)
+    for g in pri:
+        hot |= (E.MUSCLE[g] > 0.6) if g in E.MUSCLE else False
+    hot &= np.isin(np.arange(len(E.V)), E.BODY_IDS)
+    for t in ends:
+        P = pose(t)
+        x = E.skin(*E.solve(P), P.get("belly", 0.0))
+        body.append(x[E.BODY_IDS][::5])
+        aim.append(x[hot])
+        P["gear"](gear, P["at"])
+        if gear.fit:
+            things.append(np.array(gear.fit))
+        gear.clear()
+    body = np.concatenate(body)
+    if a.close:
+        c = np.concatenate(aim)
+        side = c if a.close == "all" else c
+        mid = (side.min(0) + side.max(0)) / 2
+        r = a.radius
+        pts = mid + np.array([[i, j, k] for i in (-1, 1) for j in (-1, 1) for k in (-1, 1)]) * r
+    else:
+        pts = np.concatenate([body] + [clip_near(t, body) for t in things])
+    view(a.az if a.az is not None else move["az"], a.el if a.el is not None else move["el"], pts, a.st, 1.04)
+    d = Path(a.out) / slug
+    d.mkdir(parents=True, exist_ok=True)
+    for i, t in enumerate(ts):
+        P = pose(t)
+        R, Q = E.solve(P)
+        fig.move(R, Q, P.get("belly", 0.0))
+        P["gear"](gear, P["at"])
+        S.render.filepath = str(d / f"{a.style}{'-perto' if a.close else ''}-{i:02d}.png")
+        bpy.ops.render.render(write_still=True)
+        gear.clear()
+    print("OK", slug, a.style, flush=True)
+
+
+def rest_view(a, fig):
+    """Corpo em repouso, de frente e de costas, para conferir o desenho dos músculos."""
+    d = Path(a.out)
+    d.mkdir(parents=True, exist_ok=True)
+    for az in (0, 90, 180, 35):
+        pts = E.V[E.BODY_IDS]
+        view(az, 5, pts, a.st)
+        S.render.resolution_x, S.render.resolution_y = a.width * 2 // 3, a.width
+        S.camera.data.sensor_fit = "VERTICAL"
+        S.camera.data.sensor_height = 36
+        S.camera.data.lens = 36 * 5.2 / (np.ptp(pts[:, 2]) * 1.06)
+        S.render.filepath = str(d / f"repouso-{a.style}-{az:03d}.png")
+        bpy.ops.render.render(write_still=True)
+
+
+if __name__ == "__main__":
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--out", required=True)
+    ap.add_argument("--style", default="atleta", choices=STYLES)
+    ap.add_argument("--width", type=int, default=1920)
+    ap.add_argument("--samples", type=int, default=64)
+    ap.add_argument("--t", default="")
+    ap.add_argument("--frames", type=int, default=0)
+    ap.add_argument("--close", nargs="?", const="all", default="")
+    ap.add_argument("--radius", type=float, default=0.3)
+    ap.add_argument("--az", type=float)
+    ap.add_argument("--el", type=float)
+    ap.add_argument("slugs", nargs="*")
+    a = ap.parse_args(sys.argv[sys.argv.index("--") + 1:])
+    a.st = STYLES[a.style]
+    MOVES = {}
+    scope = {**{k: getattr(E, k) for k in dir(E) if not k.startswith("__")}, "__name__": "moves"}
+    for f in sorted(E.HERE.glob("moves*.py")):
+        exec(compile(f.read_text(), f.name, "exec"), scope)
+    MOVES = scope["MOVES"]
+    catalog = {e["slug"]: e for e in json.load(open(E.CATALOG))}
+    for m in E.MESHES:
+        bpy.data.objects.remove(m.obj)
+    setup(a.width, a.samples, a.st)
+    gear_materials(a.st)
+    fig = Figure(a.st)
+    if not a.slugs:
+        rest_view(a, fig)
+    for slug in a.slugs:
+        run(slug, MOVES[slug], catalog[slug], a, fig)

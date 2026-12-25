@@ -1,0 +1,20 @@
+[
+ {
+  "nome": "Conferência dos músculos",
+  "args": [
+   "--style mapa --width 1200 --samples 24"
+  ]
+ },
+ {
+  "nome": "Atleta",
+  "args": [
+   "--style atleta --width 1200 --samples 32"
+  ]
+ },
+ {
+  "nome": "Anatômico",
+  "args": [
+   "--style anatomico --width 1200 --samples 32"
+  ]
+ }
+]
