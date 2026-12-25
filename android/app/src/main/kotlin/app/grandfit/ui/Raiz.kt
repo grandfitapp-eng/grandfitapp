@@ -8,14 +8,17 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxScope
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ColumnScope
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.asPaddingValues
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.imePadding
 import androidx.compose.foundation.layout.navigationBars
@@ -37,6 +40,7 @@ import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.drawWithContent
+import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.graphics.rememberGraphicsLayer
 import androidx.compose.ui.semantics.clearAndSetSemantics
@@ -125,6 +129,7 @@ fun Raiz() {
                 if (tela !is Tela.Leitor) FundoComHalos()
                 if (tela == null) key(nav.aba, loja.temConta) { TelaDaAba(nav.aba) } else key(tela) { TelaInteira(tela) }
             }
+            if (tela !is Tela.Leitor) VeuDasBarras()
             if (barraVisivel) {
                 CompositionLocalProvider(LocalAtras provides atras) {
                     TreinoEmAndamento(Modifier.align(Alignment.BottomCenter))
@@ -139,6 +144,23 @@ fun Raiz() {
         }
         AvisoNaTela(loja.aviso, comJanela || !barraVisivel, Modifier.align(Alignment.BottomCenter), loja::fecharAviso)
     }
+}
+
+/** O que rola por baixo da hora, da bateria e dos botões do celular some aos poucos, para dar para ler os dois. */
+@Composable
+private fun BoxScope.VeuDasBarras() {
+    val cor = cores.bgCanvas
+    val cima = WindowInsets.statusBars.asPaddingValues().calculateTopPadding()
+    val baixo = WindowInsets.navigationBars.asPaddingValues().calculateBottomPadding()
+    Spacer(
+        Modifier.align(Alignment.TopCenter).fillMaxWidth().height(cima)
+            .background(Brush.verticalGradient(0f to cor.copy(alpha = 0.94f), 0.7f to cor.copy(alpha = 0.86f), 1f to cor.copy(alpha = 0f))),
+    )
+    // Só com os três botões; o traço dos gestos não atrapalha a leitura.
+    if (baixo > 32.dp) Spacer(
+        Modifier.align(Alignment.BottomCenter).fillMaxWidth().height(baixo)
+            .background(Brush.verticalGradient(0f to cor.copy(alpha = 0f), 0.3f to cor.copy(alpha = 0.86f), 1f to cor.copy(alpha = 0.94f))),
+    )
 }
 
 @Composable
