@@ -52,6 +52,10 @@ jobs:
           name: mapas
           path: mapas
           retention-days: 5
+      - name: Exercícios de um lado só
+        run: >-
+          "$(ls -d "$GRANDFIT_MOTION_CACHE"/blender/*/blender)" -b --factory-startup -noaudio --python-exit-code 1
+          -P scripts/exercise_motion/lados.py | grep LADO
 
   desenhar:
     name: ${{ matrix.item.nome }}
