@@ -331,6 +331,13 @@ def main(size, out):
     # limpa ilhas pequenas e arredonda os contornos
     img = np.full((size, size), -1, int)
     img[ok] = label
+    empty = np.zeros((size, size), bool)  # o que deve continuar sem músculo: cabeça, mãos, pés e as linhas do abdome
+    empty[ok] = limb | (front & (A < half + 0.004) & (t > 0.0) & (t < 0.99))
+    for _ in range(size // 128):  # frestas entre músculos vizinhos se fecham
+        for axis_, step in ((0, 1), (0, -1), (1, 1), (1, -1)):
+            near_ = np.roll(img, step, axis_)
+            m = (img < 0) & (near_ >= 0) & ok & ~empty
+            img[m] = near_[m]
     best, who = np.zeros((size, size), np.float32), np.full((size, size), -1, int)
     dome = np.zeros((size // 2, size // 2), np.float32)
     ok2 = ok[::2, ::2]

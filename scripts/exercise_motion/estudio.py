@@ -353,10 +353,13 @@ def body_material(st):
 
 # ---------------------------------------------------------------- figura
 class Figure:
-    def __init__(self, st):
+    def __init__(self, st, twin=False):
         self.st = st
-        image("fixo", static_map(st["relief"]))
-        image("vivo", np.zeros((SIZE, SIZE, 3), np.float32))
+        if twin:  # a segunda pessoa de um exercício em dupla: cinza-claro e sem músculo aceso
+            st = self.st = {**st, "hair": "#8D969C", "shoes": "#C9CFD3", "skin": "twin"}
+        else:
+            image("fixo", static_map(st["relief"]))
+            image("vivo", np.zeros((SIZE, SIZE, 3), np.float32))
         if st["skin"] == "map":
             rng = np.random.default_rng(4)
             pal = np.vstack([[0.75, 0.75, 0.75], rng.uniform(0.05, 0.95, (len(NAMES), 3))])
@@ -367,11 +370,13 @@ class Figure:
         if st["shoes"]:
             sh = fitted("clothes/shoes05")
             cover |= sh["hide"]
+            z, low = sh["rest"][:, 2], sh["rest"][:, 2].min()
+            sh["rest"][:, 2] = np.where(z < 0.035, 0.035 * (z - low) / (0.035 - low), z)  # a sola pisa no chão, não abaixo dele
             mat = textured("tenis", SYS / "clothes/shoes05/shoes05_diffuse.png", st["shoes"], 0.5, gain=1.25)
             self.pieces.append(Piece("tenis", sh["rest"], sh["w"], sh["faces"], sh["uv"], sh["fuv"], mat, 1))
         gone = cover[body["idx"]].all(1)
         keep = [i for i, f in enumerate(body["faces"]) if not gone[f].all()]
-        mat = body_material(st)
+        mat = plain("parceiro", "#C3CACE", 0.55) if twin else body_material(st)
         p = self.body = Piece("corpo", body["rest"], body["w"], [body["faces"][i] for i in keep], body["uv"], [body["fuv"][i] for i in keep], mat, 3)
         t = bpy.data.textures.new("relevo", "IMAGE")
         t.image = bpy.data.images["relevo"] if "relevo" in bpy.data.images else image("relevo", np.repeat(static_map(st["relief"])[..., 1:2], 3, -1))
@@ -386,7 +391,7 @@ class Figure:
             self.pieces.append(Piece("sobrancelha", br["rest"], br["w"], br["faces"], br["uv"], br["fuv"],
                                      textured("sobrancelha", SYS / "eyebrows/eyebrow001/eyebrow001.png", None, 0.7, True), 1))
         else:
-            em = plain("olho", st.get("body", "#D0D0D0") if st["skin"] != "map" else "#C0C0C0", 0.35)
+            em = plain("olho", st.get("body", "#D0D0D0") if st["skin"] not in ("map", "twin") else "#C0C0C0", 0.35)
         if st["skin"] != "glass":
             self.pieces.append(Piece("olho", ey["rest"], ey["w"], ey["faces"], ey["uv"], ey["fuv"], em, 1))
         if st["hair"]:
@@ -459,8 +464,8 @@ def setup(width, samples, st):
     bg.inputs[0].default_value, bg.inputs[1].default_value = rgba(st["world"][0]), st["world"][1] * 0.6
 
 
-def view(az, el, pts, st, margin=1.06, clear=False):
-    """Enquadra os pontos em 3:2 e monta a luz do estúdio em volta."""
+def view(az, el, pts, st, margin=1.06, layout=None):
+    """Enquadra os pontos em 3:2 e monta a luz do estúdio em volta. `layout` deixa espaço para a janela de perto."""
     for o in RIG:
         bpy.data.objects.remove(o)
     RIG.clear()
@@ -475,6 +480,8 @@ def view(az, el, pts, st, margin=1.06, clear=False):
         px, py = q @ right * k, q @ up * k
         center = center + right * (px.min() + px.max()) / 2 + up * (py.min() + py.max()) / 2
     w = max(np.ptp(px), np.ptp(py) * 1.5) * margin
+    if layout:
+        w = max(np.ptp(px) * margin * 1.5 / layout[0], np.ptp(py) * margin * 1.5)
     cam = bpy.data.cameras.new("c")
     o = bpy.data.objects.new("c", cam)
     S.collection.objects.link(o)
@@ -483,6 +490,8 @@ def view(az, el, pts, st, margin=1.06, clear=False):
     o.location = Vector(center + d * dist)
     o.rotation_euler = Vector(-d).to_track_quat("-Z", "Y").to_euler()
     cam.sensor_width, cam.lens = 36, 36 * dist / w
+    if layout:
+        cam.shift_x = -layout[1] / 1.5
     flat = nrm([d[0], d[1], 0])
     for p, energy, size, color in (
         (flat * 2.3 - right * 2.2 + V3(0, 0, 2.6), 78 * st["key"], 1.1, "#FFF6EC"),
@@ -502,6 +511,155 @@ def view(az, el, pts, st, margin=1.06, clear=False):
 def clip_near(gear, body, room=0.22):
     """O aparelho entra no quadro só até perto do corpo, para o boneco ficar grande."""
     return np.clip(gear, body.min(0) - room, body.max(0) + room)
+
+
+WINDOW, GAP = 0.47, 0.035  # lado da janela de perto e folga até a borda, com a altura do quadro valendo 1
+
+
+def project(pts, az, el):
+    """Pontos vistos pela câmera, em metros, centrados no quadro."""
+    a, e = math.radians(az), math.radians(el)
+    d = V3(math.sin(a) * math.cos(e), -math.cos(a) * math.cos(e), math.sin(e))
+    right = V3(math.cos(a), math.sin(a), 0)
+    return np.stack([pts @ right, pts @ np.cross(d, right)], 1)
+
+
+def arrange(body, things, az, el):
+    """Escolhe onde fica a janela de perto e quanto o boneco se afasta dela, com ele o maior possível."""
+    allp = np.concatenate([body, *things]) if things else body
+    q, b = project(allp, az, el), project(body, az, el)
+    mid, size = (q.min(0) + q.max(0)) / 2, np.ptp(q, 0) * 1.05
+    best = None
+    for rw in (1.5, 1.4, 1.3, 1.2, 1.1, 1.0, 0.92):
+        k = min(rw / size[0], 1 / size[1])
+        for side in (-1, 1):
+            cx = -side * (1.5 - rw) / 2
+            for top in (1, -1):
+                x0 = side * (0.75 - GAP - WINDOW / 2)
+                y0 = top * (0.5 - GAP - WINDOW / 2)
+                hit = lambda p: (np.abs((p - mid) * k + [cx, 0] - [x0, y0]) < WINDOW / 2 + 0.012).all(1).mean()
+                score = k * (1 - 6 * hit(b) - 1.5 * hit(q)) * (1 + 0.004 * top - 0.002 * side)
+                if best is None or score > best[0]:
+                    best = (score, rw, cx, side, top)
+    return best[1:]
+
+
+def aim(slug, pri, shapes, az, el, gears, pose):
+    """Melhor ponto de vista do músculo: o que mostra mais dele sem nada na frente."""
+    hot = np.zeros(len(E.V), bool)
+    for g in pri:
+        hot |= E.MUSCLE.get(g, np.zeros(len(E.V))) > 0.6
+    hot = np.flatnonzero(hot & np.isin(np.arange(len(E.V)), E.BODY_IDS))
+    left_side = E.V[hot, 0] >= 0
+    sets = [hot[left_side], hot[~left_side], hot]
+    best = None
+    deps = bpy.context.evaluated_depsgraph_get
+    seen = {}
+    for j, (x, gear_on) in enumerate(zip(shapes, gears)):
+        gear_on()
+        bpy.context.view_layer.update()
+        dg = deps()
+        n = E.normals(x, E.BODY)
+        if (n[E.BODY_IDS] * (x[E.BODY_IDS] - x[E.BODY_IDS].mean(0))).sum() < 0:
+            n = -n
+        for da in (0, -25, 25, -50, 50, -80, 80, 180):
+            for e2 in (min(el, 20), 32):
+                a, e = math.radians(az + da), math.radians(e2)
+                d = V3(math.sin(a) * math.cos(e), -math.cos(a) * math.cos(e), math.sin(e))
+                for si, ids in enumerate(sets):
+                    ids = ids[:: max(1, len(ids) // 70)]
+                    f = n[ids] @ d
+                    ok = f > 0.15
+                    for k in np.flatnonzero(ok):
+                        ok[k] = not S.ray_cast(dg, Vector(x[ids[k]] + n[ids[k]] * 0.028), Vector(d), distance=3.0)[0]
+                    seen.setdefault((da, e2, si), []).append((f * ok).mean())
+    for (da, e2, si), v in seen.items():
+        pts = [x[sets[si]] for x in shapes]
+        r = max(np.percentile(np.linalg.norm(p - p.mean(0), axis=1), 90) for p in pts)
+        r = float(np.clip(r * 1.15, 0.17, 0.42))
+        score = (0.4 * np.mean(v) + 0.6 * np.min(v)) * (0.3 / r) ** 0.45 * (1 - 0.0016 * abs(da))
+        if best is None or score > best[0]:
+            best = (score, az + da, e2, sets[si], r)
+    return best[1:]
+
+
+def near_camera(az, el, c, r):
+    """Câmera quadrada que segue o músculo."""
+    a, e = math.radians(az), math.radians(el)
+    d = V3(math.sin(a) * math.cos(e), -math.cos(a) * math.cos(e), math.sin(e))
+    o = bpy.data.objects.get("perto")
+    if o is None:
+        o = bpy.data.objects.new("perto", bpy.data.cameras.new("perto"))
+        S.collection.objects.link(o)
+    o.location = Vector(c + d * 3.2)
+    o.rotation_euler = Vector(-d).to_track_quat("-Z", "Y").to_euler()
+    o.data.sensor_width, o.data.lens = 36, 36 * 3.2 / (2 * r)
+    return o
+
+
+TWIN = []
+
+
+def produce(slug, move, info, a, fig):
+    """Quadros da demonstração: corpo inteiro (NN.png) e janela de perto (NN-perto.png)."""
+    pose, cyc, az, el = move["pose"], move.get("cycle"), move["az"], move["el"]
+    n = cyc or move.get("frames", a.frames or 12)
+    ts = [i / n for i in range(n)] if cyc else [(lambda t: t * t * (3 - 2 * t) * 0.6 + t * 0.4)(i / (n - 1)) for i in range(n)]
+    pri = move.get("pri") or info["primary_muscles"]
+    fig.paint(pri, info["secondary_muscles"])
+    gear, body, things, focus = Gear(), [], [], move.get("focus")
+    for t in ts:
+        P = pose(t)
+        x = E.skin(*E.solve(P), P.get("belly", 0.0))
+        if focus:
+            q = P["at"][focus[0]] + np.array([[i, j, k] for i in (-1, 1) for j in (-1, 1) for k in (-1, 1)]) * focus[1] / 1.5
+            q[:, 2] = np.maximum(q[:, 2], 0)
+            body.append(q)
+            continue
+        body.append(x[E.BODY_IDS][::6])
+        if "partner" in P:
+            body.append(E.skin(*E.solve(P["partner"]))[E.BODY_IDS][::6])
+        P["gear"](gear, P["at"])
+        if gear.fit:
+            things.append(np.array(gear.fit))
+        gear.clear()
+    body = np.concatenate(body)
+    things = [clip_near(t, body) for t in things]
+
+    def show(t):
+        P = pose(t)
+        R, Q = E.solve(P)
+        fig.move(R, Q, P.get("belly", 0.0))
+        if "partner" in P and not TWIN:
+            TWIN.append(Figure(a.st, True))
+        for f in TWIN:
+            for p in f.pieces:
+                p.obj.hide_render = p.obj.hide_viewport = "partner" not in P
+            if "partner" in P:
+                f.move(*E.solve(P["partner"]))
+        gear.clear()
+        P["gear"](gear, P["at"])
+        return E.skin(R, Q, P.get("belly", 0.0))
+
+    keys = [0.0, 0.5, 1.0] if not cyc else [0.0, 0.33, 0.66]
+    shapes = [E.skin(*E.solve(pose(t))) for t in keys]
+    naz, nel, ids, r = aim(slug, pri, shapes, az, el, [lambda t=t: show(t) for t in keys], pose)
+    rw, cx, side, top = arrange(body, things, az, el)
+    view(az, el, np.concatenate([body, *things]), a.st, 1.05 / move.get("zoom", 1.0), (rw, cx))
+    wide = S.camera
+    d = Path(a.out) / slug
+    d.mkdir(parents=True, exist_ok=True)
+    (d / "quadro.json").write_text(json.dumps(dict(loop="cycle" if cyc else "pingpong", side=side, top=top, window=WINDOW, gap=GAP)))
+    for i, t in enumerate(ts):
+        x = show(t)
+        for cam, res, tail in ((wide, (a.width, a.width * 2 // 3), ""), (near_camera(naz, nel, x[ids].mean(0), r), (a.near, a.near), "-perto")):
+            S.camera = cam
+            S.render.resolution_x, S.render.resolution_y = res
+            S.render.filepath = str(d / f"{i:02d}{tail}.png")
+            bpy.ops.render.render(write_still=True)
+    gear.clear()
+    S.camera = wide
+    print("OK", slug, f"janela az={naz:.0f} el={nel} raio={r:.2f} região={rw}", flush=True)
 
 
 def run(slug, move, info, a, fig):
@@ -580,6 +738,8 @@ if __name__ == "__main__":
     ap.add_argument("--radius", type=float, default=0.3)
     ap.add_argument("--az", type=float)
     ap.add_argument("--el", type=float)
+    ap.add_argument("--produce", action="store_true")
+    ap.add_argument("--near", type=int, default=340)
     ap.add_argument("slugs", nargs="*")
     a = ap.parse_args(sys.argv[sys.argv.index("--") + 1:])
     a.st = STYLES[a.style]
@@ -596,5 +756,13 @@ if __name__ == "__main__":
     fig = Figure(a.st)
     if not a.slugs:
         rest_view(a, fig)
+    failed = 0
     for slug in a.slugs:
-        run(slug, MOVES[slug], catalog[slug], a, fig)
+        try:
+            (produce if a.produce else run)(slug, MOVES[slug], catalog[slug], a, fig)
+        except Exception as e:  # um exercício com erro não derruba o lote
+            import traceback
+            failed += 1
+            print("ERRO", slug, repr(e), traceback.format_exc()[-700:], flush=True)
+    if failed:
+        raise SystemExit(f"{failed} exercícios com erro")

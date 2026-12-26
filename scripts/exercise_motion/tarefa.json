@@ -1,98 +1,38 @@
 [
  {
-  "nome": "Atleta",
+  "nome": "Lote 1",
   "args": [
-   "--style atleta --width 1920 --samples 48 --t 1 --el 34 barbell-bench-press-medium-grip",
-   "--style atleta --width 1920 --samples 48 --t 1 barbell-squat",
-   "--style atleta --width 1920 --samples 48 --t 1 wide-grip-pulldown-behind-the-neck",
-   "--style atleta --width 1920 --samples 48 --t 1 --close --radius 0.27 barbell-curl",
-   "--style atleta --width 1920 --samples 48 --t 1 --close --radius 0.40 --az -40 barbell-squat"
+   "--style atleta --width 1080 --samples 24 --produce barbell-squat barbell-bench-press-medium-grip barbell-curl"
   ]
  },
  {
-  "nome": "Atleta em movimento",
+  "nome": "Lote 2",
   "args": [
-   "--style atleta --width 840 --samples 24 --frames 10 barbell-curl"
+   "--style atleta --width 1080 --samples 24 --produce wide-grip-pulldown-behind-the-neck side-lateral-raise pushups"
   ]
  },
  {
-  "nome": "Atleta com fibras",
+  "nome": "Lote 3",
   "args": [
-   "--style fibra --width 1920 --samples 48 --t 1 --el 34 barbell-bench-press-medium-grip",
-   "--style fibra --width 1920 --samples 48 --t 1 barbell-squat",
-   "--style fibra --width 1920 --samples 48 --t 1 wide-grip-pulldown-behind-the-neck",
-   "--style fibra --width 1920 --samples 48 --t 1 --close --radius 0.27 barbell-curl",
-   "--style fibra --width 1920 --samples 48 --t 1 --close --radius 0.40 --az -40 barbell-squat"
+   "--style atleta --width 1080 --samples 24 --produce barbell-deadlift triceps-pushdown leg-extensions"
   ]
  },
  {
-  "nome": "Atleta com fibras em movimento",
+  "nome": "Lote 4",
   "args": [
-   "--style fibra --width 840 --samples 24 --frames 10 barbell-curl"
+   "--style atleta --width 1080 --samples 24 --produce pullups romanian-deadlift barbell-hip-thrust"
   ]
  },
  {
-  "nome": "Anatômico",
+  "nome": "Lote 5",
   "args": [
-   "--style anatomico --width 1920 --samples 48 --t 1 --el 34 barbell-bench-press-medium-grip",
-   "--style anatomico --width 1920 --samples 48 --t 1 barbell-squat",
-   "--style anatomico --width 1920 --samples 48 --t 1 wide-grip-pulldown-behind-the-neck",
-   "--style anatomico --width 1920 --samples 48 --t 1 --close --radius 0.27 barbell-curl",
-   "--style anatomico --width 1920 --samples 48 --t 1 --close --radius 0.40 --az -40 barbell-squat"
+   "--style atleta --width 1080 --samples 24 --produce running-treadmill wrist-circles isometric-neck-exercise-front-and-back"
   ]
  },
  {
-  "nome": "Anatômico em movimento",
+  "nome": "Lote 6",
   "args": [
-   "--style anatomico --width 840 --samples 24 --frames 10 barbell-curl"
-  ]
- },
- {
-  "nome": "Vinil",
-  "args": [
-   "--style vinil --width 1920 --samples 48 --t 1 --el 34 barbell-bench-press-medium-grip",
-   "--style vinil --width 1920 --samples 48 --t 1 barbell-squat",
-   "--style vinil --width 1920 --samples 48 --t 1 wide-grip-pulldown-behind-the-neck",
-   "--style vinil --width 1920 --samples 48 --t 1 --close --radius 0.27 barbell-curl",
-   "--style vinil --width 1920 --samples 48 --t 1 --close --radius 0.40 --az -40 barbell-squat"
-  ]
- },
- {
-  "nome": "Vinil em movimento",
-  "args": [
-   "--style vinil --width 840 --samples 24 --frames 10 barbell-curl"
-  ]
- },
- {
-  "nome": "Neon",
-  "args": [
-   "--style neon --width 1920 --samples 48 --t 1 --el 34 barbell-bench-press-medium-grip",
-   "--style neon --width 1920 --samples 48 --t 1 barbell-squat",
-   "--style neon --width 1920 --samples 48 --t 1 wide-grip-pulldown-behind-the-neck",
-   "--style neon --width 1920 --samples 48 --t 1 --close --radius 0.27 barbell-curl",
-   "--style neon --width 1920 --samples 48 --t 1 --close --radius 0.40 --az -40 barbell-squat"
-  ]
- },
- {
-  "nome": "Neon em movimento",
-  "args": [
-   "--style neon --width 840 --samples 24 --frames 10 barbell-curl"
-  ]
- },
- {
-  "nome": "Raio-x",
-  "args": [
-   "--style raiox --width 1920 --samples 48 --t 1 --el 34 barbell-bench-press-medium-grip",
-   "--style raiox --width 1920 --samples 48 --t 1 barbell-squat",
-   "--style raiox --width 1920 --samples 48 --t 1 wide-grip-pulldown-behind-the-neck",
-   "--style raiox --width 1920 --samples 48 --t 1 --close --radius 0.27 barbell-curl",
-   "--style raiox --width 1920 --samples 48 --t 1 --close --radius 0.40 --az -40 barbell-squat"
-  ]
- },
- {
-  "nome": "Raio-x em movimento",
-  "args": [
-   "--style raiox --width 840 --samples 24 --frames 10 barbell-curl"
+   "--style atleta --width 1080 --samples 24 --produce 3-4-sit-up standing-palms-up-barbell-behind-the-back-wrist-curl 90-90-hamstring medicine-ball-full-twist"
   ]
  }
 ]
