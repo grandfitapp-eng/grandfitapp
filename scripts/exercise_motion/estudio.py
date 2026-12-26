@@ -450,7 +450,7 @@ def gear_materials(st):
         steel=plain("aco", "#C9CED3", 0.22, 1.0), iron=plain("ferro", "#30363C" if not dark else "#3A4148", 0.45, 0.4, bump=0.2),
         rubber=plain("borracha", "#1C2023" if not dark else "#23292E", 0.55, bump=0.15), ring=plain("friso", "#7ED321" if not dark else "#5CFF5A", 0.35),
         pad=plain("estofado", "#23282D", 0.48, bump=0.25), frame=plain("estrutura", "#EEF1F0" if not dark else "#4A525A", 0.35, 0.1, 0.4),
-        cable=plain("cabo", "#33393F", 0.4, 0.6), band=plain("faixa", "#2FCB62", 0.6), rope=plain("corda", "#C9B48F", 0.9), step=plain("degrau", "#39424A", 0.6))
+        cable=plain("cabo", "#33393F", 0.4, 0.6), band=plain("faixa", "#F5A524", 0.6), rope=plain("corda", "#C9B48F", 0.9), step=plain("degrau", "#39424A", 0.6))
 
 
 # ---------------------------------------------------------------- luz e câmera
@@ -551,6 +551,16 @@ def arrange(body, things, az, el):
     return best[1:]
 
 
+# Giros permitidos da janela de perto quando o melhor ângulo para o músculo fica ruim de ver.
+NEAR = {
+    "isometric-neck-exercise-front-and-back": (0, -25, 25, -50, 50), "dumbbell-scaption": (-120, -80, -50, 50, 80, 120), "inchworm": (0, -25, 25),
+    "ankle-on-the-knee": (-80, -50, 50, 80), "knee-across-the-body": (-80, -50, 50, 80), "lying-crossover": (-80, -50, 50, 80),
+    "seated-leg-tucks": (0, -25, 25), "seated-flat-bench-leg-pull-in": (0, -25, 25), "split-squats": (0, -25, 25, -50, 50),
+    "torso-rotation": (-80, -50, 50, 80), "windmills": (-80, -50, 50, 80),
+    "it-band-and-glute-stretch": (-80, -50, 50, 80), "lying-glute": (-120, -80, 80, 120), "seated-glute": (-80, -50, 0, 50, 80, 180),
+}
+
+
 def aim(slug, pri, shapes, az, el, gears, pose):
     """Melhor ponto de vista do músculo: o que mostra mais dele sem nada na frente."""
     hot = np.zeros(len(E.V), bool)
@@ -561,6 +571,12 @@ def aim(slug, pri, shapes, az, el, gears, pose):
     sets = [hot[left_side], hot[~left_side], hot]
     hips = bool({"core", "adductors"} & set(pri))  # quadril: vista de lado ou de cima, perto do ângulo principal
     turn = 0.005 if hips or {"glutes", "neck"} & set(pri) else 0.0016
+    turns = NEAR.get(slug, (0, -25, 25, -50, 50, -80, 80, -120, 120, 150, -150, 180))
+    move = [np.std([x[s] for x in shapes], 0).sum(-1).mean() if len(s) else 0 for s in sets[:2]]  # quanto cada lado se mexe
+    work = [1 if m >= 0.75 * max(move) else 0.55 for m in move]  # exercício de um lado só: a janela mostra o lado que trabalha
+    work.append(1 if min(work) == 1 else 0.8)
+    low = min(x[hot, 2].min() for x in shapes) < 0.2  # deitado: de baixo, o colchonete taparia tudo
+    views = [(da, e2) for da in turns for e2 in ((min(el, 18), 34) if hips or low else (min(el, 18), 34, 52, -14))]
     best = None
     deps = bpy.context.evaluated_depsgraph_get
     seen = {}
@@ -571,22 +587,21 @@ def aim(slug, pri, shapes, az, el, gears, pose):
         n = E.normals(x, E.BODY)
         if (n[E.BODY_IDS] * (x[E.BODY_IDS] - x[E.BODY_IDS].mean(0))).sum() < 0:
             n = -n
-        for da in (0, -25, 25, -50, 50, -80, 80, -120, 120, 180):
-            for e2 in (min(el, 18), 34) if hips else (min(el, 18), 34, -14):
-                a, e = math.radians(az + da), math.radians(e2)
-                d = V3(math.sin(a) * math.cos(e), -math.cos(a) * math.cos(e), math.sin(e))
-                for si, ids in enumerate(sets):
-                    ids = ids[:: max(1, len(ids) // 70)]
-                    f = n[ids] @ d
-                    ok = f > 0.15
-                    for k in np.flatnonzero(ok):
-                        ok[k] = not S.ray_cast(dg, Vector(x[ids[k]] + n[ids[k]] * 0.028), Vector(d), distance=3.0)[0]
-                    seen.setdefault((da, e2, si), []).append((f * ok).mean())
+        for da, e2 in views:
+            a, e = math.radians(az + da), math.radians(e2)
+            d = V3(math.sin(a) * math.cos(e), -math.cos(a) * math.cos(e), math.sin(e))
+            for si, ids in enumerate(sets):
+                ids = ids[:: max(1, len(ids) // 70)]
+                f = n[ids] @ d
+                ok = f > 0.15
+                for k in np.flatnonzero(ok):
+                    ok[k] = not S.ray_cast(dg, Vector(x[ids[k]] + n[ids[k]] * 0.028), Vector(d), distance=3.0)[0]
+                seen.setdefault((da, e2, si), []).append((f * ok).mean())
     for (da, e2, si), v in seen.items():
         pts = [x[sets[si]] for x in shapes]
         r = max(np.percentile(np.linalg.norm(p - p.mean(0), axis=1), 90) for p in pts)
         r = float(np.clip(r * 1.25, 0.20, 0.42))
-        score = (0.4 * np.mean(v) + 0.6 * np.min(v)) * (0.3 / r) ** 0.45 * (1 - turn * abs(da))
+        score = (0.4 * np.mean(v) + 0.6 * np.min(v)) * (0.3 / r) ** 0.45 * (1 - turn * abs(da)) * work[si]
         if best is None or score > best[0]:
             best = (score, az + da, e2, sets[si], r)
     return best[1:]

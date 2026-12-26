@@ -9,8 +9,8 @@ permissions:
   contents: read
 
 concurrency:
-  group: demonstracoes
-  cancel-in-progress: true
+  group: demonstracoes-${{ github.sha }}
+  cancel-in-progress: false
 
 defaults:
   run:

@@ -256,6 +256,32 @@ def below(*tops):
     return out
 
 
+def specks(who, ok, step=4, small=70):
+    """Pedaços pequenos e soltos de um grupo, no meio da pele. Pedaço cortado pela borda da planta não conta."""
+    g = np.array([*GROUPS, ""], object)[who[::step, ::step]]
+    inside = ok[::step, ::step].tolist()
+    g, h, seen, found = g.tolist(), len(g), set(), []
+    for r in range(h):
+        for c in range(h):
+            if not g[r][c] or (r, c) in seen:
+                continue
+            seen.add((r, c))
+            part, todo, border = [], [(r, c)], False
+            while todo:
+                y, x = todo.pop()
+                part.append((y, x))
+                for v, u in ((y + 1, x), (y - 1, x), (y, x + 1), (y, x - 1)):
+                    if not (0 <= v < h and 0 <= u < h and inside[v][u]):
+                        border = True
+                    elif g[v][u] == g[r][c] and (v, u) not in seen:
+                        seen.add((v, u))
+                        todo.append((v, u))
+            if len(part) < small and not border:
+                ys, xs = [p[0] for p in part], [p[1] for p in part]
+                found.append((g[r][c], (max(0, min(ys) - 1) * step, (max(ys) + 2) * step, max(0, min(xs) - 1) * step, (max(xs) + 2) * step)))
+    return found
+
+
 def main(size, out):
     uv, fuv, g = [], [], ""
     for line in open(E.MH / "base.obj"):
@@ -352,6 +378,11 @@ def main(size, out):
         if i >= 0:  # cada músculo é um volume próprio, mais alto no meio
             dome = np.maximum(dome, blur(m[::2, ::2].astype(np.float32), size / 2048 * 6) / np.maximum(far, 1e-3))
     who[~ok] = -1
+    for g, (r0, r1, c0, c1) in specks(who, ok):  # pontinho solto de um músculo longe do resto dele
+        cut_ = who[r0:r1, c0:c1]
+        k = np.isin(cut_, [i for i, name in enumerate(GROUPS) if name == g])
+        cut_[k], best[r0:r1, c0:c1][k] = -1, 1
+        print(f"pontinho apagado: {g} em {c0},{r0} ({k.sum()} pontos)", flush=True)
     dome = np.clip((blur(np.repeat(np.repeat(dome, 2, 0), 2, 1), 1) - 0.45) / 0.55, 0, 1)
     edge = np.clip((1 - best) * 2, 0, 1) * ok
 
