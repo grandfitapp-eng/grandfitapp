@@ -122,9 +122,18 @@ Tab Bar Liquid Glass (4 abas puras: Diário · Treino · Progresso · Perfil)
 
 - **Só animações próprias, por etapas.** As fotos do `free-exercise-db` ficam em cada exercício até a animação dele estar conferida. Pacotes de terceiros foram descartados (licença, estilo misto ou desenho gerado por IA).
 - **Origem:** corpo, esqueleto e pesos do MakeHuman (**CC0**), aparelhos modelados por código e movimentos escritos em `scripts/exercise_motion/moves*.py` (um arquivo por etapa ou grupo muscular). Sem crédito obrigatório e sem restrição de uso comercial.
-- **Identidade:** boneco neutro com bermuda, fundo transparente (temas claro e escuro), músculo principal no azul do GrandFit e auxiliares em azul claro. Os músculos vêm do próprio catálogo.
-- **Como refazer:** `setup.sh` (uma vez), `render.sh [slug ...]`, `python3 scripts/exercise_motion/publish.py [slug ...]`. `engine.py --preview` com `sheet.py` gera a folha de conferência.
+- **Identidade:** boneco neutro com bermuda, fundo transparente (temas claro e escuro), músculo principal no azul do GrandFit e auxiliares em azul claro (trocado em 4.1.2). Os músculos vêm do próprio catálogo.
+- **Como refazer:** ver 4.1.2.
 - **Endereço novo a cada versão** (`{slug}-motion-{resumo}.webp`): o app guarda a mídia por 30 dias pelo endereço.
+
+### 4.1.2 Atualização de 2026-12-25 — demonstrações refeitas em alta definição (decisão do usuário)
+
+- **Estilo escolhido por prévia:** atleta com pele, cabelo, bermuda e tênis; músculo principal no **verde do GrandFit** e apoio em verde claro; **corpo inteiro com uma janela de perto** que segue o músculo.
+- **Músculos:** o contorno de cada um vem do **BodyParts3D** (© The Database Center for Life Science, **CC BY 4.0**), encaixado no nosso corpo por `anatomia.py`. O crédito aparece no fim da ficha do exercício, nos dois apps. Reto do abdome, grande dorsal e eretores não existem nessa medição e são desenhados.
+- **Corpo, pele, olhos, cabelo e tênis:** MakeHuman (**CC0**). As peças usadas ficam no lançamento `boneco-1` do repositório.
+- **Posturas:** as mesmas de antes (`moves*.py`), já conferidas. O estúdio (`estudio.py`) cuida de corpo, luz, câmera e janela; `entrega.py` monta os arquivos.
+- **Onde é feito:** no GitHub, pelo ramo `demonstracoes` (`.github/workflows/demonstracoes.yml`). O que desenhar está em `tarefa.json`; os artefatos baixados entram nos dois apps com `python3 scripts/exercise_motion/publish.py ENTREGAS PACOTE`, e o pacote vira um lançamento `midias-AAAAMMDD`.
+- **Tamanhos:** animação e imagem parada `1080×720`; miniatura `216×144`, só com o corpo e sem sombra.
 
 ### 4.2 Decisão de Engenharia: Arquitetura de Mídia Plugável + Orçamento `< 65 KB`
 1. **WebP Animado em vez de GIF bruto:**

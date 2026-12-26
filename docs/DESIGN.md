@@ -62,8 +62,8 @@ Regra de proporção **60–30–10** (60% superfície limpa, 30% vidro/estrutur
 | `--meal-lunch` | `oklch(0.475 0.132 150)` | `oklch(0.83 0.22 146)` | Almoço |
 | `--meal-snacks` | `oklch(0.5 0.086 195)` | `oklch(0.78 0.13 195)` | Lanches (verde-água) |
 | `--meal-dinner` | `oklch(0.47 0.095 274)` | `oklch(0.74 0.095 274)` | Jantar (índigo) |
-| `--muscle-primary` | `oklch(0.505 0.215 262)` | `oklch(0.695 0.175 258)` | Músculo principal no mapa: **o mesmo azul das animações dos exercícios** |
-| `--muscle-support` | `oklch(0.47 0.135 232)` | `oklch(0.745 0.12 228)` | Músculo de apoio no mapa |
+| `--muscle-primary` | `oklch(0.56 0.185 148)` | `oklch(0.79 0.235 146)` | Músculo principal no mapa: **o mesmo verde das demonstrações dos exercícios** |
+| `--muscle-support` | `oklch(0.655 0.095 158)` | `oklch(0.56 0.085 155)` | Músculo de apoio no mapa |
 
 > **Fonte da verdade:** `frontend/src/styles/tokens.css`. Depois de mudar uma cor: `python3 scripts/android_visual.py` (leva para o Android) e `python3 scripts/contraste.py` (confere a leitura de todos os pares; a Esteira reprova se faltar contraste). Ícones instaláveis: `python3 scripts/icones_app.py`.
 

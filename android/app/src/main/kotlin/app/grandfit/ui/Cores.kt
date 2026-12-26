@@ -101,8 +101,8 @@ val CoresClaras = Cores(
     mealSnacksSoft = Color(0xFFDAF5F3),
     mealDinner = Color(0xFF4B5690),
     mealDinnerSoft = Color(0xFFE7ECFC),
-    musclePrimary = Color(0xFF1156DC),
-    muscleSupport = Color(0xFF006598),
+    musclePrimary = Color(0xFF008F29),
+    muscleSupport = Color(0xFF5AA27A),
 )
 
 val CoresEscuras = Cores(
@@ -151,6 +151,6 @@ val CoresEscuras = Cores(
     mealSnacksSoft = Color(0xFF002828),
     mealDinner = Color(0xFF98A7E7),
     mealDinnerSoft = Color(0xFF1F2439),
-    musclePrimary = Color(0xFF529BFF),
-    muscleSupport = Color(0xFF49BBE8),
+    musclePrimary = Color(0xFF1DE04F),
+    muscleSupport = Color(0xFF48835E),
 )

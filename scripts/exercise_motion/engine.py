@@ -96,6 +96,14 @@ EYES = [f for f, a in zip(faces, groups) if a in ("helper-l-eye", "helper-r-eye"
 BODY_IDS = np.unique(np.concatenate([np.array(f) for f in BODY]))
 V[:, 2] -= V[BODY_IDS][:, 2].min()
 JOINTS = {k: V[i].mean(0) for k, i in SKEL["joints"].items()}
+# Corpo mais atlético. As juntas já foram lidas acima, então nenhuma postura muda.
+for f in sorted((HERE / "corpo").glob("*.target")):
+    k = next(v for n, v in (("pectoral", 0.6), ("dorsi", 0.8), ("vshape", 0.45), ("shoulder", 0.8), ("upperarm", 0.8),
+                            ("lowerarm", 0.6), ("upperleg", 0.75), ("lowerleg", 0.8), ("tone", 0.6)) if n in f.name)
+    for line in open(f):
+        if line[0] != "#" and line.strip():
+            i, x, y, z = line.split()
+            V[int(i)] += k * V3(float(x), -float(z), float(y)) / 10
 hd = lambda b: JOINTS[b + "____head"]
 tl = lambda b: JOINTS[b + "____tail"]
 BONES = list(SKEL["bones"])
@@ -236,6 +244,10 @@ def solve(P):
     at["hip"] = Q["root"] + Rp @ (V3(0, HIP[1], HIP[2]) - ROOT)
     for s in "LR":
         o, sx, H, m = "." + s, SX[s], HAND[s], P["hand"][s]
+        if m.get("flat") and "curl" not in m and "pos" in m and 0.02 < m["pos"][2] < 0.12:
+            z = m["pos"][2]  # mão apoiada: a palma assenta no chão e os dedos esticam
+            near = min(1.0, (0.12 - z) / 0.072)
+            m = {**m, "pos": np.asarray(m["pos"], float) - V3(0, 0, near * min(0.043, z - 0.004)), "curl": tuple(c * (1 - 0.8 * near) for c in (8, 8, 5))}
         a0, e0, w0 = hd("upperarm01" + o), hd("lowerarm01" + o), hd("wrist" + o)
         point = H["flat"] if m.get("flat") else H["grip"]
         k = nrm(m["axis"])

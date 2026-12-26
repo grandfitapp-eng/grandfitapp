@@ -28,7 +28,7 @@ env:
   NODE_VERSION: 24
   PNPM_VERSION: 12.16.1
   # Animações dos exercícios: grandes demais para o Git, ficam num lançamento à parte.
-  MEDIA_TAG: midias-20261225
+  MEDIA_TAG: midias-20261226
 
 jobs:
   servidor:

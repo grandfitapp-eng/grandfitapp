@@ -2,10 +2,10 @@
 # Prepara a pasta de trabalho das animações: Blender portátil e corpo humano do MakeHuman (CC0).
 # Nada é instalado no sistema; tudo fica em $GRANDFIT_MOTION_CACHE (~1,5 GB).
 set -euo pipefail
+curl() { command curl --retry 6 --retry-all-errors --retry-delay 4 "$@"; }
 cache="${GRANDFIT_MOTION_CACHE:-$HOME/.cache/grandfit-anim}"
 blender=blender-4.5.18-linux-x64
-mh_commit=a8bc2d54ff0ac92e78ff71431b1023eda42bf482
-mkdir -p "$cache/blender" "$cache/mh"
+mkdir -p "$cache/blender"
 
 if [ ! -x "$cache/blender/$blender/blender" ]; then
   base=https://download.blender.org/release/Blender4.5
@@ -15,11 +15,12 @@ if [ ! -x "$cache/blender/$blender/blender" ]; then
   tar xf "$blender.tar.xz" && rm "$blender.tar.xz"
 fi
 
-cd "$cache/mh"
-raw="https://raw.githubusercontent.com/makehumancommunity/makehuman/$mh_commit"
-data="$raw/makehuman/data"
-for url in "$raw/LICENSE.ASSETS.md" "$data/3dobjs/base.obj" "$data/rigs/default.mhskel" "$data/rigs/default_weights.mhw" \
-  "$data/targets/macrodetails/"{caucasian-male-young,universal-male-young-averagemuscle-averageweight,universal-male-young-maxmuscle-averageweight}.target; do
-  [ -f "$(basename "$url")" ] || curl -fsO "$url"
-done
+# Corpo, pele, cabelo e tênis: MakeHuman (CC0). Músculos medidos: BodyParts3D, (c) The Database Center
+# for Life Science, CC BY 4.0. O pacote é nosso, porque os sites de origem recusam downloads do GitHub.
+if [ ! -d "$cache/packs/sys/proxymeshes" ] || [ ! -d "$cache/bp3d/obj" ]; then
+  cd "$cache"
+  curl -fsLO https://github.com/grandfitapp-eng/grandfitapp/releases/download/boneco-1/boneco-2.tar.xz
+  echo "50fa2f41a373b8e91dd30e35026f83f31a03943dac7eed10f3adb86df036bd07  boneco-2.tar.xz" | sha256sum -c -
+  tar xf boneco-2.tar.xz && rm boneco-2.tar.xz
+fi
 echo "Pronto em $cache"

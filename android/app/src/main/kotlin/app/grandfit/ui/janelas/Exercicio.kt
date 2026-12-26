@@ -85,6 +85,8 @@ fun DetalheDoExercicio(id: String, rotulo: String?, aoEscolher: ((Exercicio) -> 
             if (ex.commonMistakesPt.isNotEmpty()) Erros(ex.commonMistakesPt)
             if (d.history.isNotEmpty()) Historico(ex, d.history.take(4))
             if (d.substitutes.isNotEmpty()) Substitutos(d.substitutes.take(4), rotulo, aoEscolher)
+            // Crédito exigido pela licença dos músculos das demonstrações.
+            Texto("Músculos desenhados a partir do BodyParts3D, © The Database Center for Life Science, licença CC BY 4.0.", 11.5f, cor = cores.inkTertiary, altura = MEDIA)
         }
     }
 }
