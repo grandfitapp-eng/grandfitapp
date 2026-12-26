@@ -31,6 +31,7 @@ Regra de proporção **60–30–10** (60% superfície limpa, 30% vidro/estrutur
 | `--ambient-halo-3` | `oklch(0.76 0.138 180 / 0.15)` | `oklch(0.7 0.124 185 / 0.2)` | Halo orbital terciário (turquesa) |
 | `--bg-surface` | `oklch(0.996 0.002 160)` | `oklch(0.192 0.014 165)` | Superfície elevada sólida (grupos iOS e blocos de dados) |
 | `--bg-well` | `oklch(0.932 0.008 160)` | `oklch(0.25 0.016 165)` | Trilhos de progresso, campos e fundos rebaixados |
+| `--bg-stage` | `oklch(0.932 0.008 160)` | `oklch(0.42 0.018 165)` | Fundo das demonstrações dos exercícios; mais claro no escuro para a bermuda, o cabelo e as anilhas pretas aparecerem |
 | `--glass-bg` | `oklch(0.99 0.004 160 / 0.8)` | `oklch(0.22 0.014 165 / 0.78)` | Lâmina principal de vidro (Tab Bar, Header, Bottom Sheet) |
 | `--glass-bg-strong` | `oklch(0.992 0.003 160 / 0.94)` | `oklch(0.195 0.013 165 / 0.93)` | Vidro denso para sheets sobre texto denso |
 | `--glass-border` | `oklch(1 0 0 / 0.8)` | `oklch(1 0 0 / 0.14)` | Borda especular do vidro |

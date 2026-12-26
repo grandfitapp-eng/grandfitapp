@@ -25,6 +25,7 @@
   --bg-canvas: oklch(0.976 0.005 160);
   --bg-surface: oklch(0.996 0.002 160);
   --bg-well: oklch(0.932 0.008 160);
+  --bg-stage: oklch(0.932 0.008 160);
   --bg-scrim: oklch(0.14 0.02 165 / 0.36);
 
   --glass-bg: oklch(0.99 0.004 160 / 0.8);
@@ -104,6 +105,7 @@
   --bg-canvas: oklch(0.138 0.012 165);
   --bg-surface: oklch(0.192 0.014 165);
   --bg-well: oklch(0.25 0.016 165);
+  --bg-stage: oklch(0.42 0.018 165);
   --bg-scrim: oklch(0.06 0.01 165 / 0.62);
 
   --glass-bg: oklch(0.22 0.014 165 / 0.78);

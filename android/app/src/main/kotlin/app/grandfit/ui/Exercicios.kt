@@ -145,13 +145,16 @@ private fun Quadro(ex: Exercicio, imagem: String?, pequeno: Boolean, modifier: M
     val c = cores
     var falhou by remember { mutableStateOf<String?>(null) }
     val risco = if (LocalEscuro.current) Color.White.copy(alpha = 0.1f) else Color.Black.copy(alpha = 0.1f)
-    Box(modifier.fundo(c.bgWell, raio).contorno(risco, raio), Alignment.Center) {
-        if (imagem != null && imagem != falhou) {
+    val visivel = imagem?.takeIf { it != falhou }
+    // No tema escuro o fundo da demonstração é mais claro: a bermuda, o cabelo e as anilhas são pretos.
+    val fundo = if (visivel != null && "-motion-" in visivel) c.bgStage else c.bgWell
+    Box(modifier.fundo(fundo, raio).contorno(risco, raio), Alignment.Center) {
+        if (visivel != null) {
             AsyncImage(
-                endereco(imagem), "Demonstração de ${ex.namePt}", Modifier.fillMaxSize(),
+                endereco(visivel), "Demonstração de ${ex.namePt}", Modifier.fillMaxSize(),
                 // As demonstrações próprias já vêm enquadradas: aparecem inteiras.
-                contentScale = if ("-motion-" in imagem) ContentScale.Fit else ContentScale.Crop,
-                onError = { falhou = imagem },
+                contentScale = if ("-motion-" in visivel) ContentScale.Fit else ContentScale.Crop,
+                onError = { falhou = visivel },
             )
         } else {
             MapaMuscular(ex.muscleGroup, ex.primaryMuscles, ex.secondaryMuscles, altura = if (pequeno) 46.dp else 138.dp)

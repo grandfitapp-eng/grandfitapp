@@ -37,7 +37,7 @@
   class="relative overflow-hidden flex items-center justify-center shrink-0 outline-1 -outline-offset-1 outline-black/10 dark:outline-white/10 {size === 'hero'
     ? 'w-full aspect-[3/2] rounded-[18px]'
     : 'w-[68px] h-[52px] rounded-[12px]'}"
-  style:background="var(--bg-well)"
+  style:background={isMotion && activeSrc ? 'var(--bg-stage)' : 'var(--bg-well)'}
 >
   {#if activeSrc}
     <img
