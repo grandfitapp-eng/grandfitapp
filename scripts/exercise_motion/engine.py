@@ -244,6 +244,9 @@ def solve(P):
     at["hip"] = Q["root"] + Rp @ (V3(0, HIP[1], HIP[2]) - ROOT)
     for s in "LR":
         o, sx, H, m = "." + s, SX[s], HAND[s], P["hand"][s]
+        if m.get("flat") and "curl" not in m and "pos" in m and 0.038 < m["pos"][2] < 0.078:
+            near = min(1.0, (0.078 - m["pos"][2]) / 0.03)  # mão apoiada: a palma assenta no chão e os dedos esticam
+            m = {**m, "pos": np.asarray(m["pos"], float) - V3(0, 0, 0.021 * near), "curl": tuple(c * (1 - 0.8 * near) for c in (8, 8, 5))}
         a0, e0, w0 = hd("upperarm01" + o), hd("lowerarm01" + o), hd("wrist" + o)
         point = H["flat"] if m.get("flat") else H["grip"]
         k = nrm(m["axis"])

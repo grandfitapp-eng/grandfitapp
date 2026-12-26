@@ -57,9 +57,10 @@ jobs:
     name: ${{ matrix.item.nome }}
     needs: mapa
     runs-on: ubuntu-24.04
-    timeout-minutes: 90
+    timeout-minutes: 350
     strategy:
       fail-fast: false
+      max-parallel: 16
       matrix:
         item: ${{ fromJSON(needs.mapa.outputs.tarefa) }}
     steps:
@@ -80,13 +81,15 @@ jobs:
           python3 -c "
           import json,sys
           for a in json.load(open('scripts/exercise_motion/tarefa.json'))[${{ matrix.item.i }}]['args']: print(a)" > args.txt
+          falhou=0
           while read -r linha; do
-            "$(ls -d "$GRANDFIT_MOTION_CACHE"/blender/*/blender)" -b --factory-startup -noaudio --python-exit-code 1 -P scripts/exercise_motion/estudio.py -- --out saida $linha </dev/null 2>&1 | grep -vE '^Fra:|^$' 
+            "$(ls -d "$GRANDFIT_MOTION_CACHE"/blender/*/blender)" -b --factory-startup -noaudio --python-exit-code 1 -P scripts/exercise_motion/estudio.py -- --out saida $linha </dev/null 2>&1 | grep -vE '^Fra:|^$' || falhou=1
           done < args.txt
           if compgen -G 'saida/*/quadro.json' >/dev/null; then
             pip install --quiet --break-system-packages pillow==12.1.1 numpy
             python3 scripts/exercise_motion/entrega.py saida entrega && rm -rf saida && mv entrega saida
           fi
+          exit $falhou
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         if: always()
         with:

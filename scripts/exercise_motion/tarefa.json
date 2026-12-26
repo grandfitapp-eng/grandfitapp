@@ -2,61 +2,97 @@
  {
   "nome": "Lote 1",
   "args": [
-   "--style atleta --width 1080 --samples 16 --produce barbell-squat barbell-bench-press-medium-grip"
+   "--style atleta --width 1080 --samples 16 --produce pushups axle-deadlift"
   ]
  },
  {
   "nome": "Lote 2",
   "args": [
-   "--style atleta --width 1080 --samples 16 --produce barbell-curl wide-grip-pulldown-behind-the-neck"
+   "--style atleta --width 1080 --samples 16 --produce 3-4-sit-up upright-cable-row"
   ]
  },
  {
   "nome": "Lote 3",
   "args": [
-   "--style atleta --width 1080 --samples 16 --produce side-lateral-raise pushups"
+   "--style atleta --width 1080 --samples 16 --produce medicine-ball-full-twist mixed-grip-chin"
   ]
  },
  {
   "nome": "Lote 4",
   "args": [
-   "--style atleta --width 1080 --samples 16 --produce barbell-deadlift triceps-pushdown"
+   "--style atleta --width 1080 --samples 16 --produce barbell-deadlift standing-overhead-barbell-triceps-extension"
   ]
  },
  {
   "nome": "Lote 5",
   "args": [
-   "--style atleta --width 1080 --samples 16 --produce leg-extensions pullups"
+   "--style atleta --width 1080 --samples 16 --produce barbell-hip-thrust elbow-circles"
   ]
  },
  {
   "nome": "Lote 6",
   "args": [
-   "--style atleta --width 1080 --samples 16 --produce romanian-deadlift barbell-hip-thrust"
+   "--style atleta --width 1080 --samples 16 --produce isometric-neck-exercise-front-and-back seated-palm-up-barbell-wrist-curl"
   ]
  },
  {
   "nome": "Lote 7",
   "args": [
-   "--style atleta --width 1080 --samples 16 --produce running-treadmill wrist-circles"
+   "--style atleta --width 1080 --samples 16 --produce seated-bent-over-rear-delt-raise barbell-rear-delt-row"
   ]
  },
  {
   "nome": "Lote 8",
   "args": [
-   "--style atleta --width 1080 --samples 16 --produce isometric-neck-exercise-front-and-back 3-4-sit-up"
+   "--style atleta --width 1080 --samples 16 --produce exercise-ball-crunch chest-stretch-on-stability-ball"
   ]
  },
  {
   "nome": "Lote 9",
   "args": [
-   "--style atleta --width 1080 --samples 16 --produce standing-palms-up-barbell-behind-the-back-wrist-curl 90-90-hamstring"
+   "--style atleta --width 1080 --samples 16 --produce standing-barbell-calf-raise cable-deadlifts"
   ]
  },
  {
   "nome": "Lote 10",
   "args": [
-   "--style atleta --width 1080 --samples 16 --produce medicine-ball-full-twist"
+   "--style atleta --width 1080 --samples 16 --produce jackknife-sit-up kettlebell-halo-with-overhead-extension"
+  ]
+ },
+ {
+  "nome": "Lote 11",
+  "args": [
+   "--style atleta --width 1080 --samples 16 --produce straight-raises-on-incline-bench muscle-snatch"
+  ]
+ },
+ {
+  "nome": "Lote 12",
+  "args": [
+   "--style atleta --width 1080 --samples 16 --produce sled-drag-harness wrist-roller"
+  ]
+ },
+ {
+  "nome": "Lote 13",
+  "args": [
+   "--style atleta --width 1080 --samples 16 --produce upright-row-with-bands dumbbell-tricep-extension-pronated-grip"
+  ]
+ },
+ {
+  "nome": "Lote 14",
+  "args": [
+   "--style atleta --width 1080 --samples 16 --produce stairmaster kettlebell-sumo-high-pull"
+  ]
+ },
+ {
+  "nome": "Lote 15",
+  "args": [
+   "--style atleta --width 1080 --samples 16 --produce seated-triceps-press plyo-push-up"
+  ]
+ },
+ {
+  "nome": "Lote 16",
+  "args": [
+   "--style atleta --width 1080 --samples 16 --produce parallel-bar-dip box-squat-with-bands"
   ]
  }
 ]

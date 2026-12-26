@@ -53,11 +53,13 @@ def window(base, near, q):
 
 
 def shadowed(im, path):
-    """Põe a sombra do chão por baixo, com um pouco de grão para não aparecer degrau."""
-    s = np.load(path)
-    s = np.asarray(Image.fromarray(s, "F").resize(im.size, Image.Resampling.BICUBIC))
-    grain = np.random.default_rng(7).uniform(-0.5, 0.5, s.shape)
-    s = np.where(s > 2.5, np.clip(np.round((s - 2.5) + grain), 0, 255), 0).astype(np.uint8)
+    """Põe a sombra do chão por baixo, em degraus finos demais para o olho e leves para o arquivo."""
+    s = Image.fromarray(np.load(path), "F").resize(im.size, Image.Resampling.BICUBIC)
+    s = (np.round(np.asarray(s).clip(0, 252) / 3) * 3).astype(np.uint8)
+    a = np.asarray(im.getchannel("A")).astype(np.float32)
+    edge = (a > 0) & (a < 255)
+    im = im.copy()
+    im.putalpha(Image.fromarray(np.where(edge, np.round(a / 17) * 17, a).astype(np.uint8), "L"))
     out = Image.new("RGBA", im.size)
     out.putalpha(Image.fromarray(s, "L"))
     out.alpha_composite(im)
@@ -95,14 +97,14 @@ def encode(folder):
         times = [FRAME_MS] * len(order)
         times[0], times[len(wide) - 1] = HOLD_START_MS, HOLD_END_MS
     crop = body_box(wide)
+    mini = [tidy(w.crop(crop), MINI) for w in wide]  # pequena demais para a sombra: sem ela fica limpa e leve
     wide = [shadowed(w, folder / f"{i:02d}-sombra.npy") for i, w in enumerate(wide)]
     full = [window(tidy(w, FULL), n, q) for w, n in zip(wide, near)]
-    mini = [tidy(w.crop(crop), MINI) for w in wide]
     files = {}
-    for tail, ims, quality, alpha in (("", full, 60, 80), ("-mini", mini, 45, 50)):
+    for tail, ims, quality, alpha in (("", full, 58, 100), ("-mini", mini, 45, 50)):
         first, *rest = [ims[i] for i in order]
         files[tail] = webp(first, save_all=True, append_images=rest, duration=times, loop=0, quality=quality, alpha_quality=alpha)
-    files["-poster"] = webp(full[still], quality=84, alpha_quality=85)
+    files["-poster"] = webp(full[still], quality=82, alpha_quality=100)
     return folder.name, hashlib.sha256(b"".join(files.values())).hexdigest()[:8], files
 
 

@@ -161,7 +161,9 @@ CLOTH = {"glutes", "abductors", "adductors", "quads", "hamstrings"}
 
 def mask(groups):
     ids = [i for i, g in enumerate(GROUPS) if g in groups]
-    return box(np.isin(LABEL, ids).astype(np.float32), 1)
+    skin = [i for i in ids if GROUPS[i] not in CLOTH]  # tronco acaba na cintura: não pinta por cima da bermuda
+    lab = np.where(np.isin(LABEL, skin) & (SHORT > 0.5), -1, LABEL)
+    return box(np.isin(lab, ids).astype(np.float32), 1)
 
 
 def static_map(strength, short_flat=0.35):
@@ -524,11 +526,14 @@ def project(pts, az, el):
     return np.stack([pts @ right, pts @ np.cross(d, right)], 1)
 
 
+PAD = 1.10  # respiro em volta: o tênis e o cabelo passam um pouco do corpo medido
+
+
 def arrange(body, things, az, el):
     """Escolhe onde fica a janela de perto e quanto o boneco se afasta dela, com ele o maior possível."""
     allp = np.concatenate([body, *things]) if things else body
     q, b = project(allp, az, el), project(body, az, el)
-    mid, size = (q.min(0) + q.max(0)) / 2, np.ptp(q, 0) * 1.05
+    mid, size = (q.min(0) + q.max(0)) / 2, np.ptp(q, 0) * PAD
     best = None
     for rw in (1.5, 1.4, 1.3, 1.2, 1.1, 1.0, 0.92):
         k = min(rw / size[0], 1 / size[1])
@@ -554,6 +559,8 @@ def aim(slug, pri, shapes, az, el, gears, pose):
     hot = np.flatnonzero(hot & np.isin(np.arange(len(E.V)), E.BODY_IDS))
     left_side = E.V[hot, 0] >= 0
     sets = [hot[left_side], hot[~left_side], hot]
+    hips = bool({"core", "glutes", "adductors"} & set(pri))  # quadril: vista de lado ou de cima, perto do ângulo principal
+    turn = 0.005 if hips else 0.0016
     best = None
     deps = bpy.context.evaluated_depsgraph_get
     seen = {}
@@ -565,7 +572,7 @@ def aim(slug, pri, shapes, az, el, gears, pose):
         if (n[E.BODY_IDS] * (x[E.BODY_IDS] - x[E.BODY_IDS].mean(0))).sum() < 0:
             n = -n
         for da in (0, -25, 25, -50, 50, -80, 80, -120, 120, 180):
-            for e2 in (min(el, 18), 34, -14):
+            for e2 in (min(el, 18), 34) if hips else (min(el, 18), 34, -14):
                 a, e = math.radians(az + da), math.radians(e2)
                 d = V3(math.sin(a) * math.cos(e), -math.cos(a) * math.cos(e), math.sin(e))
                 for si, ids in enumerate(sets):
@@ -579,7 +586,7 @@ def aim(slug, pri, shapes, az, el, gears, pose):
         pts = [x[sets[si]] for x in shapes]
         r = max(np.percentile(np.linalg.norm(p - p.mean(0), axis=1), 90) for p in pts)
         r = float(np.clip(r * 1.25, 0.20, 0.42))
-        score = (0.4 * np.mean(v) + 0.6 * np.min(v)) * (0.3 / r) ** 0.45 * (1 - 0.0016 * abs(da))
+        score = (0.4 * np.mean(v) + 0.6 * np.min(v)) * (0.3 / r) ** 0.45 * (1 - turn * abs(da))
         if best is None or score > best[0]:
             best = (score, az + da, e2, sets[si], r)
     return best[1:]
@@ -608,11 +615,12 @@ def surface(objs):
     return np.concatenate(pts), np.concatenate(area)
 
 
-def ground_shadow(x, objs, cam, path, w=540, h=360):
+def ground_shadow(bodies, objs, cam, path, w=540, h=360):
     """Sombra macia no chão: mais escura onde algo encosta, some conforme a altura."""
     pts, area = surface(objs)
-    body = x[E.BODY_IDS]
-    pts, area = np.concatenate([body, pts]), np.concatenate([np.full(len(body), 1.9 / len(body)), area])
+    for x in bodies:
+        body = x[E.BODY_IDS]
+        pts, area = np.concatenate([body, pts]), np.concatenate([np.full(len(body), 1.9 / len(body)), area])
     cell, lo = 0.012, pts[:, :2].min(0) - 0.5
     n = np.ceil((pts[:, :2].max(0) + 0.5 - lo) / cell).astype(int)
     ij = ((pts[:, :2] - lo) / cell).astype(int)
@@ -698,15 +706,16 @@ def produce(slug, move, info, a, fig):
     shapes = [E.skin(*E.solve(pose(t))) for t in keys]
     naz, nel, ids, r = aim(slug, pri, shapes, az, el, [lambda t=t: show(t) for t in keys], pose)
     rw, cx, side, top = arrange(body, things, az, el)
-    view(az, el, np.concatenate([body, *things]), a.st, 1.05 / move.get("zoom", 1.0), (rw, cx))
+    view(az, el, np.concatenate([body, *things]), a.st, PAD / move.get("zoom", 1.0), (rw, cx))
     wide = S.camera
     d = Path(a.out) / slug
     d.mkdir(parents=True, exist_ok=True)
-    (d / "quadro.json").write_text(json.dumps(dict(loop="cycle" if cyc else "pingpong", side=side, top=top, window=WINDOW, gap=GAP)))
     for i, t in enumerate(ts):
         x = show(t)
         bpy.context.view_layer.update()
-        ground_shadow(x, gear.objs, wide, d / f"{i:02d}-sombra.npy")
+        P = pose(t)
+        pair = [E.skin(*E.solve(P["partner"]))] if "partner" in P else []
+        ground_shadow([x, *pair], gear.objs, wide, d / f"{i:02d}-sombra.npy")
         for cam, res, tail in ((wide, (a.width, a.width * 2 // 3), ""), (near_camera(naz, nel, x[ids].mean(0), r), (a.near, a.near), "-perto")):
             S.camera = cam
             S.render.resolution_x, S.render.resolution_y = res
@@ -714,6 +723,8 @@ def produce(slug, move, info, a, fig):
             bpy.ops.render.render(write_still=True)
     gear.clear()
     S.camera = wide
+    # só no fim: exercício interrompido no meio não vira arquivo de entrega
+    (d / "quadro.json").write_text(json.dumps(dict(loop="cycle" if cyc else "pingpong", side=side, top=top, window=WINDOW, gap=GAP)))
     print("OK", slug, f"janela az={naz:.0f} el={nel} raio={r:.2f} região={rw}", flush=True)
 
 
