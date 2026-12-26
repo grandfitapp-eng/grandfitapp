@@ -559,8 +559,8 @@ def aim(slug, pri, shapes, az, el, gears, pose):
     hot = np.flatnonzero(hot & np.isin(np.arange(len(E.V)), E.BODY_IDS))
     left_side = E.V[hot, 0] >= 0
     sets = [hot[left_side], hot[~left_side], hot]
-    hips = bool({"core", "glutes", "adductors"} & set(pri))  # quadril: vista de lado ou de cima, perto do ângulo principal
-    turn = 0.005 if hips else 0.0016
+    hips = bool({"core", "adductors"} & set(pri))  # quadril: vista de lado ou de cima, perto do ângulo principal
+    turn = 0.005 if hips or {"glutes", "neck"} & set(pri) else 0.0016
     best = None
     deps = bpy.context.evaluated_depsgraph_get
     seen = {}
