@@ -556,7 +556,7 @@ NEAR = {
     "isometric-neck-exercise-front-and-back": (0, -25, 25, -50, 50), "dumbbell-scaption": (-120, -80, -50, 50, 80, 120), "inchworm": (0, -25, 25),
     "ankle-on-the-knee": (-80, -50, 50, 80), "knee-across-the-body": (-80, -50, 50, 80), "lying-crossover": (-80, -50, 50, 80),
     "seated-leg-tucks": (0, -25, 25), "seated-flat-bench-leg-pull-in": (0, -25, 25), "split-squats": (0, -25, 25, -50, 50),
-    "torso-rotation": (-80, -50, 50, 80), "windmills": (50, 80),
+    "torso-rotation": (-80, -50, 50, 80), "windmills": (-25, -50),
     "it-band-and-glute-stretch": (-80, -50, 50, 80), "lying-glute": (0, 150, -150, 180), "seated-glute": (-80, -50, 0, 50, 80, 180),
 }
 
@@ -576,8 +576,9 @@ def aim(slug, pri, shapes, az, el, gears, pose):
     hands = [stir(np.flatnonzero(np.linalg.norm(E.V - E.hd(f"wrist.{s}"), axis=1) < 0.06)) for s in ("L", "R")]
     # na rosca o músculo quase não sai do lugar: quem diz qual braço trabalha é a mão
     upper = {"biceps", "triceps", "forearms", "shoulders", "chest", "back"} & set(pri)
-    move = hands if upper and max(hands) > 0.03 else [stir(s) for s in sets[:2]]
-    work = [1 if m >= 0.75 * max(move) else 0.55 for m in move]  # exercício de um lado só: a janela mostra o lado que trabalha
+    by_hand = upper and max(hands) > 0.03
+    move = hands if by_hand else [stir(s) for s in sets[:2]]
+    work = [1 if m >= 0.75 * max(move) else 0.15 if by_hand else 0.55 for m in move]  # exercício de um lado só: a janela mostra o lado que trabalha
     work.append(1 if min(work) == 1 else 0.8)
     low = min(x[hot, 2].min() for x in shapes) < 0.2  # deitado: de baixo, o colchonete taparia tudo
     views = [(da, e2) for da in turns for e2 in ((min(el, 18), 34) if hips else (min(el, 18), 34, 52) if low else (min(el, 18), 34, 52, -14))]

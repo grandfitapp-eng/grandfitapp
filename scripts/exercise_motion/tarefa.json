@@ -1,14 +1,92 @@
 [
  {
-  "nome": "Ajuste 1",
+  "nome": "Um lado 1",
   "args": [
-   "--style atleta --width 1080 --samples 16 --produce one-arm-dumbbell-preacher-curl windmills lying-glute"
+   "--style atleta --width 1080 --samples 16 --produce bent-over-low-pulley-side-lateral external-rotation-with-band one-arm-kettlebell-military-press-to-the-side smith-machine-one-arm-upright-row"
   ]
  },
  {
-  "nome": "Ajuste 2",
+  "nome": "Um lado 2",
   "args": [
-   "--style atleta --width 1080 --samples 16 --produce one-arm-side-laterals kettlebell-arnold-press upper-back-leg-grab"
+   "--style atleta --width 1080 --samples 16 --produce bottoms-up-clean-from-the-hang-position external-rotation-with-cable one-arm-kettlebell-para-press standing-bent-over-one-arm-dumbbell-triceps-extension"
+  ]
+ },
+ {
+  "nome": "Um lado 3",
+  "args": [
+   "--style atleta --width 1080 --samples 16 --produce cable-internal-rotation front-cable-raise one-arm-kettlebell-push-press standing-concentration-curl"
+  ]
+ },
+ {
+  "nome": "Um lado 4",
+  "args": [
+   "--style atleta --width 1080 --samples 16 --produce cable-one-arm-tricep-extension heavy-bag-thrust one-arm-kettlebell-snatch standing-low-pulley-deltoid-raise"
+  ]
+ },
+ {
+  "nome": "Um lado 5",
+  "args": [
+   "--style atleta --width 1080 --samples 16 --produce car-drivers internal-rotation-with-band one-arm-kettlebell-split-jerk standing-low-pulley-one-arm-triceps-extension"
+  ]
+ },
+ {
+  "nome": "Um lado 6",
+  "args": [
+   "--style atleta --width 1080 --samples 16 --produce circus-bell kettlebell-seated-press one-arm-kettlebell-split-snatch standing-one-arm-cable-curl"
+  ]
+ },
+ {
+  "nome": "Um lado 7",
+  "args": [
+   "--style atleta --width 1080 --samples 16 --produce concentration-curls leg-over-floor-press one-arm-pronated-dumbbell-triceps-extension standing-one-arm-dumbbell-curl-over-incline-bench"
+  ]
+ },
+ {
+  "nome": "Um lado 8",
+  "args": [
+   "--style atleta --width 1080 --samples 16 --produce dumbbell-lying-one-arm-rear-lateral-raise lying-one-arm-lateral-raise one-arm-supinated-dumbbell-triceps-extension standing-one-arm-dumbbell-triceps-extension"
+  ]
+ },
+ {
+  "nome": "Um lado 9",
+  "args": [
+   "--style atleta --width 1080 --samples 16 --produce dumbbell-lying-pronation one-arm-dumbbell-preacher-curl overhead-triceps standing-palm-in-one-arm-dumbbell-press"
+  ]
+ },
+ {
+  "nome": "Um lado 10",
+  "args": [
+   "--style atleta --width 1080 --samples 16 --produce dumbbell-lying-supination one-arm-flat-bench-dumbbell-flye seated-bent-over-one-arm-dumbbell-triceps-extension tricep-dumbbell-kickback"
+  ]
+ },
+ {
+  "nome": "Um lado 11",
+  "args": [
+   "--style atleta --width 1080 --samples 16 --produce dumbbell-one-arm-shoulder-press one-arm-floor-press shadow-boxing tricep-side-stretch"
+  ]
+ },
+ {
+  "nome": "Um lado 12",
+  "args": [
+   "--style atleta --width 1080 --samples 16 --produce dumbbell-one-arm-triceps-extension one-arm-incline-lateral-raise shoulder-stretch windmills"
+  ]
+ },
+ {
+  "nome": "Um lado 13",
+  "args": [
+   "--style atleta --width 1080 --samples 16 --produce dumbbell-one-arm-upright-row one-arm-kettlebell-clean-and-jerk side-neck-stretch"
+  ]
+ },
+ {
+  "nome": "Um lado 14",
+  "args": [
+   "--style atleta --width 1080 --samples 16 --produce extended-range-one-arm-kettlebell-floor-press one-arm-kettlebell-floor-press single-arm-linear-jammer"
+  ]
+ },
+ {
+  "nome": "Um lado 15",
+  "args": [
+   "--style atleta --width 1080 --samples 16 --produce external-rotation one-arm-kettlebell-jerk single-arm-push-up"
   ]
  }
 ]
