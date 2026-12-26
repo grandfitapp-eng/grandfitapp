@@ -122,7 +122,7 @@
         </div>
       {/if}
 
-      <!-- Muscle Map SVG (azul das animações) -->
+      <!-- Muscle Map SVG (verde das demonstrações) -->
       <div class="rounded-[18px] p-3.5 flex items-center justify-between gap-4" style:background="var(--bg-surface)">
         <div class="space-y-1.5 min-w-0">
           <h3 class="text-[14.5px] font-semibold">Músculos recrutados</h3>
@@ -237,6 +237,11 @@
           </div>
         </div>
       {/if}
+
+      <!-- Crédito exigido pela licença dos músculos das demonstrações -->
+      <p class="text-[11.5px] leading-snug" style:color="var(--ink-tertiary)">
+        Músculos desenhados a partir do BodyParts3D, © The Database Center for Life Science, licença CC BY 4.0.
+      </p>
 
       <!-- Single Primary CTA when picking/substituting -->
       {#if actionLabel && onAction}

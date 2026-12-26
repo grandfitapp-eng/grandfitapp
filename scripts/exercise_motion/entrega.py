@@ -13,19 +13,19 @@ import sys
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
+import numpy as np
 from PIL import Image, ImageChops, ImageDraw
 
-FULL, MINI = (1080, 720), (240, 160)
+FULL, MINI = (1080, 720), (216, 144)
 FRAME_MS, HOLD_START_MS, HOLD_END_MS = 70, 420, 360
-FAINT = 40  # sombra mais fraca que isto sai: espalhada, ela vira degraus na compressão
 BORDER, FILL = (0, 176, 88, 255), (128, 150, 140, 40)
 
 
 def tidy(im, size=None):
-    """Ajusta o tamanho, encurta a sombra e apaga a cor onde a imagem é transparente."""
+    """Ajusta o tamanho e apaga a cor onde a imagem é transparente."""
     if size and im.size != size:
         im = im.resize(size, Image.Resampling.LANCZOS)
-    alpha = im.getchannel("A").point(lambda v: 0 if v <= FAINT else round((v - FAINT) * 255 / (255 - FAINT)))
+    alpha = im.getchannel("A")
     out = Image.composite(im.convert("RGB"), Image.new("RGB", im.size), alpha.point(lambda v: 255 if v else 0))
     out.putalpha(alpha)
     return out
@@ -49,6 +49,18 @@ def window(base, near, q):
     out = base.copy()
     out.paste(Image.new("RGBA", (s, s)), (x, y), shape)  # a janela cobre o que estiver atrás
     out.alpha_composite(card, (x, y))
+    return out
+
+
+def shadowed(im, path):
+    """Põe a sombra do chão por baixo, com um pouco de grão para não aparecer degrau."""
+    s = np.load(path)
+    s = np.asarray(Image.fromarray(s, "F").resize(im.size, Image.Resampling.BICUBIC))
+    grain = np.random.default_rng(7).uniform(-0.5, 0.5, s.shape)
+    s = np.where(s > 2.5, np.clip(np.round((s - 2.5) + grain), 0, 255), 0).astype(np.uint8)
+    out = Image.new("RGBA", im.size)
+    out.putalpha(Image.fromarray(s, "L"))
+    out.alpha_composite(im)
     return out
 
 
@@ -83,10 +95,11 @@ def encode(folder):
         times = [FRAME_MS] * len(order)
         times[0], times[len(wide) - 1] = HOLD_START_MS, HOLD_END_MS
     crop = body_box(wide)
+    wide = [shadowed(w, folder / f"{i:02d}-sombra.npy") for i, w in enumerate(wide)]
     full = [window(tidy(w, FULL), n, q) for w, n in zip(wide, near)]
     mini = [tidy(w.crop(crop), MINI) for w in wide]
     files = {}
-    for tail, ims, quality, alpha in (("", full, 62, 70), ("-mini", mini, 58, 60)):
+    for tail, ims, quality, alpha in (("", full, 60, 80), ("-mini", mini, 45, 50)):
         first, *rest = [ims[i] for i in order]
         files[tail] = webp(first, save_all=True, append_images=rest, duration=times, loop=0, quality=quality, alpha_quality=alpha)
     files["-poster"] = webp(full[still], quality=84, alpha_quality=85)

@@ -126,6 +126,15 @@ Tab Bar Liquid Glass (4 abas puras: Diário · Treino · Progresso · Perfil)
 - **Como refazer:** `setup.sh` (uma vez), `render.sh [slug ...]`, `python3 scripts/exercise_motion/publish.py [slug ...]`. `engine.py --preview` com `sheet.py` gera a folha de conferência.
 - **Endereço novo a cada versão** (`{slug}-motion-{resumo}.webp`): o app guarda a mídia por 30 dias pelo endereço.
 
+### 4.1.2 Atualização de 2026-12-25 — demonstrações refeitas em alta definição (decisão do usuário)
+
+- **Estilo escolhido por prévia:** atleta com pele, cabelo, bermuda e tênis; músculo principal no **verde do GrandFit** e apoio em verde claro; **corpo inteiro com uma janela de perto** que segue o músculo.
+- **Músculos:** o contorno de cada um vem do **BodyParts3D** (© The Database Center for Life Science, **CC BY 4.0**), encaixado no nosso corpo por `anatomia.py`. O crédito aparece no fim da ficha do exercício, nos dois apps. Reto do abdome, grande dorsal e eretores não existem nessa medição e são desenhados.
+- **Corpo, pele, olhos, cabelo e tênis:** MakeHuman (**CC0**). As peças usadas ficam no lançamento `boneco-1` do repositório.
+- **Posturas:** as mesmas de antes (`moves*.py`), já conferidas. O estúdio (`estudio.py`) cuida de corpo, luz, câmera e janela; `entrega.py` monta os arquivos.
+- **Onde é feito:** no GitHub, pelo ramo `demonstracoes` (`.github/workflows/demonstracoes.yml`). O que desenhar está em `tarefa.json`.
+- **Tamanhos:** animação e imagem parada `1080×720`; miniatura `240×160`, só com o corpo.
+
 ### 4.2 Decisão de Engenharia: Arquitetura de Mídia Plugável + Orçamento `< 65 KB`
 1. **WebP Animado em vez de GIF bruto:**
    - GIF bruto (`480×480`): `1,5 MB–4 MB` por exercício (`~2 GB` para 800 exercícios — mata o disco da VPS e o 4G do usuário!).

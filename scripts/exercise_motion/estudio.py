@@ -535,6 +535,8 @@ def arrange(body, things, az, el):
         for side in (-1, 1):
             cx = -side * (1.5 - rw) / 2
             for top in (1, -1):
+                if side > 0 > top:
+                    continue  # nesse canto fica o botão Pausar
                 x0 = side * (0.75 - GAP - WINDOW / 2)
                 y0 = top * (0.5 - GAP - WINDOW / 2)
                 hit = lambda p: (np.abs((p - mid) * k + [cx, 0] - [x0, y0]) < WINDOW / 2 + 0.012).all(1).mean()
@@ -562,8 +564,8 @@ def aim(slug, pri, shapes, az, el, gears, pose):
         n = E.normals(x, E.BODY)
         if (n[E.BODY_IDS] * (x[E.BODY_IDS] - x[E.BODY_IDS].mean(0))).sum() < 0:
             n = -n
-        for da in (0, -25, 25, -50, 50, -80, 80, 180):
-            for e2 in (min(el, 20), 32):
+        for da in (0, -25, 25, -50, 50, -80, 80, -120, 120, 180):
+            for e2 in (min(el, 18), 34, -14):
                 a, e = math.radians(az + da), math.radians(e2)
                 d = V3(math.sin(a) * math.cos(e), -math.cos(a) * math.cos(e), math.sin(e))
                 for si, ids in enumerate(sets):
@@ -576,11 +578,62 @@ def aim(slug, pri, shapes, az, el, gears, pose):
     for (da, e2, si), v in seen.items():
         pts = [x[sets[si]] for x in shapes]
         r = max(np.percentile(np.linalg.norm(p - p.mean(0), axis=1), 90) for p in pts)
-        r = float(np.clip(r * 1.15, 0.17, 0.42))
+        r = float(np.clip(r * 1.25, 0.20, 0.42))
         score = (0.4 * np.mean(v) + 0.6 * np.min(v)) * (0.3 / r) ** 0.45 * (1 - 0.0016 * abs(da))
         if best is None or score > best[0]:
             best = (score, az + da, e2, sets[si], r)
     return best[1:]
+
+
+def surface(objs):
+    """Pontos espalhados pela superfície dos aparelhos, com a área que cada um representa."""
+    pts, area = [np.zeros((0, 3))], [np.zeros(0)]
+    for o in objs:
+        M = np.array(o.matrix_world)
+        v = np.array([w.co for w in o.data.vertices]) @ M[:3, :3].T + M[:3, 3]
+        for f in o.data.polygons:
+            q = v[list(f.vertices)]
+            c = q.mean(0)
+            size = np.linalg.norm(np.cross(q[1:-1] - q[0], q[2:] - q[0]), axis=1).sum() / 2
+            k = max(1, min(12, int(math.sqrt(size) / 0.025)))
+            if len(q) == 4 and k > 1:
+                s = (np.arange(k) + 0.5) / k
+                a, b = np.meshgrid(s, s)
+                a, b = a.ravel()[:, None], b.ravel()[:, None]
+                p = (q[0] * (1 - a) + q[1] * a) * (1 - b) + (q[3] * (1 - a) + q[2] * a) * b
+            else:
+                p = c[None]
+            pts.append(p)
+            area.append(np.full(len(p), size / len(p)))
+    return np.concatenate(pts), np.concatenate(area)
+
+
+def ground_shadow(x, objs, cam, path, w=540, h=360):
+    """Sombra macia no chão: mais escura onde algo encosta, some conforme a altura."""
+    pts, area = surface(objs)
+    body = x[E.BODY_IDS]
+    pts, area = np.concatenate([body, pts]), np.concatenate([np.full(len(body), 1.9 / len(body)), area])
+    cell, lo = 0.012, pts[:, :2].min(0) - 0.5
+    n = np.ceil((pts[:, :2].max(0) + 0.5 - lo) / cell).astype(int)
+    ij = ((pts[:, :2] - lo) / cell).astype(int)
+    out = np.zeros((n[1], n[0]), np.float32)
+    for fall, spread_, gain in ((0.035, 2, 1.3), (0.16, 6, 0.9), (0.45, 13, 0.55)):
+        g = np.zeros((n[1], n[0]), np.float32)
+        np.add.at(g, (ij[:, 1], ij[:, 0]), area * np.exp(-np.maximum(pts[:, 2], 0) / fall))
+        out += box(g, spread_) / cell**2 * gain
+    dark = 0.50 * (1 - np.exp(-out))
+    R, C = np.array(cam.matrix_world)[:3, :3], np.array(cam.matrix_world)[:3, 3]
+    k = 36 / cam.data.lens
+    u, v = np.meshgrid((np.arange(w) + 0.5) / w - 0.5 + cam.data.shift_x, (0.5 - (np.arange(h) + 0.5) / h) * h / w)
+    ray = np.stack([u * k, v * k, -np.ones_like(u)], -1) @ R.T
+    t = np.where(ray[..., 2] < -1e-4, -C[2] / np.minimum(ray[..., 2], -1e-4), 0)
+    g = (C[:2] + ray[..., :2] * t[..., None] - lo) / cell - 0.5
+    i, j = np.clip(g[..., 0], 0, n[0] - 2), np.clip(g[..., 1], 0, n[1] - 2)
+    a, b = i.astype(int), j.astype(int)
+    fa, fb = i - a, j - b
+    val = (dark[b, a] * (1 - fa) + dark[b, a + 1] * fa) * (1 - fb) + (dark[b + 1, a] * (1 - fa) + dark[b + 1, a + 1] * fa) * fb
+    val *= (t > 0) & (g[..., 0] > 0) & (g[..., 1] > 0) & (g[..., 0] < n[0] - 1) & (g[..., 1] < n[1] - 1)
+    np.save(path, (val * 255).astype(np.float32))
 
 
 def near_camera(az, el, c, r):
@@ -652,6 +705,8 @@ def produce(slug, move, info, a, fig):
     (d / "quadro.json").write_text(json.dumps(dict(loop="cycle" if cyc else "pingpong", side=side, top=top, window=WINDOW, gap=GAP)))
     for i, t in enumerate(ts):
         x = show(t)
+        bpy.context.view_layer.update()
+        ground_shadow(x, gear.objs, wide, d / f"{i:02d}-sombra.npy")
         for cam, res, tail in ((wide, (a.width, a.width * 2 // 3), ""), (near_camera(naz, nel, x[ids].mean(0), r), (a.near, a.near), "-perto")):
             S.camera = cam
             S.render.resolution_x, S.render.resolution_y = res
@@ -752,6 +807,9 @@ if __name__ == "__main__":
     for m in E.MESHES:
         bpy.data.objects.remove(m.obj)
     setup(a.width, a.samples, a.st)
+    if a.produce:  # a sombra do chão é calculada à parte: mais macia e bem mais rápida
+        bpy.data.objects["Plane"].hide_render = bpy.data.objects["Plane"].hide_viewport = True
+        S.cycles.adaptive_threshold = 0.05
     gear_materials(a.st)
     fig = Figure(a.st)
     if not a.slugs:

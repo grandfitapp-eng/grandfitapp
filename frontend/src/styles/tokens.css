@@ -87,8 +87,8 @@
   --meal-dinner-soft: oklch(0.945 0.022 272);
 
   /* Músculos: o mesmo azul das animações dos exercícios */
-  --muscle-primary: oklch(0.505 0.215 262);
-  --muscle-support: oklch(0.47 0.135 232);
+  --muscle-primary: oklch(0.56 0.185 148);
+  --muscle-support: oklch(0.655 0.095 158);
 
   /* Semantic aliases for meal colors */
   --meal-amber: var(--meal-breakfast);
@@ -159,8 +159,8 @@
   --meal-dinner: oklch(0.74 0.095 274);
   --meal-dinner-soft: oklch(0.265 0.04 274);
 
-  --muscle-primary: oklch(0.695 0.175 258);
-  --muscle-support: oklch(0.745 0.12 228);
+  --muscle-primary: oklch(0.79 0.235 146);
+  --muscle-support: oklch(0.56 0.085 155);
 
   --meal-amber: var(--meal-breakfast);
   --meal-amber-soft: var(--meal-breakfast-soft);
